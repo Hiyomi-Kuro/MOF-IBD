@@ -1,0 +1,23 @@
+[
+  {
+    "material": "MOF-808 (Zr-BTC)",
+    "cod_id": "4121463",
+    "cod_url": "https://www.crystallography.net/cod/4121463.cif",
+    "source_publication_doi": "10.1021/ja500330a",
+    "license_note": "COD data are CC0/public domain; retain citation to original structure authors.",
+    "downloaded_bytes": 18881,
+    "sha256": "d114abff4615254ed37cb0fafd82af7dc0d8884878f1de5445c3502d3b955da7"
+  },
+  {
+    "material": "MOF-808 (Zr-BTC) — experimental raw CCDC candidate",
+    "cod_id": "CCDC 1871192",
+    "cod_url": "https://www.nature.com/articles/s41557-018-0171-z",
+    "official_asset_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41557-018-0171-z/MediaObjects/41557_2018_171_MOESM2_ESM.cif",
+    "source_publication_doi": "10.1038/s41557-018-0171-z",
+    "license_note": "Public publisher-hosted supplementary attachment; inspected page did not state a per-file CC license. Preserve citation and check CCDC terms before redistribution.",
+    "local_path": "04_MOF_MCOF/结构文件/CIF/external_raw/MOF-808_CCDC-1871192_Nature-2019_original.cif",
+    "downloaded_bytes": 1391588,
+    "sha256": "f8cfca8c596e10d3023c927ddfd4721263449fba5d2c748b235fccb8d85342dd",
+    "status": "RAW_EXPERIMENTAL_CIF_ONLY; PARTIAL_OCCUPANCY_AND_DISORDER; NOT_PORE_CALCULATION_READY"
+  }
+]

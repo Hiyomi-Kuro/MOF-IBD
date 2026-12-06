@@ -1,0 +1,602 @@
+{
+  "status": "PASS_READ_ONLY",
+  "python": "3.12.10",
+  "openpyxl": "3.1.5",
+  "artifact_tool_status": "BLOCKED_RUNTIME_PREVIOUSLY_RECORDED; no repair/rebuild attempted",
+  "new_xlsx_export": "NOT_RUN; source templates are blank and no new workbook is required",
+  "spreadsheet_engine_recalculation": "NOT_RUN; openpyxl preserves formula text but does not calculate Excel formulas",
+  "errors": [],
+  "workbooks": {
+    "UPA": {
+      "path": "D:\\Download\\Codex\\MOF_IBD\\08_实验研究设计\\UPA质量平衡空白工作簿.xlsx",
+      "bytes": 152154,
+      "sha256": "3b48c99d49f03c88fec746f4ca0dd698904513336fe45e45a39aa88cdeae87ba",
+      "expected_v6_sha256": "3b48c99d49f03c88fec746f4ca0dd698904513336fe45e45a39aa88cdeae87ba",
+      "zip_xml": {
+        "zip_test_error": null,
+        "xml_member_count": 22,
+        "xml_parse_errors": []
+      },
+      "sheet_names": [
+        "样本清单",
+        "分相汇总",
+        "样本结果",
+        "原始进样",
+        "标准曲线"
+      ],
+      "formula_count": 3800,
+      "sheets": [
+        {
+          "sheet": "样本清单",
+          "dimension": "A1:R101",
+          "max_row": 101,
+          "max_column": 18,
+          "headers_row_1": [
+            "sample_id",
+            "batch_id",
+            "material",
+            "process_replicate",
+            "initial_mass_mg",
+            "drug_form",
+            "assay_fraction",
+            "assay_basis",
+            "initial_mass_sd_mg",
+            "assay_fraction_sd",
+            "carrier_mass_mg",
+            "carrier_mass_sd_mg",
+            "curve_id",
+            "expected_fraction_ids",
+            "expected_analytes",
+            "scope_review_status",
+            "initial_upa_free_base_equivalent_mg",
+            "initial_upa_equivalent_sd_mg"
+          ],
+          "formula_count": 200,
+          "formula_text_sha256": "2fd099b5daa8096ecd6611aa2ee3a1a4230a2f42f729fc1656ed6f5dd05f9782",
+          "formula_examples": [
+            "样本清单!Q2==IF(A2=\"\",\"\",IF(OR(E2=\"\",F2=\"\",G2=\"\",H2=\"\"),\"\",IF(H2=\"free_base_equivalent\",E2*G2,IF(AND(H2=\"drug_form\",F2=\"hemihydrate\"),E2*G2*380.38/389.38,IF(AND(H2=\"drug_form\",F2=\"free_base\"),E2*G2,\"\")))))",
+            "样本清单!R2==IF(OR(A2=\"\",Q2=\"\",I2=\"\",J2=\"\",E2=\"\",G2=\"\"),\"\",Q2*SQRT((I2/E2)^2+(J2/G2)^2))",
+            "样本清单!Q3==IF(A3=\"\",\"\",IF(OR(E3=\"\",F3=\"\",G3=\"\",H3=\"\"),\"\",IF(H3=\"free_base_equivalent\",E3*G3,IF(AND(H3=\"drug_form\",F3=\"hemihydrate\"),E3*G3*380.38/389.38,IF(AND(H3=\"drug_form\",F3=\"free_base\"),E3*G3,\"\")))))",
+            "样本清单!R3==IF(OR(A3=\"\",Q3=\"\",I3=\"\",J3=\"\",E3=\"\",G3=\"\"),\"\",Q3*SQRT((I3/E3)^2+(J3/G3)^2))",
+            "样本清单!Q4==IF(A4=\"\",\"\",IF(OR(E4=\"\",F4=\"\",G4=\"\",H4=\"\"),\"\",IF(H4=\"free_base_equivalent\",E4*G4,IF(AND(H4=\"drug_form\",F4=\"hemihydrate\"),E4*G4*380.38/389.38,IF(AND(H4=\"drug_form\",F4=\"free_base\"),E4*G4,\"\")))))",
+            "样本清单!R4==IF(OR(A4=\"\",Q4=\"\",I4=\"\",J4=\"\",E4=\"\",G4=\"\"),\"\",Q4*SQRT((I4/E4)^2+(J4/G4)^2))",
+            "样本清单!Q5==IF(A5=\"\",\"\",IF(OR(E5=\"\",F5=\"\",G5=\"\",H5=\"\"),\"\",IF(H5=\"free_base_equivalent\",E5*G5,IF(AND(H5=\"drug_form\",F5=\"hemihydrate\"),E5*G5*380.38/389.38,IF(AND(H5=\"drug_form\",F5=\"free_base\"),E5*G5,\"\")))))",
+            "样本清单!R5==IF(OR(A5=\"\",Q5=\"\",I5=\"\",J5=\"\",E5=\"\",G5=\"\"),\"\",Q5*SQRT((I5/E5)^2+(J5/G5)^2))"
+          ],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 3,
+          "data_validations": [
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"free_base,hemihydrate\"",
+              "formula2": null,
+              "sqref": "F2:F101",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"drug_form,free_base_equivalent\"",
+              "formula2": null,
+              "sqref": "H2:H101",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"未核验,完整,不完整\"",
+              "formula2": null,
+              "sqref": "P2:P101",
+              "allow_blank": false
+            }
+          ],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "SamplesTable",
+              "ref": "A1:R101",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "A2",
+          "blank_input_ranges": [
+            {
+              "range": "A2:P101",
+              "nonempty_count": 0,
+              "nonempty_examples": []
+            }
+          ],
+          "blank_formula_output_ranges": []
+        },
+        {
+          "sheet": "分相汇总",
+          "dimension": "A1:W501",
+          "max_row": 501,
+          "max_column": 23,
+          "headers_row_1": [
+            "sample_id",
+            "fraction_id",
+            "fraction_class",
+            "analyte",
+            "analyte_role",
+            "measurement_status",
+            "quantitation_basis",
+            "technical_replicates_n",
+            "mean_concentration_value",
+            "concentration_unit",
+            "concentration_sd",
+            "dilution_factor",
+            "dilution_factor_sd",
+            "fraction_volume_ml",
+            "fraction_volume_sd_ml",
+            "loq_value",
+            "loq_unit",
+            "upa_equivalent_factor",
+            "quality_note",
+            "analyte_mass_lower_mg",
+            "analyte_mass_upper_mg",
+            "upa_equivalent_lower_mg",
+            "upa_equivalent_upper_mg"
+          ],
+          "formula_count": 2000,
+          "formula_text_sha256": "80a5b2fa35d37bc02a891d6a8f6e5b2efaad55c5016d8ee8c6d1b92f688a8bde",
+          "formula_examples": [
+            "分相汇总!T2==IF(A2=\"\",\"\",IF(F2=\"below_loq\",0,IF(AND(F2=\"measured\",ISNUMBER(I2),ISNUMBER(L2),ISNUMBER(N2),ISNUMBER(P2),OR(J2=\"mg/mL\",J2=\"mg/ml\",J2=\"ug/mL\",J2=\"µg/mL\",J2=\"mcg/mL\"),OR(Q2=\"mg/mL\",Q2=\"mg/ml\",Q2=\"ug/mL\",Q2=\"µg/mL\",Q2=\"mcg/mL\"),I2*IF(OR(J2=\"mg/mL\",J2=\"mg/ml\"),1,0.001)>=P2*IF(OR(Q2=\"mg/mL\",Q2=\"mg/ml\"),1,0.001)),I2*IF(OR(J2=\"mg/mL\",J2=\"mg/ml\"),1,0.001)*L2*N2,\"\")))",
+            "分相汇总!U2==IF(A2=\"\",\"\",IF(F2=\"measured\",T2,IF(AND(F2=\"below_loq\",ISNUMBER(P2),ISNUMBER(L2),ISNUMBER(N2),OR(Q2=\"mg/mL\",Q2=\"mg/ml\",Q2=\"ug/mL\",Q2=\"µg/mL\",Q2=\"mcg/mL\")),P2*IF(OR(Q2=\"mg/mL\",Q2=\"mg/ml\"),1,0.001)*L2*N2,\"\")))",
+            "分相汇总!V2==IF(OR(A2=\"\",T2=\"\",R2=\"\"),\"\",T2*R2)",
+            "分相汇总!W2==IF(OR(A2=\"\",U2=\"\",R2=\"\"),\"\",U2*R2)",
+            "分相汇总!T3==IF(A3=\"\",\"\",IF(F3=\"below_loq\",0,IF(AND(F3=\"measured\",ISNUMBER(I3),ISNUMBER(L3),ISNUMBER(N3),ISNUMBER(P3),OR(J3=\"mg/mL\",J3=\"mg/ml\",J3=\"ug/mL\",J3=\"µg/mL\",J3=\"mcg/mL\"),OR(Q3=\"mg/mL\",Q3=\"mg/ml\",Q3=\"ug/mL\",Q3=\"µg/mL\",Q3=\"mcg/mL\"),I3*IF(OR(J3=\"mg/mL\",J3=\"mg/ml\"),1,0.001)>=P3*IF(OR(Q3=\"mg/mL\",Q3=\"mg/ml\"),1,0.001)),I3*IF(OR(J3=\"mg/mL\",J3=\"mg/ml\"),1,0.001)*L3*N3,\"\")))",
+            "分相汇总!U3==IF(A3=\"\",\"\",IF(F3=\"measured\",T3,IF(AND(F3=\"below_loq\",ISNUMBER(P3),ISNUMBER(L3),ISNUMBER(N3),OR(Q3=\"mg/mL\",Q3=\"mg/ml\",Q3=\"ug/mL\",Q3=\"µg/mL\",Q3=\"mcg/mL\")),P3*IF(OR(Q3=\"mg/mL\",Q3=\"mg/ml\"),1,0.001)*L3*N3,\"\")))",
+            "分相汇总!V3==IF(OR(A3=\"\",T3=\"\",R3=\"\"),\"\",T3*R3)",
+            "分相汇总!W3==IF(OR(A3=\"\",U3=\"\",R3=\"\"),\"\",U3*R3)"
+          ],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 4,
+          "data_validations": [
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"bound_solid,supernatant,wash,precipitate,filter_rinse,vessel_rinse,other\"",
+              "formula2": null,
+              "sqref": "C2:C501",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"parent,degradant\"",
+              "formula2": null,
+              "sqref": "E2:E501",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"measured,below_loq\"",
+              "formula2": null,
+              "sqref": "F2:F501",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"concentration,peak_area\"",
+              "formula2": null,
+              "sqref": "G2:G501",
+              "allow_blank": false
+            }
+          ],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "FractionSummaryTable",
+              "ref": "A1:W501",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "E2",
+          "blank_input_ranges": [
+            {
+              "range": "A2:S501",
+              "nonempty_count": 0,
+              "nonempty_examples": []
+            }
+          ],
+          "blank_formula_output_ranges": []
+        },
+        {
+          "sheet": "样本结果",
+          "dimension": "A1:P104",
+          "max_row": 104,
+          "max_column": 16,
+          "headers_row_1": [
+            "UPA 质量平衡汇总",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "formula_count": 1600,
+          "formula_text_sha256": "e83d0d98ff9e75327206af9469d6ec63fd6292745027b5e2b06060cccb62268f",
+          "formula_examples": [
+            "样本结果!A5==IF('样本清单'!A2=\"\",\"\",'样本清单'!A2)",
+            "样本结果!B5==IF($A5=\"\",\"\",'样本清单'!P2)",
+            "样本结果!C5==IF($A5=\"\",\"\",'样本清单'!Q2)",
+            "样本结果!D5==IF(AND($A5<>\"\",$B5=\"完整\",ISNUMBER($C5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5)>0,COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")+COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$T$2:$T$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$U$2:$U$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$V$2:$V$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$W$2:$W$501,\">=0\")),SUMIFS('分相汇总'!$V$2:$V$501,'分相汇总'!$A$2:$A$501,$A5),\"\")",
+            "样本结果!E5==IF(AND($A5<>\"\",$B5=\"完整\",ISNUMBER($C5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5)>0,COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")+COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$T$2:$T$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$U$2:$U$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$V$2:$V$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$W$2:$W$501,\">=0\")),SUMIFS('分相汇总'!$W$2:$W$501,'分相汇总'!$A$2:$A$501,$A5),\"\")",
+            "样本结果!F5==IF(OR(D5=\"\",C5=\"\"),\"\",D5/C5*100)",
+            "样本结果!G5==IF(OR(E5=\"\",C5=\"\"),\"\",E5/C5*100)",
+            "样本结果!H5==IF(AND($A5<>\"\",$B5=\"完整\",ISNUMBER($C5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5)>0,COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")+COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$T$2:$T$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$U$2:$U$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"measured\",'分相汇总'!$V$2:$V$501,\">=0\"),COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\")=COUNTIFS('分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$F$2:$F$501,\"below_loq\",'分相汇总'!$W$2:$W$501,\">=0\")),SUMIFS('分相汇总'!$T$2:$T$501,'分相汇总'!$A$2:$A$501,$A5,'分相汇总'!$E$2:$E$501,\"parent\"),\"\")"
+          ],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 0,
+          "data_validations": [],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "QualityBalanceResultsTable",
+              "ref": "A4:P104",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "A5",
+          "blank_input_ranges": [],
+          "blank_formula_output_ranges": [
+            {
+              "range": "A5:P104",
+              "nonformula_constant_count": 0,
+              "nonempty_examples": []
+            }
+          ]
+        },
+        {
+          "sheet": "原始进样",
+          "dimension": "A1:U201",
+          "max_row": 201,
+          "max_column": 21,
+          "headers_row_1": [
+            "sample_id",
+            "fraction_id",
+            "fraction_class",
+            "analyte",
+            "analyte_role",
+            "quantitation_basis",
+            "measurement_status",
+            "technical_replicate_id",
+            "concentration_value",
+            "concentration_unit",
+            "concentration_sd",
+            "peak_area",
+            "area_sd",
+            "dilution_factor",
+            "dilution_factor_sd",
+            "fraction_volume_ml",
+            "fraction_volume_sd_ml",
+            "loq_value",
+            "loq_unit",
+            "upa_equivalent_factor",
+            "quality_note"
+          ],
+          "formula_count": 0,
+          "formula_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formula_examples": [],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 4,
+          "data_validations": [
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"bound_solid,supernatant,wash,precipitate,filter_rinse,vessel_rinse,other\"",
+              "formula2": null,
+              "sqref": "C2:C201",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"parent,degradant\"",
+              "formula2": null,
+              "sqref": "E2:E201",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"concentration,peak_area\"",
+              "formula2": null,
+              "sqref": "F2:F201",
+              "allow_blank": false
+            },
+            {
+              "type": "list",
+              "operator": null,
+              "formula1": "\"measured,below_loq\"",
+              "formula2": null,
+              "sqref": "G2:G201",
+              "allow_blank": false
+            }
+          ],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "TechnicalInjectionTable",
+              "ref": "A1:U201",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "E2",
+          "blank_input_ranges": [
+            {
+              "range": "A2:U201",
+              "nonempty_count": 0,
+              "nonempty_examples": []
+            }
+          ],
+          "blank_formula_output_ranges": []
+        },
+        {
+          "sheet": "标准曲线",
+          "dimension": "A1:F101",
+          "max_row": 101,
+          "max_column": 6,
+          "headers_row_1": [
+            "curve_id",
+            "analyte",
+            "concentration_value",
+            "concentration_unit",
+            "peak_area",
+            "standard_replicate_id"
+          ],
+          "formula_count": 0,
+          "formula_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formula_examples": [],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 0,
+          "data_validations": [],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "CalibrationStandardsTable",
+              "ref": "A1:F101",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "A2",
+          "blank_input_ranges": [
+            {
+              "range": "A2:F101",
+              "nonempty_count": 0,
+              "nonempty_examples": []
+            }
+          ],
+          "blank_formula_output_ranges": []
+        }
+      ],
+      "validation_count": 11,
+      "table_count": 5
+    },
+    "GI": {
+      "path": "D:\\Download\\Codex\\MOF_IBD\\08_实验研究设计\\胃肠释放与浸出矩阵.xlsx",
+      "bytes": 87389,
+      "sha256": "69bf4f333a3179a922e70d9c8bb3d9d6c8c62928ea54918084246b01300b6b87",
+      "expected_v6_sha256": "69bf4f333a3179a922e70d9c8bb3d9d6c8c62928ea54918084246b01300b6b87",
+      "zip_xml": {
+        "zip_test_error": null,
+        "xml_member_count": 16,
+        "xml_parse_errors": []
+      },
+      "sheet_names": [
+        "释放矩阵",
+        "浸出矩阵",
+        "条件冻结"
+      ],
+      "formula_count": 0,
+      "sheets": [
+        {
+          "sheet": "释放矩阵",
+          "dimension": "A1:BC201",
+          "max_row": 201,
+          "max_column": 55,
+          "headers_row_1": [
+            "﻿Template_Status",
+            "Study_ID",
+            "Run_ID",
+            "Group_ID",
+            "Sample_ID",
+            "Control_Kind",
+            "Material_Code",
+            "Material_Name",
+            "Material_Class",
+            "Material_Lot",
+            "Carrier_Prep_Batch",
+            "Load_Status",
+            "UPA_Lot",
+            "Loading_Method_Freeze_ID",
+            "Alginate_Status",
+            "Exposure_Path_ID",
+            "Segment",
+            "Timepoint_ID",
+            "Replicate_ID",
+            "Scheduled_Time_min",
+            "Actual_Time_min",
+            "Medium_ID",
+            "Medium_Lot",
+            "Stage_Start_Volume_mL",
+            "Sample_Volume_mL",
+            "Replacement_Volume_mL",
+            "Stage_Transfer_Volume_mL",
+            "Actual_pH",
+            "Temperature_C",
+            "Agitation_rpm",
+            "Sampling_Mode",
+            "Fraction_ID",
+            "Fraction_Volume_mL",
+            "Analyte_Code",
+            "Assay_Method_ID",
+            "Instrument_Batch_ID",
+            "Raw_Response",
+            "Calibration_Concentration",
+            "Blank_Corrected_Concentration",
+            "Concentration_Unit",
+            "Dilution_Factor",
+            "Measured_Fraction_Mass_UPA_ug",
+            "Initial_UPA_Loading_mg_per_vessel",
+            "Cumulative_Release_mg",
+            "Cumulative_Release_pct",
+            "Known_Degradant_Code",
+            "Degradant_Result",
+            "Terminal_Solid_UPA_mg",
+            "Precipitate_UPA_mg",
+            "Vessel_Filter_Rinse_UPA_mg",
+            "UPA_Mass_Balance_pct",
+            "LOQ",
+            "Deviation_ID",
+            "Operator",
+            "Notes"
+          ],
+          "formula_count": 0,
+          "formula_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formula_examples": [],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 0,
+          "data_validations": [],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "GIReleaseMatrixTable",
+              "ref": "A1:BC201",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "G2",
+          "blank_input_ranges": [],
+          "blank_formula_output_ranges": []
+        },
+        {
+          "sheet": "浸出矩阵",
+          "dimension": "A1:BB301",
+          "max_row": 301,
+          "max_column": 54,
+          "headers_row_1": [
+            "﻿Template_Status",
+            "Study_ID",
+            "Run_ID",
+            "Group_ID",
+            "Sample_ID",
+            "Control_Kind",
+            "Material_Code",
+            "Material_Name",
+            "Material_Class",
+            "Material_Lot",
+            "Carrier_Prep_Batch",
+            "Carrier_Load_Status",
+            "Alginate_Status",
+            "Exposure_Path_ID",
+            "Segment",
+            "Timepoint_ID",
+            "Replicate_ID",
+            "Analyte_Code",
+            "Analyte_Name",
+            "Analyte_Class",
+            "Target_Status",
+            "Method_ID",
+            "Method_Batch",
+            "Raw_Signal",
+            "Raw_Concentration",
+            "Concentration_Unit",
+            "Medium_Blank_Concentration",
+            "Blank_Corrected_Concentration",
+            "Matrix_Spike_Recovery_pct",
+            "Dilution_Factor",
+            "Sample_Fraction",
+            "Sample_Volume_mL",
+            "Stage_Start_Volume_mL",
+            "Stage_Transfer_Volume_mL",
+            "Actual_Time_min",
+            "Actual_pH",
+            "Temperature_C",
+            "Agitation_rpm",
+            "Carrier_DryMass_mg",
+            "Initial_Total_Analyte_Content",
+            "Initial_Content_Unit",
+            "Endpoint_Residual_Solid_Content",
+            "Withdrawn_Analyte_Mass",
+            "Cumulative_Leached_Mass",
+            "Cumulative_Leached_pct_of_inventory",
+            "Leached_per_g_carrier",
+            "LOD",
+            "LOQ",
+            "Digestion_ID",
+            "Preservation_Storage",
+            "QC_Sample_ID",
+            "Deviation_ID",
+            "Operator",
+            "Notes"
+          ],
+          "formula_count": 0,
+          "formula_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formula_examples": [],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 0,
+          "data_validations": [],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "LeachingMatrixTable",
+              "ref": "A1:BB301",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "G2",
+          "blank_input_ranges": [],
+          "blank_formula_output_ranges": []
+        },
+        {
+          "sheet": "条件冻结",
+          "dimension": "A1:F14",
+          "max_row": 14,
+          "max_column": 6,
+          "headers_row_1": [
+            "领域",
+            "需预试并冻结的项目",
+            "参数/单位",
+            "冻结值或文件ID",
+            "状态",
+            "记录/验收依据"
+          ],
+          "formula_count": 0,
+          "formula_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "formula_examples": [],
+          "nonempty_formula_caches": [],
+          "data_validation_count": 0,
+          "data_validations": [],
+          "auto_filter_ref": null,
+          "tables": [
+            {
+              "name": "FreezeParametersTable",
+              "ref": "A1:F14",
+              "auto_filter_ref": null
+            }
+          ],
+          "freeze_panes": "A2",
+          "blank_input_ranges": [],
+          "blank_formula_output_ranges": []
+        }
+      ],
+      "validation_count": 0,
+      "table_count": 3
+    }
+  }
+}

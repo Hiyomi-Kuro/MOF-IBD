@@ -1,0 +1,106 @@
+{
+  "input": {
+    "file": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\新获原始文献结构\\ZIF-8_COD-7111973_original.cif",
+    "sha256": "963e123558ec70c5d0a0cf9959df46139d19ba15c5a4023231e0d558087a8793",
+    "bytes": 11987,
+    "data_block": "7111973",
+    "source_doi": "10.1039/c3cc47495j"
+  },
+  "software": {
+    "gemmi": "0.7.5",
+    "python": "3.12.10"
+  },
+  "reported_composition": "C8 H10 N4 Zn",
+  "unit_cell": {
+    "a_A": 17.033,
+    "b_A": 17.033,
+    "c_A": 17.033,
+    "alpha_deg": 90.0,
+    "beta_deg": 90.0,
+    "gamma_deg": 90.0,
+    "volume_A3_calculated_from_cell": 4941.666574937001,
+    "reported_volume_A3": 4941.7,
+    "space_group_hm": "I -4 3 m",
+    "space_group_number": "217"
+  },
+  "asymmetric_unit": {
+    "site_rows": 9,
+    "element_row_counts": {
+      "Zn": 1,
+      "N": 1,
+      "C": 3,
+      "H": 4
+    },
+    "partial_occupancy_rows": 3,
+    "occupancy_min": 0.5,
+    "occupancy_max": 1.0,
+    "disorder_group_labels": [],
+    "fractional_coordinate_rows_outside_unit_interval": [
+      {
+        "label": "N1",
+        "fractional_xyz_as_reported": [
+          0.40996,
+          1.03182,
+          0.68241
+        ]
+      },
+      {
+        "label": "C1",
+        "fractional_xyz_as_reported": [
+          0.3691,
+          1.10145,
+          0.6866
+        ]
+      },
+      {
+        "label": "H1",
+        "fractional_xyz_as_reported": [
+          0.3786,
+          1.1418,
+          0.7222
+        ]
+      }
+    ]
+  },
+  "symmetry_expansion": {
+    "site_count_including_disorder_alternatives": 348,
+    "element_site_counts_including_alternatives": {
+      "Zn": 12,
+      "N": 48,
+      "C": 96,
+      "H": 192
+    },
+    "expanded_disorder_group_site_counts": {
+      "0": 348
+    },
+    "occupancy_weighted_atoms_per_conventional_cell": {
+      "C": 96.0,
+      "H": 120.0,
+      "N": 48.0,
+      "Zn": 12.0
+    },
+    "warning": "Symmetry expansion replicates listed alternatives; occupancy weighting does not create a unique ordered framework model."
+  },
+  "coordination_diagnostics": {
+    "reported_geom_bond_table_present": true,
+    "reported_Zr_O_bond_records": [],
+    "reported_Zr_O_distance_range_A": null,
+    "nearest_expanded_Zr_to_O_distance_range_A_diagnostic_only": null,
+    "formal_atom_charge_tags_present": false,
+    "formal_charge_and_node_capping_validated": false,
+    "framework_periodic_connectivity_validated": false
+  },
+  "guest_solvent_assessment": {
+    "explicit_guest_or_solvent_component_assignment_found": false,
+    "status": "unresolved",
+    "reason": "The CIF contains highly partial O/C sites and disorder, but this audit did not infer solvent identities from positions alone."
+  },
+  "pore_calculation_readiness": {
+    "eligible": false,
+    "reasons": [
+      "partial occupancy requires an explicit disorder model"
+    ],
+    "final_decision": "REJECT_FOR_PLd_LCD_UNTIL_CHEMICALLY_RESOLVED_ORDERED_MODEL_IS_VALIDATED"
+  },
+  "scope": "Reproducible crystallographic diagnostic audit; not an ordered structure repair, bond-graph validation, charge validation, solvent assignment, or PLD/LCD calculation."
+}

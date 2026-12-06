@@ -1,0 +1,12 @@
+{
+  "scenario": "multi",
+  "pid": 25064,
+  "exit_code": 0,
+  "peak_working_set_bytes_sampled": 339116032,
+  "peak_private_bytes_sampled": 461598720,
+  "samples": 11,
+  "wall_time_seconds": 1.184,
+  "stdout": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\multi\\stdout.txt",
+  "stderr": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\multi\\stderr.txt",
+  "output": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\multi\\result.xlsx"
+}

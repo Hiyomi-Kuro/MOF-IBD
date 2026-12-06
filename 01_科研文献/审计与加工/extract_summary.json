@@ -1,0 +1,95 @@
+{
+  "pdf_count": 39,
+  "markdown_count": 38,
+  "readable_pdf_count": 39,
+  "pdf_errors": [],
+  "md_pdf_matched": 37,
+  "md_pdf_pending": [
+    {
+      "collection": "UPA",
+      "pdf": "211675Orig1s000ClinPharmR.pdf",
+      "pdf_path": "D:\\Download\\Codex\\MOF_IBD\\UPA\\pdf\\211675Orig1s000ClinPharmR.pdf",
+      "md": "",
+      "md_path": "",
+      "pair_method": "pending: no unique content match",
+      "pdf_md_overlap": 0.0037,
+      "second_best_overlap": 0.0037,
+      "doi_overlap_candidates": "",
+      "pair_status": "pending"
+    },
+    {
+      "collection": "UPA",
+      "pdf": "PSG_211675.pdf",
+      "pdf_path": "D:\\Download\\Codex\\MOF_IBD\\UPA\\pdf\\PSG_211675.pdf",
+      "md": "",
+      "md_path": "",
+      "pair_method": "pending: no unique content match",
+      "pdf_md_overlap": 0.0079,
+      "second_best_overlap": 0.0011,
+      "doi_overlap_candidates": "",
+      "pair_status": "pending"
+    }
+  ],
+  "pair_counts_by_collection": {
+    "UPA": {
+      "pdf": 19,
+      "md": 18,
+      "matched": 17
+    },
+    "IBD": {
+      "pdf": 20,
+      "md": 20,
+      "matched": 20
+    }
+  },
+  "crossref_exact_title_or_close": 37,
+  "crossref_review_required": [
+    {
+      "collection": "UPA",
+      "file": "Xiong 等 - 2025 - Preparation and Evaluation of Upadacitinib-Loaded Binary Ethosomal Hydrogel A Topical Delivery Syst.pdf",
+      "kind": "research article",
+      "title": "Formulation and Evaluation of Quercetin Ethosomal Hydrogel for Topical Delivery System",
+      "doi": "10.5530/ijpi.14.3.84",
+      "authors": "Prashant Halagali; Vishal I Wannur; Abishek Kumar A Patil; Vaibhavi D. Torgal; Shrikrishna M Naik; Santosh A Marennavar; Sakshi Shahapurmath; Pankaj Patil",
+      "first_author": "Prashant Halagali",
+      "year": 2024,
+      "journal": "International Journal of Pharmaceutical Investigation",
+      "pmid": "",
+      "metadata_status": "review required",
+      "score": 0.7607,
+      "queried_title": "Preparation and Evaluation of Upadacitinib-Loaded Binary Ethosomal Hydrogel A Topical Delivery Syst"
+    },
+    {
+      "collection": "IBD",
+      "file": "Cui 等 - 2025 - Lactobacillus acidophilus extracellular vesicles-coated UiO-66-NH2@siRNA nanoparticles for ulcerativ.pdf",
+      "kind": "research article",
+      "title": "Lactobacillus acidophilus extracellular vesicles-coated UiO-66-NH2@siRNA nanoparticles for ulcerative colitis targeted gene therapy and gut microbiota modulation",
+      "doi": "10.1186/s12951-025-03376-0",
+      "authors": "Chenyang Cui; Jiaze Tang; Jie Chen; Beining Zhang; Ruonan Li; Qiang Zhang; Chunjing Qiu; Rongchen Chen; Geng Min; Zhaowei Sun; Haibo Weng",
+      "first_author": "Chenyang Cui",
+      "year": 2025,
+      "journal": "Journal of Nanobiotechnology",
+      "pmid": "",
+      "metadata_status": "review required",
+      "score": 0.7706,
+      "queried_title": "Lactobacillus acidophilus extracellular vesicles-coated UiO-66-NH2@siRNA nanoparticles for ulcerativ"
+    },
+    {
+      "collection": "IBD",
+      "file": "Pan 等 - 2026 - Acid-enhanced drinkable hydrogel co-delivering riboflavin-loaded nanozymes for orchestrated inflamma.pdf",
+      "kind": "research article",
+      "title": "Acid-enhanced drinkable hydrogel co-delivering riboflavin-loaded nanozymes for orchestrated inflammation-immune modulation and redox homeostasis in colitis therapy",
+      "doi": "10.1186/s12951-026-04634-5",
+      "authors": "Wenting Pan; Ying Song; Yuchen Wang; Sakandar Abbas; YiChao Jing; Haibin Huang; Yuanzhe Li; Wang Ma; Jianguo Feng; Huan Zhao",
+      "first_author": "Wenting Pan",
+      "year": 2026,
+      "journal": "Journal of Nanobiotechnology",
+      "pmid": "",
+      "metadata_status": "review required",
+      "score": 0.7639,
+      "queried_title": "Acid-enhanced drinkable hydrogel co-delivering riboflavin-loaded nanozymes for orchestrated inflamma"
+    }
+  ],
+  "unique_article_doi_count": 37,
+  "bibliographic_record_count": 40
+}

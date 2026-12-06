@@ -1,0 +1,2 @@
+COMMAND=python .\07_科研代码\scripts\audit_v8_v7_manifest.py --project-root . --manifest .\99_执行报告\V7_成果与复现文件SHA256_2026-10-23.csv --output .\07_科研代码\logs\V8_v7_manifest_audit.json
+EXIT_CODE=0

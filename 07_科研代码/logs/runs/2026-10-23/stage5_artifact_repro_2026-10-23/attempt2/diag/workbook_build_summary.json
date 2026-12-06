@@ -1,0 +1,39 @@
+[
+  {
+    "out": "D:/Download/Codex/MOF_IBD/90_临时文件/stage5_artifact_repro_2026-10-23/attempt2/diag/../output/UPA质量平衡空白工作簿.xlsx",
+    "sheets": 5,
+    "formulaErrors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+    "syntheticFormulaChecks": {
+      "status": "PASS_SYNTHETIC_QA_FIXTURE_ONLY_NOT_PROJECT_DATA",
+      "checks": [
+        "mass balance lower/upper interval from below-LOQ fraction",
+        "hemihydrate to free-base equivalent conversion",
+        "measured concentration below its LOQ remains unavailable",
+        "synthetic inputs cleared before export"
+      ],
+      "expected_summary": {
+        "initial_upa_equivalent_mg": 10,
+        "recovered_lower_mg": 2,
+        "recovered_upper_mg": 2.05,
+        "recovery_lower_pct": 20,
+        "recovery_upper_pct": 20.5,
+        "direct_EE_lower_pct": 20
+      },
+      "hemihydrate_upa_equivalent_mg": 380.38,
+      "below_loq_measured_fraction_output": [
+        "",
+        ""
+      ],
+      "cleared_sample_id": null
+    },
+    "formulaAudit": "{\"kind\":\"formula\",\"sheet\":\"样本清单\",\"address\":\"Q2\",\"formula\":\"=IF(A2=\\\"\\\",\\\"\\\",IF(OR(E2=\\\"\\\",F2=\\\"\\\",G2=\\\"\\\",H2=\\\"\\\"),\\\"\\\",IF(H2=\\\"free_base_equivalent\\\",E2*G2,IF(AND(H2=\\\"drug_form\\\",F2=\\\"hemihydrate\\\"),E2*G2*380.38/389.38,IF(AND(H2=\\\"drug_form\\\",F2=\\\"free_base\\\"),E2*G2,\\\"\\\")))))\"}\n{\"kind\":\"formula\",\"sheet\":\"样本清单\",\"address\":\"R2\",\"formula\":\"=IF(OR(A2=\\\"\\\",Q2=\\\"\\\",I2=\\\"\\\",J2=\\\"\\\",E2=\\\"\\\",G2=\\\"\\\"),\\\"\\\",Q2*SQRT((I2/E2)^2+(J2/G2)^2))\"}\n{\"kind\":\"formula\",\"sheet\":\"样本清单\",\"address\":\"Q3\",\"formula\":\"=IF(A3=\\\"\\\",\\\"\\\",IF(OR(E3=\\\"\\\",F3=\\\"\\\",G3=\\\"\\\",H3=\\\"\\\"),\\\"\\\",IF(H3=\\\"free_base_equivalent\\\",E3*G3,IF(AND(H3=\\\"drug_form\\\",F3=\\\"hemihydrate\\\"),E3*G3*380.38/389.38,IF(AND(H3=\\\"drug_form\\\",F3=\\\"free_base\\\"),E3*G3,\\\"\\\")))))\"}\n{\"kind\":\"formula\",\"sheet\":\"样本清单\",\"address\":\"R3\",\"formula\":\"=IF(OR(A3=\\\"\\\",Q3=\\\"\\\",I3=\\\"\\\",J3=\\\"\\\",E3=\\\"\\\",G3=\\\"\\\"),\\\"\\\",Q3*SQRT((I3/E3)^2+(J3/G3)^2))\"}"
+  },
+  {
+    "out": "D:/Download/Codex/MOF_IBD/90_临时文件/stage5_artifact_repro_2026-10-23/attempt2/diag/../output/胃肠释放与浸出矩阵.xlsx",
+    "sheets": 3,
+    "sourceRows": [
+      25,
+      67
+    ]
+  }
+]

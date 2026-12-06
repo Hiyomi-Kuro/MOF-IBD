@@ -1,0 +1,4 @@
+﻿series_id,timepoint_id,stage_id,time_min,upa_concentration_mg_ml,upa_concentration_unit,measurement_status,loq_mg_ml,loq_unit,lod_value,lod_unit,vessel_volume_before_sample_ml,vessel_volume_unit,sample_volume_ml,sample_volume_unit,replacement_volume_ml,replacement_volume_unit,replacement_upa_concentration_mg_ml,replacement_upa_concentration_unit,replacement_measurement_status,replacement_loq_mg_ml,replacement_loq_unit,replacement_lod_value,replacement_lod_unit,baseline_liquid_upa_lower_mg,baseline_liquid_upa_upper_mg,baseline_liquid_upa_unit,volume_change_context
+SYN_V6_SERIES,T0,SGF,0,0,µg/L,zero_reported,1,µg/L,,,0.01,L,0,mL,0,mL,0,µg/L,zero_reported,1,µg/L,,,0,0,mg,synthetic baseline
+SYN_V6_SERIES,T1,SGF,60,20,mg/L,quantified,2,mg/L,,,10,mL,100,µL,100,µL,1,µg/L,quantified,0.1,µg/L,,,,,,synthetic
+SYN_V6_SERIES,T2,SGF,120,,µg/L,below_lod,10,µg/L,2,µg/L,0.01,L,0,mL,0,mL,0,µg/L,zero_reported,1,µg/L,,,,,,synthetic

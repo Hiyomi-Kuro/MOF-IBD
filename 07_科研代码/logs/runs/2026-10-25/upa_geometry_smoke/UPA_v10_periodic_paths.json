@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "path_records": [
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 89,
+      "edge_checks": 18,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 0.9,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 144,
+      "edge_checks": 34,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 1.1,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 54,
+      "edge_checks": 6,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 8,
+      "start_fractional": [
+        0.3461441810044905,
+        0.2517497176081456,
+        0.8262269931029084
+      ],
+      "target_fractional": [
+        0.8461441810044905,
+        0.2517497176081456,
+        0.8262269931029084
+      ],
+      "status": "START_POSE_BLOCKED",
+      "pose_checks": 12,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No static collision-free sampled start pose was available; see status."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 24,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 0.9,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 36,
+      "edge_checks": 1,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 1.1,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 18,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "command": "python D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\scripts\\reexport_validated_workbooks.py --input-dir D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt4\\output --output-dir D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt4\\openpyxl_export",
+  "pid": 31816,
+  "exit_code": 0,
+  "peak_working_set_bytes_sampled": 82665472,
+  "peak_private_bytes_sampled": 305516544,
+  "samples": 34,
+  "wall_time_seconds": 2.14,
+  "stdout": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt4\\openpyxl_stdout.txt",
+  "stderr": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt4\\openpyxl_stderr.txt"
+}

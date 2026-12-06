@@ -1,0 +1,6 @@
+Get-WinEvent: 
+Line |
+   2 |  … ; try { $ev=Get-WinEvent -FilterHashtable @{LogName='Application';Sta …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | No events were found that match the specified selection criteria.
+

@@ -1,0 +1,4 @@
+{"event":"build_complete","scenario":"empty","sheetNames":[]}
+Inspect result written to file: D:\Download\Codex\MOF_IBD\90_临时文件\stage5_artifact_repro_2026-10-23\minimal\empty\result.xlsx.inspect.ndjson
+{"event":"save_complete","output":"D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\empty\\result.xlsx"}
+{"event":"reimport_complete","structure":"{\"kind\":\"workbook\",\"id\":\"wb/g4g73y\",\"sheets\":0}"}

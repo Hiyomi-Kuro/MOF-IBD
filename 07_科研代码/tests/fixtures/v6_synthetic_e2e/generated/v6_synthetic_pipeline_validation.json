@@ -1,0 +1,151 @@
+{
+  "evidence_label": "SYNTHETIC_TEST_ONLY",
+  "pipeline_status": "PASS_SYNTHETIC_PIPELINE_ONLY",
+  "calibration_status": "WITHIN_CONFIGURED_THRESHOLD",
+  "mass_balance_status": "CENSORED_INTERVAL",
+  "closure_window_status": "WITHIN_WINDOW",
+  "qc_policy": "Fixture-only thresholds: calibration R² >= 0.995 and interval mass balance within 95-102%; not validated assay acceptance limits.",
+  "sample_id": "SYN_V6_001",
+  "checks": [
+    {
+      "name": "initial_upa_free_base_equivalent_mg",
+      "observed": 19.146972109507423,
+      "expected": 19.146972109507423,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "quantified_output_lower_mg",
+      "observed": 18.9,
+      "expected": 18.9,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "censored_output_upper_mg",
+      "observed": 18.90001,
+      "expected": 18.90001,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "mass_balance_percent_lower",
+      "observed": 98.71012446200415,
+      "expected": 98.71012446200416,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "mass_balance_percent_upper",
+      "observed": 98.71017668958325,
+      "expected": 98.71017668958324,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "direct_solid_extract_ee_percent",
+      "observed": 62.67309489651058,
+      "expected": 62.67309489651058,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "direct_solid_extract_dl_percent",
+      "observed": 23.076923076923077,
+      "expected": 23.076923076923077,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "calibration_slope_area_per_mg_ml",
+      "observed": 2000000.0,
+      "expected": 2000000.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "calibration_intercept_area",
+      "observed": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "calibration_r_squared",
+      "observed": 1.0,
+      "expected": 1.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "peak_area_48100_concentration_mg_ml",
+      "observed": 0.024,
+      "expected": 0.024,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T0_cumulative_release_lower_mg",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T0_cumulative_release_upper_mg",
+      "observed": 9.999999999999999e-06,
+      "expected": 1e-05,
+      "absolute_error": 1.6940658945086007e-21,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T1_cumulative_release_lower_mg",
+      "observed": 0.2,
+      "expected": 0.2,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T1_cumulative_release_upper_mg",
+      "observed": 0.2,
+      "expected": 0.2,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T2_cumulative_release_lower_mg",
+      "observed": 0.0019999,
+      "expected": 0.0019999,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T2_cumulative_release_upper_mg",
+      "observed": 0.0020199000000000003,
+      "expected": 0.0020199,
+      "absolute_error": 4.336808689942018e-19,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "T2_volume_balance_delta_ml",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-08
+    }
+  ],
+  "fixture_sha256": {
+    "samples_SYNTHETIC_TEST_ONLY.csv": "7bef09bb17bcf3c547a2f3d61c8fb82830ae5acfa7fcd7e4eae3c89bf6d5cef7",
+    "calibration_SYNTHETIC_TEST_ONLY.csv": "ce2b04a55c5f573d187b25c4654735caeacd018e33bcca01be2c10d181d51a1c",
+    "measurements_SYNTHETIC_TEST_ONLY.csv": "25aba0ceb5178b8bcc8577b31e15eba6f8494eb8444f15a19e14aac337605791",
+    "serial_sampling_SYNTHETIC_TEST_ONLY.csv": "b31a38ce73d54d048cd3bc33eca4abdd967505d1107381a87ab0c6b86752b209",
+    "expected_results.json": "04086ee8e3741750965197a90d025e5dc9d0d82bc6ad5225675bca1c75232e0e",
+    "run_v6_synthetic_pipeline.py": "c78a3cd5ed536c77b0fcfeb49a322c94c8f2386737d061686e67bedcebfd7eb4"
+  },
+  "expected_values_source": "Independent Decimal arithmetic using the fixture's stated constants; not computed by mof_ibd.quality_balance or serial_sampling.",
+  "limitations": [
+    "Synthetic data exercise validates data plumbing and arithmetic only.",
+    "No laboratory observation, analytical-method validation, material loading result, or release claim is represented.",
+    "The closure window and calibration threshold are software-fixture values, not project acceptance criteria."
+  ]
+}

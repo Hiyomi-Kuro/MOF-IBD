@@ -1,0 +1,21 @@
+test_below_loq_is_reported_as_an_interval_not_zero (test_quality_balance.SyntheticMassBalanceTests.test_below_loq_is_reported_as_an_interval_not_zero) ... D:\Download\Codex\MOF_IBD\07_���д���\tests\test_quality_balance.py:151: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\KAORII~1\\AppData\\Local\\Temp\\tmpesx4o1vk\\measurements.csv' mode='r' encoding='utf-8'>
+  rows = list(csv.DictReader(self.measurements.open("r", encoding="utf-8")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_degradant_can_be_added_only_with_explicit_parent_equivalence (test_quality_balance.SyntheticMassBalanceTests.test_degradant_can_be_added_only_with_explicit_parent_equivalence) ... ok
+test_empty_or_missing_expected_measurements_are_refused (test_quality_balance.SyntheticMassBalanceTests.test_empty_or_missing_expected_measurements_are_refused) ... D:\Download\Codex\MOF_IBD\07_���д���\tests\test_quality_balance.py:199: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\KAORII~1\\AppData\\Local\\Temp\\tmpog0kjnur\\measurements.csv' mode='r' encoding='utf-8'>
+  rows = list(csv.DictReader(self.measurements.open("r", encoding="utf-8")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_first_order_uncertainty_is_propagated_when_all_sd_terms_exist (test_quality_balance.SyntheticMassBalanceTests.test_first_order_uncertainty_is_propagated_when_all_sd_terms_exist) ... ok
+test_hemihydrate_is_converted_to_free_base_equivalent (test_quality_balance.SyntheticMassBalanceTests.test_hemihydrate_is_converted_to_free_base_equivalent) ... ok
+test_sample_peak_area_uses_supplied_standard_curve_without_extrapolation (test_quality_balance.SyntheticMassBalanceTests.test_sample_peak_area_uses_supplied_standard_curve_without_extrapolation) ... D:\Download\Codex\MOF_IBD\07_���д���\tests\test_quality_balance.py:172: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\KAORII~1\\AppData\\Local\\Temp\\tmpxtvk9r3f\\measurements.csv' mode='r' encoding='utf-8'>
+  rows = list(csv.DictReader(self.measurements.open("r", encoding="utf-8")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_synthetic_streams_conserve_input_and_calculate_direct_ee_dl (test_quality_balance.SyntheticMassBalanceTests.test_synthetic_streams_conserve_input_and_calculate_direct_ee_dl) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.096s
+
+OK

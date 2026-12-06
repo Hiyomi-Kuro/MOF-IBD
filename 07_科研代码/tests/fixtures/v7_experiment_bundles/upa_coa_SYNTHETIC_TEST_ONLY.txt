@@ -1,0 +1,1 @@
+SYNTHETIC_TEST_ONLY certificate payload. Not a real certificate or CoA.

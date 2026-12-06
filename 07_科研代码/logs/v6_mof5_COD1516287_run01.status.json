@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Users\\Kaori Izuki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-u",
+    "D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\scripts\\run_zeopp_open_framework.py",
+    "--cif",
+    "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\新获原始文献结构\\MOF-5_COD-1516287_280K_original.cif",
+    "--model-record",
+    "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\新获原始文献结构\\MOF-5_COD-1516287_model_record.json",
+    "--outdir",
+    "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\孔道分析\\V6_MOF5_COD1516287_run01",
+    "--prefix",
+    "MOF5_280K",
+    "--radius-file",
+    "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\孔道分析\\MOF5_CCDC_radii.rad",
+    "--area-samples",
+    "200000",
+    "--volume-samples",
+    "500000",
+    "--psd-samples",
+    "50000"
+  ],
+  "exit_code": 0,
+  "log": "07_科研代码\\logs\\v6_mof5_COD1516287_run01.log"
+}

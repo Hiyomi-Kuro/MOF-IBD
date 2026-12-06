@@ -1,0 +1,1 @@
+﻿sample_id,batch_id,material,process_replicate,initial_mass_mg,initial_mass_unit,drug_form,assay_fraction,assay_basis,initial_mass_sd_mg,initial_mass_sd_unit,assay_fraction_sd,carrier_mass_mg,carrier_mass_unit,carrier_mass_sd_mg,carrier_mass_sd_unit,curve_id,expected_fraction_ids,expected_analytes

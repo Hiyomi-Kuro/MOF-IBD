@@ -1,0 +1,1082 @@
+{
+  "schema_version": "1.0",
+  "created_at_sg": "2026-10-25T17:52:15+08:00",
+  "status": "PASS_MODEL_GEOMETRY_ONLY",
+  "models_requested": [
+    "I"
+  ],
+  "models": [
+    {
+      "model": "I",
+      "status": "MODEL_ONLY_GEOMETRY_COMPLETE",
+      "source_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+      "data_block_name": "mof808",
+      "source_formula": {
+        "C": 96,
+        "H": 64,
+        "O": 128,
+        "Zr": 24
+      },
+      "pore_water_count_retained": 0,
+      "endpoint_model_from_Table_S1": [
+        {
+          "zr_i": "1",
+          "zr_j": "2",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        },
+        {
+          "zr_i": "2",
+          "zr_j": "3",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        },
+        {
+          "zr_i": "3",
+          "zr_j": "4",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        },
+        {
+          "zr_i": "4",
+          "zr_j": "5",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        },
+        {
+          "zr_i": "5",
+          "zr_j": "6",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        },
+        {
+          "zr_i": "6",
+          "zr_j": "1",
+          "alpha_printed": "μ2-formate [table text spans α/β]",
+          "beta_printed": "TABLE_SPAN_TO_EDGE",
+          "edge_bridge_printed": "μ2-formate"
+        }
+      ],
+      "host_site_count": 312,
+      "host_cell": {
+        "a_A": 25.001,
+        "b_A": 25.0,
+        "c_A": 24.997,
+        "alpha_deg": 59.7,
+        "beta_deg": 59.72,
+        "gamma_deg": 59.77,
+        "volume_A3_calculated_from_cell": 10979.90774555395,
+        "reported_volume_A3": 10979.9,
+        "space_group_hm": "P 1",
+        "space_group_number": null
+      },
+      "seed": 2026102501,
+      "states": {
+        "neutral_free_base": {
+          "conformer_count_from_existing_SDF": 5,
+          "random_pose_trials": 3,
+          "sampler_seed": 2026102501,
+          "no_clash_counts": {
+            "vdw_scale_0.90": 0,
+            "vdw_scale_1.00": 0,
+            "vdw_scale_1.10": 0
+          },
+          "sampler_hit_fraction_not_probability": {
+            "vdw_scale_0.90": 0.0,
+            "vdw_scale_1.00": 0.0,
+            "vdw_scale_1.10": 0.0
+          },
+          "best_sampled_pose_by_radius_scale": {
+            "vdw_scale_0.90": {
+              "clearance_A": -0.5261917123274231,
+              "center_fractional": [
+                0.44238002077652705,
+                0.4258920746974778,
+                0.523724142620172
+              ],
+              "orientation_quaternion_xyzw": [
+                0.7659374934933372,
+                0.09655762151189574,
+                0.004635917771445704,
+                0.635605923552893
+              ],
+              "rotation_matrix": [
+                [
+                  0.9813102679887638,
+                  0.14202097160372948,
+                  0.12984683887008305
+                ],
+                [
+                  0.15380743879026956,
+                  -0.17336347134487906,
+                  -0.97277354948417
+                ],
+                [
+                  -0.1156435459184737,
+                  0.9745640822583121,
+                  -0.19196723642178104
+                ]
+              ],
+              "sdf_record_id_zero_based": 4,
+              "trial_id": "I_neutral_free_base_00001",
+              "no_clash": false
+            },
+            "vdw_scale_1.00": {
+              "clearance_A": -0.805191712327423,
+              "center_fractional": [
+                0.44238002077652705,
+                0.4258920746974778,
+                0.523724142620172
+              ],
+              "orientation_quaternion_xyzw": [
+                0.7659374934933372,
+                0.09655762151189574,
+                0.004635917771445704,
+                0.635605923552893
+              ],
+              "rotation_matrix": [
+                [
+                  0.9813102679887638,
+                  0.14202097160372948,
+                  0.12984683887008305
+                ],
+                [
+                  0.15380743879026956,
+                  -0.17336347134487906,
+                  -0.97277354948417
+                ],
+                [
+                  -0.1156435459184737,
+                  0.9745640822583121,
+                  -0.19196723642178104
+                ]
+              ],
+              "sdf_record_id_zero_based": 4,
+              "trial_id": "I_neutral_free_base_00001",
+              "no_clash": false
+            },
+            "vdw_scale_1.10": {
+              "clearance_A": -1.0841917123274234,
+              "center_fractional": [
+                0.44238002077652705,
+                0.4258920746974778,
+                0.523724142620172
+              ],
+              "orientation_quaternion_xyzw": [
+                0.7659374934933372,
+                0.09655762151189574,
+                0.004635917771445704,
+                0.635605923552893
+              ],
+              "rotation_matrix": [
+                [
+                  0.9813102679887638,
+                  0.14202097160372948,
+                  0.12984683887008305
+                ],
+                [
+                  0.15380743879026956,
+                  -0.17336347134487906,
+                  -0.97277354948417
+                ],
+                [
+                  -0.1156435459184737,
+                  0.9745640822583121,
+                  -0.19196723642178104
+                ]
+              ],
+              "sdf_record_id_zero_based": 4,
+              "trial_id": "I_neutral_free_base_00001",
+              "no_clash": false
+            }
+          },
+          "path_results": {
+            "radius_scale_1.00": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 89,
+              "edge_checks": 18
+            },
+            "radius_scale_0.90": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 144,
+              "edge_checks": 34
+            },
+            "radius_scale_1.10": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 54,
+              "edge_checks": 6
+            }
+          }
+        },
+        "protonated_N9": {
+          "conformer_count_from_existing_SDF": 5,
+          "random_pose_trials": 3,
+          "sampler_seed": 2026102501,
+          "no_clash_counts": {
+            "vdw_scale_0.90": 0,
+            "vdw_scale_1.00": 0,
+            "vdw_scale_1.10": 0
+          },
+          "sampler_hit_fraction_not_probability": {
+            "vdw_scale_0.90": 0.0,
+            "vdw_scale_1.00": 0.0,
+            "vdw_scale_1.10": 0.0
+          },
+          "best_sampled_pose_by_radius_scale": {
+            "vdw_scale_0.90": {
+              "clearance_A": -0.20196231685316413,
+              "center_fractional": [
+                0.3461441810044905,
+                0.2517497176081456,
+                0.8262269931029084
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.6812313999528027,
+                0.19268776530138546,
+                0.693670512445912,
+                -0.1327268811677898
+              ],
+              "rotation_matrix": [
+                [
+                  -0.03661470946763212,
+                  -0.0783924648700629,
+                  -0.9962499608543013
+                ],
+                [
+                  -0.4466673595700966,
+                  -0.8905100002372592,
+                  0.08648820365873391
+                ],
+                [
+                  -0.8939505763437255,
+                  0.44815907993594484,
+                  -0.0024095903569945065
+                ]
+              ],
+              "sdf_record_id_zero_based": 8,
+              "trial_id": "I_protonated_N9_00001",
+              "no_clash": false
+            },
+            "vdw_scale_1.00": {
+              "clearance_A": -0.4579623168531639,
+              "center_fractional": [
+                0.3461441810044905,
+                0.2517497176081456,
+                0.8262269931029084
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.6812313999528027,
+                0.19268776530138546,
+                0.693670512445912,
+                -0.1327268811677898
+              ],
+              "rotation_matrix": [
+                [
+                  -0.03661470946763212,
+                  -0.0783924648700629,
+                  -0.9962499608543013
+                ],
+                [
+                  -0.4466673595700966,
+                  -0.8905100002372592,
+                  0.08648820365873391
+                ],
+                [
+                  -0.8939505763437255,
+                  0.44815907993594484,
+                  -0.0024095903569945065
+                ]
+              ],
+              "sdf_record_id_zero_based": 8,
+              "trial_id": "I_protonated_N9_00001",
+              "no_clash": false
+            },
+            "vdw_scale_1.10": {
+              "clearance_A": -0.7139623168531641,
+              "center_fractional": [
+                0.3461441810044905,
+                0.2517497176081456,
+                0.8262269931029084
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.6812313999528027,
+                0.19268776530138546,
+                0.693670512445912,
+                -0.1327268811677898
+              ],
+              "rotation_matrix": [
+                [
+                  -0.03661470946763212,
+                  -0.0783924648700629,
+                  -0.9962499608543013
+                ],
+                [
+                  -0.4466673595700966,
+                  -0.8905100002372592,
+                  0.08648820365873391
+                ],
+                [
+                  -0.8939505763437255,
+                  0.44815907993594484,
+                  -0.0024095903569945065
+                ]
+              ],
+              "sdf_record_id_zero_based": 8,
+              "trial_id": "I_protonated_N9_00001",
+              "no_clash": false
+            }
+          },
+          "path_results": {
+            "radius_scale_1.00": {
+              "status": "START_POSE_BLOCKED",
+              "path_step_count": 0,
+              "pose_checks": 12,
+              "edge_checks": 0
+            }
+          }
+        },
+        "protonated_N17": {
+          "conformer_count_from_existing_SDF": 5,
+          "random_pose_trials": 3,
+          "sampler_seed": 2026102501,
+          "no_clash_counts": {
+            "vdw_scale_0.90": 1,
+            "vdw_scale_1.00": 1,
+            "vdw_scale_1.10": 0
+          },
+          "sampler_hit_fraction_not_probability": {
+            "vdw_scale_0.90": 0.3333333333333333,
+            "vdw_scale_1.00": 0.3333333333333333,
+            "vdw_scale_1.10": 0.0
+          },
+          "best_sampled_pose_by_radius_scale": {
+            "vdw_scale_0.90": {
+              "clearance_A": 0.2644328981667736,
+              "center_fractional": [
+                0.3821874972986531,
+                0.1136551886359708,
+                0.9483760683167145
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.20557532085287103,
+                0.43441287604709833,
+                0.8732623805368355,
+                0.08023126148744299
+              ],
+              "rotation_matrix": [
+                [
+                  -0.902603464272745,
+                  -0.31873501755199707,
+                  -0.28933540203191005
+                ],
+                [
+                  -0.03848324795200589,
+                  -0.6096967956092436,
+                  0.791699979190908
+                ],
+                [
+                  -0.4287493742384976,
+                  0.7257257099000612,
+                  0.538048481161455
+                ]
+              ],
+              "sdf_record_id_zero_based": 13,
+              "trial_id": "I_protonated_N17_00001",
+              "no_clash": true
+            },
+            "vdw_scale_1.00": {
+              "clearance_A": 0.04643289816677365,
+              "center_fractional": [
+                0.3821874972986531,
+                0.1136551886359708,
+                0.9483760683167145
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.20557532085287103,
+                0.43441287604709833,
+                0.8732623805368355,
+                0.08023126148744299
+              ],
+              "rotation_matrix": [
+                [
+                  -0.902603464272745,
+                  -0.31873501755199707,
+                  -0.28933540203191005
+                ],
+                [
+                  -0.03848324795200589,
+                  -0.6096967956092436,
+                  0.791699979190908
+                ],
+                [
+                  -0.4287493742384976,
+                  0.7257257099000612,
+                  0.538048481161455
+                ]
+              ],
+              "sdf_record_id_zero_based": 13,
+              "trial_id": "I_protonated_N17_00001",
+              "no_clash": true
+            },
+            "vdw_scale_1.10": {
+              "clearance_A": -0.17156710183322676,
+              "center_fractional": [
+                0.3821874972986531,
+                0.1136551886359708,
+                0.9483760683167145
+              ],
+              "orientation_quaternion_xyzw": [
+                -0.20557532085287103,
+                0.43441287604709833,
+                0.8732623805368355,
+                0.08023126148744299
+              ],
+              "rotation_matrix": [
+                [
+                  -0.902603464272745,
+                  -0.31873501755199707,
+                  -0.28933540203191005
+                ],
+                [
+                  -0.03848324795200589,
+                  -0.6096967956092436,
+                  0.791699979190908
+                ],
+                [
+                  -0.4287493742384976,
+                  0.7257257099000612,
+                  0.538048481161455
+                ]
+              ],
+              "sdf_record_id_zero_based": 13,
+              "trial_id": "I_protonated_N17_00001",
+              "no_clash": false
+            }
+          },
+          "path_results": {
+            "radius_scale_1.00": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 24,
+              "edge_checks": 0
+            },
+            "radius_scale_0.90": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 36,
+              "edge_checks": 1
+            },
+            "radius_scale_1.10": {
+              "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+              "path_step_count": 0,
+              "pose_checks": 18,
+              "edge_checks": 0
+            }
+          }
+        }
+      },
+      "external_surface_entry_tested": false,
+      "sample_level_evidence": "NO"
+    }
+  ],
+  "UPA_source_SDF": "D:\\Download\\Codex\\MOF_IBD\\03_UPA分子研究\\高级构象分析\\UPA_3_modeled_protomers_low_energy_MMFF94s.sdf",
+  "UPA_source_SDF_sha256": "875653de774dd4197a71ce0bec7a83b3daade53775285814ead097b60637eb6d",
+  "UPA_source_record_summary": [
+    {
+      "record_id_zero_based": 0,
+      "microstate": "neutral_free_base",
+      "atom_count_including_h": 46,
+      "formal_charge": 0,
+      "isomeric_smiles": "[H]c1nc2c([H])nc3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 1,
+      "microstate": "neutral_free_base",
+      "atom_count_including_h": 46,
+      "formal_charge": 0,
+      "isomeric_smiles": "[H]c1nc2c([H])nc3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 2,
+      "microstate": "neutral_free_base",
+      "atom_count_including_h": 46,
+      "formal_charge": 0,
+      "isomeric_smiles": "[H]c1nc2c([H])nc3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 3,
+      "microstate": "neutral_free_base",
+      "atom_count_including_h": 46,
+      "formal_charge": 0,
+      "isomeric_smiles": "[H]c1nc2c([H])nc3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.131254",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 4,
+      "microstate": "neutral_free_base",
+      "atom_count_including_h": 46,
+      "formal_charge": 0,
+      "isomeric_smiles": "[H]c1nc2c([H])nc3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.131254",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 5,
+      "microstate": "protonated_N9",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1c([H])n([H])c2nc([H])c3n(c([C@@]4([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]4([H])C([H])([H])C([H])([H])[H])c([H])[n+]3[H])c12",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 6,
+      "microstate": "protonated_N9",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1c([H])n([H])c2nc([H])c3n(c([C@@]4([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]4([H])C([H])([H])C([H])([H])[H])c([H])[n+]3[H])c12",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 7,
+      "microstate": "protonated_N9",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1c([H])n([H])c2nc([H])c3n(c([C@@]4([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]4([H])C([H])([H])C([H])([H])[H])c([H])[n+]3[H])c12",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 8,
+      "microstate": "protonated_N9",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1c([H])n([H])c2nc([H])c3n(c([C@@]4([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]4([H])C([H])([H])C([H])([H])[H])c([H])[n+]3[H])c12",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 9,
+      "microstate": "protonated_N9",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1c([H])n([H])c2nc([H])c3n(c([C@@]4([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]4([H])C([H])([H])C([H])([H])[H])c([H])[n+]3[H])c12",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 10,
+      "microstate": "protonated_N17",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1nc2c([H])[n+]([H])c3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 11,
+      "microstate": "protonated_N17",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1nc2c([H])[n+]([H])c3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 12,
+      "microstate": "protonated_N17",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1nc2c([H])[n+]([H])c3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.000000",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 13,
+      "microstate": "protonated_N17",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1nc2c([H])[n+]([H])c3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.601814",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    },
+    {
+      "record_id_zero_based": 14,
+      "microstate": "protonated_N17",
+      "atom_count_including_h": 47,
+      "formal_charge": 1,
+      "isomeric_smiles": "[H]c1nc2c([H])[n+]([H])c3c(c([H])c([H])n3[H])n2c1[C@@]1([H])C([H])([H])N(C(=O)N([H])C([H])([H])C(F)(F)F)C([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+      "delta_energy_kcal_mol_within_state": "0.898743",
+      "source_energy_field": "within-state SDF property; not compared across microstates"
+    }
+  ],
+  "host_radii_A": {
+    "H": 1.09,
+    "C": 1.7,
+    "O": 1.52,
+    "Zr": 2.0
+  },
+  "guest_radii_A": {
+    "H": 1.09,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47
+  },
+  "static_sampling": {
+    "trials_per_state_per_model": 3,
+    "pose_and_conformer_selection": "uniform random from retained SDF conformers and random unit quaternion; no Boltzmann weighting",
+    "radius_scales": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "periodic_host_image_shell": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "path_sampling": {
+    "grid_shape": [
+      4,
+      4,
+      4
+    ],
+    "orientation_sampling": {
+      "group": "tetrahedral proper rotations",
+      "count": 12,
+      "orientation_edges": 48,
+      "max_declared_neighbor_angle_deg": 120.0,
+      "euler_convention": "xyz; converted by scipy Rotation and evaluated by configuration_space.py Rz Ry Rx"
+    },
+    "orientations_euler_xyz_deg": [
+      [
+        180.0,
+        0.0,
+        0.0
+      ],
+      [
+        180.0,
+        0.0,
+        180.0
+      ],
+      [
+        0.0,
+        0.0,
+        180.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      [
+        90.0,
+        -90.0,
+        0.0
+      ],
+      [
+        90.0,
+        90.0,
+        0.0
+      ],
+      [
+        90.0,
+        0.0,
+        90.0
+      ],
+      [
+        -90.0,
+        90.0,
+        0.0
+      ],
+      [
+        -90.0,
+        0.0,
+        -90.0
+      ],
+      [
+        -90.0,
+        0.0,
+        90.0
+      ],
+      [
+        -90.0,
+        -90.0,
+        0.0
+      ]
+    ],
+    "orientation_neighbors": [
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ]
+    ],
+    "spatial_edge_check_step_A": 0.5,
+    "angular_edge_check_step_deg": 15.0,
+    "scales_tested_for_all_states": [
+      1.0
+    ],
+    "additional_scales_tested_for_neutral_and_N17": [
+      0.9,
+      1.1
+    ],
+    "target_definition": "Periodic internal half-cell translation along fractional a from selected sampled pocket center; not a surface-entry geometry."
+  },
+  "path_records": [
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 89,
+      "edge_checks": 18,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 0.9,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 144,
+      "edge_checks": 34,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "radius_scale": 1.1,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 4,
+      "start_fractional": [
+        0.44238002077652705,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "target_fractional": [
+        0.942380020776527,
+        0.4258920746974778,
+        0.523724142620172
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 54,
+      "edge_checks": 6,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 8,
+      "start_fractional": [
+        0.3461441810044905,
+        0.2517497176081456,
+        0.8262269931029084
+      ],
+      "target_fractional": [
+        0.8461441810044905,
+        0.2517497176081456,
+        0.8262269931029084
+      ],
+      "status": "START_POSE_BLOCKED",
+      "pose_checks": 12,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No static collision-free sampled start pose was available; see status."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 1.0,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 24,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 0.9,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 36,
+      "edge_checks": 1,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "radius_scale": 1.1,
+      "seed_for_conformer_selection": 2026102501,
+      "sdf_record_id_zero_based": 13,
+      "start_fractional": [
+        0.3821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "target_fractional": [
+        0.8821874972986531,
+        0.1136551886359708,
+        0.9483760683167145
+      ],
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "pose_checks": 18,
+      "edge_checks": 0,
+      "grid_shape": [
+        4,
+        4,
+        4
+      ],
+      "orientation_count": 12,
+      "path": [],
+      "sampling_limitations": "No route was found in the finite rigid-body graph; finer spatial/angular sampling or a different model may change the result."
+    }
+  ],
+  "saved_best_pose_files": [
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "path": "best_pose_Model_I_protonated_N17_scale1p00.sdf",
+      "sha256": "888dc6c7a4dfcaceae9db2e46fa108d62ba809cd8fe47aa868a44b2238c958cc",
+      "source_sdf_record_id_zero_based": 13
+    }
+  ],
+  "trial_csv": "UPA_v10_static_pose_trials.csv",
+  "rdkit_version": "2026.09.1",
+  "limitations": [
+    "UPA conformers are pre-existing isolated-molecule MMFF94s minima from the supplied SDF; no host–guest force field or binding energy is computed.",
+    "Random pose hit fractions depend on the chosen sampler and are not loading or entry probabilities.",
+    "The orientation-aware path is a finite-resolution hard-sphere route through a periodic source cell; a missing route is sampling-limited.",
+    "No finite crystal face, external solution, solvent, framework relaxation, or node/ligand motion was modeled.",
+    "UPA microstate labels are structural hypotheses; no pKa or biological-medium population is inferred.",
+    "Absolute MMFF energies are not compared between charge microstates.",
+    "Sample-level evidence remains NO; no actual loading, release, stability, safety, or in-vivo result is inferred."
+  ]
+}

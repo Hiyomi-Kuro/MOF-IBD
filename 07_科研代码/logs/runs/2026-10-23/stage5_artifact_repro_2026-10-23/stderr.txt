@@ -1,0 +1,17 @@
+node:internal/fs/promises:640
+  return new FileHandle(await PromisePrototypeThen(
+                        ^
+
+Error: ENOENT: no such file or directory, open 'D:\Download\Codex\MOF_IBD\90_临时文件\stage5_artifact_repro_2026-10-23\output\胃肠分段释放原始CSV模板.csv'
+    at async open (node:internal/fs/promises:640:25)
+    at async Object.readFile (node:internal/fs/promises:1290:14)
+    at async fromCsv (file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks_repro_c1.mjs:46:19)
+    at async buildGiMatrix (file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks_repro_c1.mjs:298:25)
+    at async file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks_repro_c1.mjs:383:18 {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\output\\胃肠分段释放原始CSV模板.csv'
+}
+
+Node.js v24.18.0

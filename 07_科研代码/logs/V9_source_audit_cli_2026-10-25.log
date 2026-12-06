@@ -1,0 +1,8 @@
+COMMAND: python .\07_科研代码\scripts\run_v9_source_audit.py
+exit_code=0
+zip_cif_members=27
+pristine=18
+sulfated=9
+zip_preflight=PASS;PASS_NONE_FOUND;PASS_NONE_FOUND;PASS
+created_utc=2026-10-25T04:01:27.016830+00:00
+Canonical machine output: 04_MOF_MCOF/结构文件/V9_来源审计/source_audit_summary.json

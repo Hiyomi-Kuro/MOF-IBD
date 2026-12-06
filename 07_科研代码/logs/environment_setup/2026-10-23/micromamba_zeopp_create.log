@@ -1,0 +1,29 @@
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+warning  libmamba Failed to fetch shard index for conda-forge/noarch
+Using Flat Repodata for conda-forge/noarch                                                      ✔ Starting
+Using Flat Repodata for conda-forge/noarch                                                ✔ Done (0.0 sec)
+Fetch Shard Index for conda-forge/win-64                                                        ⧖ Starting
+warning  libmamba Failed to fetch shard index for conda-forge/win-64
+Using Flat Repodata for conda-forge/win-64                                                      ✔ Starting
+Using Flat Repodata for conda-forge/win-64                                                ✔ Done (0.0 sec)
+Parsing Packages' Records                                                                ✔ Done (29.7 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Using Flat Repodata for conda-forge/noarch                                                      ✔ Starting
+warning  libmamba Failed to fetch shard index for conda-forge/noarch
+Using Flat Repodata for conda-forge/noarch                                                ✔ Done (0.0 sec)
+Fetch Shard Index for conda-forge/win-64                                                        ⧖ Starting
+warning  libmamba Failed to fetch shard index for conda-forge/win-64
+Using Flat Repodata for conda-forge/win-64                                                      ✔ Starting
+Using Flat Repodata for conda-forge/win-64                                                ✔ Done (0.0 sec)
+Parsing Packages' Records                                                                ✔ Done (11.6 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+error    libmamba Could not solve for environment specs
+    The following package could not be installed
+    └─ zeopp-lsmo =* * does not exist (perhaps a typo or a missing channel).
+critical libmamba Could not solve for environment specs
+MICROMAMBA_CREATE_EXIT_CODE=1

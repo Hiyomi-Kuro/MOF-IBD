@@ -1,0 +1,930 @@
+{
+  "model": "IX",
+  "status": "ELIGIBLE_MODEL_POROSITY",
+  "blocking_reasons": [],
+  "source": {
+    "path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\IX.cif",
+    "sha256": "05fc5d61f60068d6965d46ac68baa447349fe4355593b78462046a6b8582a563",
+    "bytes": 17356,
+    "derived_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\IX.cif",
+    "derived_sha256": "05fc5d61f60068d6965d46ac68baa447349fe4355593b78462046a6b8582a563",
+    "derived_bytes": 17356,
+    "format_repair_verified_add_occupancy_only": false
+  },
+  "cell": {
+    "data_block_name": "I",
+    "a_A": 24.994,
+    "b_A": 25.037,
+    "c_A": 24.968,
+    "alpha_deg": 59.67,
+    "beta_deg": 59.79,
+    "gamma_deg": 59.68,
+    "volume_A3": 10976.115326867668,
+    "cubic_equivalent_a_A_from_4x_primitive_volume": 35.27791295338237,
+    "Table_S1_a_eq_b_eq_c_A": 35.278,
+    "cubic_equivalent_minus_Table_S1_A": -8.704661762948263e-05
+  },
+  "composition": {
+    "actual_atom_counts": {
+      "C": 96,
+      "H": 68,
+      "O": 130,
+      "Zr": 24
+    },
+    "expected_from_Table_S1": {
+      "C": 96,
+      "H": 68,
+      "O": 130,
+      "Zr": 24
+    },
+    "actual_site_rows": 318,
+    "expected_atom_count_from_Table_S1": 318,
+    "actual_atom_count": 318,
+    "counts_match": true
+  },
+  "node_chemistry": {
+    "Zr_atom_count": 24,
+    "Zr_O_neighbors_lt_2p50A_per_Zr": {
+      "8": 24
+    },
+    "Zr_O_distance_range_lt_2p50A": [
+      2.0502896249090194,
+      2.260451603333902
+    ],
+    "expected_formates_per_Zr6_node_from_Table_S1": {
+      "μ2-formate": 6
+    },
+    "expected_periodic_cell_formate_counts_from_Table_S1": {
+      "μ2-formate": 24,
+      "κ1-formate": 0,
+      "κ2-formate": 0
+    },
+    "observed_formate_coordination_counts": {
+      "μ2-formate": 24
+    },
+    "formate_count_match": true,
+    "explicit_O_H_Zr_coordination_patterns": {
+      "H1_Zr3": 16,
+      "H2_Zr0": 2
+    },
+    "terminal_aqua_O_count": 0,
+    "terminal_hydroxo_O_count": 0,
+    "unbound_H2O_guest_count_diagnostic": 2,
+    "table_H2O_in_pore_count_as_printed": 1,
+    "expected_H2O_in_pore_from_Table_S1_per_CIF_cell_under_two_cage_inference": 2,
+    "pore_water_multiplicity_interpretation": "Two explicit tetrahedral pore cages per primitive CIF cell inferred for models IX-XIV and XVI; Table S1 does not state this multiplicity explicitly.",
+    "pore_water_match": true,
+    "formate_site_diagnostics": [
+      {
+        "carbon_label": "C248",
+        "oxygen_labels": [
+          "O27",
+          "O1"
+        ],
+        "hydrogen_label": "H290",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr122",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22194
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr96",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21629
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C249",
+        "oxygen_labels": [
+          "O3",
+          "O25"
+        ],
+        "hydrogen_label": "H276",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr98",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21878
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr120",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22177
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C250",
+        "oxygen_labels": [
+          "O29",
+          "O5"
+        ],
+        "hydrogen_label": "H278",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr124",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22109
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr100",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.22613
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C251",
+        "oxygen_labels": [
+          "O31",
+          "O7"
+        ],
+        "hydrogen_label": "H289",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr126",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.2212
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr102",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21787
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C252",
+        "oxygen_labels": [
+          "O47",
+          "O9"
+        ],
+        "hydrogen_label": "H281",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr142",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22378
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr104",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.22112
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C253",
+        "oxygen_labels": [
+          "O45",
+          "O11"
+        ],
+        "hydrogen_label": "H275",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr140",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.2262
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr106",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21332
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C254",
+        "oxygen_labels": [
+          "O41",
+          "O13"
+        ],
+        "hydrogen_label": "H286",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr136",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22176
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr108",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21536
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C255",
+        "oxygen_labels": [
+          "O15",
+          "O43"
+        ],
+        "hydrogen_label": "H293",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr110",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21559
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr138",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22307
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C256",
+        "oxygen_labels": [
+          "O37",
+          "O17"
+        ],
+        "hydrogen_label": "H284",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr132",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22699
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr112",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21222
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C257",
+        "oxygen_labels": [
+          "O39",
+          "O19"
+        ],
+        "hydrogen_label": "H272",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr134",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22107
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr114",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21676
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C258",
+        "oxygen_labels": [
+          "O21",
+          "O35"
+        ],
+        "hydrogen_label": "H294",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr116",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.2181
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr130",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22111
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C259",
+        "oxygen_labels": [
+          "O23",
+          "O33"
+        ],
+        "hydrogen_label": "H282",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr118",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.2287
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr128",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21888
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C260",
+        "oxygen_labels": [
+          "O75",
+          "O49"
+        ],
+        "hydrogen_label": "H291",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr110",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21851
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr130",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22024
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C261",
+        "oxygen_labels": [
+          "O51",
+          "O73"
+        ],
+        "hydrogen_label": "H277",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr134",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22213
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr106",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21465
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C262",
+        "oxygen_labels": [
+          "O53",
+          "O77"
+        ],
+        "hydrogen_label": "H279",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr128",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22409
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr104",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.2265
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C263",
+        "oxygen_labels": [
+          "O55",
+          "O79"
+        ],
+        "hydrogen_label": "H288",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr132",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22164
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr108",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21756
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C264",
+        "oxygen_labels": [
+          "O57",
+          "O95"
+        ],
+        "hydrogen_label": "H280",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr124",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22136
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr118",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.22228
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C265",
+        "oxygen_labels": [
+          "O59",
+          "O93"
+        ],
+        "hydrogen_label": "H274",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr120",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22266
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr114",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21621
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C266",
+        "oxygen_labels": [
+          "O61",
+          "O89"
+        ],
+        "hydrogen_label": "H287",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr126",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22266
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr112",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.2174
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C267",
+        "oxygen_labels": [
+          "O63",
+          "O91"
+        ],
+        "hydrogen_label": "H292",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr122",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22672
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr116",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21245
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C268",
+        "oxygen_labels": [
+          "O65",
+          "O85"
+        ],
+        "hydrogen_label": "H285",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr136",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22158
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr102",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21533
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C269",
+        "oxygen_labels": [
+          "O67",
+          "O87"
+        ],
+        "hydrogen_label": "H273",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr140",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22503
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr98",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21444
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C270",
+        "oxygen_labels": [
+          "O69",
+          "O83"
+        ],
+        "hydrogen_label": "H295",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr138",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21951
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr96",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.21789
+            }
+          ]
+        ]
+      },
+      {
+        "carbon_label": "C271",
+        "oxygen_labels": [
+          "O81",
+          "O71"
+        ],
+        "hydrogen_label": "H283",
+        "coordination_class_diagnostic": "μ2-formate",
+        "oxygen_to_zr_contacts_A_lt_2p50": [
+          [
+            {
+              "zr_label": "Zr100",
+              "image_shift_xyz": [
+                1,
+                0,
+                0
+              ],
+              "distance_A": 2.2224
+            }
+          ],
+          [
+            {
+              "zr_label": "Zr142",
+              "image_shift_xyz": [
+                0,
+                0,
+                0
+              ],
+              "distance_A": 2.22341
+            }
+          ]
+        ]
+      }
+    ],
+    "partial_charge_column_present": false,
+    "sum_of_atom_site_charge_values_if_present": null,
+    "charge_interpretation": "CIF atom-site charges, if present, are partial/model charges and are not formal oxidation states or a proof of neutral framework stoichiometry.",
+    "formal_oxidation_states_or_framework_formal_charge_from_CIF": "NOT_ESTABLISHED",
+    "periodic_connectivity_scope": "Distance-graph diagnostic with triclinic minimum images; 7-9 O contacts per Zr at 2.50 A are retained as model-dependent diagnostics, not a formal coordination-number assignment or independent human approval."
+  },
+  "patch_check": null,
+  "table_s1_visual_transcription": {
+    "source_document": "d1ma00330e1_suppl.pdf",
+    "printed_page": "S2 (PDF page 2)",
+    "manual_visual_check": true,
+    "row": [
+      {
+        "zr_i": "1",
+        "zr_j": "2",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      },
+      {
+        "zr_i": "2",
+        "zr_j": "3",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      },
+      {
+        "zr_i": "3",
+        "zr_j": "4",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      },
+      {
+        "zr_i": "4",
+        "zr_j": "5",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      },
+      {
+        "zr_i": "5",
+        "zr_j": "6",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      },
+      {
+        "zr_i": "6",
+        "zr_j": "1",
+        "alpha_printed": "μ2-formate [table text spans α/β]",
+        "beta_printed": "TABLE_SPAN_TO_EDGE",
+        "edge_bridge_printed": "μ2-formate"
+      }
+    ],
+    "pore_H2O_as_printed": 1,
+    "average_cubic_lattice_constant_A_as_printed": 35.278,
+    "fact_vs_inference": "Table transcription is a source fact; atom counts, node coordination and eligibility below are independent CIF-derived diagnostics."
+  }
+}

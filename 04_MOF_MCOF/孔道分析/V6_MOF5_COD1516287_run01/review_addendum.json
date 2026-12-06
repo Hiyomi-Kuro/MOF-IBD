@@ -1,0 +1,23 @@
+{
+  "review_status": "PASS_METADATA_CORRECTION_NO_GEOMETRY_OR_NUMERIC_DATA_CHANGED",
+  "reason": "The running process was started before two prose/provenance fixes: its comparison label referenced EHU-30, and its raw-density interpretation described the earlier EHU-30 formula discrepancy. Also the result-gate radii description used the runner default instead of the Zn radii passed for MOF-5. Raw Zeo++ outputs, commands, exit codes, parsed values, and all geometry calculations are unchanged. A remaining EHU-30 scope label in the result JSON was also replaced with the actual MOF-5 model identity. No geometry or numeric data changed.",
+  "prior_scientific_result_gate": {
+    "eligible": true,
+    "reasons": []
+  },
+  "corrected_scientific_result_gate": {
+    "eligible": true,
+    "reasons": []
+  },
+  "prior_raw_density_interpretation": "Zeo++ mass-specific fields are retained verbatim under parsed; density and mass-specific ASA/AV are recomputed in composition_normalized using the full symmetry-expanded unit-cell formula. The raw density matches the mass of the 13 asymmetric-unit site rows rather than the symmetry-expanded conventional cell, so raw m^2/g and cm^3/g fields are not used.",
+  "corrected_raw_density_interpretation": "Zeo++ raw mass-specific fields are retained verbatim under parsed. Density and mass-specific ASA/AV are recomputed from the audited full symmetry-expanded conventional-cell composition; for this MOF-5 model the raw density and recomputed density agree within rounding. The recomputed values are reported as composition_normalized.",
+  "prior_comparison_labels": [
+    "not_applicable_no_EHU30_published_zeopp_reference_found"
+  ],
+  "corrected_comparison_label": "not_performed_no_independent_same_settings_reference",
+  "actual_radii_definition": "Explicit Zeo++ built-in CCDC van der Waals table values from pinned source networkinfo.cc at commit e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9: H 1.09, C 1.70, O 1.52, Zn 1.39 A; written to a .rad file and passed with -r.",
+  "result_json_sha256_after_correction": "1c98497b28f37aa04db2b8b952f16d3b414b6000f0949852c575c4323935a28a",
+  "prior_scope": "source-deposited EHU-30 hexagonal Zr-MOF model; independent software/model validation, not a current TOP3 candidate and not an experimental sample-specific pore measurement",
+  "corrected_scope": "source-deposited MOF-5 (Zn4O(BDC)3), COD 1516287, 280 K; independent open-framework method validation, not a project-candidate or sample-specific pore measurement",
+  "previous_reviewed_result_json_sha256": "8b16e292c12c3df310ede6f33e662c4357fe2de51c3ea5deead2dd4fc32de13a"
+}

@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 969516,
+        "MolecularFormula": "C21H20O6",
+        "MolecularWeight": "368.4",
+        "SMILES": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+        "ConnectivitySMILES": "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O",
+        "InChIKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+        "IUPACName": "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione",
+        "XLogP": 3.2,
+        "ExactMass": "368.12598835",
+        "TPSA": 93.1,
+        "Complexity": 507,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 8,
+        "HeavyAtomCount": 27
+      }
+    ]
+  }
+}

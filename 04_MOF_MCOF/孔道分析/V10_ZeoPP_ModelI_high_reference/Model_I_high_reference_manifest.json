@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "purpose": "V9 Model I exact-parameter Zeo++ workflow regression; not counted as a new lateral model comparison.",
+  "source_model": "Yang 2021 pristine periodic Model I",
+  "source_doi": "10.1039/D1MA00330E",
+  "settings": {
+    "probe_radius_A": 1.2,
+    "high_accuracy": true,
+    "area_samples_per_atom": 100000,
+    "volume_samples_per_cell": 200000,
+    "psd_samples_per_cell": 20000,
+    "radius_file": "H 1.09; C 1.70; O 1.52; Zr 2.00 A",
+    "zeopp_commit": "e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9",
+    "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+    "seed": "Zeo++ default randSeed 994879221; not CLI controllable"
+  },
+  "v9_regression_checks": {
+    "Di_A": {
+      "v10": 18.69382,
+      "v9": 18.69382,
+      "tolerance": 1e-05,
+      "match": true
+    },
+    "Df_A": {
+      "v10": 11.61867,
+      "v9": 11.61867,
+      "tolerance": 1e-05,
+      "match": true
+    },
+    "Dif_A": {
+      "v10": 18.6278,
+      "v9": 18.6278,
+      "tolerance": 1e-05,
+      "match": true
+    },
+    "ASA_m2_g": {
+      "v10": 1956.19,
+      "v9": 1956.1853621907683,
+      "tolerance": 0.02,
+      "match": true
+    },
+    "AV_cm3_g": {
+      "v10": 0.657563,
+      "v9": 0.6575626732245705,
+      "tolerance": 1e-05,
+      "match": true
+    },
+    "channel_dimensionality": {
+      "v10": [
+        3
+      ],
+      "v9": [
+        3
+      ],
+      "tolerance": 0,
+      "match": true
+    }
+  },
+  "model_i_run_files": [
+    {
+      "path_relative": "chan_probe_1p0.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "chan_probe_1p0.stdout.txt",
+      "bytes": 944,
+      "sha256": "23308e077e9ac8199887b203bc1180cdd33e278c693795f3bfeeac4016f9a9f3"
+    },
+    {
+      "path_relative": "chan_probe_1p2.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "chan_probe_1p2.stdout.txt",
+      "bytes": 944,
+      "sha256": "8891ec71640cfddc48a9ffbaa14213989d448ef34a3bce5abbf166c5c48d9373"
+    },
+    {
+      "path_relative": "chan_probe_1p5.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "chan_probe_1p5.stdout.txt",
+      "bytes": 944,
+      "sha256": "d9b8f7c1afd932cce00ef5e767178ec04b6ccda10b73b8a71ff9634ac47bc260"
+    },
+    {
+      "path_relative": "cif_audit.json",
+      "bytes": 2718,
+      "sha256": "b37c53f8a6824542fa874b57de3d7bdf5ced27c456412002a777da945aae8c84"
+    },
+    {
+      "path_relative": "framework_CCDC_radii.rad",
+      "bytes": 29,
+      "sha256": "074beceaf09c7fb55799b27f9375e919e424bcd1b005bc2eb0dfffb524ce47a4"
+    },
+    {
+      "path_relative": "model_record.json",
+      "bytes": 4191,
+      "sha256": "5f9a98acde20a86df04ccd79bd3a78edcda4d9591cfd7bd6f0c87e3af4f5cfbd"
+    },
+    {
+      "path_relative": "psd_1p2_main.stderr.txt",
+      "bytes": 100368,
+      "sha256": "7a0ae1123d0c6b014c3ae1d30116023e2b645928efd1cbe8662fc0efdb71f7e6"
+    },
+    {
+      "path_relative": "psd_1p2_main.stdout.txt",
+      "bytes": 1489,
+      "sha256": "f06ad62a1df89323eacbb2a2e4113578d1c01628269dcb39e119c899caa42209"
+    },
+    {
+      "path_relative": "res.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "res.stdout.txt",
+      "bytes": 731,
+      "sha256": "7b2df47872cb16d55cfafdc5db2fb5ce6e82b5bed554236b43e5585e782ecc2a"
+    },
+    {
+      "path_relative": "sa_1p0_100k.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "sa_1p0_100k.stdout.txt",
+      "bytes": 1450,
+      "sha256": "f90909910dcc3ef9be9f4523fd96f3bd096018871896467cb02862790363e0e8"
+    },
+    {
+      "path_relative": "sa_1p2_main.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "sa_1p2_main.stdout.txt",
+      "bytes": 1450,
+      "sha256": "f22985cdce596a12d8ceea7875ca698d23fa284f2d3e52c80ebf4747bdd22330"
+    },
+    {
+      "path_relative": "sa_1p5_100k.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "sa_1p5_100k.stdout.txt",
+      "bytes": 1450,
+      "sha256": "872f8989afe509050c03a3e7bca8179b948e55f3b50b3bc75b0a76ff518a9af4"
+    },
+    {
+      "path_relative": "source_model.cif",
+      "bytes": 27108,
+      "sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933"
+    },
+    {
+      "path_relative": "vol_1p0_100k.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "vol_1p0_100k.stdout.txt",
+      "bytes": 1451,
+      "sha256": "8293f343ac1f8fc0ba0bca39bab331ab21984286c69e7ab5bf031954b0ab8111"
+    },
+    {
+      "path_relative": "vol_1p2_main.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "vol_1p2_main.stdout.txt",
+      "bytes": 1451,
+      "sha256": "f2853d528b32b841439a43dc8d22ca31e04baabfee3dc54ce0b185f314a8d569"
+    },
+    {
+      "path_relative": "vol_1p5_100k.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path_relative": "vol_1p5_100k.stdout.txt",
+      "bytes": 1451,
+      "sha256": "dbc83aff0d46a34e3df88f2856da77a6379dda04bc359f402f2c9aa2574c6acc"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I.res",
+      "bytes": 52,
+      "sha256": "e323d38fecc6242d3e507b72507eb938c179a754a8170feee8c7a972fc3de53e"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_chan_1p0.chan",
+      "bytes": 231,
+      "sha256": "822d5b7b3b662caee6ba1e003be1a7de8af239ca92841d5cc2cd6e23980b5480"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_chan_1p2.chan",
+      "bytes": 235,
+      "sha256": "830425f6f7df733012eed4f595459c55e6b62efc2bec138ff2fb8c6775ef4999"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_chan_1p5.chan",
+      "bytes": 233,
+      "sha256": "34f0bbb52ca13b8cbd04ba0b2c75c29b3f122a6d9eee9c80c14fe136e73a8d79"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_psd_1p2.psd_histo",
+      "bytes": 13147,
+      "sha256": "e1730586b315504a0edf3a8698d6ec389dc699f0f91a9d8c2c7a58472a20b764"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_sa_1p0.sa",
+      "bytes": 316,
+      "sha256": "0a074223721344a9875be4e52bbf9bbb75220fc62552f32091bdefc08bf1eb17"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_sa_1p2.sa",
+      "bytes": 314,
+      "sha256": "28ca6ecffd563434cb0928e1b1022c07b07b744e4f35ea929b4ec4f85cffc082"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_sa_1p5.sa",
+      "bytes": 317,
+      "sha256": "5c7d1428caa5a07b5059f71c33f32f41075e844cc1e2f302df547a3b4829f846"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_vol_1p0.vol",
+      "bytes": 322,
+      "sha256": "5732631d57509118760edc9f7b7d75b8f3f0db205f98c3063968fc90128d2dc3"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_vol_1p2.vol",
+      "bytes": 322,
+      "sha256": "4b265fe2330a8fd7752d66ccc648d355fda347eacaaf753f704ba413f922f513"
+    },
+    {
+      "path_relative": "YANG2021_MODEL_I_vol_1p5.vol",
+      "bytes": 323,
+      "sha256": "4fe31d1117a74a09a7341fc3711b3c7c6124a850030abf95ebe5e5951d74750b"
+    },
+    {
+      "path_relative": "zeopp_result.json",
+      "bytes": 96744,
+      "sha256": "5a15839f4d2db220923a4f588054dc3c9e48c1b4b2d26a6e79f3d72924ef9848"
+    }
+  ],
+  "separate_interrupted_high_batch_model_ii": {
+    "status": "INTERRUPTED_BEFORE_MODEL_RUN_COMPLETION",
+    "archive_path": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\V10\\zeopp_high_interrupted_ModelII",
+    "file_count": 18,
+    "files": [
+      {
+        "path_relative": "chan_probe_1p0.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path_relative": "chan_probe_1p0.stdout.txt",
+        "bytes": 944,
+        "sha256": "82f52ac782830cda9e978845c5fe95c625f94d9e489d72225be1f52da49b7f9e"
+      },
+      {
+        "path_relative": "chan_probe_1p2.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path_relative": "chan_probe_1p2.stdout.txt",
+        "bytes": 944,
+        "sha256": "19c2926f3bca60733f744456f273919fda6891b4e0f1892913db272c21aaca24"
+      },
+      {
+        "path_relative": "chan_probe_1p5.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path_relative": "chan_probe_1p5.stdout.txt",
+        "bytes": 944,
+        "sha256": "6f21b26a4e28d970ede5c9305e581246f4571dee3068c32a44fef3f5bd190719"
+      },
+      {
+        "path_relative": "cif_audit.json",
+        "bytes": 2722,
+        "sha256": "245e64e03832ab7dd6a199e19acbaeaa3fde65c63e3abe7513ab173ca5533e42"
+      },
+      {
+        "path_relative": "framework_CCDC_radii.rad",
+        "bytes": 29,
+        "sha256": "074beceaf09c7fb55799b27f9375e919e424bcd1b005bc2eb0dfffb524ce47a4"
+      },
+      {
+        "path_relative": "Model_II.json",
+        "bytes": 4059,
+        "sha256": "0094226b4b403589ee778b67ae9d74f92e94263831b4808d6afec6a4d70abddd"
+      },
+      {
+        "path_relative": "model_record.json",
+        "bytes": 4059,
+        "sha256": "0094226b4b403589ee778b67ae9d74f92e94263831b4808d6afec6a4d70abddd"
+      },
+      {
+        "path_relative": "res.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path_relative": "res.stdout.txt",
+        "bytes": 731,
+        "sha256": "951f31ff7ec5c4ea4dda19ac647cdec7be3cbd8167b1d208bd2d9451874b3456"
+      },
+      {
+        "path_relative": "source_model.cif",
+        "bytes": 27113,
+        "sha256": "e59a41e1c477b8ff305962788be36a9a2de6877c3debf7787284c4203ddbcc73"
+      },
+      {
+        "path_relative": "YANG2021_MODEL_II.res",
+        "bytes": 53,
+        "sha256": "124a31cd9deab8714e4134ab92deb41dd59f818e1c48a7af2680a687e3fa82c9"
+      },
+      {
+        "path_relative": "YANG2021_MODEL_II_chan_1p0.chan",
+        "bytes": 229,
+        "sha256": "b6b3c624bdbbd705abfb2e86e396c3681d81a9c246e22972615026e2a882ecf2"
+      },
+      {
+        "path_relative": "YANG2021_MODEL_II_chan_1p2.chan",
+        "bytes": 233,
+        "sha256": "bdb96dbcdf32bb77a2d609644bdd4c3667dcf89a4f7904885931e84d7b4c9aaa"
+      },
+      {
+        "path_relative": "YANG2021_MODEL_II_chan_1p5.chan",
+        "bytes": 231,
+        "sha256": "25851200a070c66c9a9f4fadd9ffb6cef544c209de30e92eba22619d2ad96945"
+      },
+      {
+        "path_relative": "YANG2021_MODEL_II_sa_1p0.sa",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "reason": "Stopped the high-sampling convenience batch after Model I regression had completed; Model II was not included in the formal batch."
+  }
+}

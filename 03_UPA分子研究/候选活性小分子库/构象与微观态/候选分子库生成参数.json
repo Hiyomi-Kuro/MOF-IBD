@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "rdkit_version": "2026.09.1",
+  "embedding": "ETKDGv3, one thread, fixed per-state seed",
+  "optimization": "MMFF94s, gas phase, max 1000 iterations",
+  "requested_conformers_per_state": 60,
+  "energy_window_kcal_mol": 10.0,
+  "retained_per_state": 5,
+  "seed_base": 20261124,
+  "vdw_radii_A": {
+    "H": 1.2,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47,
+    "S": 1.8,
+    "Cl": 1.75
+  },
+  "direction_count": 2000,
+  "geometry_states_for_mof_screen": {
+    "mesalamine": [
+      "neutral_acid",
+      "carboxylate_anion"
+    ],
+    "budesonide": [
+      "neutral"
+    ],
+    "curcumin": [
+      "neutral"
+    ],
+    "berberine": [
+      "quaternary_cation"
+    ],
+    "quercetin": [
+      "neutral",
+      "7_phenolate_anion"
+    ],
+    "resveratrol": [
+      "neutral"
+    ]
+  },
+  "note": "Isolated-molecule geometry only; directional extents are not kinetic diameters, pore-entry predictions, or loading estimates."
+}

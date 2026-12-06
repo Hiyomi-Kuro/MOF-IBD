@@ -1,0 +1,7 @@
+{"kind":"workbook","id":"wb/fj9i3l","sheets":1,"tables":1}
+{"kind":"sheet","id":"ws/v3jik3","name":"Data","index":0,"range":"A1:A3","address":"A1:A3","tables":1,"formulas":1}
+{"kind":"table","sheet":"Data","address":"A1:A3","rows":3,"cols":1,"values":[[2],[3],[5]]}
+{"kind":"formula","sheet":"Data","address":"A3","formula":"=SUM(A1:A2)"}
+{"kind":"computedStyle","sheet":"Data","for":"A1","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":0}}
+{"kind":"computedStyle","sheet":"Data","for":"A2","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":0}}
+{"kind":"computedStyle","sheet":"Data","for":"A3","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":0}}

@@ -1,0 +1,281 @@
+﻿payload_id,microstate,conformer_rank,descriptor,value_A,definition
+mesalamine,neutral_acid,0,max_directional_extent_A,9.6129,largest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,0,min_directional_extent_A,3.4148,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,0,cross_section_min_perpendicular_to_max_A,3.4148,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,neutral_acid,0,radius_gyration_A,2.6651,unweighted atom-position radius of gyration
+mesalamine,neutral_acid,1,max_directional_extent_A,9.6146,largest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,1,min_directional_extent_A,3.4843,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,1,cross_section_min_perpendicular_to_max_A,3.4843,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,neutral_acid,1,radius_gyration_A,2.6651,unweighted atom-position radius of gyration
+mesalamine,neutral_acid,2,max_directional_extent_A,9.6146,largest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,2,min_directional_extent_A,3.507,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,2,cross_section_min_perpendicular_to_max_A,3.507,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,neutral_acid,2,radius_gyration_A,2.6651,unweighted atom-position radius of gyration
+mesalamine,neutral_acid,3,max_directional_extent_A,9.6137,largest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,3,min_directional_extent_A,3.4434,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,3,cross_section_min_perpendicular_to_max_A,3.4434,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,neutral_acid,3,radius_gyration_A,2.6651,unweighted atom-position radius of gyration
+mesalamine,neutral_acid,4,max_directional_extent_A,9.6094,largest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,4,min_directional_extent_A,3.5051,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,neutral_acid,4,cross_section_min_perpendicular_to_max_A,3.5051,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,neutral_acid,4,radius_gyration_A,2.6651,unweighted atom-position radius of gyration
+mesalamine,carboxylate_anion,0,max_directional_extent_A,9.5998,largest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,0,min_directional_extent_A,3.4838,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,0,cross_section_min_perpendicular_to_max_A,3.4838,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,carboxylate_anion,0,radius_gyration_A,2.5604,unweighted atom-position radius of gyration
+mesalamine,carboxylate_anion,1,max_directional_extent_A,9.6018,largest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,1,min_directional_extent_A,3.4838,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,1,cross_section_min_perpendicular_to_max_A,3.4838,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,carboxylate_anion,1,radius_gyration_A,2.5604,unweighted atom-position radius of gyration
+mesalamine,carboxylate_anion,2,max_directional_extent_A,9.5998,largest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,2,min_directional_extent_A,3.4943,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,2,cross_section_min_perpendicular_to_max_A,3.4943,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,carboxylate_anion,2,radius_gyration_A,2.5604,unweighted atom-position radius of gyration
+mesalamine,carboxylate_anion,3,max_directional_extent_A,9.5985,largest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,3,min_directional_extent_A,3.5287,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,3,cross_section_min_perpendicular_to_max_A,3.5287,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,carboxylate_anion,3,radius_gyration_A,2.5604,unweighted atom-position radius of gyration
+mesalamine,carboxylate_anion,4,max_directional_extent_A,9.6012,largest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,4,min_directional_extent_A,3.5238,smallest vdW-envelope width over 2000 sphere directions
+mesalamine,carboxylate_anion,4,cross_section_min_perpendicular_to_max_A,3.5238,smallest width among directions within 84 deg of the max-extent axis
+mesalamine,carboxylate_anion,4,radius_gyration_A,2.5604,unweighted atom-position radius of gyration
+budesonide,neutral,0,max_directional_extent_A,15.4,largest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,0,min_directional_extent_A,8.1983,smallest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,0,cross_section_min_perpendicular_to_max_A,8.1983,smallest width among directions within 84 deg of the max-extent axis
+budesonide,neutral,0,radius_gyration_A,4.1567,unweighted atom-position radius of gyration
+budesonide,neutral,1,max_directional_extent_A,15.4779,largest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,1,min_directional_extent_A,8.2789,smallest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,1,cross_section_min_perpendicular_to_max_A,8.2789,smallest width among directions within 84 deg of the max-extent axis
+budesonide,neutral,1,radius_gyration_A,4.3309,unweighted atom-position radius of gyration
+budesonide,neutral,2,max_directional_extent_A,15.4033,largest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,2,min_directional_extent_A,7.8188,smallest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,2,cross_section_min_perpendicular_to_max_A,7.8188,smallest width among directions within 84 deg of the max-extent axis
+budesonide,neutral,2,radius_gyration_A,4.2397,unweighted atom-position radius of gyration
+budesonide,neutral,3,max_directional_extent_A,15.4006,largest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,3,min_directional_extent_A,7.8175,smallest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,3,cross_section_min_perpendicular_to_max_A,7.8175,smallest width among directions within 84 deg of the max-extent axis
+budesonide,neutral,3,radius_gyration_A,4.2397,unweighted atom-position radius of gyration
+budesonide,neutral,4,max_directional_extent_A,15.4054,largest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,4,min_directional_extent_A,7.8321,smallest vdW-envelope width over 2000 sphere directions
+budesonide,neutral,4,cross_section_min_perpendicular_to_max_A,7.8321,smallest width among directions within 84 deg of the max-extent axis
+budesonide,neutral,4,radius_gyration_A,4.2397,unweighted atom-position radius of gyration
+tofacitinib,neutral,0,max_directional_extent_A,12.6599,largest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,0,min_directional_extent_A,7.8729,smallest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,0,cross_section_min_perpendicular_to_max_A,7.8729,smallest width among directions within 84 deg of the max-extent axis
+tofacitinib,neutral,0,radius_gyration_A,3.6032,unweighted atom-position radius of gyration
+tofacitinib,neutral,1,max_directional_extent_A,12.877,largest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,1,min_directional_extent_A,7.7613,smallest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,1,cross_section_min_perpendicular_to_max_A,7.7613,smallest width among directions within 84 deg of the max-extent axis
+tofacitinib,neutral,1,radius_gyration_A,3.5927,unweighted atom-position radius of gyration
+tofacitinib,neutral,2,max_directional_extent_A,14.0075,largest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,2,min_directional_extent_A,7.5806,smallest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,2,cross_section_min_perpendicular_to_max_A,7.9123,smallest width among directions within 84 deg of the max-extent axis
+tofacitinib,neutral,2,radius_gyration_A,3.8021,unweighted atom-position radius of gyration
+tofacitinib,neutral,3,max_directional_extent_A,13.0697,largest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,3,min_directional_extent_A,6.653,smallest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,3,cross_section_min_perpendicular_to_max_A,6.7631,smallest width among directions within 84 deg of the max-extent axis
+tofacitinib,neutral,3,radius_gyration_A,3.6359,unweighted atom-position radius of gyration
+tofacitinib,neutral,4,max_directional_extent_A,13.7545,largest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,4,min_directional_extent_A,7.5629,smallest vdW-envelope width over 2000 sphere directions
+tofacitinib,neutral,4,cross_section_min_perpendicular_to_max_A,7.6315,smallest width among directions within 84 deg of the max-extent axis
+tofacitinib,neutral,4,radius_gyration_A,3.6677,unweighted atom-position radius of gyration
+ozanimod,neutral,0,max_directional_extent_A,22.4305,largest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,0,min_directional_extent_A,6.0189,smallest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,0,cross_section_min_perpendicular_to_max_A,6.0189,smallest width among directions within 84 deg of the max-extent axis
+ozanimod,neutral,0,radius_gyration_A,6.359,unweighted atom-position radius of gyration
+ozanimod,neutral,1,max_directional_extent_A,22.3095,largest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,1,min_directional_extent_A,5.9553,smallest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,1,cross_section_min_perpendicular_to_max_A,5.9553,smallest width among directions within 84 deg of the max-extent axis
+ozanimod,neutral,1,radius_gyration_A,6.3295,unweighted atom-position radius of gyration
+ozanimod,neutral,2,max_directional_extent_A,20.2095,largest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,2,min_directional_extent_A,6.1523,smallest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,2,cross_section_min_perpendicular_to_max_A,6.1523,smallest width among directions within 84 deg of the max-extent axis
+ozanimod,neutral,2,radius_gyration_A,5.8475,unweighted atom-position radius of gyration
+ozanimod,neutral,3,max_directional_extent_A,21.5717,largest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,3,min_directional_extent_A,7.0722,smallest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,3,cross_section_min_perpendicular_to_max_A,7.1053,smallest width among directions within 84 deg of the max-extent axis
+ozanimod,neutral,3,radius_gyration_A,6.2177,unweighted atom-position radius of gyration
+ozanimod,neutral,4,max_directional_extent_A,21.2455,largest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,4,min_directional_extent_A,6.7642,smallest vdW-envelope width over 2000 sphere directions
+ozanimod,neutral,4,cross_section_min_perpendicular_to_max_A,6.8453,smallest width among directions within 84 deg of the max-extent axis
+ozanimod,neutral,4,radius_gyration_A,6.1302,unweighted atom-position radius of gyration
+etrasimod,neutral,0,max_directional_extent_A,21.5887,largest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,0,min_directional_extent_A,6.7284,smallest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,0,cross_section_min_perpendicular_to_max_A,7.4022,smallest width among directions within 84 deg of the max-extent axis
+etrasimod,neutral,0,radius_gyration_A,6.2147,unweighted atom-position radius of gyration
+etrasimod,neutral,1,max_directional_extent_A,22.1884,largest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,1,min_directional_extent_A,6.7054,smallest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,1,cross_section_min_perpendicular_to_max_A,6.9287,smallest width among directions within 84 deg of the max-extent axis
+etrasimod,neutral,1,radius_gyration_A,6.2692,unweighted atom-position radius of gyration
+etrasimod,neutral,2,max_directional_extent_A,22.1848,largest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,2,min_directional_extent_A,6.7225,smallest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,2,cross_section_min_perpendicular_to_max_A,7.043,smallest width among directions within 84 deg of the max-extent axis
+etrasimod,neutral,2,radius_gyration_A,6.2692,unweighted atom-position radius of gyration
+etrasimod,neutral,3,max_directional_extent_A,21.6918,largest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,3,min_directional_extent_A,7.9463,smallest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,3,cross_section_min_perpendicular_to_max_A,8.2518,smallest width among directions within 84 deg of the max-extent axis
+etrasimod,neutral,3,radius_gyration_A,6.2006,unweighted atom-position radius of gyration
+etrasimod,neutral,4,max_directional_extent_A,22.1552,largest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,4,min_directional_extent_A,6.7837,smallest vdW-envelope width over 2000 sphere directions
+etrasimod,neutral,4,cross_section_min_perpendicular_to_max_A,6.7837,smallest width among directions within 84 deg of the max-extent axis
+etrasimod,neutral,4,radius_gyration_A,6.2874,unweighted atom-position radius of gyration
+curcumin,neutral,0,max_directional_extent_A,18.2166,largest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,0,min_directional_extent_A,7.7858,smallest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,0,cross_section_min_perpendicular_to_max_A,7.7858,smallest width among directions within 84 deg of the max-extent axis
+curcumin,neutral,0,radius_gyration_A,5.3245,unweighted atom-position radius of gyration
+curcumin,neutral,1,max_directional_extent_A,18.9295,largest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,1,min_directional_extent_A,7.1638,smallest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,1,cross_section_min_perpendicular_to_max_A,8.5535,smallest width among directions within 84 deg of the max-extent axis
+curcumin,neutral,1,radius_gyration_A,5.6464,unweighted atom-position radius of gyration
+curcumin,neutral,2,max_directional_extent_A,18.6187,largest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,2,min_directional_extent_A,7.9397,smallest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,2,cross_section_min_perpendicular_to_max_A,8.5323,smallest width among directions within 84 deg of the max-extent axis
+curcumin,neutral,2,radius_gyration_A,5.5687,unweighted atom-position radius of gyration
+curcumin,neutral,3,max_directional_extent_A,19.0937,largest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,3,min_directional_extent_A,6.9231,smallest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,3,cross_section_min_perpendicular_to_max_A,6.9231,smallest width among directions within 84 deg of the max-extent axis
+curcumin,neutral,3,radius_gyration_A,5.45,unweighted atom-position radius of gyration
+curcumin,neutral,4,max_directional_extent_A,18.4041,largest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,4,min_directional_extent_A,7.4944,smallest vdW-envelope width over 2000 sphere directions
+curcumin,neutral,4,cross_section_min_perpendicular_to_max_A,8.3865,smallest width among directions within 84 deg of the max-extent axis
+curcumin,neutral,4,radius_gyration_A,5.3224,unweighted atom-position radius of gyration
+berberine,quaternary_cation,0,max_directional_extent_A,17.0517,largest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,0,min_directional_extent_A,5.5687,smallest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,0,cross_section_min_perpendicular_to_max_A,5.9295,smallest width among directions within 84 deg of the max-extent axis
+berberine,quaternary_cation,0,radius_gyration_A,4.6518,unweighted atom-position radius of gyration
+berberine,quaternary_cation,1,max_directional_extent_A,17.0503,largest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,1,min_directional_extent_A,5.6176,smallest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,1,cross_section_min_perpendicular_to_max_A,5.8919,smallest width among directions within 84 deg of the max-extent axis
+berberine,quaternary_cation,1,radius_gyration_A,4.6518,unweighted atom-position radius of gyration
+berberine,quaternary_cation,2,max_directional_extent_A,17.0485,largest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,2,min_directional_extent_A,5.6157,smallest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,2,cross_section_min_perpendicular_to_max_A,5.9481,smallest width among directions within 84 deg of the max-extent axis
+berberine,quaternary_cation,2,radius_gyration_A,4.6518,unweighted atom-position radius of gyration
+berberine,quaternary_cation,3,max_directional_extent_A,17.0419,largest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,3,min_directional_extent_A,5.6474,smallest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,3,cross_section_min_perpendicular_to_max_A,5.8079,smallest width among directions within 84 deg of the max-extent axis
+berberine,quaternary_cation,3,radius_gyration_A,4.6518,unweighted atom-position radius of gyration
+berberine,quaternary_cation,4,max_directional_extent_A,17.0415,largest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,4,min_directional_extent_A,5.6777,smallest vdW-envelope width over 2000 sphere directions
+berberine,quaternary_cation,4,cross_section_min_perpendicular_to_max_A,5.9804,smallest width among directions within 84 deg of the max-extent axis
+berberine,quaternary_cation,4,radius_gyration_A,4.6518,unweighted atom-position radius of gyration
+quercetin,neutral,0,max_directional_extent_A,14.498,largest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,0,min_directional_extent_A,5.0521,smallest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,0,cross_section_min_perpendicular_to_max_A,5.0521,smallest width among directions within 84 deg of the max-extent axis
+quercetin,neutral,0,radius_gyration_A,4.0284,unweighted atom-position radius of gyration
+quercetin,neutral,1,max_directional_extent_A,14.5004,largest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,1,min_directional_extent_A,5.1051,smallest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,1,cross_section_min_perpendicular_to_max_A,5.1051,smallest width among directions within 84 deg of the max-extent axis
+quercetin,neutral,1,radius_gyration_A,4.0284,unweighted atom-position radius of gyration
+quercetin,neutral,2,max_directional_extent_A,14.491,largest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,2,min_directional_extent_A,5.0101,smallest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,2,cross_section_min_perpendicular_to_max_A,5.1695,smallest width among directions within 84 deg of the max-extent axis
+quercetin,neutral,2,radius_gyration_A,4.0284,unweighted atom-position radius of gyration
+quercetin,neutral,3,max_directional_extent_A,14.5007,largest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,3,min_directional_extent_A,5.0832,smallest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,3,cross_section_min_perpendicular_to_max_A,5.0832,smallest width among directions within 84 deg of the max-extent axis
+quercetin,neutral,3,radius_gyration_A,4.0284,unweighted atom-position radius of gyration
+quercetin,neutral,4,max_directional_extent_A,14.4982,largest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,4,min_directional_extent_A,5.0328,smallest vdW-envelope width over 2000 sphere directions
+quercetin,neutral,4,cross_section_min_perpendicular_to_max_A,5.0328,smallest width among directions within 84 deg of the max-extent axis
+quercetin,neutral,4,radius_gyration_A,4.0284,unweighted atom-position radius of gyration
+quercetin,7_phenolate_anion,0,max_directional_extent_A,14.225,largest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,0,min_directional_extent_A,4.7654,smallest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,0,cross_section_min_perpendicular_to_max_A,4.7654,smallest width among directions within 84 deg of the max-extent axis
+quercetin,7_phenolate_anion,0,radius_gyration_A,3.9065,unweighted atom-position radius of gyration
+quercetin,7_phenolate_anion,1,max_directional_extent_A,14.2302,largest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,1,min_directional_extent_A,4.7513,smallest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,1,cross_section_min_perpendicular_to_max_A,4.7513,smallest width among directions within 84 deg of the max-extent axis
+quercetin,7_phenolate_anion,1,radius_gyration_A,3.9065,unweighted atom-position radius of gyration
+quercetin,7_phenolate_anion,2,max_directional_extent_A,14.2339,largest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,2,min_directional_extent_A,4.7255,smallest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,2,cross_section_min_perpendicular_to_max_A,4.7255,smallest width among directions within 84 deg of the max-extent axis
+quercetin,7_phenolate_anion,2,radius_gyration_A,3.9065,unweighted atom-position radius of gyration
+quercetin,7_phenolate_anion,3,max_directional_extent_A,14.2298,largest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,3,min_directional_extent_A,4.7784,smallest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,3,cross_section_min_perpendicular_to_max_A,4.7784,smallest width among directions within 84 deg of the max-extent axis
+quercetin,7_phenolate_anion,3,radius_gyration_A,3.9065,unweighted atom-position radius of gyration
+quercetin,7_phenolate_anion,4,max_directional_extent_A,14.2261,largest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,4,min_directional_extent_A,4.7642,smallest vdW-envelope width over 2000 sphere directions
+quercetin,7_phenolate_anion,4,cross_section_min_perpendicular_to_max_A,4.7642,smallest width among directions within 84 deg of the max-extent axis
+quercetin,7_phenolate_anion,4,radius_gyration_A,3.9065,unweighted atom-position radius of gyration
+resveratrol,neutral,0,max_directional_extent_A,14.7019,largest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,0,min_directional_extent_A,5.6933,smallest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,0,cross_section_min_perpendicular_to_max_A,5.6933,smallest width among directions within 84 deg of the max-extent axis
+resveratrol,neutral,0,radius_gyration_A,4.0459,unweighted atom-position radius of gyration
+resveratrol,neutral,1,max_directional_extent_A,14.7057,largest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,1,min_directional_extent_A,4.0225,smallest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,1,cross_section_min_perpendicular_to_max_A,4.0225,smallest width among directions within 84 deg of the max-extent axis
+resveratrol,neutral,1,radius_gyration_A,4.0461,unweighted atom-position radius of gyration
+resveratrol,neutral,2,max_directional_extent_A,14.7061,largest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,2,min_directional_extent_A,4.0901,smallest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,2,cross_section_min_perpendicular_to_max_A,4.0901,smallest width among directions within 84 deg of the max-extent axis
+resveratrol,neutral,2,radius_gyration_A,4.0461,unweighted atom-position radius of gyration
+resveratrol,neutral,3,max_directional_extent_A,14.7105,largest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,3,min_directional_extent_A,4.0786,smallest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,3,cross_section_min_perpendicular_to_max_A,4.0786,smallest width among directions within 84 deg of the max-extent axis
+resveratrol,neutral,3,radius_gyration_A,4.0461,unweighted atom-position radius of gyration
+resveratrol,neutral,4,max_directional_extent_A,14.7062,largest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,4,min_directional_extent_A,4.0815,smallest vdW-envelope width over 2000 sphere directions
+resveratrol,neutral,4,cross_section_min_perpendicular_to_max_A,4.0815,smallest width among directions within 84 deg of the max-extent axis
+resveratrol,neutral,4,radius_gyration_A,4.0461,unweighted atom-position radius of gyration
+egcg,neutral,0,max_directional_extent_A,14.4052,largest vdW-envelope width over 2000 sphere directions
+egcg,neutral,0,min_directional_extent_A,8.6081,smallest vdW-envelope width over 2000 sphere directions
+egcg,neutral,0,cross_section_min_perpendicular_to_max_A,9.671,smallest width among directions within 84 deg of the max-extent axis
+egcg,neutral,0,radius_gyration_A,4.4694,unweighted atom-position radius of gyration
+egcg,neutral,1,max_directional_extent_A,14.4962,largest vdW-envelope width over 2000 sphere directions
+egcg,neutral,1,min_directional_extent_A,8.5204,smallest vdW-envelope width over 2000 sphere directions
+egcg,neutral,1,cross_section_min_perpendicular_to_max_A,9.4822,smallest width among directions within 84 deg of the max-extent axis
+egcg,neutral,1,radius_gyration_A,4.4662,unweighted atom-position radius of gyration
+egcg,neutral,2,max_directional_extent_A,14.4928,largest vdW-envelope width over 2000 sphere directions
+egcg,neutral,2,min_directional_extent_A,8.4821,smallest vdW-envelope width over 2000 sphere directions
+egcg,neutral,2,cross_section_min_perpendicular_to_max_A,9.6899,smallest width among directions within 84 deg of the max-extent axis
+egcg,neutral,2,radius_gyration_A,4.4662,unweighted atom-position radius of gyration
+egcg,neutral,3,max_directional_extent_A,14.4962,largest vdW-envelope width over 2000 sphere directions
+egcg,neutral,3,min_directional_extent_A,8.4955,smallest vdW-envelope width over 2000 sphere directions
+egcg,neutral,3,cross_section_min_perpendicular_to_max_A,9.6257,smallest width among directions within 84 deg of the max-extent axis
+egcg,neutral,3,radius_gyration_A,4.4662,unweighted atom-position radius of gyration
+egcg,neutral,4,max_directional_extent_A,14.4937,largest vdW-envelope width over 2000 sphere directions
+egcg,neutral,4,min_directional_extent_A,8.5106,smallest vdW-envelope width over 2000 sphere directions
+egcg,neutral,4,cross_section_min_perpendicular_to_max_A,9.5833,smallest width among directions within 84 deg of the max-extent axis
+egcg,neutral,4,radius_gyration_A,4.4662,unweighted atom-position radius of gyration
+sulforaphane,neutral,0,max_directional_extent_A,13.5686,largest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,0,min_directional_extent_A,5.0777,smallest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,0,cross_section_min_perpendicular_to_max_A,5.0777,smallest width among directions within 84 deg of the max-extent axis
+sulforaphane,neutral,0,radius_gyration_A,3.1275,unweighted atom-position radius of gyration
+sulforaphane,neutral,1,max_directional_extent_A,13.5623,largest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,1,min_directional_extent_A,5.1646,smallest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,1,cross_section_min_perpendicular_to_max_A,5.1646,smallest width among directions within 84 deg of the max-extent axis
+sulforaphane,neutral,1,radius_gyration_A,3.1275,unweighted atom-position radius of gyration
+sulforaphane,neutral,2,max_directional_extent_A,13.5601,largest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,2,min_directional_extent_A,5.1353,smallest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,2,cross_section_min_perpendicular_to_max_A,5.1353,smallest width among directions within 84 deg of the max-extent axis
+sulforaphane,neutral,2,radius_gyration_A,3.1275,unweighted atom-position radius of gyration
+sulforaphane,neutral,3,max_directional_extent_A,13.5682,largest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,3,min_directional_extent_A,5.099,smallest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,3,cross_section_min_perpendicular_to_max_A,5.099,smallest width among directions within 84 deg of the max-extent axis
+sulforaphane,neutral,3,radius_gyration_A,3.1275,unweighted atom-position radius of gyration
+sulforaphane,neutral,4,max_directional_extent_A,13.7151,largest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,4,min_directional_extent_A,5.1334,smallest vdW-envelope width over 2000 sphere directions
+sulforaphane,neutral,4,cross_section_min_perpendicular_to_max_A,5.1334,smallest width among directions within 84 deg of the max-extent axis
+sulforaphane,neutral,4,radius_gyration_A,3.0835,unweighted atom-position radius of gyration
+urolithin_a,neutral,0,max_directional_extent_A,12.9015,largest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,0,min_directional_extent_A,3.5451,smallest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,0,cross_section_min_perpendicular_to_max_A,3.5451,smallest width among directions within 84 deg of the max-extent axis
+urolithin_a,neutral,0,radius_gyration_A,3.3841,unweighted atom-position radius of gyration
+urolithin_a,neutral,1,max_directional_extent_A,12.902,largest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,1,min_directional_extent_A,3.4689,smallest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,1,cross_section_min_perpendicular_to_max_A,3.4689,smallest width among directions within 84 deg of the max-extent axis
+urolithin_a,neutral,1,radius_gyration_A,3.3841,unweighted atom-position radius of gyration
+urolithin_a,neutral,2,max_directional_extent_A,12.9001,largest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,2,min_directional_extent_A,3.51,smallest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,2,cross_section_min_perpendicular_to_max_A,3.51,smallest width among directions within 84 deg of the max-extent axis
+urolithin_a,neutral,2,radius_gyration_A,3.3841,unweighted atom-position radius of gyration
+urolithin_a,neutral,3,max_directional_extent_A,12.9011,largest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,3,min_directional_extent_A,3.5402,smallest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,3,cross_section_min_perpendicular_to_max_A,3.5402,smallest width among directions within 84 deg of the max-extent axis
+urolithin_a,neutral,3,radius_gyration_A,3.3841,unweighted atom-position radius of gyration
+urolithin_a,neutral,4,max_directional_extent_A,12.8985,largest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,4,min_directional_extent_A,3.5452,smallest vdW-envelope width over 2000 sphere directions
+urolithin_a,neutral,4,cross_section_min_perpendicular_to_max_A,3.5452,smallest width among directions within 84 deg of the max-extent axis
+urolithin_a,neutral,4,radius_gyration_A,3.3841,unweighted atom-position radius of gyration

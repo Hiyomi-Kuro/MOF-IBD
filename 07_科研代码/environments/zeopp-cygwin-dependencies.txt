@@ -1,0 +1,51 @@
+Stage 5 Zeo++/Cygwin reproducible build snapshot
+Recorded: 2026-10-23 (Asia/Singapore)
+
+Source
+  Repository: https://github.com/lsmo-epfl/zeopp-lsmo
+  Commit: e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9
+  License file: https://github.com/lsmo-epfl/zeopp-lsmo/blob/master/LICENSE
+  Checkout: 90_临时文件/zeopp-lsmo-src
+
+Build tools (installed in the workspace only)
+  Cygwin setup: setup-2.940.x86_64.exe
+  Cygwin installer SHA-512: fc46e3ead0312ea632251c16334b23caab31c9b38db30db4e5418b43ffeec5c003cc867b4166c8222a622ad107660e2ce6e3d855499d08e695dd13010f43a396
+  Authenticode: Valid; signer Jon Turney; thumbprint 69CA0DE1DB14570C5BCD834F8C01116240F3DBDB
+  Installed root: 90_临时文件/cygwin64
+  GCC g++: 14.4.0
+  GNU Make: 4.4.1
+  Cygwin Bash: 5.2.21
+  Cygwin package archive versions observed during installation: cygwin 3.6.11-1; gcc-core/gcc-g++ 14.4.0-1; make 4.4.1-2
+  Requested packages: gcc-g++, make, wget
+
+Scientific dependency
+  Eigen archive URL: https://gitlab.com/libeigen/eigen/-/archive/3.2.7/eigen-3.2.7.tar.bz2
+  Version: 3.2.7
+  Bytes: 1156608
+  Locally recorded SHA-256: f7634cd27be528eaee8d7c1f39ffd5d7ee099176e59fa05c763e95e3ac35d991
+  Download status: HTTPS 200, application/octet-stream; archive listing and Eigen/Dense header checked. No separate upstream checksum was obtained.
+  Include path: zeo++/eigen3/Eigen
+
+Build command (run in the Cygwin Bash environment)
+  export PATH=/cygdrive/r/cygwin64/bin:$PATH
+  cd /cygdrive/r/zeopp-lsmo-src/voro++ && make
+  cd /cygdrive/r/zeopp-lsmo-src/zeo++ && make
+
+`R:` was a temporary SUBST mapping to `90_临时文件` during the build so shell paths did not depend on CJK path conversion. The Zeo++ binary and all dependencies remain under `90_临时文件`; no global PATH or machine environment variables were changed.
+
+Software regression
+  Fixture: Zeo++ source `tests/EDI.cssr`
+  Command: python 07_科研代码/scripts/verify_zeopp_reference.py --binary 90_临时文件/zeopp-lsmo-src/zeo++/network.exe --cygwin-bin 90_临时文件/cygwin64/bin --tests-dir 90_临时文件/zeopp-lsmo-src/tests --workdir 90_临时文件/zeopp_benchmark_retry_2026-10-23
+  Result: 5/5 reference checks passed. EDI is a software regression fixture, not a project material.
+
+Full installation/build/test output is copied to 02_GitHub工具/工具评估/logs/.
+
+Current paths after the 2026-10-27 workspace migration
+  Pinned source checkout: 02_GitHub工具/third_party/zeopp-lsmo/source
+  Complete Cygwin build environment: 07_科研代码/environments/legacy-cygwin-runtime/cygwin64
+  Supported network.exe and runtime DLLs: 07_科研代码/environments/zeopp-lsmo-cygwin/runtime
+  EDI fixtures: 07_科研代码/tests/fixtures/zeopp_edi
+  New regression output: 07_科研代码/logs/runs/YYYY-MM-DD/zeopp_edi_regression_<unique-id>
+  Recoverable generated source-checkout binaries and object files: .tmp/清理归档_2026-10-27/90_临时文件/zeopp-lsmo-src/
+
+Paths above this section are the recorded 2026-10-23 build-time paths and remain unchanged as historical provenance. The source checkout's tracked files and license notices were preserved; no V6-V10 hash manifest was rewritten. The complete legacy installation remains because its compiler toolchain is required to reproduce the pinned source build, while ordinary Zeo++ runs use the separately hashed runtime bundle.

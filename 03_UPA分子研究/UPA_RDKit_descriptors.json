@@ -1,0 +1,37 @@
+{
+  "input_smiles": "CC[C@@H]1CN(C[C@@H]1C2=CN=C3N2C4=C(NC=C4)N=C3)C(=O)NCC(F)(F)F",
+  "canonical_isomeric_smiles_rdkit": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12",
+  "formula_rdkit": "C17H19F3N6O",
+  "molecular_weight_rdkit_g_mol": 380.374,
+  "exact_mass_rdkit_da": 380.157244,
+  "heavy_atom_count": 27,
+  "hbd_rdkit": 2,
+  "hba_rdkit": 3,
+  "rotatable_bonds_rdkit": 3,
+  "tpsa_angstrom2": 78.32,
+  "clogp_rdkit": 2.908,
+  "fraction_csp3": 0.4706,
+  "aromatic_rings": 3,
+  "formal_charge": 0,
+  "software": "RDKit 2026.09.1",
+  "method_note": "Neutral anhydrous free base; computed descriptors depend on software/model; PubChem XLogP3-AA and FDA measured partition coefficient are reported separately in the accompanying report.",
+  "conformer_method": "ETKDGv3; MMFF94s minimization; 100 requested conformers; lowest-energy converged conformer selected",
+  "conformer_count_embedded": 88,
+  "conformer_count_minimized": 88,
+  "lowest_mmff94s_energy_kcal_mol": 9.0505,
+  "best_conformer_vdw_bbox_axes_angstrom": [
+    16.44,
+    8.944,
+    6.905
+  ],
+  "best_conformer_longest_vdw_bbox_angstrom": 16.44,
+  "conformer_dimension_range_angstrom": {
+    "longest_dimension_min": 13.239,
+    "longest_dimension_median": 15.872,
+    "longest_dimension_max": 16.75,
+    "shortest_dimension_min": 5.769,
+    "shortest_dimension_median": 7.66,
+    "shortest_dimension_max": 8.906
+  },
+  "limitations": "A vacuum conformer bounding box is an approximate geometric screen only. It excludes solvent, protonation mixtures, framework flexibility, orientation, host–guest energetics, crystal defects, and synthesis/loading effects."
+}

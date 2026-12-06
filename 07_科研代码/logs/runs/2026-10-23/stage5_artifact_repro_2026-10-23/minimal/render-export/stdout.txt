@@ -1,0 +1,5 @@
+{"event":"render_complete","scenario":"render-export"}
+{"event":"build_complete","scenario":"render-export","sheetNames":["Render"]}
+Inspect result written to file: D:\Download\Codex\MOF_IBD\90_临时文件\stage5_artifact_repro_2026-10-23\minimal\render-export\result.xlsx.inspect.ndjson
+{"event":"save_complete","output":"D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\render-export\\result.xlsx"}
+{"event":"reimport_complete","structure":"{\"kind\":\"workbook\",\"id\":\"wb/hjtexd\",\"sheets\":1}\n{\"kind\":\"sheet\",\"id\":\"ws/9gq2so\",\"name\":\"Render\",\"index\":0,\"range\":\"A1:D10\",\"address\":\"A1:D10\"}"}

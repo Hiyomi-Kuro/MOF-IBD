@@ -1,0 +1,118 @@
+# ============================================================
+# MOF_IBD 工作区 .gitignore
+# 目标：让仓库可以直接 git push 到 GitHub，同时不丢科研证据。
+# 原则：
+#   1) 只忽略可再生成物、缓存、第三方运行时和临时归档；
+#   2) 不忽略 PDF / CIF / SDF / CSV / JSON / 日志 / 预注册模板等原始证据；
+#   3) GitHub 单文件硬限制为 100 MB；新增超大文件前先评估 Git LFS 或外部存储。
+# 维护：2026-12-07
+# ============================================================
+
+# ---------- 1. 项目临时区与可恢复归档 ----------
+# .tmp 是失败运行、下载缓存、清理归档的本地恢复区，不属于源码。
+# 文件仍保留在磁盘上；这里只是不提交到 Git。
+/.tmp/
+
+# ---------- 2. 第三方运行时（约 1.19 GB / 1.7 万文件） ----------
+# 这些目录由 07_科研代码/scripts/copy_project.ps1 随项目复制，
+# 不进入 Git；否则仓库会包含大量平台相关二进制并超过 GitHub 建议体积。
+# 只保留 README、许可证、依赖说明和 runtime_sha256.csv 作为来源与完整性凭据。
+
+/07_科研代码/environments/python-3.12.10-site-packages/*
+!/07_科研代码/environments/python-3.12.10-site-packages/README.md
+!/07_科研代码/environments/python-3.12.10-site-packages/runtime_sha256.csv
+
+/07_科研代码/environments/legacy-cygwin-runtime/*
+!/07_科研代码/environments/legacy-cygwin-runtime/README.md
+!/07_科研代码/environments/legacy-cygwin-runtime/provenance/
+
+/07_科研代码/environments/zeopp-lsmo-cygwin/*
+!/07_科研代码/environments/zeopp-lsmo-cygwin/README.md
+!/07_科研代码/environments/zeopp-lsmo-cygwin/LICENSE.Zeo++.txt
+!/07_科研代码/environments/zeopp-lsmo-cygwin/runtime_sha256.csv
+!/07_科研代码/environments/zeopp-lsmo-cygwin/LICENSES/
+
+# environments 根目录的 requirements / 依赖说明文件不在上述子目录内，会被正常提交。
+
+# ---------- 3. Node / Codex 缓存 ----------
+# 根目录和 scripts/stage5_artifact_build/ 下的 node_modules 是 Codex 缓存，
+# 不属于可移植内容；工作簿重建所需的 Node 源码应放在 node_modules 之外。
+node_modules/
+**/node_modules/
+
+# ---------- 4. Python 缓存与虚拟环境 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.venv/
+venv/
+ENV/
+env/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+build/
+dist/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+nosetests.xml
+
+# ---------- 5. Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- 6. 编辑器 / 操作系统 ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.history/
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
+
+# ---------- 7. 常见临时 / 备份 / 崩溃文件 ----------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.stackdump
+~$*
+
+# ---------- 8. 本地密钥与环境变量 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- 9. 外部安装包 / 大归档（按需启用） ----------
+# 注意：不要用全局 *.pdf、*.zip 通配符，以免误伤科研文献和结构原件。
+*.iso
+*.msi
+*.dmg
+*.pkg
+*.7z
+*.rar
+
+# ---------- 10. 本仓库故意保留的科研证据（仅说明，不是忽略规则） ----------
+# 01_科研文献/**/*.pdf          原始论文、FDA 标签、指南与 SI
+# 03_UPA分子研究/**/*.sdf       分子结构与构象
+# 04_MOF_MCOF/**/*.cif          原始与派生晶体结构
+# 05_载药计算/**/*.csv,json     几何筛选与运行结果
+# 07_科研代码/logs/**           测试、命令与回归日志
+# 08_实验研究设计/**            预注册、SOP、空白模板
+# 99_执行报告/**                阶段报告与历史 SHA-256 快照
+#
+# 当前最大单文件约 56.8 MB：
+# 01_科研文献/新增候选材料证据/SI/crystals-10-00037-v2.pdf
+# 未超过 GitHub 100 MB 硬限制，但超过 50 MB 警告线。
+# 如启用 Git LFS，请只对该类大 PDF 使用精确路径，不要改写原始文件。

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-10-24T06:03:39.144513+00:00",
+  "input_dir": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构",
+  "metadata_path": "NOT_PROVIDED",
+  "source_event_status": "WAITING_USER_SOURCE",
+  "zeopp_requested": true,
+  "candidate_cif_count": 0,
+  "supporting_document_count": 0,
+  "rejected_source_count": 0,
+  "overall_status": "WAITING_USER_SOURCE",
+  "zeopp_runs": [],
+  "source_snapshot_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "stop_reason": "NO_CIF_PAYLOAD_AVAILABLE; Zeo++ was not run",
+  "science_scope": "Model-level geometry only; no candidate phase/batch match, uptake, loading, release, or safety is inferred."
+}

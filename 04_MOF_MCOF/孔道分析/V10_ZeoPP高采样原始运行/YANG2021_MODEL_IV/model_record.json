@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "model_id": "YANG2021_MOF808_PRISTINE_IV",
+  "material": "MOF-808",
+  "model_type": "PERIODIC_DFT",
+  "phase_id": "Yang2021_pristine_periodic_model_IV",
+  "source_phase_id": "Yang2021_pristine_periodic_model_IV",
+  "source_doi": "10.1039/D1MA00330E",
+  "source_url": "https://doi.org/10.1039/D1MA00330E",
+  "source_accession": "Yang 2021 Electronic Supplementary Information ZIP member",
+  "source_member_path": "SI-structures/01 periodic MOF-808 models/IV.cif",
+  "source_cif_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI规范化坐标模型\\SI-structures\\01 periodic MOF-808 models\\IV.cif",
+  "source_cif_sha256": "1356692fbc151f423530002b696c87006604d7ff648792ab9dca7a3b5ecad3c7",
+  "original_zip_member_sha256": "c9b00844725a1e53c965701cc02b694608c5560c7155de14e1cd3a38412e7f3a",
+  "cif_patch_source_sha256": "c9b00844725a1e53c965701cc02b694608c5560c7155de14e1cd3a38412e7f3a",
+  "data_block_name": "MOF-808_cell",
+  "expected_formula": "Table S1-derived (not printed CIF formula)",
+  "expected_unit_cell_composition": {
+    "C": 92,
+    "H": 64,
+    "O": 124,
+    "Zr": 24
+  },
+  "actual_coordinate_composition": {
+    "C": 92,
+    "H": 64,
+    "O": 124,
+    "Zr": 24
+  },
+  "ligand_identity": "Zr6 nodes linked by BTC; terminal and bridging ligands as Table S1; all explicit coordinates retained",
+  "node_terminal_groups": [
+    {
+      "zr_i": "1",
+      "zr_j": "2",
+      "alpha_printed": "μ2-formate [table text spans α/β]",
+      "beta_printed": "TABLE_SPAN_TO_EDGE",
+      "edge_bridge_printed": "μ2-formate"
+    },
+    {
+      "zr_i": "2",
+      "zr_j": "3",
+      "alpha_printed": "μ2-formate [table text spans α/β]",
+      "beta_printed": "TABLE_SPAN_TO_EDGE",
+      "edge_bridge_printed": "μ2-formate"
+    },
+    {
+      "zr_i": "3",
+      "zr_j": "4",
+      "alpha_printed": "μ2-formate [table text spans α/β]",
+      "beta_printed": "TABLE_SPAN_TO_EDGE",
+      "edge_bridge_printed": "μ2-formate"
+    },
+    {
+      "zr_i": "4",
+      "zr_j": "5",
+      "alpha_printed": "μ2-formate [table text spans α/β]",
+      "beta_printed": "TABLE_SPAN_TO_EDGE",
+      "edge_bridge_printed": "μ2-formate"
+    },
+    {
+      "zr_i": "5",
+      "zr_j": "6",
+      "alpha_printed": "μ2-formate [table text spans α/β]",
+      "beta_printed": "TABLE_SPAN_TO_EDGE",
+      "edge_bridge_printed": "μ2-formate"
+    },
+    {
+      "zr_i": "6",
+      "zr_j": "1",
+      "alpha_printed": "hydroxo",
+      "beta_printed": "—",
+      "edge_bridge_printed": ""
+    }
+  ],
+  "guest_state": "none_reported",
+  "guest_identity": "",
+  "guest_state_evidence": "Table S1 marks no pore H2O; bound aqua/hydroxo terminal ligands remain part of the framework and are not removed.",
+  "guest_treatment": "AS_REPORTED; no atom deletion or guest removal",
+  "charge_state": "source DFT partial charges if present; formal framework charge not independently established",
+  "charge_sum_asymmetric_unit_e": null,
+  "chemistry_connectivity_review": {
+    "status": "PROVISIONAL_MODEL_CHEMISTRY",
+    "reviewer": "",
+    "evidence": "Yang 2021 Table S1 was visually transcribed from printed p. S2; periodic CIF atom counts, explicit formate connectivity, pore-water count and Zr-O distance shells were independently audited in V10. Automated review only; independent expert approval and batch match remain pending."
+  },
+  "expert_approval_pending": true,
+  "batch_match_status": "PENDING_BATCH_MATCH",
+  "candidate_association": "NOT_ESTABLISHED",
+  "activation_assumption": "None; source periodic DFT geometry calculated as deposited",
+  "atom_radii_definition": "Pinned Zeo++ CCDC table radii passed with -r: H 1.09, C 1.70, O 1.52, Zr 2.00 A",
+  "zr_o_geometry_screen": {
+    "7": 4,
+    "8": 20
+  },
+  "license": "Zeo++ license and preserved runtime notices in 07_科研代码/environments/zeopp-lsmo-cygwin/",
+  "output_prefix": "YANG2021_MODEL_IV",
+  "model_scope": "MODEL_GEOMETRIC_POROSITY_ONLY; no experimental batch, loading, adsorption, or stability claim"
+}

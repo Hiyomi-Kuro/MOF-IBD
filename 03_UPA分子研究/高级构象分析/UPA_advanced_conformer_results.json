@@ -1,0 +1,177 @@
+{
+  "input_smiles": "CC[C@@H]1CN(C[C@@H]1C2=CN=C3N2C4=C(NC=C4)N=C3)C(=O)NCC(F)(F)F",
+  "input_structure_source": "Retained project input from PubChem CID 58557659 record; the exact SMILES is copied from the existing descriptor script.",
+  "software": {
+    "rdkit": "2026.09.1",
+    "numpy": "2.5.4"
+  },
+  "method": {
+    "embedding": "ETKDGv3, one thread per state, deterministic state-specific seeds",
+    "optimization": "MMFF94s, gas phase, up to 1000 iterations",
+    "requested_conformers_per_state": 100,
+    "within_state_energy_window_kcal_mol": 10.0,
+    "random_seed_base": 20261023,
+    "protonation_microstates": [
+      {
+        "name": "neutral_free_base",
+        "atom_index_zero_based": null,
+        "site_assignment": "candidate two-coordinate aromatic basic N site; atom index identifies the modeled site, not a measured dominant protomer"
+      },
+      {
+        "name": "protonated_N9",
+        "atom_index_zero_based": 9,
+        "site_assignment": "candidate two-coordinate aromatic basic N site; atom index identifies the modeled site, not a measured dominant protomer"
+      },
+      {
+        "name": "protonated_N17",
+        "atom_index_zero_based": 17,
+        "site_assignment": "candidate two-coordinate aromatic basic N site; atom index identifies the modeled site, not a measured dominant protomer"
+      }
+    ]
+  },
+  "state_results": [
+    {
+      "microstate": "neutral_free_base",
+      "protonated_n_atom_index_zero_based": null,
+      "canonical_isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12",
+      "formal_charge": 0,
+      "formula": "C17H19F3N6O",
+      "molecular_weight_g_mol": 380.374,
+      "tpsa_A2": 78.32,
+      "hbd": 2,
+      "hba": 3,
+      "rdkit_clogp": 2.9079,
+      "stereocenters": [
+        [
+          2,
+          "S"
+        ],
+        [
+          6,
+          "R"
+        ]
+      ],
+      "requested_conformers": 100,
+      "embedded_conformers": 81,
+      "minimization_converged_count": 81,
+      "retained_within_energy_window_count": 69,
+      "energy_window_kcal_mol_within_state": 10.0,
+      "lowest_gas_phase_MMFF94s_energy_kcal_mol": 9.050488,
+      "vdw_bbox_longest_axis_A_min_median_max_within_window": [
+        13.4475,
+        15.9148,
+        16.7498
+      ],
+      "energy_comparison_scope": "within this protomer only; absolute energies are not compared across protonation states"
+    },
+    {
+      "microstate": "protonated_N9",
+      "protonated_n_atom_index_zero_based": 9,
+      "canonical_isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12",
+      "formal_charge": 1,
+      "formula": "C17H20F3N6O+",
+      "molecular_weight_g_mol": 381.382,
+      "tpsa_A2": 79.57,
+      "hbd": 2,
+      "hba": 2,
+      "rdkit_clogp": 2.327,
+      "stereocenters": [
+        [
+          2,
+          "S"
+        ],
+        [
+          6,
+          "R"
+        ]
+      ],
+      "requested_conformers": 100,
+      "embedded_conformers": 80,
+      "minimization_converged_count": 80,
+      "retained_within_energy_window_count": 50,
+      "energy_window_kcal_mol_within_state": 10.0,
+      "lowest_gas_phase_MMFF94s_energy_kcal_mol": 64.358054,
+      "vdw_bbox_longest_axis_A_min_median_max_within_window": [
+        13.5709,
+        15.213,
+        16.4955
+      ],
+      "energy_comparison_scope": "within this protomer only; absolute energies are not compared across protonation states"
+    },
+    {
+      "microstate": "protonated_N17",
+      "protonated_n_atom_index_zero_based": 17,
+      "canonical_isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12",
+      "formal_charge": 1,
+      "formula": "C17H20F3N6O+",
+      "molecular_weight_g_mol": 381.382,
+      "tpsa_A2": 79.57,
+      "hbd": 2,
+      "hba": 2,
+      "rdkit_clogp": 2.327,
+      "stereocenters": [
+        [
+          2,
+          "S"
+        ],
+        [
+          6,
+          "R"
+        ]
+      ],
+      "requested_conformers": 100,
+      "embedded_conformers": 69,
+      "minimization_converged_count": 69,
+      "retained_within_energy_window_count": 63,
+      "energy_window_kcal_mol_within_state": 10.0,
+      "lowest_gas_phase_MMFF94s_energy_kcal_mol": 18.263823,
+      "vdw_bbox_longest_axis_A_min_median_max_within_window": [
+        12.9124,
+        15.6374,
+        16.8533
+      ],
+      "energy_comparison_scope": "within this protomer only; absolute energies are not compared across protonation states"
+    }
+  ],
+  "idealized_macroscopic_speciation_scenarios": {
+    "assumed_pKa": 4.7,
+    "pH_values": [
+      {
+        "pH_scenario": 1.2,
+        "assumed_pKa": 4.7,
+        "protonated_fraction_ideal": 0.9996838722023703,
+        "neutral_fraction_ideal": 0.00031612779762961766
+      },
+      {
+        "pH_scenario": 5.5,
+        "assumed_pKa": 4.7,
+        "protonated_fraction_ideal": 0.13680688860321005,
+        "neutral_fraction_ideal": 0.8631931113967899
+      },
+      {
+        "pH_scenario": 6.8,
+        "assumed_pKa": 4.7,
+        "protonated_fraction_ideal": 0.007880683850330292,
+        "neutral_fraction_ideal": 0.9921193161496697
+      },
+      {
+        "pH_scenario": 7.4,
+        "assumed_pKa": 4.7,
+        "protonated_fraction_ideal": 0.001991289170728319,
+        "neutral_fraction_ideal": 0.9980087108292718
+      }
+    ],
+    "limitations": "Illustrative one-pKa Henderson-Hasselbalch fractions only; do not resolve which N atom is protonated, activity corrections, solid-state effects, or intestinal microenvironment."
+  },
+  "outputs": {
+    "csv": "D:\\Download\\Codex\\MOF_IBD\\03_UPA分子研究\\高级构象分析\\UPA_3_modeled_protomers_conformer_results.csv",
+    "sdf": "D:\\Download\\Codex\\MOF_IBD\\03_UPA分子研究\\高级构象分析\\UPA_3_modeled_protomers_low_energy_MMFF94s.sdf",
+    "json": "D:\\Download\\Codex\\MOF_IBD\\03_UPA分子研究\\高级构象分析\\UPA_advanced_conformer_results.json"
+  },
+  "limitations": [
+    "Conformers are isolated-molecule minima and omit solvent, counterions, MOF flexibility, and host-guest interactions.",
+    "MMFF94s energy differences are meaningful only within the same modeled protonation state.",
+    "Principal-axis van der Waals bounding boxes are geometric descriptors, not kinetic diameters or proof of pore entry.",
+    "Only single-proton additions at three candidate heteroaromatic N atoms are enumerated; tautomers and conformationally coupled protonation states are not exhaustive."
+  ]
+}

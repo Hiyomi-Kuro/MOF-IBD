@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 5350,
+        "MolecularFormula": "C6H11NOS2",
+        "MolecularWeight": "177.3",
+        "SMILES": "CS(=O)CCCCN=C=S",
+        "ConnectivitySMILES": "CS(=O)CCCCN=C=S",
+        "InChIKey": "SUVMJBTUFCVSAD-UHFFFAOYSA-N",
+        "IUPACName": "1-isothiocyanato-4-methylsulfinylbutane",
+        "XLogP": 1.4,
+        "ExactMass": "177.02820632",
+        "TPSA": 80.7,
+        "Complexity": 152,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 5,
+        "HeavyAtomCount": 10
+      }
+    ]
+  }
+}

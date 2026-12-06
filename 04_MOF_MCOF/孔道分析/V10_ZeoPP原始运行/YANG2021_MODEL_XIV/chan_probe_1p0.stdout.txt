@@ -1,0 +1,30 @@
+High accuracy requested (DEF (default) settings). 
+Loading radii. 
+Opening File: source_model.cif
+Radii analysis: the smallest atom r = 1.09 while the largest atoms r = 2.
+Starting Voronoi decomposition
+Box dimensions:
+  va=(24.814000 0 0)
+  vb=(12.424743 21.528962 0)
+  vc=(12.563805 7.159677 20.291543)
+
+Total particles = 13348
+
+Internal grid size = (13 12 11)
+
+Using voro++ with radii for particles.
+Performing Voronoi decomposition.
+Volume check:
+  Total domain volume  = 10840.141517
+  Total Voronoi volume = 10840.141517
+Voronoi decomposition finished. Rerouting Voronoi network information.
+Finished rerouting information.
+Finished Voronoi decomposition
+Command 0  -ha
+Command 1  -r
+Command 2  -chan
+
+Finding channels and pockets in Dijkstra network of 71620 node(s). 5509 are expected to compose pores.
+Analyzed and assigned 71620 nodes.
+Identified 1 channels and 0 pockets.
+5509 nodes assigned to pores. 

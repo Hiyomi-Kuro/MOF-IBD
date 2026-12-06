@@ -1,0 +1,242 @@
+{
+  "status": "PASS_GEOMETRY_METHOD_DEMONSTRATION_ONLY",
+  "evidence_label": "MODEL_GEOMETRY_ONLY_NOT_PROJECT_CANDIDATE",
+  "framework_material": "MOF-5 (Zn4O(BDC)3), independent open-framework method-validation structure",
+  "model_id": "COD-1516287_MOF5_280K_AS_DEPOSITED",
+  "source_cif": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\新获原始文献结构\\MOF-5_COD-1516287_280K_original.cif",
+  "source_cif_sha256": "4da88094b25093673f33a8bce2705eabd1e03732d58f5b2fbc63e5057e93e2bd",
+  "conformers_sdf": "D:\\Download\\Codex\\MOF_IBD\\03_UPA分子研究\\高级构象分析\\UPA_3_modeled_protomers_low_energy_MMFF94s.sdf",
+  "conformers_sdf_sha256": "875653de774dd4197a71ce0bec7a83b3daade53775285814ead097b60637eb6d",
+  "seed": 2026102301,
+  "trials_per_microstate": 1000,
+  "host_unit_cell": {
+    "a_A": 25.8247,
+    "b_A": 25.8247,
+    "c_A": 25.8247,
+    "angles_deg": [
+      90.0,
+      90.0,
+      90.0
+    ]
+  },
+  "host_atom_count_in_conventional_cell": 424,
+  "host_and_guest_vdw_radii_A": {
+    "H": 1.09,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47,
+    "Zn": 1.39
+  },
+  "vdw_uniform_scale_sensitivity": [
+    0.9,
+    1.0,
+    1.1
+  ],
+  "sampling_method": "uniform random cell-center translation; uniform quaternion orientation; conformer chosen uniformly from the retained within-state 10 kcal/mol SDF set; orthogonal-cell nearest-image hard-sphere clash screening",
+  "rdkit_version": "2026.09.1",
+  "states": {
+    "neutral_free_base": {
+      "available_conformers_from_retained_SDF": 5,
+      "random_pose_trials": 1000,
+      "static_pose_hits": {
+        "vdw_scale_0.90": 5,
+        "vdw_scale_1.00": 1,
+        "vdw_scale_1.10": 0
+      },
+      "hit_fraction_descriptive_only": {
+        "vdw_scale_0.90": 0.005,
+        "vdw_scale_1.00": 0.001,
+        "vdw_scale_1.10": 0.0
+      },
+      "maximum_clearance_pose": {
+        "vdw_scale_0.90": {
+          "trial_id": "neutral_free_base_00759",
+          "minimum_clearance_A": 0.4581923336470104,
+          "center_fractional": [
+            0.5509513686615088,
+            0.03397755820632664,
+            0.4270945065414883
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.04150044477455847,
+            0.29791451187869544,
+            0.8979561228189494,
+            0.3212467247888331
+          ],
+          "sdf_record_id_zero_based": "4"
+        },
+        "vdw_scale_1.00": {
+          "trial_id": "neutral_free_base_00759",
+          "minimum_clearance_A": 0.16023329111749796,
+          "center_fractional": [
+            0.5509513686615088,
+            0.03397755820632664,
+            0.4270945065414883
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.04150044477455847,
+            0.29791451187869544,
+            0.8979561228189494,
+            0.3212467247888331
+          ],
+          "sdf_record_id_zero_based": "4"
+        },
+        "vdw_scale_1.10": {
+          "trial_id": "neutral_free_base_00759",
+          "minimum_clearance_A": -0.17976670888250235,
+          "center_fractional": [
+            0.5509513686615088,
+            0.03397755820632664,
+            0.4270945065414883
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.04150044477455847,
+            0.29791451187869544,
+            0.8979561228189494,
+            0.3212467247888331
+          ],
+          "sdf_record_id_zero_based": "4"
+        }
+      },
+      "interpretation": "A clash-free randomized pose is only a static hard-sphere placement in the as-deposited host model; it is not evidence of a connected path, equilibrium occupancy, adsorption, or uptake. No hit is not proof of impossibility because random sampling is finite."
+    },
+    "protonated_N9": {
+      "available_conformers_from_retained_SDF": 5,
+      "random_pose_trials": 1000,
+      "static_pose_hits": {
+        "vdw_scale_0.90": 8,
+        "vdw_scale_1.00": 5,
+        "vdw_scale_1.10": 4
+      },
+      "hit_fraction_descriptive_only": {
+        "vdw_scale_0.90": 0.008,
+        "vdw_scale_1.00": 0.005,
+        "vdw_scale_1.10": 0.004
+      },
+      "maximum_clearance_pose": {
+        "vdw_scale_0.90": {
+          "trial_id": "protonated_N9_00680",
+          "minimum_clearance_A": 1.363411515223183,
+          "center_fractional": [
+            0.44372137682913537,
+            0.022097853944513024,
+            0.5064888903626332
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.07837344133610424,
+            -0.19283270578038195,
+            0.961050336179361,
+            0.18181144794564005
+          ],
+          "sdf_record_id_zero_based": "5"
+        },
+        "vdw_scale_1.00": {
+          "trial_id": "protonated_N9_00680",
+          "minimum_clearance_A": 1.084411515223183,
+          "center_fractional": [
+            0.44372137682913537,
+            0.022097853944513024,
+            0.5064888903626332
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.07837344133610424,
+            -0.19283270578038195,
+            0.961050336179361,
+            0.18181144794564005
+          ],
+          "sdf_record_id_zero_based": "5"
+        },
+        "vdw_scale_1.10": {
+          "trial_id": "protonated_N9_00680",
+          "minimum_clearance_A": 0.7811292122094606,
+          "center_fractional": [
+            0.44372137682913537,
+            0.022097853944513024,
+            0.5064888903626332
+          ],
+          "orientation_quaternion_xyzw": [
+            -0.07837344133610424,
+            -0.19283270578038195,
+            0.961050336179361,
+            0.18181144794564005
+          ],
+          "sdf_record_id_zero_based": "5"
+        }
+      },
+      "interpretation": "A clash-free randomized pose is only a static hard-sphere placement in the as-deposited host model; it is not evidence of a connected path, equilibrium occupancy, adsorption, or uptake. No hit is not proof of impossibility because random sampling is finite."
+    },
+    "protonated_N17": {
+      "available_conformers_from_retained_SDF": 5,
+      "random_pose_trials": 1000,
+      "static_pose_hits": {
+        "vdw_scale_0.90": 9,
+        "vdw_scale_1.00": 6,
+        "vdw_scale_1.10": 0
+      },
+      "hit_fraction_descriptive_only": {
+        "vdw_scale_0.90": 0.009,
+        "vdw_scale_1.00": 0.006,
+        "vdw_scale_1.10": 0.0
+      },
+      "maximum_clearance_pose": {
+        "vdw_scale_0.90": {
+          "trial_id": "protonated_N17_00762",
+          "minimum_clearance_A": 0.5055015032239565,
+          "center_fractional": [
+            0.4722428467982056,
+            0.5076061924882894,
+            0.8633042896510182
+          ],
+          "orientation_quaternion_xyzw": [
+            0.2796464943039844,
+            -0.6570020136107483,
+            -0.02165253461308804,
+            -0.6997695049655586
+          ],
+          "sdf_record_id_zero_based": "14"
+        },
+        "vdw_scale_1.00": {
+          "trial_id": "protonated_N17_00762",
+          "minimum_clearance_A": 0.18350150322395642,
+          "center_fractional": [
+            0.4722428467982056,
+            0.5076061924882894,
+            0.8633042896510182
+          ],
+          "orientation_quaternion_xyzw": [
+            0.2796464943039844,
+            -0.6570020136107483,
+            -0.02165253461308804,
+            -0.6997695049655586
+          ],
+          "sdf_record_id_zero_based": "14"
+        },
+        "vdw_scale_1.10": {
+          "trial_id": "protonated_N17_00762",
+          "minimum_clearance_A": -0.13849849677604364,
+          "center_fractional": [
+            0.4722428467982056,
+            0.5076061924882894,
+            0.8633042896510182
+          ],
+          "orientation_quaternion_xyzw": [
+            0.2796464943039844,
+            -0.6570020136107483,
+            -0.02165253461308804,
+            -0.6997695049655586
+          ],
+          "sdf_record_id_zero_based": "14"
+        }
+      },
+      "interpretation": "A clash-free randomized pose is only a static hard-sphere placement in the as-deposited host model; it is not evidence of a connected path, equilibrium occupancy, adsorption, or uptake. No hit is not proof of impossibility because random sampling is finite."
+    }
+  },
+  "limitations": [
+    "MOF-5 is an independent software/model-validation framework, not a current TOP3 project candidate.",
+    "Conformers are isolated-gas MMFF94s minima; solvent, counterions, protonation equilibria, MOF flexibility, and host-guest interactions are absent.",
+    "Randomized poses test static placement only. This script does not compute periodic pathway connectivity or diffusion.",
+    "A hit fraction is a sampler statistic, not an adsorption probability, loading, or thermodynamic population.",
+    "No results transfer to gamma-CD-K, MOF-808, SBA-15, or any project material batch."
+  ]
+}

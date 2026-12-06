@@ -1,0 +1,25 @@
+High accuracy requested (DEF (default) settings). 
+Loading radii. 
+Opening File: source_model.cif
+Radii analysis: the smallest atom r = 1.09 while the largest atoms r = 2.
+Starting Voronoi decomposition
+Box dimensions:
+  va=(25.084000 0 0)
+  vb=(12.636570 21.581640 0)
+  vc=(12.716665 7.189689 20.365382)
+
+Total particles = 13348
+
+Internal grid size = (13 12 11)
+
+Using voro++ with radii for particles.
+Performing Voronoi decomposition.
+Volume check:
+  Total domain volume  = 11024.877975
+  Total Voronoi volume = 11024.877975
+Voronoi decomposition finished. Rerouting Voronoi network information.
+Finished rerouting information.
+Finished Voronoi decomposition
+Command 0  -ha
+Command 1  -r
+Command 2  -res

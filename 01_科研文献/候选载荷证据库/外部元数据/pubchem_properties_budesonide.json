@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 5281004,
+        "MolecularFormula": "C25H34O6",
+        "MolecularWeight": "430.5",
+        "SMILES": "CCCC1O[C@@H]2C[C@H]3[C@@H]4CCC5=CC(=O)C=C[C@@]5([C@H]4[C@H](C[C@@]3([C@@]2(O1)C(=O)CO)C)O)C",
+        "ConnectivitySMILES": "CCCC1OC2CC3C4CCC5=CC(=O)C=CC5(C4C(CC3(C2(O1)C(=O)CO)C)O)C",
+        "InChIKey": "VOVIALXJUBGFJZ-KWVAZRHASA-N",
+        "IUPACName": "(1S,2S,4R,8S,9S,11S,12S,13R)-11-hydroxy-8-(2-hydroxyacetyl)-9,13-dimethyl-6-propyl-5,7-dioxapentacyclo[10.8.0.02,9.04,8.013,18]icosa-14,17-dien-16-one",
+        "XLogP": 2.5,
+        "ExactMass": "430.23553880",
+        "TPSA": 93.1,
+        "Complexity": 862,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 4,
+        "HeavyAtomCount": 31
+      }
+    ]
+  }
+}

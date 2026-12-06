@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Download\Codex\MOF_IBD\07_���д���\scripts\verify_zeopp_reference.py", line 144, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\Download\Codex\MOF_IBD\07_���д���\scripts\verify_zeopp_reference.py", line 87, in main
+    compare_mapping(actual, reference, tolerance)
+  File "D:\Download\Codex\MOF_IBD\07_���д���\scripts\verify_zeopp_reference.py", line 31, in compare_mapping
+    if not math.isclose(actual[key], reference[key], rel_tol=relative_tolerance, abs_tol=1e-12):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: must be real number, not str

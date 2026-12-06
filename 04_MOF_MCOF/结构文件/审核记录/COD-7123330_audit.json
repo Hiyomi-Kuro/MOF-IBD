@@ -1,0 +1,239 @@
+{
+  "input": {
+    "file": ".tmp/清理归档_2026-10-27/90_临时文件/COD-7123330.cif",
+    "sha256": "a9306d902d6942f53239f21f4bf46635daa5c3e5dbe74f9069feeec250a6af6d",
+    "bytes": 482078,
+    "data_block": "7123330",
+    "source_doi": "10.1039/C9CC00802K"
+  },
+  "software": {
+    "gemmi": "0.7.5",
+    "python": "3.12.10"
+  },
+  "reported_composition": "C24 H12 O16 Zr3",
+  "unit_cell": {
+    "a_A": 14.669,
+    "b_A": 14.669,
+    "c_A": 26.8478,
+    "alpha_deg": 90.0,
+    "beta_deg": 90.0,
+    "gamma_deg": 120.0,
+    "volume_A3_calculated_from_cell": 5003.113470376129,
+    "reported_volume_A3": 5003.1,
+    "space_group_hm": "P 63/m m c",
+    "space_group_number": "194"
+  },
+  "asymmetric_unit": {
+    "site_rows": 13,
+    "element_row_counts": {
+      "Zr": 1,
+      "O": 4,
+      "C": 6,
+      "H": 2
+    },
+    "partial_occupancy_rows": 0,
+    "occupancy_min": 1.0,
+    "occupancy_max": 1.0,
+    "disorder_group_labels": [],
+    "fractional_coordinate_rows_outside_unit_interval": [
+      {
+        "label": "Zr1",
+        "fractional_xyz_as_reported": [
+          0.84,
+          -0.08001,
+          0.05458
+        ]
+      },
+      {
+        "label": "O1",
+        "fractional_xyz_as_reported": [
+          0.8321,
+          -0.084,
+          -0.0274
+        ]
+      },
+      {
+        "label": "C1",
+        "fractional_xyz_as_reported": [
+          0.5282,
+          -0.0392,
+          0.0414
+        ]
+      },
+      {
+        "label": "O3",
+        "fractional_xyz_as_reported": [
+          0.723,
+          -0.035,
+          0.0371
+        ]
+      },
+      {
+        "label": "H1",
+        "fractional_xyz_as_reported": [
+          0.55,
+          -0.0696,
+          0.0735
+        ]
+      },
+      {
+        "label": "C4",
+        "fractional_xyz_as_reported": [
+          0.812,
+          -0.21,
+          0.2245
+        ]
+      },
+      {
+        "label": "C5",
+        "fractional_xyz_as_reported": [
+          0.8935,
+          -0.213,
+          0.199
+        ]
+      },
+      {
+        "label": "C6",
+        "fractional_xyz_as_reported": [
+          0.9019,
+          -0.196,
+          0.1454
+        ]
+      },
+      {
+        "label": "O4",
+        "fractional_xyz_as_reported": [
+          0.84,
+          -0.17,
+          0.124
+        ]
+      },
+      {
+        "label": "H2",
+        "fractional_xyz_as_reported": [
+          0.75,
+          -0.2,
+          0.205
+        ]
+      }
+    ]
+  },
+  "symmetry_expansion": {
+    "site_count_including_disorder_alternatives": 220,
+    "element_site_counts_including_alternatives": {
+      "Zr": 12,
+      "O": 64,
+      "C": 96,
+      "H": 48
+    },
+    "expanded_disorder_group_site_counts": {
+      "0": 220
+    },
+    "occupancy_weighted_atoms_per_conventional_cell": {
+      "C": 96.0,
+      "H": 48.0,
+      "O": 64.0,
+      "Zr": 12.0
+    },
+    "warning": "Symmetry expansion replicates listed alternatives; occupancy weighting does not create a unique ordered framework model."
+  },
+  "coordination_diagnostics": {
+    "reported_geom_bond_table_present": true,
+    "reported_Zr_O_bond_records": [
+      {
+        "label_1": "Zr1",
+        "label_2": "O1",
+        "distance_A_as_reported": "2.20(2)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O2",
+        "distance_A_as_reported": "2.207(18)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O3",
+        "distance_A_as_reported": "2.18(4)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O4",
+        "distance_A_as_reported": "2.3(2)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O1",
+        "distance_A_as_reported": "2.209(11)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O1",
+        "distance_A_as_reported": "2.209(17)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O3",
+        "distance_A_as_reported": "2.18(4)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O4",
+        "distance_A_as_reported": "2.3(3)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      }
+    ],
+    "reported_Zr_O_distance_range_A": [
+      2.18,
+      2.3
+    ],
+    "nearest_expanded_Zr_to_O_distance_range_A_diagnostic_only": [
+      2.1757869086940222,
+      2.1757869086940236
+    ],
+    "formal_atom_charge_tags_present": false,
+    "formal_charge_and_node_capping_validated": false,
+    "framework_periodic_connectivity_validated": false
+  },
+  "guest_solvent_assessment": {
+    "explicit_guest_or_solvent_component_assignment_found": false,
+    "status": "unresolved",
+    "reason": "The CIF contains highly partial O/C sites and disorder, but this audit did not infer solvent identities from positions alone."
+  },
+  "pore_calculation_readiness": {
+    "eligible": true,
+    "reasons": [],
+    "final_decision": "ELIGIBLE_FOR_TOOL_BENCHMARK"
+  },
+  "scope": "Reproducible crystallographic diagnostic audit; not an ordered structure repair, bond-graph validation, charge validation, solvent assignment, or PLD/LCD calculation."
+}

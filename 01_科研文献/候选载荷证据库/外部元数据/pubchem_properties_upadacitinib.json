@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 58557659,
+        "MolecularFormula": "C17H19F3N6O",
+        "MolecularWeight": "380.4",
+        "SMILES": "CC[C@@H]1CN(C[C@@H]1C2=CN=C3N2C4=C(NC=C4)N=C3)C(=O)NCC(F)(F)F",
+        "ConnectivitySMILES": "CCC1CN(CC1C2=CN=C3N2C4=C(NC=C4)N=C3)C(=O)NCC(F)(F)F",
+        "InChIKey": "WYQFJHHDOKWSHR-MNOVXSKESA-N",
+        "IUPACName": "(3S,4R)-3-ethyl-4-(1,5,7,10-tetrazatricyclo[7.3.0.02,6]dodeca-2(6),3,7,9,11-pentaen-12-yl)-N-(2,2,2-trifluoroethyl)pyrrolidine-1-carboxamide",
+        "XLogP": 2.7,
+        "ExactMass": "380.15724374",
+        "TPSA": 78.3,
+        "Complexity": 561,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 3,
+        "HeavyAtomCount": 27
+      }
+    ]
+  }
+}

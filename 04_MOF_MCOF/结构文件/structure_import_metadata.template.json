@@ -1,0 +1,30 @@
+{
+  "models": {
+    "REPLACE_WITH_EXACT_ORIGINAL_CIF_FILENAME.cif": {
+      "model_id": "",
+      "model_type": "",
+      "material": "",
+      "phase_id": "",
+      "source_url": "",
+      "source_doi": "",
+      "source_accession": "",
+      "license": "UNKNOWN",
+      "expected_formula": "",
+      "expected_unit_cell_composition": null,
+      "guest_state": "",
+      "ligand_identity": "",
+      "node_terminal_groups": "",
+      "charge_state": "",
+      "candidate_phase_match": {
+        "status": "PENDING",
+        "reviewer": "",
+        "evidence": ""
+      },
+      "chemistry_connectivity_review": {
+        "status": "PENDING",
+        "reviewer": "",
+        "evidence": ""
+      }
+    }
+  }
+}

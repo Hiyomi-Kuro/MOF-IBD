@@ -1,0 +1,4 @@
+Builder: node 90_临时文件/stage5_artifact_build/build_stage5_workbooks.mjs
+Final sequential build wrote both XLSX files and completed its JSON output, then Node returned Windows process status -1073740791 (0xC0000409) during teardown.
+Independent saved-file re-import verification completed with exit code 0; formulas survived, formula error scans matched 0 entries, and all measured-result cells remained blank.
+No synthetic QA fixture values were persisted.

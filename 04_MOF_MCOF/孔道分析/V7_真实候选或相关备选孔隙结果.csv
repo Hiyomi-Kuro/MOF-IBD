@@ -1,0 +1,11 @@
+﻿model_id,material_or_role,scientific_status,Di_LCD_A,Df_PLD_A,Dif_A,channel_dimensionality,ASA_m2_g,AV_cm3_g,probe_radius_A,atom_radius_set,sampling_seed,sampling_counts,model_sha256,zeopp_binary_sha256,raw_zeopp_run,blocker,interpretation
+CCDC-1967053_GCDK,γ-CD-K,BLOCKED_NO_CIF,,,,,,,,,,,,,,CCDC 1967053 original CIF and phase/solvent/SQUEEZE mapping pending,No numeric value was generated; blank is not zero.
+CCDC-1967054_GCDK,γ-CD-K,BLOCKED_NO_CIF,,,,,,,,,,,,,,CCDC 1967054 original CIF and phase/solvent/SQUEEZE mapping pending,No numeric value was generated; blank is not zero.
+CCDC-1967055_GCDK,γ-CD-K,BLOCKED_NO_CIF,,,,,,,,,,,,,,CCDC 1967055 original CIF and phase/solvent/SQUEEZE mapping pending,No numeric value was generated; blank is not zero.
+COD-4121463_MOF808,MOF-808,REJECT_UNRESOLVED_DISORDER,,,,,,,,,,,,,,19 partially occupied sites and disorder groups; no ordered chemistry-validated model,No numeric value was generated; blank is not zero.
+CCDC-1871192_MOF808,MOF-808,REJECT_UNRESOLVED_DISORDER,,,,,,,,,,,,,,16 partially occupied sites and disorder groups 1-8; no repaired model,No numeric value was generated; blank is not zero.
+YANG2021_MOF808_PRISTINE_PERIODIC_MODEL_SET,MOF-808 pristine DFT alternatives,BLOCKED_NO_ASSET,,,,,,,,,,,,,,Official RSC SI listed; local files not obtained; per-model termini not verified,No numeric value was generated; blank is not zero.
+COD-7123330_EHU30_REFERENCE,EHU-30 separate model,BLOCKED_MISSING_NODE_HYDROGEN,,,,,,,,,,,,,,Two expected mu3-OH H coordinates absent; not a TOP3 candidate,No numeric value was generated; blank is not zero.
+COD-7111973_ZIF8_REFERENCE,ZIF-8,REJECT_UNRESOLVED_DISORDER,,,,,,,,,,,,,,Partial occupancy retained; no ordered model; not a selected candidate,No numeric value was generated; blank is not zero.
+MIL101_FE_FUTURE,MIL-101(Fe) possible future alternative,BLOCKED_NO_CIF,,,,,,,,,,,,,,No unique phase/terminal groups/source CIF selected; do not promote on calculability,No numeric value was generated; blank is not zero.
+UIO66_NH2_FUTURE,UiO-66-NH2,BLOCKED_NO_CIF,,,,,,,,,,,,,,No target-phase CIF; Ce/Zr CoRE name hit is not UiO-66-NH2,No numeric value was generated; blank is not zero.

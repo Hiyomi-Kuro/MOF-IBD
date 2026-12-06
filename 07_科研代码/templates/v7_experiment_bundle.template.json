@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "data_class": "REAL_EXPERIMENTAL_DATA",
+  "bundle_id": "",
+  "study_id": "",
+  "sample_collection_started_utc": "",
+  "method": {
+    "method_id": "",
+    "method_version": "",
+    "method_status": "IN_DEVELOPMENT",
+    "serial_volume_tolerance_ml": ""
+  },
+  "upa_coa": {
+    "coa_id": "",
+    "upa_lot": "",
+    "drug_form": "",
+    "assay_fraction": "",
+    "assay_basis": "",
+    "coa_record_id": ""
+  },
+  "raw_artifacts": [],
+  "samples": [],
+  "calibration": [],
+  "measurements": [],
+  "qc_records": [],
+  "serial_sampling": [],
+  "elemental_leaching": [],
+  "analysis_events": []
+}

@@ -1,0 +1,74 @@
+{
+  "mesalamine_lialda": {
+    "brand": "lialda",
+    "query": "lialda",
+    "setid": "3098a080-be86-4265-9818-7fc4beab77b7",
+    "title": "LIALDA (MESALAMINE) TABLET, DELAYED RELEASE [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "published_date": "Oct 28, 2026",
+    "spl_xml": "dailymed_spl_mesalamine_lialda.xml",
+    "spl_sha256": "9eb4006aea59d3e941bd53ceb2755063dc806b70f92202a0288303688fbe0ef2",
+    "spl_bytes": 163057,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3098a080-be86-4265-9818-7fc4beab77b7.xml",
+    "candidate_count_for_query": 1
+  },
+  "budesonide_uceris": {
+    "brand": "uceris",
+    "query": "uceris",
+    "setid": "230e4596-2a9b-4d55-b0a0-0cabbcff5289",
+    "title": "UCERIS (BUDESONIDE) AEROSOL, FOAM [SALIX PHARMACEUTICALS, INC.]",
+    "published_date": "Nov 27, 2025",
+    "spl_xml": "dailymed_spl_budesonide_uceris.xml",
+    "spl_sha256": "443c359a6f416dd9e6b47bbd0d3b2caf957143c8461e47a72099ed04c7dee825",
+    "spl_bytes": 161656,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/230e4596-2a9b-4d55-b0a0-0cabbcff5289.xml",
+    "candidate_count_for_query": 2
+  },
+  "upadacitinib_rinvoq": {
+    "brand": "rinvoq",
+    "query": "rinvoq",
+    "setid": "2966aec7-2ef0-923c-d8ff-fe1a957bf095",
+    "title": "RINVOQ (UPADACITINIB) TABLET, EXTENDED RELEASE RINVOQ (UPADACITINIB) SOLUTION [ABBVIE INC.]",
+    "published_date": "Jul 15, 2026",
+    "spl_xml": "dailymed_spl_upadacitinib_rinvoq.xml",
+    "spl_sha256": "e11dc1d9fd896d563d2a9f46569dfcfd01d08e2f9989f0177052e403ddf57d8d",
+    "spl_bytes": 743401,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/2966aec7-2ef0-923c-d8ff-fe1a957bf095.xml",
+    "candidate_count_for_query": 1
+  },
+  "tofacitinib_xeljanz": {
+    "brand": "xeljanz",
+    "query": "xeljanz",
+    "setid": "cf74ba2f-afc5-4baa-8594-979c889a5831",
+    "title": "XELJANZ (TOFACITINIB) TABLET, FILM COATED XELJANZ XR (TOFACITINIB) TABLET, FILM COATED, EXTENDED RELEASE XELJANZ (TOFACITINIB) SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]",
+    "published_date": "Nov 13, 2026",
+    "spl_xml": "dailymed_spl_tofacitinib_xeljanz.xml",
+    "spl_sha256": "2de03ef78a7efa43828a7201b282b0cf605820d8bc02cef855ab0b62197ced2c",
+    "spl_bytes": 765605,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/cf74ba2f-afc5-4baa-8594-979c889a5831.xml",
+    "candidate_count_for_query": 2
+  },
+  "ozanimod_zeposia": {
+    "brand": "zeposia",
+    "query": "zeposia",
+    "setid": "93ce2fab-edfb-4804-8074-963071de51e4",
+    "title": "ZEPOSIA (OZANIMOD HYDROCHLORIDE) CAPSULE ZEPOSIA 7-DAY STARTER PACK (OZANIMOD HYDROCHLORIDE) KIT ZEPOSIA STARTER KIT (OZANIMOD HYDROCHLORIDE) KIT [CELGENE CORPORATION]",
+    "published_date": "Apr 17, 2026",
+    "spl_xml": "dailymed_spl_ozanimod_zeposia.xml",
+    "spl_sha256": "9b0b1a4a808d8c9d5dfeb55d52e0a87e533d139d3c3322bde61d910ffa2990d8",
+    "spl_bytes": 423297,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/93ce2fab-edfb-4804-8074-963071de51e4.xml",
+    "candidate_count_for_query": 1
+  },
+  "etrasimod_velsipity": {
+    "brand": "velsipity",
+    "query": "velsipity",
+    "setid": "65171e4a-d136-4abc-b08c-c40c1b486ff6",
+    "title": "VELSIPITY (ETRASIMOD) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]",
+    "published_date": "Aug 21, 2025",
+    "spl_xml": "dailymed_spl_etrasimod_velsipity.xml",
+    "spl_sha256": "edf2a1dfa756e9c16547a819485ed191b74d371521c0821baeca8e004942774d",
+    "spl_bytes": 231251,
+    "spl_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/65171e4a-d136-4abc-b08c-c40c1b486ff6.xml",
+    "candidate_count_for_query": 1
+  }
+}

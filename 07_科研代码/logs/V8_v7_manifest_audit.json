@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "status": "PASS_EXPECTED_V8_DELTA",
+    "manifest": "D:\\Download\\Codex\\MOF_IBD\\99_执行报告\\V7_成果与复现文件SHA256_2026-10-23.csv",
+    "row_count": 244,
+    "recorded_v7_categories": {
+      "HASHED": 101,
+      "MATCH_V6": 139,
+      "CHANGED_SINCE_V6": 1,
+      "MISSING_OR_CHANGED_SINCE_V6": 3
+    },
+    "missing_current_paths": 0,
+    "unchanged_current_hashes": 236,
+    "changed_vs_v7_count": 8,
+    "expected_v8_changed_paths": [
+      "07_科研代码/scripts/import_user_structures.py",
+      "07_科研代码/scripts/ingest_experiment_bundle.py",
+      "07_科研代码/scripts/reexport_validated_workbooks.py",
+      "07_科研代码/src/mof_ibd/experiment_bundle.py",
+      "07_科研代码/src/mof_ibd/quality_balance.py",
+      "07_科研代码/src/mof_ibd/structure_import.py",
+      "07_科研代码/tests/test_v7_intake.py",
+      "07_科研代码/tests/test_workbook_reexport.py"
+    ],
+    "unexpected_changes": [],
+    "expected_changes_not_observed": []
+  },
+  "changed_entries": [
+    {
+      "scope": "V7_INPUT_OR_GENERATED_DELIVERABLE",
+      "path": "07_科研代码/scripts/import_user_structures.py",
+      "manifest_verification": "HASHED",
+      "exists": true,
+      "recorded_v7_sha256": "91cbe8f3a782a8f2f2111c963f9c47a7ad439edef36dd02527a57f4ce6e60ecf",
+      "current_sha256": "d4b06f42f22827b899c8c34787e9d85e0971217f6ff0998202a7c52c567711f4",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V7_INPUT_OR_GENERATED_DELIVERABLE",
+      "path": "07_科研代码/scripts/ingest_experiment_bundle.py",
+      "manifest_verification": "HASHED",
+      "exists": true,
+      "recorded_v7_sha256": "3e97107c7fc790b4342b9cadaa5b856483add193e5a3e53691ad3660a6fdd9c5",
+      "current_sha256": "4ff883522dfff68153464b751411c38ea3b4e4ad1ebff3f508a2228cd96bcee0",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V6_PROTECTED_SOURCE_RECHECK",
+      "path": "07_科研代码/scripts/reexport_validated_workbooks.py",
+      "manifest_verification": "MATCH_V6",
+      "exists": true,
+      "recorded_v7_sha256": "e1837691323b7597839c329f57ae119b97112c52761c3aa6be21ac2542e819f0",
+      "current_sha256": "b4859906546c9a2637a6f8e542a26363ad64930f5ada002694d7c4a15206c18b",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V7_INPUT_OR_GENERATED_DELIVERABLE",
+      "path": "07_科研代码/src/mof_ibd/experiment_bundle.py",
+      "manifest_verification": "HASHED",
+      "exists": true,
+      "recorded_v7_sha256": "cd8b4d47621db525132876794b8818ca0eae6160210c94989fe56330c35f98e8",
+      "current_sha256": "3dd25d0683f7a232f95a4f0eda3669ca7aefb41a5c768398bd886cb45aebdd9c",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V6_PROTECTED_SOURCE_RECHECK",
+      "path": "07_科研代码/src/mof_ibd/quality_balance.py",
+      "manifest_verification": "MATCH_V6",
+      "exists": true,
+      "recorded_v7_sha256": "70d550be77b0ff0b0cdb5eaa8407718aaadb7a27d327b205affae47656ae9349",
+      "current_sha256": "248d6dbaf90af9b0144fe831334223351fba9ef783654f72cf3184615a3911f1",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V7_INPUT_OR_GENERATED_DELIVERABLE",
+      "path": "07_科研代码/src/mof_ibd/structure_import.py",
+      "manifest_verification": "HASHED",
+      "exists": true,
+      "recorded_v7_sha256": "8d5503a3dbc6c445a01aafab41a6d84bfd5888afbf89dba9e0493613809d0551",
+      "current_sha256": "daae2da11287b9468f397743fca19cffab81bfcca52bc5b5047a2a19e8822ae6",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V7_INPUT_OR_GENERATED_DELIVERABLE",
+      "path": "07_科研代码/tests/test_v7_intake.py",
+      "manifest_verification": "HASHED",
+      "exists": true,
+      "recorded_v7_sha256": "445e6b9a27ba578962e518e3c4fc22f22086550ad50be5f477ce2b030ed2a650",
+      "current_sha256": "bb80c3e2630d32a60528439420624ae047db1b4192428fda82340f81e4d7faf9",
+      "matches_v7_manifest": false
+    },
+    {
+      "scope": "V6_PROTECTED_SOURCE_RECHECK",
+      "path": "07_科研代码/tests/test_workbook_reexport.py",
+      "manifest_verification": "MATCH_V6",
+      "exists": true,
+      "recorded_v7_sha256": "60b69be58a378bbd1882d347841da734cfe8afbcdc55dbd33d603a94a42d02e0",
+      "current_sha256": "f75bf852783434e1858e1a9517e24fe8abf16f96b42c99dad6b6db36d3e83c2a",
+      "matches_v7_manifest": false
+    }
+  ],
+  "missing_entries": []
+}

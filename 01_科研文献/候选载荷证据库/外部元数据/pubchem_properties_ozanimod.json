@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 52938427,
+        "MolecularFormula": "C23H24N4O3",
+        "MolecularWeight": "404.5",
+        "SMILES": "CC(C)OC1=C(C=C(C=C1)C2=NC(=NO2)C3=C4CC[C@@H](C4=CC=C3)NCCO)C#N",
+        "ConnectivitySMILES": "CC(C)OC1=C(C=C(C=C1)C2=NC(=NO2)C3=C4CCC(C4=CC=C3)NCCO)C#N",
+        "InChIKey": "XRVDGNKRPOAQTN-FQEVSTJZSA-N",
+        "IUPACName": "5-[3-[(1S)-1-(2-hydroxyethylamino)-2,3-dihydro-1H-inden-4-yl]-1,2,4-oxadiazol-5-yl]-2-propan-2-yloxybenzonitrile",
+        "XLogP": 3.1,
+        "ExactMass": "404.18484064",
+        "TPSA": 104,
+        "Complexity": 609,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 7,
+        "HeavyAtomCount": 30
+      }
+    ]
+  }
+}

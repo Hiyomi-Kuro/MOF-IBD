@@ -1,0 +1,57 @@
+C1 workbook export diagnosis and recovery evidence
+Date: 2026-10-23 (Asia/Singapore)
+Scope: workbook-specific C1 only. Original workbooks in 08_实验研究设计 were not modified.
+
+RUNTIME / DEPENDENCIES
+- Node.js: v24.18.0
+- Resolved @oai/artifact-tool: 2.8.103
+- 07_科研代码/README.md documents artifact-tool 2.8.58; no root package lockfile was found to verify the historical pin.
+- Python OpenPyXL: 3.1.5; exact pin in 07_科研代码/environments/workbook-export-requirements.txt.
+
+PROCESS RESULTS
+- Full legacy export attempt 2: exit -1073740791; 49.654 s; sampled peak working set 1,339,084,800 bytes; private bytes 1,401,037,824; XLSX outputs were complete.
+- Full legacy export attempt 4 command:
+  node --expose-gc 90_临时文件/stage5_artifact_build/build_stage5_workbooks_repro_c1_attempt4.mjs
+  exit -1073740791 (0xC0000409); 51.544 s; sampled peak working set 1,324,335,104 bytes; private bytes 1,374,298,112; 469 samples; stderr empty. It used pending XLSX files and same-volume rename. Rendering/PNG diagnostics completed and output XLSX files were complete before process exit.
+- Reproduction runner:
+  node --expose-gc 07_科研代码/tests/reproduce_artifact_tool_xlsx_exit.mjs <scenario> <output.xlsx>
+  No-render cases empty, single, formula, multi, actual-size each exited 0. Approximate-size case: 5 sheets sized 101x18, 501x23, 104x16, 201x21, 101x6; 1.683 s; peak sampled WS 454,119,424 bytes.
+  Render cases render-only, render-export, render-multi each exited -1073740791. Even render-only on a small sheet failed (1.27 s; peak sampled WS 285,192,192 bytes). For render-export, XLSX export and re-import were logged before the process exit.
+- Diagnosis is limited to correlation with the render path in this installed runtime. No claim about the precise native component or underlying root cause.
+
+EVENT LOG
+- Windows Application log query: 2026-10-23 18:50:00 to 18:59:36 local; log enabled, record count 32997; query errors 0; matching events 0. See 90_临时文件/stage5_artifact_repro_2026-10-23/application_event_query.json.
+
+SAFE FULL BUILD
+- Command:
+  node --expose-gc 07_科研代码/scripts/build_stage5_workbooks_safe.mjs --output-dir 90_临时文件/stage5_artifact_repro_2026-10-23/safe_build/output
+- Exit 0; 52.896 s; sampled peak working set 1,000,386,560 bytes; private bytes 1,062,125,568; stderr empty.
+- The script omits diagnostic render calls, preserves data definitions/sheets/formulas, checks for artifact-tool 2.8.103, writes pending files and atomically renames them. Both completed files pass independent structure/content/formula snapshot equality against the existing 08 workbooks.
+- UPA: tabs `样本清单` A1:R101, `分相汇总` A1:W501, `样本结果` A1:P104, `原始进样` A1:U201, `标准曲线` A1:F101; 5 tables; 11 validations; 3800 formulas.
+- GI: tabs `释放矩阵` A1:BC201, `浸出矩阵` A1:BB301, `条件冻结` A1:F14; 3 tables; 0 formulas.
+- UPA input ranges `样本清单!A2:P101`, `分相汇总!A2:S501`, `原始进样!A2:U201`, `标准曲线!A2:F101` are blank; all formula cached results blank; formula-error search matched zero entries.
+
+OPENPYXL RE-EXPORT
+- Command:
+  python 07_科研代码/scripts/reexport_validated_workbooks.py --input-dir 90_临时文件/stage5_artifact_repro_2026-10-23/attempt4/output --output-dir 90_临时文件/stage5_artifact_repro_2026-10-23/attempt4/openpyxl_export
+- Exit 0; 2.14 s; sampled peak working set 82,665,472 bytes; private bytes 305,516,544.
+- Input and output snapshots matched for values, formulas, sheets and workbook structure; UPA formulas=3800, GI formulas=0. This path requires an already-complete XLSX. OpenPyXL does not calculate formulas or formula caches; it requests recalculation when opened in a spreadsheet app.
+
+FORMULA CONSISTENCY
+- Builder synthetic QA fixture (cleared before export): initial UPA equivalent 10 mg; recovered lower/upper 2 / 2.05 mg; recovery lower/upper 20 / 20.5%; direct EE lower 20%; hemihydrate conversion 380.38 mg; measured below-LOQ output blank.
+- Independent Python arithmetic check: DL lower = 2/(100+2)*100 = 1.96078431372549%.
+- These checks establish consistency for the documented fixture and formula text/blank template state; they do not prove spreadsheet-engine recalculation for arbitrary project inputs.
+- `python -m unittest 07_科研代码.tests.test_workbook_reexport -v` with WORKBOOK_EXPORT_INPUT_DIR and WORKBOOK_EXPORT_OUTPUT_DIR set to the safe-build output: 4 tests passed, 2.753 s. Full output: 07_科研代码/logs/workbook_export_c1_tests_2026-10-23.log.
+
+SHA-256
+- Original 08_实验研究设计/UPA质量平衡空白工作簿.xlsx: 3b48c99d49f03c88fec746f4ca0dd698904513336fe45e45a39aa88cdeae87ba
+- Original 08_实验研究设计/胃肠释放与浸出矩阵.xlsx: 69bf4f333a3179a922e70d9c8bb3d9d6c8c62928ea54918084246b01300b6b87
+- Safe output UPA: 1f26ad83e2bdd48eb0b5f6a9d97a4b4ff5b4c13be4d78370edf866c0c0dff62d
+- Safe output GI: dd67bd710ad335d4f0c996700db62d64df5816a08b273c20625839ba3fe48b77
+- Safe builder script: 568ee34428f5270de8725e23cd7b2dfaaabaa4b7f5788d879e0f9514d7bd3210
+- OpenPyXL re-export script: e1837691323b7597839c329f57ae119b97112c52761c3aa6be21ac2542e819f0
+- Minimal repro script: 6bfa74dd59c3478e1be6441ac6ac10c1cf43fcfc60394fc1c4628167d90ebeb9
+- Test script: 60b69be58a378bbd1882d347841da734cfe8afbcdc55dbd33d603a94a42d02e0
+- OpenPyXL requirements: 06d28d69e958deafbf0a44fcae9b548f15e4debc14ebc39aad5f0934856fbf
+
+Original-workbook hashes match the existing stage-5 SHA-256 manifest. New safe-build outputs remain under 90_临时文件; no experimental source workbook was replaced.

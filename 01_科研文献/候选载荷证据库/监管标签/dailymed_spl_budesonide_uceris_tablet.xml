@@ -1,0 +1,2240 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="250346dc-e6de-b148-e063-6394a90a1ca3"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use UCERIS safely and effectively. See full prescribing information for UCERIS.
+ <br/>
+      <br/>
+UCERIS 
+ <sup>®</sup> (budesonide) extended-release tablets, for oral use
+ <br/>
+Initial U.S. Approval: 1997
+</title>
+   <effectiveTime value="20241021"/>
+   <setId root="92cbb190-8851-46ed-bfe0-166ca62ef2e9"/>
+   <versionNumber value="20"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="104286369"/>
+            <name>Santarus Inc.</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="630431955"/>
+                        <name>Cosmo SpA</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="68012-309" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="25035f30-5ef1-56ef-e063-6394a90adb64"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20241021"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="68012-309" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Uceris</name>
+                        <formCode code="C42927" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, EXTENDED RELEASE"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>budesonide</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="1DI56QDM62" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SOYBEAN LECITHIN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="J2B2A4N98G" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>LACTOSE, UNSPECIFIED FORM</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="NX76LV5T8J" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHACRYLIC ACID AND ETHYL ACRYLATE COPOLYMER</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TALC</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="8Z96QXD6UM" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TRIETHYL CITRATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TITANIUM DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MICROCRYSTALLINE CELLULOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="9XZ8H6N6OH" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYDROXYPROPYL CELLULOSE, UNSPECIFIED</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="9"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="Q3OKS62Q6X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BUDESONIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="Q3OKS62Q6X" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>BUDESONIDE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="68012-309-02" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20130114"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="30" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="68012-309-30" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20130114"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="68012-309-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20130114"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA203634" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20130114"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="10" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">MX9</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_c73e0bd2-9056-4fcf-a446-218ad049bc01">
+               <id root="250346dc-e6df-b148-e063-6394a90a1ca3"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Warnings and Precautions,</paragraph>
+                        <paragraph>Immunosuppression and Increased Risk of Infection (
+ 
+    <linkHtml href="#LINK_619a2e9b-eb18-4e62-91c8-42b294254c93">5.3</linkHtml>) 06/2024
+
+   </paragraph>
+                        <paragraph>Kaposi’s Sarcoma (
+ 
+    <linkHtml href="#LINK_1039bbd6-99bb-4a07-9352-4a10d4b8f0a6">5.4</linkHtml>) 06/2024
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_490fbe89-590b-44d2-9522-665f23fd30fc">
+               <id root="250346dc-e6e0-b148-e063-6394a90a1ca3"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>UCERIS
+ 
+  <sup>®</sup>extended-release tablets are indicated for the induction of remission in patients with active, mild to moderate ulcerative colitis.
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>UCERIS (budesonide) is a glucocorticosteroid indicated for the induction of remission in patients with active, mild to moderate ulcerative colitis. (
+ 
+    <linkHtml href="#_RefLINK_490fbe89-590b-44d2-9522-665f23f">1</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_527e7a36-0a64-4a06-a7e4-99c5a224271c">
+               <id root="250346dc-e6e1-b148-e063-6394a90a1ca3"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>The recommended dosage for the induction of remission in adult patients with active, mild to moderate ulcerative colitis is one 9 mg tablet to be taken once daily in the morning with or without food for up to 8 weeks. (
+ 
+    <linkHtml href="#_RefLINK_40ace289-7a56-458e-8c77-da43667">2.1</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="LINK_40ace289-7a56-458e-8c77-da4366757c7a">
+                     <id root="250346dc-e6e2-b148-e063-6394a90a1ca3"/>
+                     <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+                     <title>2.1 Mild to Moderate Ulcerative Colitis</title>
+                     <text>
+                        <paragraph>The recommended dosage for the induction of remission in adult patients with active, mild to moderate ulcerative colitis is 9 mg taken orally once daily in the morning with or without food for up to 8 weeks. UCERIS should be swallowed whole and not chewed or crushed.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_5f3a8f14-f25f-411c-b43c-46a14dcb699a">
+                     <id root="250346dc-e6e3-b148-e063-6394a90a1ca3"/>
+                     <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+                     <title>2.2 CYP3A4 Inhibitors</title>
+                     <text>
+                        <paragraph>If concomitant administration with ketoconazole, or any other CYP3A4 inhibitor, is indicated, patients should be closely monitored for increased signs and/or symptoms of hypercorticism. Avoid grapefruit juice, which is known to inhibit CYP3A4, when taking UCERIS. In these cases, discontinuation of UCERIS or the CYP3A4 inhibitor should be considered
+ 
+  <content styleCode="italics">[see Drug Interactions (
+  
+   <linkHtml href="#_RefLINK_8499c8b2-bcd7-49a7-921e-8876995">7</linkHtml>) and Clinical Pharmacology (
+  
+   <linkHtml href="#LINK_c6f02ae3-464a-4847-9c06-2747696abaf2">12.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_5bb79fe8-4761-4c9f-8b95-5d8cf8bb423e">
+               <id root="250346dc-e6e4-b148-e063-6394a90a1ca3"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>White, round, biconvex extended-release tablets debossed with “MX9”
+ 
+  <content styleCode="italics">.</content>Each extended-release tablet contains 9 mg budesonide.
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Extended-release tablets: 9 mg (
+ 
+    <linkHtml href="#_RefLINK_5bb79fe8-4761-4c9f-8b95-5d8cf8b">3</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_2ea254c1-b9fb-4a29-b233-c659d9df9b4d">
+               <id root="250346dc-e6e5-b148-e063-6394a90a1ca3"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph>UCERIS is contraindicated in patients with hypersensitivity to budesonide or any of the ingredients of UCERIS. Anaphylactic reactions have occurred with other budesonide formulations
+ 
+  <content styleCode="italics">[see Adverse Reactions (
+  
+   <linkHtml href="#LINK_68f5c114-c232-44bb-bb3d-08c114d1b555">6.2</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Known hypersensitivity to budesonide or any of the ingredients in UCERIS tablets (
+  
+     <linkHtml href="#_RefLINK_2ea254c1-b9fb-4a29-b233-c659d9d">4</linkHtml>)
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_559a2a4e-9615-42c8-8e2a-99f58cb841b4">
+               <id root="250346dc-e6e6-b148-e063-6394a90a1ca3"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <content styleCode="underline">Hypercorticism and adrenal suppression</content>: May occur with treatment; monitor for signs and symptoms. (
+  
+     <linkHtml href="#_RefLINK_6f72117d-a6d2-4a0e-97d4-4a8b531">5.1</linkHtml>)
+ 
+    </item>
+                           <item>
+                              <content styleCode="underline">Transferring patients from systemic glucocorticoids:</content>Risk of impaired adrenal function when transferring from glucocorticoid treatment with higher systemic effects to glucocorticoid treatment with lower systemic effects, such as UCERIS. Taper patients slowly from systemic corticosteroids if transferring to UCERIS. (
+  
+     <linkHtml href="#_RefLINK_1579b3a7-9fb4-4600-a6d7-ce693e9">5.2</linkHtml>)
+ 
+    </item>
+                           <item>
+                              <content styleCode="underline">Immunosuppression and Increased Risk of Infection:</content>Increased risk of viral, bacterial, fungal, protozoal and helminthic infections, including potentially fatal varicella and measles infection. Monitor patients for new or worsening infection and consider drug discontinuation. Avoid use in patients with fungal infections,
+  
+     <content styleCode="italics">Strongyloides</content>infestation, cerebral malaria and ocular herpes simplex. Screen for hepatitis B infection. (5.3)
+ 
+    </item>
+                           <item>
+                              <content styleCode="underline">Kaposi’s Sarcoma:</content>Reported to occur in patients receiving corticosteroid therapy, most often for chronic conditions. (5.4)
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="LINK_6f72117d-a6d2-4a0e-97d4-4a8b531cb258">
+                     <id root="250346dc-e6e7-b148-e063-6394a90a1ca3"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.1 Hypercorticism and Adrenal Axis Suppression</title>
+                     <text>
+                        <paragraph>Systemic effects such as hypercorticism and adrenal suppression may occur with use corticosteroids, including UCERIS. Monitor patients for signs and symptoms of hypercorticism and adrenal axis suppression during treatment with UCERIS.</paragraph>
+                        <paragraph>Patients with moderate to severe liver disease should be monitored for increased signs and/or symptoms of hypercorticism. Discontinuing the use of UCERIS tablets should be considered in these patients
+ 
+  <content styleCode="italics">[see Use in Specific Populations (8.6)].</content>
+                        </paragraph>
+                        <paragraph>Glucocorticosteroids, including UCERIS, can reduce the response of the hypothalamus-pituitary-adrenal (HPA) axis to stress. In situations where patients are subject to surgery or other stress situations, supplementation with a systemic glucocorticosteroid is recommended.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_1579b3a7-9fb4-4600-a6d7-ce693e918537">
+                     <id root="250346dc-e6e8-b148-e063-6394a90a1ca3"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.2 Transferring Patients from Systemic Glucocorticosteroid Therapy</title>
+                     <text>
+                        <paragraph>Care is needed in patients who are transferred from glucocorticosteroid treatment with higher systemic effects to glucocorticosteroids with lower systemic effects, such as UCERIS, since symptoms attributed to withdrawal of steroid therapy, including those of acute adrenal suppression or benign intracranial hypertension, may develop. Adrenocortical function monitoring may be required in these patients, and the dose of glucocorticosteroid treatment with high systemic effects should be reduced cautiously.</paragraph>
+                        <paragraph>Replacement of systemic glucocorticosteroids with UCERIS tablets may unmask allergies (e.g., rhinitis and eczema), which were previously controlled by the systemic drug.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_619a2e9b-eb18-4e62-91c8-42b294254c93">
+                     <id root="250346dc-e6e9-b148-e063-6394a90a1ca3"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.3
+
+ <content styleCode="underline">Immunosuppression and Increased Risk of Infection</content>
+                     </title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="xmChange">Corticosteroids, including UCERIS, suppress the immune system and increase the risk of infection with any pathogen, including viral, bacterial, fungal, protozoan, or helminthic pathogens. Corticosteroids can:</content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <content styleCode="xmChange">Reduce resistance to new infections</content>
+                           </item>
+                           <item>
+                              <content styleCode="xmChange">Exacerbate existing infections</content>
+                           </item>
+                           <item>
+                              <content styleCode="xmChange">Increase the risk of disseminated infections</content>
+                           </item>
+                           <item>
+                              <content styleCode="xmChange">Increase the risk of reactivation or exacerbation of latent infections</content>
+                           </item>
+                           <item>
+                              <content styleCode="xmChange">Mask some signs of infection</content>
+                           </item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="xmChange">Corticosteroid-associated infections can be mild but can be severe and at times fatal. The rate of infectious complications increases with increasing corticosteroid dosages.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Monitor patients for the development of infection and consider discontinuation of UCERIS if the patient develops an infection while on treatment.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Tuberculosis</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">If UCERIS is used in patients with latent tuberculosis or tuberculin reactivity, reactivation of tuberculosis may occur. Closely monitor such patients for reactivation. During prolonged UCERIS therapy, patients with latent tuberculosis or tuberculin reactivity should receive chemoprophylaxis.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Varicella Zoster and Measles Viral Infections</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Varicella and measles can have a serious or even fatal course in non-immune patients taking corticosteroids, including UCERIS. In corticosteroid-treated patients who have not had these diseases or are non-immune, particular care should be taken to avoid exposure to varicella and measles:</content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>If a UCERIS-treated patient is exposed to varicella, prophylaxis with varicella zoster immune globulin may be indicated. If varicella develops, treatment with antiviral agents may be considered.</item>
+                           <item>
+                              <content styleCode="xmChange">If a UCERIS-treated patient is exposed to measles, prophylaxis with immunoglobulin may be indicated.</content>
+                           </item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Hepatitis B Virus Reactivation</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Hepatitis B virus reactivation can occur in patients who are hepatitis B carriers treated with immunosuppressive dosages of corticosteroids, including UCERIS. Reactivation can also occur infrequently in corticosteroid-treated patients who appear to have resolved hepatitis B infection.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Screen patients for hepatitis B infection before initiating immunosuppressive (e.g., prolonged) treatment with UCERIS. For patients who show evidence of hepatitis B infection, recommend consultation with physicians with expertise in managing hepatitis B regarding monitoring and consideration for hepatitis B antiviral therapy.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Fungal Infections</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Corticosteroids, including UCERIS, may exacerbate systemic fungal infections; therefore, avoid UCERIS use in the presence of such infections. For patients on chronic UCERIS therapy who develop systemic fungal infections, UCERIS withdrawal or dosage reduction is recommended.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Amebiasis</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Corticosteroids, including UCERIS, may activate latent amebiasis. Therefore, it is recommended that latent amebiasis or active amebiasis be ruled out before initiating UCERIS in patients who have spent time in the tropics or patients with unexplained diarrhea.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Strongyloides Infestation</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Avoid UCERIS in patients with known or suspected Strongyloides (threadworm) infection. Corticosteroids-induced immunosuppression may lead to Strongyloides superinfection and dissemination with widespread larval migration, often accompanied by severe enterocolitis and potentially fatal gram-negative septicemia.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">
+                              <content styleCode="underline">Cerebral Malaria</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="xmChange">Avoid corticosteroids, including UCERIS, in patients with cerebral malaria.</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_1039bbd6-99bb-4a07-9352-4a10d4b8f0a6">
+                     <id root="250346dc-e6ea-b148-e063-6394a90a1ca3"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.4 Kaposi’s Sarcoma</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="xmChange">Kaposi’s sarcoma has been reported to occur in patients receiving corticosteroid therapy, most often for chronic conditions. Discontinuation of corticosteroids may result in clinical improvement of Kaposi’s sarcoma.</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_f43713a1-5582-45c2-87ff-ce15c3d47a23">
+                     <id root="250346dc-e6eb-b148-e063-6394a90a1ca3"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.5 Increased Systemic Glucocorticoid Susceptibility</title>
+                     <text>
+                        <paragraph>Reduced liver function affects the elimination of glucocorticosteroids, and increased systemic availability of oral budesonide has been demonstrated in patients with liver cirrhosis
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#LINK_0fbb5fbe-77d4-4d9e-b401-4f620f4209fc">8.6</linkHtml>)]
+ 
+  </content>.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_8ed52768-ace0-4376-95ec-fe23cbdfb2cc">
+                     <id root="250346dc-e6ec-b148-e063-6394a90a1ca3"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.6 Other Glucocorticosteroid Effects</title>
+                     <text>
+                        <paragraph>Caution should be taken in patients with hypertension, diabetes mellitus, osteoporosis, peptic ulcer, glaucoma or cataracts, or with a family history of diabetes or glaucoma, or with any other condition where glucocorticosteroids may have unwanted effects.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_b77623fe-c97b-453a-93dc-d17cada6ccde">
+               <id root="250346dc-e6ed-b148-e063-6394a90a1ca3"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph>Systemic glucocorticosteroid use may result in the following:</paragraph>
+                  <list listType="unordered">
+                     <item>Hypercorticism and Adrenal Suppression
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#ID_8ed52768-ace0-4376-95ec-fe23cbdfb2cc">5.1</linkHtml>)]
+  
+   </content>
+                     </item>
+                     <item>Symptoms of steroid withdrawal in those patients transferring from Systemic Glucocorticosteroid Therapy
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#ID_8ed52768-ace0-4376-95ec-fe23cbdfb2cc">5.2</linkHtml>)]
+  
+   </content>
+                     </item>
+                     <item>Immunosuppression and Increased Risk of Infection
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#ID_8ed52768-ace0-4376-95ec-fe23cbdfb2cc">5.3</linkHtml>)]
+  
+   </content>
+                     </item>
+                     <item>Kaposi’s Sarcoma
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#ID_8ed52768-ace0-4376-95ec-fe23cbdfb2cc">5.4</linkHtml>)]
+  
+   </content>
+                     </item>
+                     <item>Increased Systemic Glucocorticoid Susceptibility
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#_RefLINK_f43713a1-5582-45c2-87ff-ce15c3d">5.5</linkHtml>)]
+  
+   </content>
+                     </item>
+                     <item>Other Glucocorticosteroid Effects
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#_RefID_8ed52768-ace0-4376-95ec-fe23cbdfb">5.6</linkHtml>)]
+  
+   </content>
+                     </item>
+                  </list>
+               </text>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Most common adverse reactions (incidence ≥2%) are headache, nausea, decreased blood cortisol, upper abdominal pain, fatigue, flatulence, abdominal distension, acne, urinary tract infection, arthralgia, and constipation. (
+ 
+    <linkHtml href="#_RefLINK_68f5c114-c232-44bb-bb3d-08c114d">6.1</linkHtml>)
+
+   </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Salix Pharmaceuticals at 1-800-321-4576 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="LINK_68f5c114-c232-44bb-bb3d-08c114d1b555">
+                     <id root="250346dc-e6ee-b148-e063-6394a90a1ca3"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.1 Clinical Trials Experience</title>
+                     <text>
+                        <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.</paragraph>
+                        <paragraph>The safety of UCERIS has been evaluated in controlled and open-label clinical trials which enrolled a combined total of 1,105 patients with ulcerative colitis.</paragraph>
+                        <paragraph>In two 8-week, placebo-controlled studies in patients with active disease (Study 1 and Study 2), a total of 255 patients received UCERIS 9 mg, 254 patients received UCERIS 6 mg, and 258 patients received placebo. They ranged in age from 18-77 years (mean=43), 56% were male, and 75% were Caucasian. The most common adverse reactions were headache, nausea, decreased blood cortisol, upper abdominal pain, fatigue, flatulence, abdominal distension, acne, urinary tract infection, arthralgia, and constipation. The adverse reactions occurring in 2% or more of patients on therapy with UCERIS 9 mg are summarized in Table 1.</paragraph>
+                        <table cellpadding="0pt" cellspacing="0pt" width="100%">
+                           <caption>Table 1: Summary of Adverse Reactions in Two Placebo-Controlled Trials Experienced by at Least 2% of the UCERIS 9 mg Group (Studies 1 and 2)</caption>
+                           <col width="34%"/>
+                           <col width="24%"/>
+                           <col width="21%"/>
+                           <col width="21%"/>
+                           <tbody>
+                              <tr>
+                                 <td styleCode="Rrule Botrule Lrule Toprule " valign="top"/>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">UCERIS 9 mg 
+       <br/>  (N=255) 
+       <br/>  n (%)
+      </content>
+                                    </paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">UCERIS 6 mg</content>
+                                       <br/>
+                                       <content styleCode="bold">(N=254)</content>
+                                       <br/>
+                                       <content styleCode="bold">n (%)</content>
+                                    </paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">Placebo</content>
+                                       <br/>
+                                       <content styleCode="bold">(N=258)</content>
+                                       <br/>
+                                       <content styleCode="bold">n (%)</content>
+                                    </paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Headache</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>29 (11.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>37 (14.6)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>27 (10.5)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Nausea</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>13 (5.1)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>12 (4.7)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>11 (4.3)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Decreased blood cortisol</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>11 (4.3)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Upper abdominal pain</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>10 (3.9)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>8 (3.1)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (1.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Fatigue</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>8 (3.1)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (2.0)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (1.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Flatulence</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>8 (3.1)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (1.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Abdominal distension</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>4 (1.6)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Acne</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (1.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Urinary tract infection</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (2.0)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Arthralgia</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (2.0)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (2.0)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>4 (1.6)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Constipation</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>5 (2.0)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>Of UCERIS 9 mg patients, a total of 15% discontinued treatment due to any adverse event (including adverse reactions) compared with 17% in the placebo group.</paragraph>
+                        <paragraph>Table 2 summarizes the percentages of patients reporting glucocorticoid-related effects in the 2 placebo-controlled studies.</paragraph>
+                        <table cellpadding="0pt" cellspacing="0pt" width="100%">
+                           <caption>Table 2: Summary of Glucocorticoid-Related Effects in Two Placebo-Controlled Trials (Studies 1 and 2)</caption>
+                           <col width="34%"/>
+                           <col width="24%"/>
+                           <col width="21%"/>
+                           <col width="21%"/>
+                           <tbody>
+                              <tr>
+                                 <td styleCode="Rrule Botrule Lrule Toprule " valign="top"/>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">UCERIS 9 mg 
+       <br/>  (N=255) 
+       <br/>  n (%)
+      </content>
+                                    </paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">UCERIS 6 mg 
+       <br/>  (N=254) 
+       <br/>  n (%)
+      </content>
+                                    </paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">Placebo</content>
+                                       <br/>
+                                       <content styleCode="bold">(N=258)</content>
+                                       <br/>
+                                       <content styleCode="bold">n (%)</content>
+                                    </paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Overall</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>26 (10.2)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>19 (7.5)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>27 (10.5)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Mood changes</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>9 (3.5)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>10 (3.9)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>11 (4.3)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Sleep changes</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>7 (2.7)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>10 (3.9)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>12 (4.7)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Insomnia</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>8 (3.1)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Acne</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>6 (2.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>5 (1.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Moon face</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>3 (1.2)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>3 (1.2)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>4 (1.6)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Fluid retention</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>3 (1.2)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>3 (1.2)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Hirsutism</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Striae rubrae</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                                 <td align="center" valign="top">
+                                    <paragraph>2 (0.8)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Flushing</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>1 (0.4)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Botrule " valign="top">
+                                    <paragraph>3 (1.2)</paragraph>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>No clinically significant differences were observed with respect to the overall percentages of patients with any glucocorticoid-related effects between UCERIS and placebo after 8 weeks of induction therapy.</paragraph>
+                        <paragraph>Study 3 was an open-label study evaluating UCERIS 9 mg once daily for 8 weeks in 60 patients who had previously completed an 8-week induction study (Study 1) but had not achieved remission. Among patients who took UCERIS 9 mg up to 16 weeks cumulatively across Study 1 and Study 3 combined, similar rates of adverse reactions and glucocorticoid-related effects were seen compared to those who took UCERIS 9 mg for 8 weeks in Study 1.</paragraph>
+                        <paragraph>In Study 4, the safety of long-term treatment with UCERIS 6 mg was evaluated in a placebo-controlled 12-month maintenance study of 123 patients. Patients who had previously completed 8 weeks of therapy in any induction study (Study 1, 2, or 3) and were in remission were randomized to UCERIS 6 mg or placebo once daily for 12 months. In patients who took UCERIS 6 mg for up to 12 months, similar rates of adverse reactions were seen between placebo and UCERIS 6 mg. After up to 12 months of study treatment, 77% (27/35) of the patients in the UCERIS 6 mg and 74% (29/39) of the patients in the placebo treatment groups had normal bone density scans.</paragraph>
+                        <paragraph>In Study 4, the glucocorticoid-related effects were similar in patients with up to 12 months of therapy with UCERIS 6 mg and placebo (Table 3).</paragraph>
+                        <table width="100%">
+                           <caption>Table 3: Summary of Glucocorticoid-Related Effects Over 12-Month Treatment (Study 4)</caption>
+                           <col width="33%"/>
+                           <col width="33%"/>
+                           <col width="33%"/>
+                           <tbody>
+                              <tr>
+                                 <td styleCode="Rrule Botrule Lrule Toprule " valign="top"/>
+                                 <td align="center" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">UCERIS 6 mg</content>
+                                       <br/>
+                                       <content styleCode="bold">(N=62)</content>
+                                       <br/>
+                                       <content styleCode="bold">n (%)</content>
+                                    </paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                                    <paragraph>
+                                       <content styleCode="bold">Placebo</content>
+                                       <br/>
+                                       <content styleCode="bold">(N=61)</content>
+                                       <br/>
+                                       <content styleCode="bold">n (%)</content>
+                                    </paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <paragraph>Overall</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>9 (14.5)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>7 (11.5)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Insomnia</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>4 (6.5)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>4 (6.6)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Mood changes</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>4 (6.5)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>2 (3.3)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Moon face</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.8)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Sleep changes</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.8)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.9)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Acne</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.8)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Hirsutism</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>3 (4.8)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>0</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Lrule Botrule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Flushing</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>1 (1.6)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Lrule Toprule Botrule " valign="top">
+                                    <paragraph>1 (1.6)</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                                    <list listType="unordered">
+                                       <item>Fluid retention</item>
+                                    </list>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                                    <paragraph>1 (1.6)</paragraph>
+                                 </td>
+                                 <td align="center" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                                    <paragraph>1 (1.6)</paragraph>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_2019ef0f-23f1-4bd1-954d-d69f124dbb81">
+                     <id root="250346dc-e6ef-b148-e063-6394a90a1ca3"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.2 Postmarketing Experience</title>
+                     <text>
+                        <paragraph>In addition to adverse events reported from clinical trials, the following adverse reactions have been identified during post-approval use of oral budesonide. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. These events have been chosen for inclusion due to either their  seriousness, frequency of reporting or causal connection to UCERIS, or a combination of these factors.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Gastrointestinal Disorders</content>: diarrhea, rectal bleeding
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">General Disorders and Administrative Site Conditions:</content>peripheral edema
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Immune System Disorders:</content>anaphylactic reactions
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Musculoskeletal and Connective Tissue Disorders:</content>muscle cramps/spasms
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Nervous System Disorders:</content>benign intracranial hypertension, dizziness
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Psychiatric Disorders:</content>mood swings
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Skin and Subcutaneous Tissue Disorders:</content>rash
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Vascular Disorders:</content>increased blood pressure
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_8499c8b2-bcd7-49a7-921e-887699599005">
+               <id root="250346dc-e6f0-b148-e063-6394a90a1ca3"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Avoid cytochrome P450 3A4 inhibitors (e.g., ketoconazole, grapefruit juice).  May cause increased systemic corticosteroid effects. (
+  
+     <linkHtml href="#_RefLINK_5f3a8f14-f25f-411c-b43c-46a14dc">2.2</linkHtml>,
+  
+     <linkHtml href="#_RefLINK_8499c8b2-bcd7-49a7-921e-8876995">7</linkHtml>,
+  
+     <linkHtml href="#_RefLINK_c6f02ae3-464a-4847-9c06-2747696">12.3</linkHtml>)
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="LINK_7b525184-96ea-4f06-8a70-65e0e3fa22a6">
+                     <id root="250346dc-e6f1-b148-e063-6394a90a1ca3"/>
+                     <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+                     <title>7.1 Interaction with CYP3A4 Inhibitors</title>
+                     <text>
+                        <paragraph>Concomitant oral administration of ketoconazole (a known inhibitor of CYP3A4 activity in the liver and in the intestinal mucosa) caused an eight-fold increase of the systemic exposure to oral budesonide. If treatment with inhibitors of CYP3A4 activity (such as ketoconazole, itraconazole, ritonavir, indinavir, saquinavir, erythromycin) is indicated, discontinuation of UCERIS should be considered. After extensive intake of grapefruit juice (which inhibits CYP3A4 activity predominantly in the intestinal mucosa), the systemic exposure for oral budesonide increased about two times. Ingestion of grapefruit or grapefruit juice should be avoided in connection with UCERIS administration
+ 
+  <content styleCode="italics">[see Dosage and Administration (
+  
+   <linkHtml href="#LINK_5f3a8f14-f25f-411c-b43c-46a14dcb699a">2</linkHtml>) and Clinical Pharmacology (
+  
+   <linkHtml href="#LINK_c6f02ae3-464a-4847-9c06-2747696abaf2">12.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_a8231c27-9f95-4be7-8383-29805a2a3c2b">
+                     <id root="250346dc-e6f2-b148-e063-6394a90a1ca3"/>
+                     <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+                     <title>7.2 Inhibitors of Gastric Acid Secretion</title>
+                     <text>
+                        <paragraph>Since the dissolution of the coating of UCERIS is pH dependent, the release properties and uptake of the compound may be altered when UCERIS is used after treatment with gastric acid reducing agents (e.g., proton pump inhibitors (PPIs), H
+ 
+  <sub>2</sub>blockers and antacids).
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_226d2df6-2304-4576-a76b-2ce116a8fdb0">
+               <id root="250346dc-e6f3-b148-e063-6394a90a1ca3"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20240601"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <content styleCode="underline">Pregnancy:</content>Based on animal data, may cause fetal harm. (
+  
+     <linkHtml href="#_RefLINK_2a237d58-d73d-4fa6-b6eb-03ae942">8.1</linkHtml>)
+ 
+    </item>
+                           <item>
+                              <content styleCode="underline">Hepatic Impairment</content>: Monitor patients for signs and/or symptoms of hypercorticism. (
+  
+     <linkHtml href="#_RefLINK_1039bbd6-99bb-4a07-9352-4a10d4b">5.5</linkHtml>,
+  
+     <linkHtml href="#_RefLINK_0fbb5fbe-77d4-4d9e-b401-4f620f4">8.6</linkHtml>)
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="LINK_2a237d58-d73d-4fa6-b6eb-03ae942d981e">
+                     <id root="250346dc-e6f4-b148-e063-6394a90a1ca3"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Limited published studies report on the use of budesonide in pregnant women; however, the data are insufficient to inform a drug-associated risk for major birth defects and miscarriage. There are clinical considerations
+ 
+  <content styleCode="italics">(see Clinical Considerations).</content>In animal reproduction studies with pregnant rats and rabbits, subcutaneous administration of budesonide during organogenesis at doses 0.5 times and 0.05 times, respectively, the maximum recommended human dose, resulted in increased fetal loss, decreased pup weights, and skeletal abnormalities. Maternal toxicity was observed in both rats and rabbits at these dose levels (
+ 
+  <content styleCode="italics">see Data</content>). Based on animal data, advise pregnant women of the potential risk to a fetus. The estimated background risk of major birth defects and miscarriage of the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4%, and 15% to 20%, respectively.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Clinical Considerations</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Disease-Associated Maternal and/or Embryofetal Risk</content>
+                        </paragraph>
+                        <paragraph>Published data suggest that increased disease activity is associated with the risk of developing adverse pregnancy outcomes in women with ulcerative colitis. Adverse pregnancy outcomes include preterm delivery (before 37 weeks of gestation), low birth weight (less than 2500 g) infants, and small for gestational age at birth.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Fetal/Neonatal Adverse Reactions</content>
+                        </paragraph>
+                        <paragraph>Hypoadrenalism may occur in infants born of mothers receiving corticosteroids during pregnancy. Infants should be carefully observed for signs of hypoadrenalism, such as poor feeding, irritability, weakness, and vomiting, and managed accordingly
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.1)]</content>.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Animal Data</content>
+                        </paragraph>
+                        <paragraph>Budesonide was teratogenic and embryolethal in rabbits and rats. In an embryofetal development study in pregnant rats dosed subcutaneously with budesonide during the period of organogenesis from gestation days 6-15 there were effects on fetal development and survival at subcutaneous doses up to approximately 500 mcg/kg in rats (approximately 0.5 times the maximum recommended human dose on a body surface area basis). In an embryofetal development study in pregnant rabbits dosed during the period of organogenesis from gestation days 6-18, there was an increase in maternal abortion, and effects on fetal development and reduction in litter weights at subcutaneous doses up to approximately 25 mcg/kg in rabbits (approximately 0.05 times the maximum recommended human dose on a body surface area basis). Maternal toxicity, including reduction in body weight gain, was observed at subcutaneous doses of 5 mcg/kg in rabbits (approximately 0.01 times the maximum recommended human dose on a body surface area basis) and 500 mcg/kg in rats</paragraph>
+                        <paragraph>(approximately 0.5 times the maximum recommended human dose on a body surface area basis). In a peri- and postnatal development study, rats dosed subcutaneously with budesonide during the period of Day 15 post coitum to Day 21 postpartum, budesonide had no effects on delivery but did have an effect on growth and development of offspring. In addition, offspring survival was reduced, and surviving offspring had decreased mean body weights at birth and during lactation at exposures 0.02 times the MRHD (on a mg/m
+ 
+  <sup>2</sup>basis at maternal subcutaneous doses of 20 mcg/kg/day and higher). These findings occurred in the presence of maternal toxicity.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_08baf251-d9bb-4a0e-80ef-16b85ec64d69">
+                     <id root="250346dc-e6f5-b148-e063-6394a90a1ca3"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Lactation studies have not been conducted with UCERIS or other oral budesonide products and no information is available on the effects of budesonide on the breastfed infant or the effects of the drug on milk production. One published study reports that budesonide is present in human milk following maternal inhalation of budesonide
+ 
+  <content styleCode="italics">(see Data)</content>. The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for UCERIS and any potential adverse effects on the breastfed infant from UCERIS, or from the underlying maternal condition.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                        </paragraph>
+                        <paragraph>One published study reports that budesonide is present in human milk following maternal inhalation of budesonide which resulted in infant doses approximately 0.3% to 1% of the maternal weight-adjusted dosage and a milk/plasma ratio ranging between 0.4 and 0.5. Budesonide plasma concentrations were not detected, and no adverse events were noted in the breastfed infants following maternal use of inhaled budesonide. The recommended daily dose of UCERIS is higher (9 mg daily) compared with inhaled budesonide (up to 800 mcg daily) given to mothers in the above described study. The maximum budesonide plasma concentration following a 9 mg daily dose (in both single- and repeated-dose pharmacokinetic studies) of oral budesonide is approximately 5 to 10 nmol/L which is up to 10 times higher than the 1 to 2 nmol/L for a 800 mcg daily dose of inhaled budesonide at steady state in the above inhalation study. Assuming the coefficient of extrapolation between the inhaled and oral doses is constant across all dose levels, at therapeutic doses of UCERIS, budesonide exposure to the nursing child may be up to 10 times higher than that by budesonide inhalation.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_bd27ffe5-0ea3-4cbc-be58-fd23876dbb5a">
+                     <id root="250346dc-e6f6-b148-e063-6394a90a1ca3"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>Safety and effectiveness of UCERIS in pediatric patients have not been established. Glucocorticosteroids, such as UCERIS, may cause a reduction of growth velocity in pediatric patients.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_d0caaa55-3e9f-41fd-aaa7-dabe3dda7fb5">
+                     <id root="250346dc-e6f7-b148-e063-6394a90a1ca3"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>Clinical studies of UCERIS did not include sufficient numbers of subjects aged 65 and older to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. In general, UCERIS should be used cautiously in elderly patients due to the potential for decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_0fbb5fbe-77d4-4d9e-b401-4f620f4209fc">
+                     <id root="250346dc-e6f8-b148-e063-6394a90a1ca3"/>
+                     <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+                     <title>8.6 Hepatic Impairment</title>
+                     <text>
+                        <paragraph>Patients with moderate to severe liver disease should be monitored for increased signs and/or symptoms of hypercorticism. Discontinuing the use of UCERIS tablets should be considered in these patients
+ 
+  <content styleCode="italics">[see Warnings and Precautions</content>(
+ 
+  <linkHtml href="#_RefLINK_f43713a1-5582-45c2-87ff-ce15c3d">5.5</linkHtml>)].
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_4ea2554d-185b-4393-aeea-f768986ec892">
+               <id root="250346dc-e6f9-b148-e063-6394a90a1ca3"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <paragraph>Reports of acute toxicity and/or death following overdosage of glucocorticosteroids are rare. Treatment consists of immediate gastric lavage or emesis followed by supportive and symptomatic therapy.</paragraph>
+                  <paragraph>If glucocorticosteroids are used at excessive doses for prolonged periods, systemic glucocorticosteroid effects, such as hypercorticism and adrenal suppression may occur. For chronic overdosage in the face of severe disease requiring continuous steroid therapy, the dosage may be reduced temporarily.</paragraph>
+                  <paragraph>Single oral budesonide doses of 200 and 400 mg/kg were lethal in female and male mice, respectively. The signs of acute toxicity were decreased motor activity, piloerection and generalized edema.</paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_adf498f2-321a-4ed9-a8a6-b3f986feb2b0">
+               <id root="250346dc-e6fa-b148-e063-6394a90a1ca3"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph>UCERIS
+ 
+  <sup>®</sup>(budesonide) extended-release tablets, for oral administration, contain budesonide, a synthetic corticosteroid, as the active ingredient. Budesonide is designated chemically as (RS)-11β, 16α, 17,21 tetrahydroxypregna-1,4-diene-3,20-dione cyclic 16,17-acetal with butyraldehyde.
+
+ </paragraph>
+                  <paragraph>Budesonide is provided as a mixture of two epimers (22R and 22S). The empirical formula of budesonide is C
+ 
+  <sub>25</sub>H
+ 
+  <sub>34</sub>O
+ 
+  <sub>6</sub> and its molecular weight is 430.5. Its structural formula is:
+
+ </paragraph>
+                  <renderMultiMedia ID="id929" referencedObject="MM1"/>
+                  <paragraph>Budesonide is a white to off-white, odorless, crystalline powder that is practically insoluble in water, sparingly soluble in alcohol, and freely soluble in chloroform.</paragraph>
+                  <paragraph>UCERIS, a delayed and extended-release tablet, is coated with a polymer film, which breaks down at or above pH 7. The tablet core contains budesonide with polymers that provide for extended release of budesonide.</paragraph>
+                  <paragraph>Each tablet contains the following inactive ingredients: stearic acid, lecithin, microcrystalline cellulose, hydroxypropyl cellulose, lactose, silicon dioxide, magnesium stearate, methacrylic acid copolymer types A and B, talc, triethyl citrate, and titanium dioxide.</paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+               <component>
+                  <observationMedia ID="MM1">
+                     <text>uceris-1.jpg</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="uceris-1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_2d6da8d2-9151-4559-b4d2-51f86c7cc28d">
+               <id root="250346dc-e6fb-b148-e063-6394a90a1ca3"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20240601"/>
+               <component>
+                  <section ID="LINK_e0d223d3-0a22-45e9-94fe-9c9d5724ab4a">
+                     <id root="250346dc-e6fc-b148-e063-6394a90a1ca3"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph>Budesonide has a high topical glucocorticosteroid (GCS) activity and substantial first-pass elimination. The formulation contains budesonide in an extended-release tablet core. The tablet core is enteric coated to protect dissolution in gastric juice which delays budesonide release until exposure to a pH ≥7 in the small intestine. Upon disintegration of the coating, the core matrix provides extended release of budesonide in a time dependent manner.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_6f2572b7-d7cc-4220-8b84-a8f7f247d651">
+                     <id root="250346dc-e6fd-b148-e063-6394a90a1ca3"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <paragraph>Budesonide has a high glucocorticoid effect and a weak mineralocorticoid effect, and the affinity of budesonide to GCS receptors, which reflects the intrinsic potency of the drug, is about 200-fold that of cortisol and 15-fold that of prednisolone.</paragraph>
+                        <paragraph>Treatment with systemically active GCS, including UCERIS, is associated with a suppression of endogenous cortisol concentrations and an impairment of the hypothalamus-pituitary-adrenal (HPA) axis function. Markers, indirect and direct, of this are cortisol levels in plasma or urine and response to ACTH stimulation.</paragraph>
+                        <paragraph>In a study assessing the response to ACTH stimulation test in patients treated with UCERIS 9 mg once daily, the proportion of patients with abnormal response was 47% at 4 weeks and 79% at 8 weeks.</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_c6f02ae3-464a-4847-9c06-2747696abaf2">
+                     <id root="250346dc-e6fe-b148-e063-6394a90a1ca3"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Absorption</content>
+                        </paragraph>
+                        <paragraph>Following single oral administration of UCERIS 9 mg in healthy subjects, peak plasma concentration (C
+ 
+  <sub>max</sub>) was 1.35 ± 0.96 ng/mL, the time to peak concentration (T
+ 
+  <sub>max</sub>) on average was 13.3 ± 5.9 hours, although it varied across different individual patients, and the area under the plasma concentration time curve (AUC) was approximately 16.43 ± 10.52 ng·hr/mL. The pharmacokinetic parameters of UCERIS 9 mg have a high degree of variability among subjects. There was no accumulation of budesonide with respect to both AUC and C
+ 
+  <sub>max</sub>following 7 days of UCERIS 9 mg once daily dosing.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Food Effect</content>
+                        </paragraph>
+                        <paragraph>A food-effect study involving administration of UCERIS to healthy volunteers under fasting conditions and with a high-fat meal indicated that the C
+ 
+  <sub>max</sub>was decreased by 27% while there was no significant decrease in AUC. Additionally, a mean delay in absorption lag time of 2.4 hours was observed under fed conditions.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Distribution</content>
+                        </paragraph>
+                        <paragraph>The mean volume of distribution (V
+ 
+  <sub>SS</sub>) of budesonide varies between 2.2 and 3.9 L/kg in healthy subjects and in patients. Plasma protein binding is estimated to be 85 to 90% in the concentration range 1 to 230 nmol/L, independent of gender. The erythrocyte/plasma partition ratio at clinically relevant concentrations is about 0.8.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Elimination</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Metabolism</content>
+                        </paragraph>
+                        <paragraph>Following absorption, budesonide is subject to high first-pass metabolism (80-90%).
+ 
+  <content styleCode="italics">In vitro</content>experiments in human liver microsomes demonstrate that budesonide is rapidly and extensively biotransformed, mainly by CYP3A4, to its 2 major metabolites, 6β-hydroxy budesonide and 16α-hydroxy prednisolone. The glucocorticoid activity of these metabolites is negligible (&lt;1/100) in relation to that of the parent compound.
+ 
+  <content styleCode="italics">In vivo</content>investigations with intravenous doses in healthy subjects are in agreement with the
+ 
+  <content styleCode="italics">in vitro</content>findings and demonstrate that budesonide has a high plasma clearance, 0.9-1.8 L/min. These high plasma clearance values approach the estimated liver blood flow, and, accordingly, suggest that budesonide is a high hepatic clearance drug. The plasma elimination half-life, t
+ 
+  <sub>1/2</sub>, after administration of intravenous doses ranges between 2 and 3.6 hours.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Excretion</content>
+                        </paragraph>
+                        <paragraph>Budesonide is excreted in urine and feces in the form of metabolites. After oral as well as intravenous administration of micronized [
+ 
+  <sup>3</sup>H]-budesonide, approximately 60% of the recovered radioactivity is found in urine. The major metabolites, including 6β-hydroxy budesonide and 16α-hydroxy prednisolone, are mainly renally excreted, intact or in conjugated forms. No unchanged budesonide is detected in urine.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Specific Populations</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Patients with Renal Impairment</content>
+                        </paragraph>
+                        <paragraph>The pharmacokinetics of budesonide in patients with renal impairment have not been studied. Intact budesonide is not renally excreted, but metabolites are to a large extent, and might therefore reach higher levels in patients with impaired renal function. However, these metabolites have negligible corticosteroid activity as compared with budesonide (&lt;1/100).
+ 
+  <content styleCode="italics">Patients with Hepatic Impairment</content>
+                        </paragraph>
+                        <paragraph>In patients with liver cirrhosis, systemic availability of orally administered budesonide correlates with disease severity and is, on average, 2.5-fold higher compared with healthy controls. Patients with mild liver disease are minimally affected. Patients with severe liver dysfunction were not studied. Absorption parameters were not altered, and for the intravenous dose, no significant differences in CL or V
+ 
+  <sub>SS</sub>were observed.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Drug Interaction Studies</content>
+                        </paragraph>
+                        <paragraph>Budesonide is metabolized via CYP3A4. Potent inhibitors of CYP3A4 can increase the plasma levels of budesonide several-fold. Co-administration of ketoconazole results in an eight-fold increase in AUC of budesonide, compared to budesonide alone. Grapefruit juice, an inhibitor of gut mucosal CYP3A, approximately doubles the systemic exposure of oral budesonide. Conversely, induction of CYP3A4 can result in the lowering of budesonide plasma levels
+ 
+  <content styleCode="italics">[see Dosage and Administration (2) and Drug Interactions (7)].</content>Oral contraceptives containing ethinyl estradiol, which are also metabolized by CYP3A4, do not affect the pharmacokinetics of budesonide. Budesonide does not affect the plasma levels of oral contraceptives (i.e., ethinyl estradiol).
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_92293e1d-051f-47bd-97a3-56147f5d8a7f">
+               <id root="250346dc-e6ff-b148-e063-6394a90a1ca3"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20240601"/>
+               <component>
+                  <section ID="LINK_5c38cdd2-d964-49af-bc62-335856ff2667">
+                     <id root="250346dc-e700-b148-e063-6394a90a1ca3"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Carcinogenicity</content>
+                        </paragraph>
+                        <paragraph>Carcinogenicity studies with budesonide were conducted in rats and mice. In a two-year study in Sprague-Dawley rats, budesonide caused a statistically significant increase in the incidence of gliomas in male rats at an oral dose of 50 mcg/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). In addition, there were increased incidences of primary hepatocellular tumors in male rats at 25 mcg/kg (approximately 0.023 times the maximum recommended human dose on a body surface area basis) and above. No tumorigenicity was seen in female rats at oral doses up to 50 mcg/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). In an additional two-year study in male Sprague-Dawley rats, budesonide caused no gliomas at an oral dose of 50 mcg/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). However, it caused a statistically significant increase in the incidence of hepatocellular tumors at an oral dose of 50 mcg/kg (approximately 0.05 times the maximum recommended human dose on a body surface area basis). The concurrent reference glucocorticosteroids (prednisolone and triamcinolone acetonide) showed similar findings. In a 91-week study in mice, budesonide caused no treatment-related carcinogenicity at oral doses up to 200 mcg/kg (approximately 0.1 times the maximum recommended human dose on a body surface area basis).</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Mutagenesis</content>
+                        </paragraph>
+                        <paragraph>Budesonide was not genotoxic in the Ames test, the mouse lymphoma cell forward gene mutation (TK
+ 
+  <sup>+/-</sup>) test, the human lymphocyte chromosome aberration test, the
+ 
+  <content styleCode="italics">Drosophila melanogaster</content>sex-linked recessive lethality test, the rat hepatocycte unscheduled DNA synthesis (UDS) test and the mouse micronucleus test.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                        </paragraph>
+                        <paragraph>In rats, budesonide had no effect on fertility at subcutaneous doses up to 80 mcg/kg (approximately 0.07 times the maximum recommended human dose on a body surface area basis). However, it caused a decrease in prenatal viability and viability in pups at birth and during lactation, along with a decrease in maternal body weight gain, at subcutaneous doses of 20 mcg/kg (approximately 0.02 times the maximum recommended human dose on a body surface area basis) and above. No such effects were noted at 5 mcg/kg (approximately 0.005 times the maximum recommended human dose on a body surface area basis).</paragraph>
+                     </text>
+                     <effectiveTime value="20240601"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_89dd8205-991b-4fb7-ba3d-375a3a911c87">
+               <id root="250346dc-e701-b148-e063-6394a90a1ca3"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">Induction of Remission in Active, Mild to Moderate Ulcerative Colitis</content>
+                  </paragraph>
+                  <paragraph>Two similarly designed, randomized, double-blind, placebo-controlled studies were conducted in a total of 970 adult patients with active, mild to moderate ulcerative colitis (UC) which was defined as an Ulcerative Colitis Disease Activity Index (UCDAI of  ≥4 and ≤10).  Eight hundred ninety-nine of these patients had histology consistent with active UC; this was considered the primary analysis population. UCDAI is a four-component scale (total score of 0 to 12) that encompasses the clinical assessments of stool frequency, rectal bleeding, mucosal appearance and physician’s rating of disease activity (score of 0 to 3 for each of the components).</paragraph>
+                  <paragraph>The baseline median UCDAI score in both studies was 7.</paragraph>
+                  <paragraph>In Study 1, 56% of patients were male, and the median age was 42 years. In Study 2, 57% of patients were male, and the median age was 44 years. In Study 1, 50% of patients were Caucasian, 7% were African American, and 34% were Asian. In Study 2, more than 99% were Caucasian.</paragraph>
+                  <paragraph>Both studies compared UCERIS 9 mg and 6 mg with placebo and included an active reference arm (a mesalamine 2.4 g in Study 1 and a budesonide* 9 mg not approved for the treatment of UC in Study 2). The primary endpoint was induction of remission after 8 weeks of treatment. Remission was defined as a UCDAI score of ≤1, with subscores of 0 for rectal bleeding, stool frequency, and mucosal appearance and with a ≥1 point reduction in an endoscopy-only score. In both studies, UCERIS 9 mg extended-release tablets demonstrated superiority to placebo in inducing remission (Table 4).</paragraph>
+                  <table cellpadding="0pt" cellspacing="0pt" width="100%">
+                     <caption>Table 4: Induction of Remission in Studies 1 and 2 Treatment Group</caption>
+                     <col width="45%"/>
+                     <col width="28%"/>
+                     <col width="28%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="bottom">
+                              <paragraph>
+                                 <content styleCode="bold">Treatment Group</content>
+                              </paragraph>
+                           </td>
+                           <td align="center" styleCode="Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">Study 1</content>
+                                 <br/>
+                                 <content styleCode="bold">n/N (%)</content>
+                              </paragraph>
+                           </td>
+                           <td align="center" styleCode="Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">Study 2</content>
+                                 <br/>
+                                 <content styleCode="bold">n/N (%)</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top">
+                              <paragraph>UCERIS 9 mg</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>22/123 (17.9)</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>19/109 (17.4)</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top">
+                              <paragraph>UCERIS 6 mg</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>16/121 (13.2)</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>9/109 (8.3)</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top">
+                              <paragraph>Reference arm*</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>15/124 (12.1)</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>13/103 (12.6)</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top">
+                              <paragraph>Placebo</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>9/121 (7.4)</paragraph>
+                           </td>
+                           <td align="center" valign="top">
+                              <paragraph>4/89 (4.5)</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Botrule " valign="top">
+                              <paragraph>Treatment difference between UCERIS 9 mg and placebo (95% CI)
+     
+      <sup>†</sup>
+                              </paragraph>
+                           </td>
+                           <td align="center" styleCode="Botrule " valign="top">
+                              <paragraph>10.4% (2.2%, 18.7%)</paragraph>
+                           </td>
+                           <td align="center" styleCode="Botrule " valign="top">
+                              <paragraph>12.9% (4.6%, 21.3%)</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>The primary analysis population included only patients that had histology consistent with active UC.</paragraph>
+                  <paragraph>CI=Confidence Interval</paragraph>
+                  <paragraph>*The reference arm in Study 1 is a delayed release mesalamine 2.4 g; the reference arm in Study 2 is a budesonide 9 mg not approved for the treatment of UC.</paragraph>
+                  <paragraph>
+                     <sup>†</sup>p&lt;0.025 for UCERIS 9 mg vs. placebo in both Studies 1 and 2 based on the Chi-square test (alpha=0.025)
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_da5e1e4b-8839-4d36-91e4-012900e63b59">
+               <id root="250346dc-e702-b148-e063-6394a90a1ca3"/>
+               <code code="34093-5" codeSystem="2.16.840.1.113883.6.1" displayName="REFERENCES SECTION"/>
+               <title>15 REFERENCES</title>
+               <text>
+                  <paragraph>1. Rachmilewitz D. Coated mesalazine (5-aminosalicylic acid) versus sulphasalazine in the treatment of active ulcerative colitis: a randomised trial.
+ 
+  <content styleCode="italics">BMJ</content>. 1989;298:82-86.
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_b922f630-4b86-4fc1-88d4-b31d99b84536">
+               <id root="250346dc-e703-b148-e063-6394a90a1ca3"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph>UCERIS
+ 
+  <sup>®</sup>(budesonide) extended-release tablets 9 mg are white, round, biconvex tablets and debossed with “MX9”. They
+
+ </paragraph>
+                  <paragraph>are supplied as follows:</paragraph>
+                  <paragraph>NDC 68012-309-30 Bottles of 30 tablets</paragraph>
+                  <paragraph>Store at 25°C (77°F); excursions permitted to 15°C to 30°C (59°F to 86°F). [See USP Controlled Room Temperature].</paragraph>
+                  <paragraph>Keep container tightly closed. Protect from light and moisture.</paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_2a19308c-edca-4c1a-95c9-e31d7defa9e4">
+               <id root="250346dc-e704-b148-e063-6394a90a1ca3"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph>Advise the patient to read the FDA-approved patient labeling (Patient Information).</paragraph>
+                  <paragraph>Patients treated with UCERIS extended-release tablets should receive the following information and instructions. This information is intended to aid the patient in the safe and effective use of UCERIS. </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Hypercorticism and Adrenal Suppression</content>
+                  </paragraph>
+                  <paragraph>Advise patients that UCERIS extended-release tablets may cause systemic glucocorticosteroid effects of hypercorticism and adrenal suppression. Taper slowly from systemic corticosteroids if transferring to UCERIS extended-release tablets
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#_RefLINK_6f72117d-a6d2-4a0e-97d4-4a8b531">5.1</linkHtml>) and (
+  
+   <linkHtml href="#_RefLINK_1579b3a7-9fb4-4600-a6d7-ce693e9">5.2</linkHtml>)]
+ 
+  </content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Immunosuppression and Increased Risk of Infection</content>
+                  </paragraph>
+                  <paragraph>Advise patients to avoid exposure to people with varicella (chicken pox) or measles. Advise patients to inform their healthcare provider if they are exposed to varicella or measles or develop a new or worsening infection
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#_RefLINK_619a2e9b-eb18-4e62-91c8-42b2942">5.3</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Kaposi’s Sarcoma</content>
+                  </paragraph>
+                  <paragraph>Advise patients that Kaposi’s sarcoma has been reported in patients receiving corticosteroids for chronic conditions and to inform their healthcare provider if they experience signs or symptoms of Kaposi’s sarcoma
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#_RefLINK_619a2e9b-eb18-4e62-91c8-42b2942">5.4</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">How to Take UCERIS Extended-Release Tablets</content>
+                  </paragraph>
+                  <paragraph>Advise patients to swallow UCERIS extended-release tablets whole with water. Do not chew or crush. Avoid the consumption of grapefruit juice for the duration of UCERIS therapy
+ 
+  <content styleCode="italics">[see Dosage and Administration (2)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Pregnancy</content>
+                  </paragraph>
+                  <paragraph>Advise female patients that UCERIS may cause fetal harm and to inform their healthcare provider with a known or</paragraph>
+                  <paragraph>suspected pregnancy
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#_RefLINK_2a237d58-d73d-4fa6-b6eb-03ae942">8.1</linkHtml>)]
+ 
+  </content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Distributed by:</content>
+                  </paragraph>
+                  <paragraph>Salix Pharmaceuticals, a division of</paragraph>
+                  <paragraph>Bausch Health US, LLC</paragraph>
+                  <paragraph>Bridgewater, NJ 08807 USA</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Manufactured by:</content>
+                  </paragraph>
+                  <paragraph>Cosmo S.p.A.</paragraph>
+                  <paragraph>Milan, 20045 Italy</paragraph>
+                  <paragraph>By license of Cosmo Technologies Ltd., Dublin, Ireland</paragraph>
+                  <paragraph>Patented. See https://patents.salix.com for US patent information.</paragraph>
+                  <paragraph>UCERIS is a trademark of Salix Pharmaceuticals, Inc. or its affiliates.</paragraph>
+                  <paragraph>© 2024 Salix Pharmaceuticals, Inc. or its affiliates</paragraph>
+                  <table width="100%">
+                     <col width="50%"/>
+                     <col width="50%"/>
+                     <tbody>
+                        <tr>
+                           <td valign="top">
+                              <paragraph>9464204</paragraph>
+                           </td>
+                           <td valign="top"/>
+                        </tr>
+                     </tbody>
+                  </table>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_da9d8092-00f0-45a9-9b58-ee90651ed173">
+               <id root="250346dc-e705-b148-e063-6394a90a1ca3"/>
+               <code code="42230-3" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PATIENT PACKAGE INSERT SECTION"/>
+               <title>Patient Information</title>
+               <text>
+                  <table width="100%">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td align="center" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">PATIENT INFORMATION</content>
+                              </paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">UCERIS
+      
+       <sup>®</sup>(u SAIR us)
+     
+      </content>
+                              </paragraph>
+                              <paragraph>(budesonide)</paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">Extended-Release tablets</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">What are UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>UCERIS extended-release tablets are a prescription corticosteroid medicine used to help get active mild to moderate ulcerative colitis (UC) under control (induce remission).</item>
+                                 <item>It is not known if UCERIS extended-release tablets are safe and effective in children.</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">Who should not take UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>Do not take UCERIS extended-release tablets if:</paragraph>
+                              <list listType="unordered">
+                                 <item>you are allergic to budesonide or any of the ingredients in UCERIS extended-release tablets. See the end of this leaflet for a complete list of ingredients in UCERIS extended-release tablets.</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">What should I tell my healthcare provider before taking UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">Before you take UCERIS extended-release tablets tell your healthcare provider about all of your medical conditions, including if you:</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>have liver problems.</item>
+                                 <item>are planning to have surgery.</item>
+                                 <item>have chickenpox or measles or have recently been near anyone with chickenpox or measles.</item>
+                                 <item>have an infection, including fungal and threadworm (
+      
+       <content styleCode="italics">Strongyloides</content>) infections.
+     
+      </item>
+                                 <item>have or had a family history of diabetes, cataracts or glaucoma.</item>
+                                 <item>have or had tuberculosis.</item>
+                                 <item>have high blood pressure (hypertension).</item>
+                                 <item>have decreased bone mineral density (osteoporosis).</item>
+                                 <item>have stomach ulcers.</item>
+                                 <item>have malaria of the brain (cerebral malaria).</item>
+                                 <item>are pregnant or plan to become pregnant. UCERIS extended-release tablets may harm your unborn baby. Tell your healthcare provider if you are pregnant or think you are pregnant.</item>
+                                 <item>are breastfeeding or plan to breastfeed. UCERIS extended-release tablets can pass into your breast milk and may harm your baby. You and your healthcare provider should decide if you will take UCERIS extended-release tablets or breastfeed. You should not do both.</item>
+                              </list>
+                              <paragraph>
+                                 <content styleCode="bold">Tell your healthcare provider about all the medicines you take,</content>including prescription and over-the-counter medicines, vitamins, and herbal supplements. UCERIS extended-release tablets and other medicines may affect each other causing side effects.
+    
+     </paragraph>
+                              <paragraph>Especially tell your healthcare provider if you take another medicine that contains corticosteroids for other conditions, such as allergies or asthma. Know the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine.</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">How should I take UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>Take UCERIS extended-release tablets exactly as your healthcare provider tells you to take them.</item>
+                                 <item>Take UCERIS extended-release tablets 1 time each day in the morning with or without food.</item>
+                                 <item>Take UCERIS extended-release tablets whole with water. Do not chew, crush, or break UCERIS extended-release tablets before swallowing.</item>
+                                 <item>If you take too much of UCERIS extended-release tablets, call your healthcare provider right away or go to the nearest hospital emergency room.</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">What should I avoid while taking UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>Do not eat grapefruit or drink grapefruit juice while taking UCERIS extended-release tablets. Eating grapefruit or drinking grapefruit juice can increase the level of UCERIS extended-release tablets in your blood.</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">What are the possible side effects of UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>UCERIS extended-release tablets may cause serious side effects, including:</paragraph>
+                              <list listType="unordered">
+                                 <item>
+                                    <content styleCode="bold">Effects of having too much corticosteroid medicine in your blood (hypercorticism).</content>Long-time use of UCERIS extended-release tablets can cause you to have too much glucocorticosteroid medicine in your blood. Tell your healthcare provider if you have any of the following signs and symptoms of hypercorticism:
+     
+      </item>
+                                 <item>acne</item>
+                                 <item>bruise easily</item>
+                                 <item>rounding of your face (moon face)</item>
+                                 <item>ankle swelling</item>
+                                 <item>thicker or more hair on your body and face</item>
+                                 <item>a fatty pad or hump between your shoulders (buffalo hump)</item>
+                                 <item>pink or purple stretch marks on the skin of your abdomen, thighs, breasts and arms</item>
+                                 <item>
+                                    <content styleCode="bold">Adrenal suppression.</content>When UCERIS extended-release tablets are taken for a long period of time (chronic use), the adrenal glands do not make enough steroid hormones (adrenal suppression).
+     
+      </item>
+                                 <item>Tell your healthcare provider if you are under stress or have any symptoms of adrenal suppression during treatment with UCERIS extended-release tablets including:</item>
+                                 <item>tiredness</item>
+                                 <item>weakness</item>
+                                 <item>nausea</item>
+                                 <item>vomiting</item>
+                                 <item>low blood pressure</item>
+                                 <item>
+                                    <content styleCode="bold">Decreased ability of your body to fight infections (immunosuppression) and increased risk of infection.</content>
+                                 </item>
+                                 <item>Corticosteroid medicines, including UCERIS, lower the ability of your immune system to fight infections and increase the risk of infections caused by viruses, bacteria, fungi, protozoan, or certain parasites. Corticosteroid medicines, including UCERIS, can also:</item>
+                                 <item>make current infections worse</item>
+                                 <item>increase the risk of infections spreading (disseminated)</item>
+                                 <item>increase the risk of making infections active again or making infections worse that have not been active (latent)</item>
+                                 <item>hide (mask) some signs of infection</item>
+                                 <item>These infections can be mild but can be severe and lead to death. Your healthcare provider should check you closely for signs and symptoms of an infection while taking UCERIS. Tell your healthcare provider right away about any signs or symptoms of a new or worsening infection while taking UCERIS, including flu-like symptoms such as:</item>
+                                 <item>fever</item>
+                                 <item>chills</item>
+                                 <item>stomach area (abdominal) pain</item>
+                                 <item>aches</item>
+                                 <item>diarrhea</item>
+                                 <item>cough</item>
+                                 <item>pain</item>
+                                 <item>feeling tired</item>
+                                 <item>nausea and vomiting</item>
+                                 <item>Tuberculosis: If you have inactive (latent) tuberculosis, your tuberculosis may become active again while taking UCERIS. Your healthcare provider should check you closely for signs and symptoms of tuberculosis while taking UCERIS.</item>
+                                 <item>Chickenpox and measles: People taking corticosteroid medicines, including UCERIS, who have not had chickenpox or measles, should avoid contact with people who have these diseases. Tell your healthcare provider right away if you come in contact with anyone who has chickenpox or measles.</item>
+                                 <item>Hepatitis B virus (HBV) reactivation: If you are a carrier of HBV, the virus can become an active infection again while taking UCERIS. Your healthcare provider will test you for HBV before you start taking UCERIS.</item>
+                                 <item>Amebiasis: Inactive (latent) amebiasis may become an active infection while taking UCERIS. Your healthcare provider should check you for amebiasis before you start taking UCERIS in people who have spent time in the tropics or have unexplained diarrhea.</item>
+                                 <item>
+                                    <content styleCode="bold">Kaposi’s sarcoma.</content>Kaposi’s sarcoma has happened in people who received corticosteroid therapy, most often for treatment of long-lasting (chronic) conditions.
+     
+      </item>
+                                 <item>
+                                    <content styleCode="bold">Worsening of allergies.</content>If you take certain other corticosteroid medicines to treat allergies, switching to UCERIS extended-release tablets may cause your allergies to come back. These allergies may include eczema (a skin disease) or rhinitis (inflammation inside your nose). Tell your healthcare provider if any of your allergies become worse while taking UCERIS extended-release tablets.
+     
+      </item>
+                              </list>
+                              <paragraph>
+                                 <content styleCode="bold">The most common side effects of UCERIS extended-release tablets include:</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>headache</item>
+                                 <item>nausea</item>
+                                 <item>decreased blood</item>
+                                 <item>cortisol levels</item>
+                                 <item>stomach-area pain</item>
+                                 <item>tiredness</item>
+                                 <item>stomach or intestinal gas</item>
+                                 <item>bloating</item>
+                                 <item>acne</item>
+                                 <item>urinary tract infection</item>
+                                 <item>joint pain</item>
+                                 <item>constipation</item>
+                              </list>
+                              <paragraph>Tell your healthcare provider if you have any side effect that bothers you or that does not go away.</paragraph>
+                              <paragraph>These are not all the possible side effects of UCERIS extended-release tablets. For more information, ask your healthcare provider or pharmacist.</paragraph>
+                              <paragraph>Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">How should I store UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <list listType="unordered">
+                                 <item>Store UCERIS extended-release tablets at room temperature, 77°F (25°C); excursions permitted to 59°F to 86°F (15°C to 30°C).</item>
+                                 <item>Keep the bottle tightly closed to protect UCERIS extended-release tablets from light and moisture.</item>
+                              </list>
+                              <paragraph>
+                                 <content styleCode="bold">Keep UCERIS extended-release tablets and all medicines out of the reach of children.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">General information about the safe and effective use of UCERIS extended-release tablets.</content>
+                              </paragraph>
+                              <paragraph>Medicines are sometimes prescribed for purposes other than those listed in a Patient Information leaflet. Do not use UCERIS extended-release tablets for a condition for which it was not prescribed. Do not give UCERIS extended-release tablets to other people, even if they have the same symptoms you have. It may harm them.</paragraph>
+                              <paragraph>You can ask your healthcare provider or pharmacist for information about UCERIS extended-release tablets that is written for health professionals.</paragraph>
+                              <paragraph>For more information, go to www.UCERIS.com or call 1-800-321-4576.</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">What are the ingredients in UCERIS extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">Active ingredient:</content>budesonide
+    
+     </paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">Inactive ingredients:</content>stearic acid, lecithin, microcrystalline cellulose, hydroxypropyl cellulose, lactose, silicon dioxide, magnesium stearate, methacrylic acid copolymer types A and B, talc, triethyl citrate, and titanium dioxide.
+    
+     </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">Distributed by:</content>
+                              </paragraph>
+                              <paragraph>Salix Pharmaceuticals, a division of</paragraph>
+                              <paragraph>Bausch Health US, LLC</paragraph>
+                              <paragraph>Bridgewater, NJ 08807 USA</paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">Manufactured by:</content>
+                              </paragraph>
+                              <paragraph>Cosmo S.p.A.</paragraph>
+                              <paragraph>Milan, 20045 Italy</paragraph>
+                              <paragraph>By license of Cosmo Technologies Ltd., Dublin, Ireland</paragraph>
+                              <paragraph>Patented. See https://patents.salix.com for US patent information</paragraph>
+                              <paragraph>UCERIS is a trademark of Salix Pharmaceuticals, Inc. or its affiliates.</paragraph>
+                              <paragraph>© 2024 Salix Pharmaceuticals, Inc. or its affiliates</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>This Patient Information has been approved by the U.S. Food and Drug Administration. Revised: 06/2024</paragraph>
+               </text>
+               <effectiveTime value="20240601"/>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_f3491288-71ca-4e55-ad33-51dd34ad91f9">
+               <id root="250346dc-e706-b148-e063-6394a90a1ca3"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PRINCIPAL DISPLAY PANEL</title>
+               <text>
+                  <paragraph> PACKAGE LABEL – PRINCIPAL DISPLAY PANEL 9 mg</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">NDC</content>68012-309-30
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx only</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">UCERIS®</content>
+                  </paragraph>
+                  <paragraph>(budesonide) extended-release tablets</paragraph>
+                  <paragraph>9 mg</paragraph>
+                  <paragraph>Swallow tablet whole, do not chew or break.</paragraph>
+                  <paragraph>30 Tablets</paragraph>
+                  <paragraph>Salix 
+  <br/>
+                  </paragraph>
+                  <renderMultiMedia ID="id-579600588" referencedObject="ID_4b242c15-667d-434a-b7a1-2e81e90a5339"/>
+               </text>
+               <effectiveTime value="20240601"/>
+               <component>
+                  <observationMedia ID="ID_4b242c15-667d-434a-b7a1-2e81e90a5339">
+                     <text>label</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="image-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

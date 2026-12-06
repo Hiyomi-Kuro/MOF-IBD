@@ -1,0 +1,91 @@
+{
+  "status": "PASS_OPENPYXL_REEXPORT_ONLY",
+  "input_workbooks_unchanged": true,
+  "limitations": [
+    "This is a re-export of an already completed XLSX, not a replacement for building from CSV/data definitions.",
+    "openpyxl preserves formula text but does not calculate formulas or write formula cached results.",
+    "The exported workbook requests recalculation when opened by a spreadsheet application."
+  ],
+  "workbooks": [
+    {
+      "source": "08_实验研究设计\\UPA质量平衡空白工作簿.xlsx",
+      "source_sha256": "3b48c99d49f03c88fec746f4ca0dd698904513336fe45e45a39aa88cdeae87ba",
+      "output": "90_临时文件\\V8_python_reexport_packagecheck_2026-10-24\\UPA质量平衡空白工作簿.xlsx",
+      "output_sha256": "a9083b968c4d6cc5b684686e4c3fd69a7e074fab8bbe86c026cf39dead79fb2e",
+      "output_bytes": 156351,
+      "sheetnames": [
+        "样本清单",
+        "分相汇总",
+        "样本结果",
+        "原始进样",
+        "标准曲线"
+      ],
+      "sheet_count": 5,
+      "formula_count": 3800,
+      "formula_values_and_workbook_structure_match_source": true,
+      "zip_xml_integrity": {
+        "temporary_file": {
+          "status": "PASS",
+          "xml_relationship_member_count": 23
+        },
+        "published_file": {
+          "status": "PASS",
+          "xml_relationship_member_count": 23
+        }
+      },
+      "blank_result_evidence": {
+        "formula_caches_blank": true,
+        "样本清单!A2:P101": {
+          "blank": true,
+          "nonblank_count": 0
+        },
+        "分相汇总!A2:S501": {
+          "blank": true,
+          "nonblank_count": 0
+        },
+        "原始进样!A2:U201": {
+          "blank": true,
+          "nonblank_count": 0
+        },
+        "标准曲线!A2:F101": {
+          "blank": true,
+          "nonblank_count": 0
+        },
+        "nonblank_formula_cache_count": 0
+      },
+      "openpyxl_version": "3.1.5",
+      "formula_recalculation": "not performed by openpyxl; workbook set to recalculate on open"
+    },
+    {
+      "source": "08_实验研究设计\\胃肠释放与浸出矩阵.xlsx",
+      "source_sha256": "69bf4f333a3179a922e70d9c8bb3d9d6c8c62928ea54918084246b01300b6b87",
+      "output": "90_临时文件\\V8_python_reexport_packagecheck_2026-10-24\\胃肠释放与浸出矩阵.xlsx",
+      "output_sha256": "500f01fd770e86264cb935ffdb6243379418e17c32b72d187993f32ca5b789c2",
+      "output_bytes": 79243,
+      "sheetnames": [
+        "释放矩阵",
+        "浸出矩阵",
+        "条件冻结"
+      ],
+      "sheet_count": 3,
+      "formula_count": 0,
+      "formula_values_and_workbook_structure_match_source": true,
+      "zip_xml_integrity": {
+        "temporary_file": {
+          "status": "PASS",
+          "xml_relationship_member_count": 17
+        },
+        "published_file": {
+          "status": "PASS",
+          "xml_relationship_member_count": 17
+        }
+      },
+      "blank_result_evidence": {
+        "formula_caches_blank": true
+      },
+      "openpyxl_version": "3.1.5",
+      "formula_recalculation": "not performed by openpyxl; workbook set to recalculate on open"
+    }
+  ]
+}
+EXIT_CODE=0

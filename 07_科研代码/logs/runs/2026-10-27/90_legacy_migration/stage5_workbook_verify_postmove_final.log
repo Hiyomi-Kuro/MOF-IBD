@@ -1,0 +1,23 @@
+[
+  {
+    "path": "D:/Download/Codex/MOF_IBD/08_实验研究设计/UPA质量平衡空白工作簿.xlsx",
+    "sheets": "{\"kind\":\"sheet\",\"id\":\"ws/c9bzq2\",\"name\":\"样本清单\",\"index\":0,\"range\":\"A1:R1\",\"address\":\"A1:R1\"}\n{\"kind\":\"sheet\",\"id\":\"ws/b1bm6p\",\"name\":\"分相汇总\",\"index\":1,\"range\":\"A1:W1\",\"address\":\"A1:W1\"}\n{\"kind\":\"sheet\",\"id\":\"ws/etj60u\",\"name\":\"样本结果\",\"index\":2,\"range\":\"A1:P4\",\"address\":\"A1:P4\"}\n{\"kind\":\"sheet\",\"id\":\"ws/cobo04\",\"name\":\"原始进样\",\"index\":3,\"range\":\"A1:U1\",\"address\":\"A1:U1\"}\n{\"kind\":\"sheet\",\"id\":\"ws/175513\",\"name\":\"标准曲线\",\"index\":4,\"range\":\"A1:F1\",\"address\":\"A1:F1\"}",
+    "formulasSurviveExportImport": true,
+    "formulaErrors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+    "resultTemplateValuesBlank": true
+  },
+  {
+    "path": "D:/Download/Codex/MOF_IBD/08_实验研究设计/胃肠释放与浸出矩阵.xlsx",
+    "sheetNames": [
+      "释放矩阵",
+      "浸出矩阵",
+      "条件冻结"
+    ],
+    "releaseRows": 25,
+    "leachingRows": 67,
+    "plannedOnly": true,
+    "rawResultsBlank": true,
+    "formulaErrors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  }
+]
+VERIFY_EXIT_CODE=0

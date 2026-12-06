@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 44623998,
+        "MolecularFormula": "C26H26F3NO3",
+        "MolecularWeight": "457.5",
+        "SMILES": "C1CCC(C1)C2=C(C=C(C=C2)COC3=CC4=C(C=C3)NC5=C4CC[C@@H]5CC(=O)O)C(F)(F)F",
+        "ConnectivitySMILES": "C1CCC(C1)C2=C(C=C(C=C2)COC3=CC4=C(C=C3)NC5=C4CCC5CC(=O)O)C(F)(F)F",
+        "InChIKey": "MVGWUTBTXDYMND-QGZVFWFLSA-N",
+        "IUPACName": "2-[(3R)-7-[[4-cyclopentyl-3-(trifluoromethyl)phenyl]methoxy]-1,2,3,4-tetrahydrocyclopenta[b]indol-3-yl]acetic acid",
+        "XLogP": 6.4,
+        "ExactMass": "457.18647818",
+        "TPSA": 62.3,
+        "Complexity": 695,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 6,
+        "HeavyAtomCount": 33
+      }
+    ]
+  }
+}

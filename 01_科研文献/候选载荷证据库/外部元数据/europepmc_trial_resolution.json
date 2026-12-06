@@ -1,0 +1,407 @@
+{
+  "UPA_UC_Lancet2022": {
+    "query_title": "Upadacitinib as induction and maintenance therapy for moderately to severely active ulcerative colitis",
+    "hits": [
+      {
+        "pmid": "35644166",
+        "doi": "10.1016/s0140-6736(22)00581-5",
+        "title": "Upadacitinib as induction and maintenance therapy for moderately to severely active ulcerative colitis: results from three phase 3, multicentre, double-blind, randomised trials.",
+        "journal": null,
+        "pubYear": "2022",
+        "pubType": null
+      },
+      {
+        "pmid": "42709323",
+        "doi": "10.1007/s12325-026-03757-3",
+        "title": "Comparative Cost-Effectiveness of Advanced Treatment Sequences for Moderately to Severely Active Ulcerative Colitis in Japan.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "Stratified by baseline corticosteroid use: which advanced therapy works best for whom in ulcerative colitis?",
+        "journal": null,
+        "pubYear": null,
+        "pubType": null
+      },
+      {
+        "pmid": "42613995",
+        "doi": "10.1111/jgh.70634",
+        "title": "Efficacy, Safety, and Pharmacokinetics of Upadacitinib Among Patients in East Asia With Moderately to Severely Active Ulcerative Colitis: A Post Hoc Subanalysis of Randomized Phase 3 Studies.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42909122",
+        "doi": "10.3389/fphar.2026.1948258",
+        "title": "Biologic and small-molecule therapies for inflammatory bowel disease: mechanisms, comparative evidence and the emerging pipeline.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      }
+    ]
+  },
+  "UPA_CD_NEJM2023": {
+    "query_title": "Upadacitinib induction and maintenance therapy for Crohn's disease",
+    "hits": [
+      {
+        "pmid": "37224198",
+        "doi": "10.1056/nejmoa2212728",
+        "title": "Upadacitinib Induction and Maintenance Therapy for Crohn's Disease.",
+        "journal": null,
+        "pubYear": "2023",
+        "pubType": null
+      },
+      {
+        "pmid": "43032779",
+        "doi": "10.14309/crj.0000000000002407",
+        "title": "Advanced Combination Therapy for Pediatric Isolated Upper Gastrointestinal Crohn's Disease.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42979323",
+        "doi": "10.1093/crocol/otag111",
+        "title": "Real-world success of de-escalating upadacitinib induction dosing in ulcerative colitis is predicted by steroid-free clinical and biochemical remission, not induction duration.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42669112",
+        "doi": "10.1007/s00535-026-02509-y",
+        "title": "Efficacy and safety of upadacitinib for Crohn's disease in patients in East Asia: a post hoc analysis of randomized phase 3 studies.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42768926",
+        "doi": "10.1093/ecco-jcc/jjag125",
+        "title": "Upadacitinib treatment in pediatric Crohn's disease: 52-week outcomes of an international multicenter retrospective cohort study from the pediatric IBD Porto Group of ESPGHAN.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      }
+    ]
+  },
+  "TOFA_UC_NEJM2017": {
+    "query_title": "Tofacitinib as induction and maintenance therapy for ulcerative colitis",
+    "hits": [
+      {
+        "pmid": "28767341",
+        "doi": "10.1056/nejmc1707500",
+        "title": "Tofacitinib as Induction and Maintenance Therapy for Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2017",
+        "pubType": null
+      },
+      {
+        "pmid": "28770978",
+        "doi": "10.1056/nejmc1707500",
+        "title": "Tofacitinib as Induction and Maintenance Therapy for Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2017",
+        "pubType": null
+      },
+      {
+        "pmid": "28467869",
+        "doi": "10.1056/nejmoa1606910",
+        "title": "Tofacitinib as Induction and Maintenance Therapy for Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2017",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "Stratified by baseline corticosteroid use: which advanced therapy works best for whom in ulcerative colitis?",
+        "journal": null,
+        "pubYear": null,
+        "pubType": null
+      },
+      {
+        "pmid": "42421608",
+        "doi": "10.3238/arztebl.m2026.0128",
+        "title": "Refractory Chronic Inflammatory Bowel Disease in Childhood and Adolescence: Options in Primary Non-Response or Secondary Treatment Failure.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      }
+    ]
+  },
+  "OZANIMOD_UC_NEJM2021": {
+    "query_title": "Ozanimod as induction and maintenance therapy for ulcerative colitis",
+    "hits": [
+      {
+        "pmid": "34587385",
+        "doi": "10.1056/nejmoa2033617",
+        "title": "Ozanimod as Induction and Maintenance Therapy for Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2021",
+        "pubType": null
+      },
+      {
+        "pmid": "42909122",
+        "doi": "10.3389/fphar.2026.1948258",
+        "title": "Biologic and small-molecule therapies for inflammatory bowel disease: mechanisms, comparative evidence and the emerging pipeline.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42421608",
+        "doi": "10.3238/arztebl.m2026.0128",
+        "title": "Refractory Chronic Inflammatory Bowel Disease in Childhood and Adolescence: Options in Primary Non-Response or Secondary Treatment Failure.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42429193",
+        "doi": "10.1097/meg.0000000000003240",
+        "title": "Comparative efficacy of advanced therapies in biological-exposed ulcerative colitis - a network meta-analysis of randomized trials.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42614656",
+        "doi": "10.3389/fgstr.2026.1860608",
+        "title": "Therapeutic drug monitoring with non-anti-TNF advanced therapies in inflammatory bowel disease: current and evolving paradigms.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      }
+    ]
+  },
+  "ETRASIMOD_UC_Lancet2023": {
+    "query_title": "Etrasimod as induction and maintenance therapy for ulcerative colitis ELEVATE",
+    "hits": [
+      {
+        "pmid": "36871574",
+        "doi": "10.1016/s0140-6736(23)00061-2",
+        "title": "Etrasimod as induction and maintenance therapy for ulcerative colitis (ELEVATE): two randomised, double-blind, placebo-controlled, phase 3 studies.",
+        "journal": null,
+        "pubYear": "2023",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "Stratified by baseline corticosteroid use: which advanced therapy works best for whom in ulcerative colitis?",
+        "journal": null,
+        "pubYear": null,
+        "pubType": null
+      },
+      {
+        "pmid": "42936731",
+        "doi": "10.7759/cureus.116966",
+        "title": "The Efficacy and Safety of Etrasimod for the Induction and Maintenance of Remission in Moderate to Severe Ulcerative Colitis: An Updated Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42523912",
+        "doi": "10.1177/17562848261470909",
+        "title": "The efficacy and safety of etrasimod as a first-line advanced therapy for ulcerative colitis: prespecified and post hoc subgroup data from the ELEVATE UC clinical program.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "42421608",
+        "doi": "10.3238/arztebl.m2026.0128",
+        "title": "Refractory Chronic Inflammatory Bowel Disease in Childhood and Adolescence: Options in Primary Non-Response or Secondary Treatment Failure.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      }
+    ]
+  },
+  "BUDESONIDE_MMX_UC_CORE1": {
+    "query_title": "Once-daily budesonide MMX extended-release tablets induce remission mild to moderate ulcerative colitis CORE I",
+    "hits": [
+      {
+        "pmid": "40523395",
+        "doi": "10.1055/a-2596-8934",
+        "title": "From guidelines to evidence-based practice - A German perspective on mesalazine as first-line therapy for mild-to-moderate ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2025",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "Abstract",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "30576644",
+        "doi": "10.1053/j.gastro.2018.12.009",
+        "title": "AGA Clinical Practice Guidelines on the Management of Mild-to-Moderate Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2019",
+        "pubType": null
+      },
+      {
+        "pmid": "27157244",
+        "doi": "10.1080/14656566.2016.1183648",
+        "title": "Budesonide for the treatment of ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2016",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "UEG Week 2024 Poster Presentations",
+        "journal": null,
+        "pubYear": "2024",
+        "pubType": null
+      }
+    ]
+  },
+  "BUDESONIDE_MMX_UC_CORE2": {
+    "query_title": "Budesonide MMX induction remission mild to moderate ulcerative colitis CORE II",
+    "hits": [
+      {
+        "pmid": "42452575",
+        "doi": "10.3390/jcm15135115",
+        "title": "Efficacy and Safety of Oral Prednisolone and Budesonide MMX for Outpatient Induction Therapy in Active Ulcerative Colitis: A Multicenter Retrospective Cohort Study.",
+        "journal": null,
+        "pubYear": "2026",
+        "pubType": null
+      },
+      {
+        "pmid": "40523395",
+        "doi": "10.1055/a-2596-8934",
+        "title": "From guidelines to evidence-based practice - A German perspective on mesalazine as first-line therapy for mild-to-moderate ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2025",
+        "pubType": null
+      },
+      {
+        "pmid": "41822736",
+        "doi": "10.3389/fgstr.2024.1335380",
+        "title": "The continuing value of mesalazine as first-line therapy for patients with moderately active ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2024",
+        "pubType": null
+      },
+      {
+        "pmid": "37538282",
+        "doi": "10.5114/pg.2023.129413",
+        "title": "Assessment of the effectiveness of Budesonide MMX<sup>®</sup> for active, mild-to-moderate ulcerative colitis in the Polish sub-group of the CORE Practice prospective multi-centre observational study.",
+        "journal": null,
+        "pubYear": "2023",
+        "pubType": null
+      },
+      {
+        "pmid": "37538919",
+        "doi": "10.1177/17562848231188549",
+        "title": "Efficacy and safety of oral beclomethasone dipropionate and budesonide MMX <i>versus</i> 5-aminosalicylates or placebo in ulcerative colitis: a systematic review and meta-analysis.",
+        "journal": null,
+        "pubYear": "2023",
+        "pubType": null
+      }
+    ]
+  },
+  "MESALAMINE_ASCEND": {
+    "query_title": "Delayed-release oral mesalamine 4.8 g/day 800 mg tablets compared with 2.4 g/day moderately active ulcerative colitis ASCEND",
+    "hits": [
+      {
+        "pmid": "32646198",
+        "doi": "10.5217/ir.2019.09176",
+        "title": "Colitis and Crohn's Foundation (India) consensus statements on use of 5-aminosalicylic acid in inflammatory bowel disease.",
+        "journal": null,
+        "pubYear": "2020",
+        "pubType": null
+      },
+      {
+        "pmid": "32786164",
+        "doi": "10.1002/14651858.cd000543.pub5",
+        "title": "Oral 5-aminosalicylic acid for induction of remission in ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2020",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "UEG Week 2024 Moderated Posters",
+        "journal": null,
+        "pubYear": "2024",
+        "pubType": null
+      },
+      {
+        "pmid": "27101467",
+        "doi": "10.1002/14651858.cd000543.pub4",
+        "title": "Oral 5-aminosalicylic acid for induction of remission in ulcerative colitis.",
+        "journal": null,
+        "pubYear": "2016",
+        "pubType": null
+      },
+      {
+        "pmid": null,
+        "doi": null,
+        "title": "UEG Week 2023 Oral Presentations",
+        "journal": null,
+        "pubYear": "2023",
+        "pubType": null
+      }
+    ]
+  },
+  "BUDESONIDE_CD_NEJM1994": {
+    "query_title": "Oral budesonide for active Crohn's disease Greenberg",
+    "hits": [
+      {
+        "pmid": "31559263",
+        "doi": "10.1159/000501004",
+        "title": "Predictors of Inadequate Response to Budesonide Multimatrix in Real-World Patients with Ulcerative Colitis.",
+        "journal": null,
+        "pubYear": "2019",
+        "pubType": null
+      },
+      {
+        "pmid": "29922676",
+        "doi": "10.1159/000484047",
+        "title": "Efficacy and Safety of Oral Budesonide in Patients with Active Crohn's Disease in Japan: A Multicenter, Double-Blind, Randomized, Parallel-Group Phase 3 Study.",
+        "journal": null,
+        "pubYear": "2018",
+        "pubType": null
+      },
+      {
+        "pmid": "29057539",
+        "doi": "10.1111/bcp.13456",
+        "title": "Comparative safety of systemic and low-bioavailability steroids in inflammatory bowel disease: Systematic review and network meta-analysis.",
+        "journal": null,
+        "pubYear": "2018",
+        "pubType": null
+      },
+      {
+        "pmid": "26039678",
+        "doi": "10.1002/14651858.cd000296.pub4",
+        "title": "Budesonide for induction of remission in Crohn's disease.",
+        "journal": null,
+        "pubYear": "2015",
+        "pubType": null
+      },
+      {
+        "pmid": "30656288",
+        "doi": "10.1093/jcag/gwy018",
+        "title": "Budesonide for the Induction and Maintenance of Remission in Crohn's Disease: Systematic Review and Meta-Analysis for the Cochrane Collaboration.",
+        "journal": null,
+        "pubYear": "2018",
+        "pubType": null
+      }
+    ]
+  }
+}

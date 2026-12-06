@@ -1,0 +1,14 @@
+V8 MOF-5 independent method-reference regression — 2026-10-24
+
+Command:
+python .\07_科研代码\scripts\run_zeopp_open_framework.py --cif .\04_MOF_MCOF\结构文件\新获原始文献结构\MOF-5_COD-1516287_280K_original.cif --model-record .\04_MOF_MCOF\结构文件\新获原始文献结构\MOF-5_COD-1516287_model_record.json --outdir .\04_MOF_MCOF\孔道分析\V8_MOF5_method_regression_20261024 --prefix MOF5_280K --radius-file .\04_MOF_MCOF\孔道分析\MOF5_CCDC_radii.rad --radius-description "Pinned Zeo++ CCDC table: H 1.09, C 1.70, O 1.52, Zn 1.39 A" --area-samples 200000 --volume-samples 500000 --psd-samples 50000
+
+Top-level exit code: 0.
+Result: PASS_REAL_OPEN_FRAMEWORK_MODEL_METHOD_VALIDATION_WITH_CELL_COMPOSITION_NORMALIZATION.
+Zeo++ subcommands: 11; exit codes: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.
+Input CIF SHA-256: 4da88094b25093673f33a8bce2705eabd1e03732d58f5b2fbc63e5057e93e2bd.
+Zeo++ binary SHA-256: 1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663.
+Pinned Zeo++ source commit: e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9.
+Radius file SHA-256: f5e64ac85e58459f653b2756d0dbe84be2df2c36fd223e709ea44c38fe209ceb.
+V7/V8 raw outputs and source metadata are byte-identical for all 11 run products.
+This is an independent MOF-5 method regression, not a project-candidate pore result or sample-specific measurement.

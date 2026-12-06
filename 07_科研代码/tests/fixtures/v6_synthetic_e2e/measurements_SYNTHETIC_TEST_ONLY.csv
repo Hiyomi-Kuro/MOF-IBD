@@ -1,0 +1,7 @@
+﻿sample_id,fraction_id,fraction_class,analyte,analyte_role,analyte_kind,quantitation_basis,measurement_status,technical_replicate_id,concentration_value,concentration_unit,concentration_sd,peak_area,area_sd,dilution_factor,dilution_factor_sd,fraction_volume_ml,fraction_volume_unit,fraction_volume_sd_ml,fraction_volume_sd_unit,lod_value,lod_unit,loq_value,loq_unit,upa_equivalent_factor,quality_note
+SYN_V6_001,bound_solid,bound_solid,UPA,parent,drug_parent,peak_area,measured,T1,,,,48100,10,10,0.1,50,mL,0.1,,,,0.5,µg/mL,1,SYNTHETIC_TEST_ONLY direct extract
+SYN_V6_001,loading_supernatant,supernatant,UPA,parent,drug_parent,concentration,measured,T1,250,mg/L,0.5,,,1,,20,mL,,,,,10,mg/L,1,SYNTHETIC_TEST_ONLY
+SYN_V6_001,wash_01,wash,UPA,parent,drug_parent,concentration,measured,T1,150,µg/mL,0.2,,,1,,10,mL,,,,,0.5,µg/mL,1,SYNTHETIC_TEST_ONLY
+SYN_V6_001,precipitate,precipitate,UPA,parent,drug_parent,concentration,measured,T1,100,mg/L,0.5,,,1,,3,mL,,,,,5,mg/L,1,SYNTHETIC_TEST_ONLY
+SYN_V6_001,filter_rinse,filter_rinse,UPA,parent,drug_parent,concentration,below_loq,T1,,,,,,1,,2,mL,,,,,5,µg/L,1,SYNTHETIC_TEST_ONLY censored upper bound
+SYN_V6_001,vessel_rinse,vessel_rinse,UPA,parent,drug_parent,concentration,measured,T1,50,mg/L,0.5,,,1,,2,mL,,,,,5,mg/L,1,SYNTHETIC_TEST_ONLY

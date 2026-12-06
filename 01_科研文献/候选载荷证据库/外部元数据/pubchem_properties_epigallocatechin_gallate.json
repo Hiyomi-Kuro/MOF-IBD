@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 65064,
+        "MolecularFormula": "C22H18O11",
+        "MolecularWeight": "458.4",
+        "SMILES": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+        "ConnectivitySMILES": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+        "InChIKey": "WMBWREPUVVBILR-WIYYLYMNSA-N",
+        "IUPACName": "[(2R,3R)-5,7-dihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2H-chromen-3-yl] 3,4,5-trihydroxybenzoate",
+        "XLogP": 1.2,
+        "ExactMass": "458.08491139",
+        "TPSA": 197,
+        "Complexity": 667,
+        "HBondDonorCount": 8,
+        "HBondAcceptorCount": 11,
+        "RotatableBondCount": 4,
+        "HeavyAtomCount": 33
+      }
+    ]
+  }
+}

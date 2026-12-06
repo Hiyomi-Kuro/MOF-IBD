@@ -1,0 +1,15 @@
+test_clash_checker (test_phase4_core.Phase4CoreTests.test_clash_checker) ... ok
+test_disordered_structure_is_rejected (test_phase4_core.Phase4CoreTests.test_disordered_structure_is_rejected) ... ok
+test_fractional_wrapping_and_periodic_distance (test_phase4_core.Phase4CoreTests.test_fractional_wrapping_and_periodic_distance) ... ok
+test_idealized_speciation_covers_required_gi_pH_scenarios (test_phase4_core.Phase4CoreTests.test_idealized_speciation_covers_required_gi_pH_scenarios) ... ok
+test_output_integrity_for_audit (test_phase4_core.Phase4CoreTests.test_output_integrity_for_audit) ... ok
+test_periodic_clash_checker_with_synthetic_cubic_fixture (test_phase4_core.Phase4CoreTests.test_periodic_clash_checker_with_synthetic_cubic_fixture) ... ok
+test_real_cif_audit_reproducibility_and_source_hash (test_phase4_core.Phase4CoreTests.test_real_cif_audit_reproducibility_and_source_hash) ... ok
+test_upa_conformer_seed_reproducibility (test_phase4_core.Phase4CoreTests.test_upa_conformer_seed_reproducibility) ... ok
+test_upa_structure_and_stereochemistry (test_phase4_core.Phase4CoreTests.test_upa_structure_and_stereochemistry) ... ok
+test_zeopp_result_units_and_columns (test_phase4_core.Phase4CoreTests.test_zeopp_result_units_and_columns) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.795s
+
+OK

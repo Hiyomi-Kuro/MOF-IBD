@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 5280343,
+        "MolecularFormula": "C15H10O7",
+        "MolecularWeight": "302.23",
+        "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+        "ConnectivitySMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+        "InChIKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+        "IUPACName": "2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",
+        "XLogP": 1.5,
+        "ExactMass": "302.04265265",
+        "TPSA": 127,
+        "Complexity": 488,
+        "HBondDonorCount": 5,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 1,
+        "HeavyAtomCount": 22
+      }
+    ]
+  }
+}

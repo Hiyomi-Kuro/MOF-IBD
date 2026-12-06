@@ -1,0 +1,14 @@
+{
+  "query_start_local": "2026-10-23T18:50:00.0000000",
+  "query_end_local": "2026-10-23T18:59:36.1085158+08:00",
+  "application_log": {
+    "LogName": "Application",
+    "IsEnabled": true,
+    "RecordCount": 32997,
+    "LogFilePath": "%SystemRoot%\\System32\\Winevt\\Logs\\Application.evtx"
+  },
+  "application_log_query_error": null,
+  "matching_events": [],
+  "matching_event_count": 0,
+  "query_errors": []
+}

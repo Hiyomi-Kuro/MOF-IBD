@@ -1,0 +1,4752 @@
+{
+  "schema_version": "1.0",
+  "source_name": "SI-structures/01 periodic MOF-808 models/XII.cif",
+  "source_sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e",
+  "parsed_model_sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e",
+  "model_id": "YANG2021_MOF808_PRISTINE_XII",
+  "model_group": "Yang2021 pristine periodic model",
+  "source_doi": "10.1039/D1MA00330E",
+  "ccdc_accession": "NOT_APPLICABLE",
+  "data_blocks": [
+    {
+      "data_block": "mof808",
+      "tag_count": 16,
+      "has_atom_site_label": true
+    }
+  ],
+  "selected_data_block": "mof808",
+  "cif_tags": {
+    "_symmetry_space_group_name_H-M": "P 1"
+  },
+  "derived_transform": {
+    "status": "NOT_REQUIRED",
+    "changed_lines": [],
+    "derived_relative_path": "04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\XII.cif",
+    "derived_sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e"
+  },
+  "deep_cif_audit": {
+    "input": {
+      "file": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\XII.cif",
+      "sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e",
+      "bytes": 29151,
+      "data_block": "mof808",
+      "source_doi": null
+    },
+    "software": {
+      "gemmi": "0.7.5",
+      "python": "3.12.10"
+    },
+    "reported_composition": null,
+    "unit_cell": {
+      "a_A": 24.957,
+      "b_A": 24.988,
+      "c_A": 24.95,
+      "alpha_deg": 59.64,
+      "beta_deg": 59.76,
+      "gamma_deg": 59.66,
+      "volume_A3_calculated_from_cell": 10923.856762260553,
+      "reported_volume_A3": 10923.9,
+      "space_group_hm": "P 1",
+      "space_group_number": null
+    },
+    "asymmetric_unit": {
+      "site_rows": 336,
+      "element_row_counts": {
+        "O": 136,
+        "Zr": 24,
+        "C": 96,
+        "H": 80
+      },
+      "partial_occupancy_rows": 0,
+      "occupancy_min": 1.0,
+      "occupancy_max": 1.0,
+      "disorder_group_labels": [],
+      "fractional_coordinate_rows_outside_unit_interval": []
+    },
+    "symmetry_expansion": {
+      "site_count_including_disorder_alternatives": 336,
+      "element_site_counts_including_alternatives": {
+        "O": 136,
+        "Zr": 24,
+        "C": 96,
+        "H": 80
+      },
+      "expanded_disorder_group_site_counts": {
+        "0": 336
+      },
+      "occupancy_weighted_atoms_per_conventional_cell": {
+        "C": 96.0,
+        "H": 80.0,
+        "O": 136.0,
+        "Zr": 24.0
+      },
+      "warning": "Symmetry expansion replicates listed alternatives; occupancy weighting does not create a unique ordered framework model."
+    },
+    "coordination_diagnostics": {
+      "reported_geom_bond_table_present": false,
+      "reported_Zr_O_bond_records": [],
+      "reported_Zr_O_distance_range_A": null,
+      "nearest_expanded_Zr_to_O_distance_range_A_diagnostic_only": [
+        2.0459597185073597,
+        2.0620700347677934
+      ],
+      "formal_atom_charge_tags_present": true,
+      "formal_charge_and_node_capping_validated": false,
+      "framework_periodic_connectivity_validated": false
+    },
+    "guest_solvent_assessment": {
+      "explicit_guest_or_solvent_component_assignment_found": false,
+      "status": "unresolved",
+      "reason": "The CIF contains highly partial O/C sites and disorder, but this audit did not infer solvent identities from positions alone."
+    },
+    "pore_calculation_readiness": {
+      "eligible": true,
+      "reasons": [],
+      "final_decision": "ELIGIBLE_FOR_TOOL_BENCHMARK"
+    },
+    "scope": "Reproducible crystallographic diagnostic audit; not an ordered structure repair, bond-graph validation, charge validation, solvent assignment, or PLD/LCD calculation."
+  },
+  "asu_atom_sites": [
+    {
+      "label": "O1",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15216,
+        0.20112,
+        0.17412
+      ]
+    },
+    {
+      "label": "O2",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22437,
+        0.16507,
+        0.06755
+      ]
+    },
+    {
+      "label": "O3",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.95077,
+        0.40328,
+        0.45939
+      ]
+    },
+    {
+      "label": "O4",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.91393,
+        0.47578,
+        0.5296
+      ]
+    },
+    {
+      "label": "O5",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75421,
+        0.29076,
+        0.57453
+      ]
+    },
+    {
+      "label": "O6",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64764,
+        0.36218,
+        0.6445
+      ]
+    },
+    {
+      "label": "O7",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04198,
+        0.00661,
+        0.36632
+      ]
+    },
+    {
+      "label": "O8",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11255,
+        0.90068,
+        0.3304
+      ]
+    },
+    {
+      "label": "O9",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75601,
+        0.40376,
+        0.36854
+      ]
+    },
+    {
+      "label": "O10",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64895,
+        0.47723,
+        0.33198
+      ]
+    },
+    {
+      "label": "O11",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04226,
+        0.19958,
+        0.57182
+      ]
+    },
+    {
+      "label": "O12",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11302,
+        0.16315,
+        0.6444
+      ]
+    },
+    {
+      "label": "O13",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15836,
+        0.00275,
+        0.45826
+      ]
+    },
+    {
+      "label": "O14",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22687,
+        0.89577,
+        0.53103
+      ]
+    },
+    {
+      "label": "O15",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94821,
+        0.29353,
+        0.17402
+      ]
+    },
+    {
+      "label": "O16",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.91177,
+        0.36513,
+        0.06789
+      ]
+    },
+    {
+      "label": "O17",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.95106,
+        0.00683,
+        0.57015
+      ]
+    },
+    {
+      "label": "O18",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.91337,
+        0.90116,
+        0.64317
+      ]
+    },
+    {
+      "label": "O19",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1548,
+        0.29037,
+        0.36805
+      ]
+    },
+    {
+      "label": "O20",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22717,
+        0.36108,
+        0.33154
+      ]
+    },
+    {
+      "label": "O21",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03967,
+        0.40846,
+        0.17146
+      ]
+    },
+    {
+      "label": "O22",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11151,
+        0.47783,
+        0.06509
+      ]
+    },
+    {
+      "label": "O23",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75529,
+        0.19971,
+        0.45954
+      ]
+    },
+    {
+      "label": "O24",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64967,
+        0.16388,
+        0.53049
+      ]
+    },
+    {
+      "label": "O25",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04944,
+        0.49955,
+        0.57458
+      ]
+    },
+    {
+      "label": "O26",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97465,
+        0.53717,
+        0.49846
+      ]
+    },
+    {
+      "label": "O27",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24695,
+        0.3034,
+        0.86119
+      ]
+    },
+    {
+      "label": "O28",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28577,
+        0.22546,
+        0.975
+      ]
+    },
+    {
+      "label": "O29",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.44362,
+        0.40718,
+        0.66731
+      ]
+    },
+    {
+      "label": "O30",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55651,
+        0.3308,
+        0.70564
+      ]
+    },
+    {
+      "label": "O31",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15601,
+        0.6943,
+        0.4689
+      ]
+    },
+    {
+      "label": "O32",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0812,
+        0.80961,
+        0.39135
+      ]
+    },
+    {
+      "label": "O33",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.4441,
+        0.30081,
+        0.57552
+      ]
+    },
+    {
+      "label": "O34",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55818,
+        0.22511,
+        0.4994
+      ]
+    },
+    {
+      "label": "O35",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1569,
+        0.49954,
+        0.86094
+      ]
+    },
+    {
+      "label": "O36",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08059,
+        0.53901,
+        0.97347
+      ]
+    },
+    {
+      "label": "O37",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0477,
+        0.69484,
+        0.66613
+      ]
+    },
+    {
+      "label": "O38",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97372,
+        0.80782,
+        0.70451
+      ]
+    },
+    {
+      "label": "O39",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.2487,
+        0.40731,
+        0.46851
+      ]
+    },
+    {
+      "label": "O40",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28797,
+        0.33141,
+        0.39243
+      ]
+    },
+    {
+      "label": "O41",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24815,
+        0.69312,
+        0.57493
+      ]
+    },
+    {
+      "label": "O42",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28762,
+        0.80483,
+        0.4994
+      ]
+    },
+    {
+      "label": "O43",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04715,
+        0.40964,
+        0.86227
+      ]
+    },
+    {
+      "label": "O44",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97232,
+        0.33425,
+        0.97648
+      ]
+    },
+    {
+      "label": "O45",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15745,
+        0.30114,
+        0.66647
+      ]
+    },
+    {
+      "label": "O46",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08255,
+        0.22414,
+        0.70525
+      ]
+    },
+    {
+      "label": "O47",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.44268,
+        0.49867,
+        0.46944
+      ]
+    },
+    {
+      "label": "O48",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55604,
+        0.53802,
+        0.39273
+      ]
+    },
+    {
+      "label": "O49",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04994,
+        0.50035,
+        0.8599
+      ]
+    },
+    {
+      "label": "O50",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97319,
+        0.53967,
+        0.97372
+      ]
+    },
+    {
+      "label": "O51",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24911,
+        0.30038,
+        0.57542
+      ]
+    },
+    {
+      "label": "O52",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.2883,
+        0.22437,
+        0.49955
+      ]
+    },
+    {
+      "label": "O53",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.44409,
+        0.40756,
+        0.46831
+      ]
+    },
+    {
+      "label": "O54",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55815,
+        0.33246,
+        0.39234
+      ]
+    },
+    {
+      "label": "O55",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1562,
+        0.69265,
+        0.66588
+      ]
+    },
+    {
+      "label": "O56",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08112,
+        0.80571,
+        0.70485
+      ]
+    },
+    {
+      "label": "O57",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.44339,
+        0.30085,
+        0.66692
+      ]
+    },
+    {
+      "label": "O58",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55697,
+        0.22399,
+        0.70569
+      ]
+    },
+    {
+      "label": "O59",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15716,
+        0.4987,
+        0.46811
+      ]
+    },
+    {
+      "label": "O60",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08182,
+        0.53711,
+        0.3916
+      ]
+    },
+    {
+      "label": "O61",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04757,
+        0.69607,
+        0.57444
+      ]
+    },
+    {
+      "label": "O62",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97353,
+        0.81103,
+        0.49777
+      ]
+    },
+    {
+      "label": "O63",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24892,
+        0.40844,
+        0.86296
+      ]
+    },
+    {
+      "label": "O64",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28608,
+        0.33153,
+        0.97574
+      ]
+    },
+    {
+      "label": "O65",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24784,
+        0.6937,
+        0.46791
+      ]
+    },
+    {
+      "label": "O66",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28771,
+        0.80585,
+        0.39219
+      ]
+    },
+    {
+      "label": "O67",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05061,
+        0.40797,
+        0.66608
+      ]
+    },
+    {
+      "label": "O68",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97534,
+        0.33124,
+        0.70515
+      ]
+    },
+    {
+      "label": "O69",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15567,
+        0.30362,
+        0.86138
+      ]
+    },
+    {
+      "label": "O70",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08002,
+        0.22721,
+        0.97529
+      ]
+    },
+    {
+      "label": "O71",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.44323,
+        0.4986,
+        0.57562
+      ]
+    },
+    {
+      "label": "O72",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.55603,
+        0.5375,
+        0.49969
+      ]
+    },
+    {
+      "label": "O73",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15496,
+        0.19891,
+        0.45959
+      ]
+    },
+    {
+      "label": "O74",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22764,
+        0.16321,
+        0.52985
+      ]
+    },
+    {
+      "label": "O75",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94859,
+        0.40635,
+        0.17373
+      ]
+    },
+    {
+      "label": "O76",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.9125,
+        0.47887,
+        0.06681
+      ]
+    },
+    {
+      "label": "O77",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75478,
+        0.29148,
+        0.3679
+      ]
+    },
+    {
+      "label": "O78",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64926,
+        0.36388,
+        0.33134
+      ]
+    },
+    {
+      "label": "O79",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04273,
+        0.00549,
+        0.5704
+      ]
+    },
+    {
+      "label": "O80",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11157,
+        0.89738,
+        0.64405
+      ]
+    },
+    {
+      "label": "O81",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75523,
+        0.4037,
+        0.46008
+      ]
+    },
+    {
+      "label": "O82",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64794,
+        0.4762,
+        0.52999
+      ]
+    },
+    {
+      "label": "O83",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03927,
+        0.20154,
+        0.1719
+      ]
+    },
+    {
+      "label": "O84",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11119,
+        0.16552,
+        0.06676
+      ]
+    },
+    {
+      "label": "O85",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15703,
+        0.00462,
+        0.36686
+      ]
+    },
+    {
+      "label": "O86",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22698,
+        0.89856,
+        0.3308
+      ]
+    },
+    {
+      "label": "O87",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.95076,
+        0.29104,
+        0.57192
+      ]
+    },
+    {
+      "label": "O88",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.91435,
+        0.36129,
+        0.64425
+      ]
+    },
+    {
+      "label": "O89",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.95043,
+        0.00617,
+        0.45786
+      ]
+    },
+    {
+      "label": "O90",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.91269,
+        0.90192,
+        0.52955
+      ]
+    },
+    {
+      "label": "O91",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15228,
+        0.29226,
+        0.17377
+      ]
+    },
+    {
+      "label": "O92",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22464,
+        0.3626,
+        0.06701
+      ]
+    },
+    {
+      "label": "O93",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04195,
+        0.40348,
+        0.36785
+      ]
+    },
+    {
+      "label": "O94",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.11259,
+        0.47575,
+        0.33099
+      ]
+    },
+    {
+      "label": "O95",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.75596,
+        0.19974,
+        0.57286
+      ]
+    },
+    {
+      "label": "O96",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.64957,
+        0.16342,
+        0.64455
+      ]
+    },
+    {
+      "label": "Zr97",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12144,
+        0.23467,
+        0.08987
+      ]
+    },
+    {
+      "label": "O98",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1643,
+        0.25923,
+        0.97963
+      ]
+    },
+    {
+      "label": "Zr99",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98298,
+        0.373,
+        0.54138
+      ]
+    },
+    {
+      "label": "O100",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00748,
+        0.41572,
+        0.5835
+      ]
+    },
+    {
+      "label": "Zr101",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.67105,
+        0.37338,
+        0.54162
+      ]
+    },
+    {
+      "label": "O102",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.56088,
+        0.41576,
+        0.58409
+      ]
+    },
+    {
+      "label": "Zr103",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12429,
+        0.92203,
+        0.39953
+      ]
+    },
+    {
+      "label": "O104",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16576,
+        0.8121,
+        0.42446
+      ]
+    },
+    {
+      "label": "Zr105",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.67139,
+        0.3742,
+        0.40086
+      ]
+    },
+    {
+      "label": "O106",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.56146,
+        0.41664,
+        0.42535
+      ]
+    },
+    {
+      "label": "Zr107",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12482,
+        0.23162,
+        0.54152
+      ]
+    },
+    {
+      "label": "O108",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16685,
+        0.2568,
+        0.58395
+      ]
+    },
+    {
+      "label": "Zr109",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12402,
+        0.92085,
+        0.54083
+      ]
+    },
+    {
+      "label": "O110",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16556,
+        0.81039,
+        0.5836
+      ]
+    },
+    {
+      "label": "Zr111",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98143,
+        0.37563,
+        0.08987
+      ]
+    },
+    {
+      "label": "O112",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00573,
+        0.41836,
+        0.97938
+      ]
+    },
+    {
+      "label": "Zr113",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98236,
+        0.92317,
+        0.54054
+      ]
+    },
+    {
+      "label": "O114",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00629,
+        0.8133,
+        0.58291
+      ]
+    },
+    {
+      "label": "Zr115",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12446,
+        0.37292,
+        0.39997
+      ]
+    },
+    {
+      "label": "O116",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16642,
+        0.41567,
+        0.42466
+      ]
+    },
+    {
+      "label": "Zr117",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12174,
+        0.37476,
+        0.08957
+      ]
+    },
+    {
+      "label": "O118",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16455,
+        0.41705,
+        0.97929
+      ]
+    },
+    {
+      "label": "Zr119",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.67158,
+        0.23289,
+        0.54187
+      ]
+    },
+    {
+      "label": "O120",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.56175,
+        0.25723,
+        0.58419
+      ]
+    },
+    {
+      "label": "Zr121",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.07652,
+        0.46736,
+        0.49358
+      ]
+    },
+    {
+      "label": "O122",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05164,
+        0.41805,
+        0.46856
+      ]
+    },
+    {
+      "label": "Zr123",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21614,
+        0.32726,
+        0.94889
+      ]
+    },
+    {
+      "label": "O124",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16727,
+        0.30225,
+        0.04833
+      ]
+    },
+    {
+      "label": "Zr125",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.52982,
+        0.32598,
+        0.63578
+      ]
+    },
+    {
+      "label": "O126",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.62993,
+        0.30089,
+        0.587
+      ]
+    },
+    {
+      "label": "Zr127",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.07538,
+        0.78245,
+        0.49314
+      ]
+    },
+    {
+      "label": "O128",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05104,
+        0.88183,
+        0.46801
+      ]
+    },
+    {
+      "label": "Zr129",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.53064,
+        0.32673,
+        0.49452
+      ]
+    },
+    {
+      "label": "O130",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.63054,
+        0.30151,
+        0.46915
+      ]
+    },
+    {
+      "label": "Zr131",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.07482,
+        0.46931,
+        0.948
+      ]
+    },
+    {
+      "label": "O132",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0496,
+        0.4209,
+        0.04755
+      ]
+    },
+    {
+      "label": "Zr133",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.07546,
+        0.78055,
+        0.63464
+      ]
+    },
+    {
+      "label": "O134",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05099,
+        0.88057,
+        0.58557
+      ]
+    },
+    {
+      "label": "Zr135",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21785,
+        0.32624,
+        0.49432
+      ]
+    },
+    {
+      "label": "O136",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16947,
+        0.30039,
+        0.4689
+      ]
+    },
+    {
+      "label": "Zr137",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21739,
+        0.77973,
+        0.49378
+      ]
+    },
+    {
+      "label": "O138",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16889,
+        0.87967,
+        0.46851
+      ]
+    },
+    {
+      "label": "Zr139",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.07439,
+        0.32862,
+        0.94884
+      ]
+    },
+    {
+      "label": "O140",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04919,
+        0.3033,
+        0.04838
+      ]
+    },
+    {
+      "label": "Zr141",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.077,
+        0.32617,
+        0.63494
+      ]
+    },
+    {
+      "label": "O142",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05194,
+        0.30041,
+        0.58636
+      ]
+    },
+    {
+      "label": "Zr143",
+      "element": "Zr",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.52988,
+        0.46757,
+        0.49462
+      ]
+    },
+    {
+      "label": "O144",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.62992,
+        0.41914,
+        0.46905
+      ]
+    },
+    {
+      "label": "O145",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.05864,
+        0.31205,
+        0.13855
+      ]
+    },
+    {
+      "label": "O146",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.06139,
+        0.30965,
+        0.47816
+      ]
+    },
+    {
+      "label": "O147",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.72066,
+        0.31,
+        0.47851
+      ]
+    },
+    {
+      "label": "O148",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.06114,
+        0.97159,
+        0.47644
+      ]
+    },
+    {
+      "label": "O149",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1298,
+        0.37943,
+        0.54709
+      ]
+    },
+    {
+      "label": "O150",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12824,
+        0.38153,
+        0.92928
+      ]
+    },
+    {
+      "label": "O151",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.51198,
+        0.37952,
+        0.54763
+      ]
+    },
+    {
+      "label": "O152",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.12884,
+        0.76178,
+        0.54699
+      ]
+    },
+    {
+      "label": "C153",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15622,
+        0.23206,
+        0.19905
+      ]
+    },
+    {
+      "label": "C154",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16422,
+        0.1947,
+        0.26542
+      ]
+    },
+    {
+      "label": "C155",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98156,
+        0.40781,
+        0.39894
+      ]
+    },
+    {
+      "label": "C156",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94437,
+        0.41576,
+        0.36223
+      ]
+    },
+    {
+      "label": "C157",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.78003,
+        0.23091,
+        0.57779
+      ]
+    },
+    {
+      "label": "C158",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.84756,
+        0.19459,
+        0.58321
+      ]
+    },
+    {
+      "label": "C159",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98146,
+        0.03089,
+        0.39751
+      ]
+    },
+    {
+      "label": "C160",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.9438,
+        0.0973,
+        0.3607
+      ]
+    },
+    {
+      "label": "C161",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.78075,
+        0.40798,
+        0.39968
+      ]
+    },
+    {
+      "label": "C162",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.84692,
+        0.41589,
+        0.36282
+      ]
+    },
+    {
+      "label": "C163",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98204,
+        0.23095,
+        0.57547
+      ]
+    },
+    {
+      "label": "C164",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94548,
+        0.19475,
+        0.58148
+      ]
+    },
+    {
+      "label": "C165",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16227,
+        0.02848,
+        0.39805
+      ]
+    },
+    {
+      "label": "C166",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16844,
+        0.09558,
+        0.36154
+      ]
+    },
+    {
+      "label": "C167",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97938,
+        0.23263,
+        0.19747
+      ]
+    },
+    {
+      "label": "C168",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94242,
+        0.19491,
+        0.2634
+      ]
+    },
+    {
+      "label": "C169",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.98251,
+        0.03146,
+        0.57399
+      ]
+    },
+    {
+      "label": "C170",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94593,
+        0.09792,
+        0.58084
+      ]
+    },
+    {
+      "label": "C171",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.15875,
+        0.23015,
+        0.39928
+      ]
+    },
+    {
+      "label": "C172",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16542,
+        0.19356,
+        0.36263
+      ]
+    },
+    {
+      "label": "C173",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97972,
+        0.41166,
+        0.19777
+      ]
+    },
+    {
+      "label": "C174",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.9433,
+        0.41852,
+        0.26433
+      ]
+    },
+    {
+      "label": "C175",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.77936,
+        0.23106,
+        0.39904
+      ]
+    },
+    {
+      "label": "C176",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.84581,
+        0.19424,
+        0.36159
+      ]
+    },
+    {
+      "label": "C177",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04712,
+        0.46816,
+        0.6345
+      ]
+    },
+    {
+      "label": "C178",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03992,
+        0.50511,
+        0.67105
+      ]
+    },
+    {
+      "label": "C179",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21572,
+        0.30081,
+        0.83527
+      ]
+    },
+    {
+      "label": "C180",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25227,
+        0.29507,
+        0.76826
+      ]
+    },
+    {
+      "label": "C181",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.41772,
+        0.46713,
+        0.63578
+      ]
+    },
+    {
+      "label": "C182",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.35119,
+        0.50401,
+        0.67238
+      ]
+    },
+    {
+      "label": "C183",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21626,
+        0.66791,
+        0.46575
+      ]
+    },
+    {
+      "label": "C184",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25238,
+        0.60069,
+        0.46072
+      ]
+    },
+    {
+      "label": "C185",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.4174,
+        0.29899,
+        0.63523
+      ]
+    },
+    {
+      "label": "C186",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.35014,
+        0.29407,
+        0.67135
+      ]
+    },
+    {
+      "label": "C187",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21775,
+        0.46847,
+        0.8367
+      ]
+    },
+    {
+      "label": "C188",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25467,
+        0.50498,
+        0.77023
+      ]
+    },
+    {
+      "label": "C189",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04375,
+        0.66997,
+        0.63489
+      ]
+    },
+    {
+      "label": "C190",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03715,
+        0.60331,
+        0.67135
+      ]
+    },
+    {
+      "label": "C191",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21697,
+        0.4671,
+        0.46639
+      ]
+    },
+    {
+      "label": "C192",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25286,
+        0.50327,
+        0.46126
+      ]
+    },
+    {
+      "label": "C193",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21679,
+        0.66735,
+        0.63509
+      ]
+    },
+    {
+      "label": "C194",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25378,
+        0.60135,
+        0.67209
+      ]
+    },
+    {
+      "label": "C195",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04493,
+        0.46942,
+        0.83552
+      ]
+    },
+    {
+      "label": "C196",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03807,
+        0.50583,
+        0.76881
+      ]
+    },
+    {
+      "label": "C197",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.21728,
+        0.29903,
+        0.63499
+      ]
+    },
+    {
+      "label": "C198",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.25298,
+        0.29459,
+        0.67105
+      ]
+    },
+    {
+      "label": "C199",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.41717,
+        0.46712,
+        0.46688
+      ]
+    },
+    {
+      "label": "C200",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34978,
+        0.50314,
+        0.46181
+      ]
+    },
+    {
+      "label": "C201",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16372,
+        0.22684,
+        0.29818
+      ]
+    },
+    {
+      "label": "H202",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16011,
+        0.27869,
+        0.27404
+      ]
+    },
+    {
+      "label": "C203",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97618,
+        0.41752,
+        0.2968
+      ]
+    },
+    {
+      "label": "H204",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.02747,
+        0.41577,
+        0.27182
+      ]
+    },
+    {
+      "label": "C205",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.88045,
+        0.12986,
+        0.58252
+      ]
+    },
+    {
+      "label": "H206",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85537,
+        0.10475,
+        0.58202
+      ]
+    },
+    {
+      "label": "C207",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87885,
+        0.12932,
+        0.39396
+      ]
+    },
+    {
+      "label": "H208",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85467,
+        0.10431,
+        0.44555
+      ]
+    },
+    {
+      "label": "C209",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87967,
+        0.41507,
+        0.39529
+      ]
+    },
+    {
+      "label": "H210",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85549,
+        0.41194,
+        0.44702
+      ]
+    },
+    {
+      "label": "C211",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.8801,
+        0.22708,
+        0.58271
+      ]
+    },
+    {
+      "label": "H212",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85488,
+        0.27812,
+        0.58178
+      ]
+    },
+    {
+      "label": "C213",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16709,
+        0.12889,
+        0.29685
+      ]
+    },
+    {
+      "label": "H214",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16644,
+        0.10412,
+        0.27153
+      ]
+    },
+    {
+      "label": "C215",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97549,
+        0.12992,
+        0.29532
+      ]
+    },
+    {
+      "label": "H216",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0269,
+        0.10561,
+        0.27
+      ]
+    },
+    {
+      "label": "C217",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97834,
+        0.13018,
+        0.58059
+      ]
+    },
+    {
+      "label": "H218",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.02988,
+        0.10557,
+        0.57823
+      ]
+    },
+    {
+      "label": "C219",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16773,
+        0.12797,
+        0.3944
+      ]
+    },
+    {
+      "label": "H220",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16701,
+        0.10258,
+        0.44545
+      ]
+    },
+    {
+      "label": "C221",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87851,
+        0.41815,
+        0.29724
+      ]
+    },
+    {
+      "label": "H222",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85312,
+        0.4178,
+        0.27226
+      ]
+    },
+    {
+      "label": "C223",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87749,
+        0.22689,
+        0.29611
+      ]
+    },
+    {
+      "label": "H224",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.85203,
+        0.27818,
+        0.27143
+      ]
+    },
+    {
+      "label": "C225",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03941,
+        0.47289,
+        0.73619
+      ]
+    },
+    {
+      "label": "H226",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04225,
+        0.42126,
+        0.76092
+      ]
+    },
+    {
+      "label": "C227",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22007,
+        0.29499,
+        0.73584
+      ]
+    },
+    {
+      "label": "H228",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16871,
+        0.29683,
+        0.76058
+      ]
+    },
+    {
+      "label": "C229",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.31858,
+        0.56869,
+        0.63947
+      ]
+    },
+    {
+      "label": "H230",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34292,
+        0.5929,
+        0.58764
+      ]
+    },
+    {
+      "label": "C231",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.31725,
+        0.56815,
+        0.46112
+      ]
+    },
+    {
+      "label": "H232",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34188,
+        0.5931,
+        0.4625
+      ]
+    },
+    {
+      "label": "C233",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.31741,
+        0.29429,
+        0.73614
+      ]
+    },
+    {
+      "label": "H234",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34209,
+        0.29575,
+        0.76102
+      ]
+    },
+    {
+      "label": "C235",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.31942,
+        0.47203,
+        0.73791
+      ]
+    },
+    {
+      "label": "H236",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34427,
+        0.42066,
+        0.76284
+      ]
+    },
+    {
+      "label": "C237",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03864,
+        0.57047,
+        0.63859
+      ]
+    },
+    {
+      "label": "H238",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04107,
+        0.59492,
+        0.587
+      ]
+    },
+    {
+      "label": "C239",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22022,
+        0.56836,
+        0.46062
+      ]
+    },
+    {
+      "label": "H240",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16901,
+        0.59316,
+        0.4619
+      ]
+    },
+    {
+      "label": "C241",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.22183,
+        0.56971,
+        0.73757
+      ]
+    },
+    {
+      "label": "H242",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.17047,
+        0.59453,
+        0.76235
+      ]
+    },
+    {
+      "label": "C243",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03662,
+        0.57108,
+        0.73653
+      ]
+    },
+    {
+      "label": "H244",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.03761,
+        0.59614,
+        0.76127
+      ]
+    },
+    {
+      "label": "C245",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.31798,
+        0.29413,
+        0.63878
+      ]
+    },
+    {
+      "label": "H246",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34305,
+        0.29566,
+        0.58754
+      ]
+    },
+    {
+      "label": "C247",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.3176,
+        0.47068,
+        0.46181
+      ]
+    },
+    {
+      "label": "H248",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.34245,
+        0.41925,
+        0.46402
+      ]
+    },
+    {
+      "label": "C249",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.27774,
+        0.17329,
+        0.02286
+      ]
+    },
+    {
+      "label": "C250",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92251,
+        0.5292,
+        0.51142
+      ]
+    },
+    {
+      "label": "C251",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.6035,
+        0.34381,
+        0.69786
+      ]
+    },
+    {
+      "label": "C252",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09448,
+        0.8569,
+        0.33898
+      ]
+    },
+    {
+      "label": "C253",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60402,
+        0.53042,
+        0.34065
+      ]
+    },
+    {
+      "label": "C254",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09528,
+        0.17195,
+        0.69761
+      ]
+    },
+    {
+      "label": "C255",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28003,
+        0.85142,
+        0.5129
+      ]
+    },
+    {
+      "label": "C256",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92019,
+        0.34732,
+        0.02395
+      ]
+    },
+    {
+      "label": "C257",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92172,
+        0.85623,
+        0.69663
+      ]
+    },
+    {
+      "label": "C258",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28036,
+        0.34372,
+        0.34026
+      ]
+    },
+    {
+      "label": "C259",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09374,
+        0.53107,
+        0.02055
+      ]
+    },
+    {
+      "label": "C260",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.6056,
+        0.17277,
+        0.51245
+      ]
+    },
+    {
+      "label": "C261",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92104,
+        0.53203,
+        0.02183
+      ]
+    },
+    {
+      "label": "C262",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28083,
+        0.17216,
+        0.51206
+      ]
+    },
+    {
+      "label": "C263",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60521,
+        0.34605,
+        0.33996
+      ]
+    },
+    {
+      "label": "C264",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0937,
+        0.85284,
+        0.69731
+      ]
+    },
+    {
+      "label": "C265",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60481,
+        0.17191,
+        0.69786
+      ]
+    },
+    {
+      "label": "C266",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09461,
+        0.52913,
+        0.33952
+      ]
+    },
+    {
+      "label": "C267",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92117,
+        0.85842,
+        0.51112
+      ]
+    },
+    {
+      "label": "C268",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.27811,
+        0.34419,
+        0.02306
+      ]
+    },
+    {
+      "label": "C269",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28014,
+        0.8535,
+        0.33971
+      ]
+    },
+    {
+      "label": "C270",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.92312,
+        0.34369,
+        0.69751
+      ]
+    },
+    {
+      "label": "C271",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0936,
+        0.17452,
+        0.02237
+      ]
+    },
+    {
+      "label": "C272",
+      "element": "C",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60347,
+        0.5296,
+        0.51216
+      ]
+    },
+    {
+      "label": "H273",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.3259,
+        0.33922,
+        0.2966
+      ]
+    },
+    {
+      "label": "H274",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87951,
+        0.33913,
+        0.74304
+      ]
+    },
+    {
+      "label": "H275",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08997,
+        0.57458,
+        0.29567
+      ]
+    },
+    {
+      "label": "H276",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09088,
+        0.12824,
+        0.74318
+      ]
+    },
+    {
+      "label": "H277",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87869,
+        0.57464,
+        0.50674
+      ]
+    },
+    {
+      "label": "H278",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.32648,
+        0.12856,
+        0.50728
+      ]
+    },
+    {
+      "label": "H279",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60615,
+        0.33897,
+        0.74338
+      ]
+    },
+    {
+      "label": "H280",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60796,
+        0.34235,
+        0.29596
+      ]
+    },
+    {
+      "label": "H281",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60762,
+        0.12805,
+        0.74333
+      ]
+    },
+    {
+      "label": "H282",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60677,
+        0.576,
+        0.29695
+      ]
+    },
+    {
+      "label": "H283",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60865,
+        0.1291,
+        0.50802
+      ]
+    },
+    {
+      "label": "H284",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.60618,
+        0.57499,
+        0.50733
+      ]
+    },
+    {
+      "label": "H285",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87806,
+        0.8593,
+        0.74205
+      ]
+    },
+    {
+      "label": "H286",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.32568,
+        0.85569,
+        0.29601
+      ]
+    },
+    {
+      "label": "H287",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.32566,
+        0.85321,
+        0.50881
+      ]
+    },
+    {
+      "label": "H288",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87726,
+        0.86192,
+        0.50664
+      ]
+    },
+    {
+      "label": "H289",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.089,
+        0.85509,
+        0.74299
+      ]
+    },
+    {
+      "label": "H290",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.09029,
+        0.86005,
+        0.29503
+      ]
+    },
+    {
+      "label": "H291",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.32309,
+        0.12933,
+        0.02547
+      ]
+    },
+    {
+      "label": "H292",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.8774,
+        0.57758,
+        0.02439
+      ]
+    },
+    {
+      "label": "H293",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.32358,
+        0.339,
+        0.02606
+      ]
+    },
+    {
+      "label": "H294",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87627,
+        0.34322,
+        0.02705
+      ]
+    },
+    {
+      "label": "H295",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.08977,
+        0.5765,
+        0.02252
+      ]
+    },
+    {
+      "label": "H296",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0901,
+        0.13078,
+        0.02449
+      ]
+    },
+    {
+      "label": "H297",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.97087,
+        0.4425,
+        0.6103
+      ]
+    },
+    {
+      "label": "H298",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19341,
+        0.4424,
+        0.3882
+      ]
+    },
+    {
+      "label": "H299",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04558,
+        0.29426,
+        0.46161
+      ]
+    },
+    {
+      "label": "H300",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19392,
+        0.22062,
+        0.61085
+      ]
+    },
+    {
+      "label": "H301",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.96927,
+        0.79706,
+        0.60971
+      ]
+    },
+    {
+      "label": "H302",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19228,
+        0.79296,
+        0.6106
+      ]
+    },
+    {
+      "label": "H303",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19272,
+        0.79516,
+        0.38785
+      ]
+    },
+    {
+      "label": "H304",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.04543,
+        0.02021,
+        0.45969
+      ]
+    },
+    {
+      "label": "H305",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.76951,
+        0.29411,
+        0.46205
+      ]
+    },
+    {
+      "label": "H306",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.5444,
+        0.4438,
+        0.38874
+      ]
+    },
+    {
+      "label": "H307",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.0425,
+        0.29565,
+        0.18811
+      ]
+    },
+    {
+      "label": "H308",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.96863,
+        0.44525,
+        0.96303
+      ]
+    },
+    {
+      "label": "H309",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.54473,
+        0.22071,
+        0.61114
+      ]
+    },
+    {
+      "label": "H310",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.54377,
+        0.44242,
+        0.61094
+      ]
+    },
+    {
+      "label": "H311",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19109,
+        0.22245,
+        0.96298
+      ]
+    },
+    {
+      "label": "H312",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.1916,
+        0.44332,
+        0.96268
+      ]
+    },
+    {
+      "label": "O313",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.86236,
+        0.25661,
+        0.43461
+      ]
+    },
+    {
+      "label": "H314",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.86874,
+        0.21846,
+        0.47452
+      ]
+    },
+    {
+      "label": "H315",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.87264,
+        0.23695,
+        0.40347
+      ]
+    },
+    {
+      "label": "O316",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.02086,
+        0.1209,
+        0.41194
+      ]
+    },
+    {
+      "label": "H317",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.9979,
+        0.12985,
+        0.38425
+      ]
+    },
+    {
+      "label": "H318",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.06558,
+        0.12026,
+        0.38051
+      ]
+    },
+    {
+      "label": "O319",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00205,
+        0.27071,
+        0.27089
+      ]
+    },
+    {
+      "label": "H320",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.95774,
+        0.30086,
+        0.27005
+      ]
+    },
+    {
+      "label": "H321",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00407,
+        0.26849,
+        0.31153
+      ]
+    },
+    {
+      "label": "H322",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.18655,
+        0.5304,
+        0.60828
+      ]
+    },
+    {
+      "label": "O323",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19463,
+        0.55802,
+        0.62045
+      ]
+    },
+    {
+      "label": "H324",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.16572,
+        0.60323,
+        0.60626
+      ]
+    },
+    {
+      "label": "H325",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.17596,
+        0.45039,
+        0.77536
+      ]
+    },
+    {
+      "label": "O326",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19408,
+        0.45156,
+        0.72998
+      ]
+    },
+    {
+      "label": "H327",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.18424,
+        0.49908,
+        0.70204
+      ]
+    },
+    {
+      "label": "H328",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.17539,
+        0.43868,
+        0.6579
+      ]
+    },
+    {
+      "label": "O329",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.19611,
+        0.45685,
+        0.61011
+      ]
+    },
+    {
+      "label": "H330",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.24318,
+        0.44168,
+        0.60626
+      ]
+    },
+    {
+      "label": "H331",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.28199,
+        0.43259,
+        0.66731
+      ]
+    },
+    {
+      "label": "H332",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.29511,
+        0.48961,
+        0.60301
+      ]
+    },
+    {
+      "label": "O333",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.30811,
+        0.44133,
+        0.61971
+      ]
+    },
+    {
+      "label": "O334",
+      "element": "O",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.99332,
+        0.2541,
+        0.38943
+      ]
+    },
+    {
+      "label": "H335",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.00355,
+        0.20574,
+        0.40623
+      ]
+    },
+    {
+      "label": "H336",
+      "element": "H",
+      "occupancy": 1.0,
+      "disorder_group": 0,
+      "fractional_xyz": [
+        0.94463,
+        0.27011,
+        0.40648
+      ]
+    }
+  ],
+  "expanded_unit_cell_composition_occupancy_weighted": {
+    "C": 96.0,
+    "H": 80.0,
+    "O": 136.0,
+    "Zr": 24.0
+  },
+  "site_row_counts": {
+    "asu_rows": 336,
+    "expanded_rows": 336,
+    "partial_occupancy_rows": 0,
+    "disorder_group_rows": 0
+  },
+  "reported_atom_site_charge_sum_per_asymmetric_unit_e": -2.2999999999634424e-05,
+  "k_o_geometry_screen": null,
+  "zr_o_geometry_screen": {
+    "cutoff_A": 2.5,
+    "coordination_histogram": {
+      "8": 24
+    },
+    "bond_distance_range_A": [
+      2.04596,
+      2.27316
+    ],
+    "expanded_Zr_sites": [
+      {
+        "zirconium_label": "Zr97",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O1",
+            "distance_A": 2.21399
+          },
+          {
+            "oxygen_label": "O2",
+            "distance_A": 2.22674
+          },
+          {
+            "oxygen_label": "O83",
+            "distance_A": 2.20327
+          },
+          {
+            "oxygen_label": "O84",
+            "distance_A": 2.2329
+          },
+          {
+            "oxygen_label": "O98",
+            "distance_A": 2.25376
+          },
+          {
+            "oxygen_label": "O124",
+            "distance_A": 2.05479
+          },
+          {
+            "oxygen_label": "O140",
+            "distance_A": 2.05559
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.25062
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr99",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O3",
+            "distance_A": 2.20921
+          },
+          {
+            "oxygen_label": "O4",
+            "distance_A": 2.2199
+          },
+          {
+            "oxygen_label": "O87",
+            "distance_A": 2.21149
+          },
+          {
+            "oxygen_label": "O88",
+            "distance_A": 2.21946
+          },
+          {
+            "oxygen_label": "O100",
+            "distance_A": 2.24909
+          },
+          {
+            "oxygen_label": "O122",
+            "distance_A": 2.06152
+          },
+          {
+            "oxygen_label": "O142",
+            "distance_A": 2.06045
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.26025
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr101",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O5",
+            "distance_A": 2.21766
+          },
+          {
+            "oxygen_label": "O6",
+            "distance_A": 2.22191
+          },
+          {
+            "oxygen_label": "O81",
+            "distance_A": 2.20714
+          },
+          {
+            "oxygen_label": "O82",
+            "distance_A": 2.22168
+          },
+          {
+            "oxygen_label": "O102",
+            "distance_A": 2.24995
+          },
+          {
+            "oxygen_label": "O126",
+            "distance_A": 2.06171
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.0574
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25759
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr103",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O7",
+            "distance_A": 2.22065
+          },
+          {
+            "oxygen_label": "O8",
+            "distance_A": 2.22317
+          },
+          {
+            "oxygen_label": "O85",
+            "distance_A": 2.21888
+          },
+          {
+            "oxygen_label": "O86",
+            "distance_A": 2.21905
+          },
+          {
+            "oxygen_label": "O104",
+            "distance_A": 2.24784
+          },
+          {
+            "oxygen_label": "O128",
+            "distance_A": 2.0602
+          },
+          {
+            "oxygen_label": "O138",
+            "distance_A": 2.05405
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.25476
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr105",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O9",
+            "distance_A": 2.21683
+          },
+          {
+            "oxygen_label": "O10",
+            "distance_A": 2.2216
+          },
+          {
+            "oxygen_label": "O77",
+            "distance_A": 2.22003
+          },
+          {
+            "oxygen_label": "O78",
+            "distance_A": 2.22285
+          },
+          {
+            "oxygen_label": "O106",
+            "distance_A": 2.24769
+          },
+          {
+            "oxygen_label": "O130",
+            "distance_A": 2.05776
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.0519
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25917
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr107",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O11",
+            "distance_A": 2.22345
+          },
+          {
+            "oxygen_label": "O12",
+            "distance_A": 2.21607
+          },
+          {
+            "oxygen_label": "O73",
+            "distance_A": 2.2207
+          },
+          {
+            "oxygen_label": "O74",
+            "distance_A": 2.21601
+          },
+          {
+            "oxygen_label": "O108",
+            "distance_A": 2.25287
+          },
+          {
+            "oxygen_label": "O136",
+            "distance_A": 2.05696
+          },
+          {
+            "oxygen_label": "O142",
+            "distance_A": 2.06164
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.25684
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr109",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O13",
+            "distance_A": 2.21325
+          },
+          {
+            "oxygen_label": "O14",
+            "distance_A": 2.22233
+          },
+          {
+            "oxygen_label": "O79",
+            "distance_A": 2.2064
+          },
+          {
+            "oxygen_label": "O80",
+            "distance_A": 2.21905
+          },
+          {
+            "oxygen_label": "O110",
+            "distance_A": 2.25346
+          },
+          {
+            "oxygen_label": "O134",
+            "distance_A": 2.06139
+          },
+          {
+            "oxygen_label": "O138",
+            "distance_A": 2.06063
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.26306
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr111",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O15",
+            "distance_A": 2.21701
+          },
+          {
+            "oxygen_label": "O16",
+            "distance_A": 2.22678
+          },
+          {
+            "oxygen_label": "O75",
+            "distance_A": 2.21347
+          },
+          {
+            "oxygen_label": "O76",
+            "distance_A": 2.22681
+          },
+          {
+            "oxygen_label": "O112",
+            "distance_A": 2.2588
+          },
+          {
+            "oxygen_label": "O132",
+            "distance_A": 2.05341
+          },
+          {
+            "oxygen_label": "O140",
+            "distance_A": 2.05869
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.24194
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr113",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O17",
+            "distance_A": 2.2037
+          },
+          {
+            "oxygen_label": "O18",
+            "distance_A": 2.21722
+          },
+          {
+            "oxygen_label": "O89",
+            "distance_A": 2.20298
+          },
+          {
+            "oxygen_label": "O90",
+            "distance_A": 2.22274
+          },
+          {
+            "oxygen_label": "O114",
+            "distance_A": 2.24883
+          },
+          {
+            "oxygen_label": "O128",
+            "distance_A": 2.06311
+          },
+          {
+            "oxygen_label": "O134",
+            "distance_A": 2.05339
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.27316
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr115",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O19",
+            "distance_A": 2.22213
+          },
+          {
+            "oxygen_label": "O20",
+            "distance_A": 2.21573
+          },
+          {
+            "oxygen_label": "O93",
+            "distance_A": 2.21825
+          },
+          {
+            "oxygen_label": "O94",
+            "distance_A": 2.21955
+          },
+          {
+            "oxygen_label": "O116",
+            "distance_A": 2.24996
+          },
+          {
+            "oxygen_label": "O122",
+            "distance_A": 2.06177
+          },
+          {
+            "oxygen_label": "O136",
+            "distance_A": 2.05976
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.25528
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr117",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O21",
+            "distance_A": 2.20463
+          },
+          {
+            "oxygen_label": "O22",
+            "distance_A": 2.23027
+          },
+          {
+            "oxygen_label": "O91",
+            "distance_A": 2.21171
+          },
+          {
+            "oxygen_label": "O92",
+            "distance_A": 2.22098
+          },
+          {
+            "oxygen_label": "O118",
+            "distance_A": 2.25151
+          },
+          {
+            "oxygen_label": "O124",
+            "distance_A": 2.06392
+          },
+          {
+            "oxygen_label": "O132",
+            "distance_A": 2.06207
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.2467
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr119",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O23",
+            "distance_A": 2.21825
+          },
+          {
+            "oxygen_label": "O24",
+            "distance_A": 2.22647
+          },
+          {
+            "oxygen_label": "O95",
+            "distance_A": 2.22464
+          },
+          {
+            "oxygen_label": "O96",
+            "distance_A": 2.22007
+          },
+          {
+            "oxygen_label": "O120",
+            "distance_A": 2.24673
+          },
+          {
+            "oxygen_label": "O126",
+            "distance_A": 2.05094
+          },
+          {
+            "oxygen_label": "O130",
+            "distance_A": 2.05762
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25099
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr121",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O25",
+            "distance_A": 2.21502
+          },
+          {
+            "oxygen_label": "O26",
+            "distance_A": 2.22349
+          },
+          {
+            "oxygen_label": "O59",
+            "distance_A": 2.20644
+          },
+          {
+            "oxygen_label": "O60",
+            "distance_A": 2.22268
+          },
+          {
+            "oxygen_label": "O100",
+            "distance_A": 2.25684
+          },
+          {
+            "oxygen_label": "O116",
+            "distance_A": 2.25622
+          },
+          {
+            "oxygen_label": "O122",
+            "distance_A": 2.05775
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.06142
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr123",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O27",
+            "distance_A": 2.21257
+          },
+          {
+            "oxygen_label": "O28",
+            "distance_A": 2.21682
+          },
+          {
+            "oxygen_label": "O63",
+            "distance_A": 2.21231
+          },
+          {
+            "oxygen_label": "O64",
+            "distance_A": 2.22376
+          },
+          {
+            "oxygen_label": "O98",
+            "distance_A": 2.24863
+          },
+          {
+            "oxygen_label": "O118",
+            "distance_A": 2.25506
+          },
+          {
+            "oxygen_label": "O124",
+            "distance_A": 2.04655
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.07262
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr125",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O29",
+            "distance_A": 2.20521
+          },
+          {
+            "oxygen_label": "O30",
+            "distance_A": 2.22687
+          },
+          {
+            "oxygen_label": "O57",
+            "distance_A": 2.19953
+          },
+          {
+            "oxygen_label": "O58",
+            "distance_A": 2.2246
+          },
+          {
+            "oxygen_label": "O102",
+            "distance_A": 2.26325
+          },
+          {
+            "oxygen_label": "O120",
+            "distance_A": 2.24993
+          },
+          {
+            "oxygen_label": "O126",
+            "distance_A": 2.05975
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.058
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr127",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O31",
+            "distance_A": 2.21581
+          },
+          {
+            "oxygen_label": "O32",
+            "distance_A": 2.21749
+          },
+          {
+            "oxygen_label": "O61",
+            "distance_A": 2.21918
+          },
+          {
+            "oxygen_label": "O62",
+            "distance_A": 2.2222
+          },
+          {
+            "oxygen_label": "O104",
+            "distance_A": 2.25496
+          },
+          {
+            "oxygen_label": "O114",
+            "distance_A": 2.25753
+          },
+          {
+            "oxygen_label": "O128",
+            "distance_A": 2.05296
+          },
+          {
+            "oxygen_label": "O152",
+            "distance_A": 2.06395
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr129",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O33",
+            "distance_A": 2.20499
+          },
+          {
+            "oxygen_label": "O34",
+            "distance_A": 2.22345
+          },
+          {
+            "oxygen_label": "O53",
+            "distance_A": 2.20294
+          },
+          {
+            "oxygen_label": "O54",
+            "distance_A": 2.22679
+          },
+          {
+            "oxygen_label": "O106",
+            "distance_A": 2.25984
+          },
+          {
+            "oxygen_label": "O120",
+            "distance_A": 2.25478
+          },
+          {
+            "oxygen_label": "O130",
+            "distance_A": 2.05917
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.05854
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr131",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O35",
+            "distance_A": 2.21537
+          },
+          {
+            "oxygen_label": "O36",
+            "distance_A": 2.21863
+          },
+          {
+            "oxygen_label": "O49",
+            "distance_A": 2.23239
+          },
+          {
+            "oxygen_label": "O50",
+            "distance_A": 2.22083
+          },
+          {
+            "oxygen_label": "O112",
+            "distance_A": 2.24886
+          },
+          {
+            "oxygen_label": "O118",
+            "distance_A": 2.25957
+          },
+          {
+            "oxygen_label": "O132",
+            "distance_A": 2.04596
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.06419
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr133",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O37",
+            "distance_A": 2.22126
+          },
+          {
+            "oxygen_label": "O38",
+            "distance_A": 2.2237
+          },
+          {
+            "oxygen_label": "O55",
+            "distance_A": 2.20733
+          },
+          {
+            "oxygen_label": "O56",
+            "distance_A": 2.22172
+          },
+          {
+            "oxygen_label": "O110",
+            "distance_A": 2.25471
+          },
+          {
+            "oxygen_label": "O114",
+            "distance_A": 2.25052
+          },
+          {
+            "oxygen_label": "O134",
+            "distance_A": 2.05824
+          },
+          {
+            "oxygen_label": "O152",
+            "distance_A": 2.06113
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr135",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O39",
+            "distance_A": 2.20655
+          },
+          {
+            "oxygen_label": "O40",
+            "distance_A": 2.22646
+          },
+          {
+            "oxygen_label": "O51",
+            "distance_A": 2.20897
+          },
+          {
+            "oxygen_label": "O52",
+            "distance_A": 2.22753
+          },
+          {
+            "oxygen_label": "O108",
+            "distance_A": 2.25245
+          },
+          {
+            "oxygen_label": "O116",
+            "distance_A": 2.25502
+          },
+          {
+            "oxygen_label": "O136",
+            "distance_A": 2.06173
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.05742
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr137",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O41",
+            "distance_A": 2.19776
+          },
+          {
+            "oxygen_label": "O42",
+            "distance_A": 2.22084
+          },
+          {
+            "oxygen_label": "O65",
+            "distance_A": 2.20761
+          },
+          {
+            "oxygen_label": "O66",
+            "distance_A": 2.22145
+          },
+          {
+            "oxygen_label": "O104",
+            "distance_A": 2.25466
+          },
+          {
+            "oxygen_label": "O110",
+            "distance_A": 2.25762
+          },
+          {
+            "oxygen_label": "O138",
+            "distance_A": 2.05485
+          },
+          {
+            "oxygen_label": "O152",
+            "distance_A": 2.07167
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr139",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O43",
+            "distance_A": 2.21232
+          },
+          {
+            "oxygen_label": "O44",
+            "distance_A": 2.22508
+          },
+          {
+            "oxygen_label": "O69",
+            "distance_A": 2.21495
+          },
+          {
+            "oxygen_label": "O70",
+            "distance_A": 2.21807
+          },
+          {
+            "oxygen_label": "O98",
+            "distance_A": 2.25628
+          },
+          {
+            "oxygen_label": "O112",
+            "distance_A": 2.25288
+          },
+          {
+            "oxygen_label": "O140",
+            "distance_A": 2.05039
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.06749
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr141",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O45",
+            "distance_A": 2.20594
+          },
+          {
+            "oxygen_label": "O46",
+            "distance_A": 2.2279
+          },
+          {
+            "oxygen_label": "O67",
+            "distance_A": 2.22381
+          },
+          {
+            "oxygen_label": "O68",
+            "distance_A": 2.22366
+          },
+          {
+            "oxygen_label": "O100",
+            "distance_A": 2.25438
+          },
+          {
+            "oxygen_label": "O108",
+            "distance_A": 2.25398
+          },
+          {
+            "oxygen_label": "O142",
+            "distance_A": 2.05756
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.05563
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr143",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O47",
+            "distance_A": 2.21578
+          },
+          {
+            "oxygen_label": "O48",
+            "distance_A": 2.22562
+          },
+          {
+            "oxygen_label": "O71",
+            "distance_A": 2.20227
+          },
+          {
+            "oxygen_label": "O72",
+            "distance_A": 2.22577
+          },
+          {
+            "oxygen_label": "O102",
+            "distance_A": 2.25033
+          },
+          {
+            "oxygen_label": "O106",
+            "distance_A": 2.25074
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.05637
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.06057
+          }
+        ]
+      }
+    ],
+    "interpretation": "Geometric distance shell only; chemical bond/connectivity review remains provisional."
+  },
+  "platon_squeeze_lines": [],
+  "cell_volume_A3": 10923.856762260553,
+  "primitive_to_cubic_4fold_volume_estimate_a_A": 35.22183644470676,
+  "chemistry_review_state": "AUTO_TECHNICAL_PASS; HUMAN_CHEMISTRY_REVIEW_PENDING",
+  "batch_match_state": "PENDING_BATCH_MATCH",
+  "candidate_association": "NOT_ESTABLISHED"
+}

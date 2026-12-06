@@ -1,0 +1,16 @@
+{
+  "model_id": "COD-7123330_EHU-30_O_AS_DEPOSITED",
+  "material": "EHU-30 (hexagonal polymorph of UiO-66; independent open-framework method-validation structure)",
+  "phase_id": "EHU-30_O",
+  "source_phase_id": "EHU-30_O",
+  "source_url": "https://www.crystallography.net/cod/7123330.cif",
+  "source_paper_url": "https://doi.org/10.1039/C9CC00802K",
+  "source_paper_doi": "10.1039/C9CC00802K",
+  "source_deposition_id": "COD 7123330; source CIF records CCDC 1894173",
+  "source_cif_sha256": "a9306d902d6942f53239f21f4bf46635daa5c3e5dbe74f9069feeec250a6af6d",
+  "guest_state": "none_reported",
+  "guest_state_evidence": "The untouched COD block EHU-30_O lists only the framework atom types Zr/O/C/H, the reported formula is C24 H12 O16 Zr3 and matches the published framework formula [Zr6O4(OH)4(BDC)6] per half-node, and all 13 asymmetric-unit atom sites have occupancy 1 with no disorder groups. The deposited CIF contains no explicit solvent/guest sites. This records the crystallographic model contents only; it does not claim in-situ pore emptiness or a sample-specific activated state.",
+  "chemistry_and_connectivity_evidence": "The source article assigns EHU-30 as a Zr6 oxo/hydroxo-BDC framework with the UiO-66 stoichiometry but a distinct hexagonal polymorph. The COD CIF reports Zr-O distances 2.18-2.30 A, Zr-O-Zr and Zr-O-C linkages, and BDC ring/carboxylate geometry. Independent follow-up describes an 8-connected Zr6 SBU network with microporous adsorption. These support the deposited host-model identity and connectivity; they do not validate the current project's MOF-808 or gamma-CD-K candidates.",
+  "data_license_evidence": "The COD source CIF states that COD data are in the public domain. Preserve source attribution and checksum in project records.",
+  "evidence_scope": "Powder-diffraction-derived source-deposited crystal model; independent method validation only; not a TOP3 material and not an experimental pore measurement on a project batch."
+}

@@ -1,0 +1,23 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 2353,
+        "MolecularFormula": "C20H18NO4+",
+        "MolecularWeight": "336.4",
+        "SMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+        "ConnectivitySMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+        "InChIKey": "YBHILYKTIRIUTE-UHFFFAOYSA-N",
+        "IUPACName": "16,17-dimethoxy-5,7-dioxa-13-azoniapentacyclo[11.8.0.02,10.04,8.015,20]henicosa-1(13),2,4(8),9,14,16,18,20-octaene",
+        "XLogP": 3.6,
+        "ExactMass": "336.12358306",
+        "TPSA": 40.8,
+        "Complexity": 488,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 2,
+        "HeavyAtomCount": 25
+      }
+    ]
+  }
+}

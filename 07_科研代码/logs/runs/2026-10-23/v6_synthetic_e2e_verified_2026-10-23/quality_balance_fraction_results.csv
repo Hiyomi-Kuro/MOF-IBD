@@ -1,0 +1,7 @@
+﻿sample_id,fraction_id,fraction_class,analyte,analyte_role,technical_replicate_n,status,measured_analyte_mg,measured_analyte_sd_mg,upa_equivalent_mg,upa_equivalent_sd_mg,upa_equivalent_lower_mg,upa_equivalent_upper_mg
+SYN_V6_001,bound_solid,bound_solid,UPA,parent,1,MEASURED,12,0.1224020016,12,0.1224020016,12,12
+SYN_V6_001,loading_supernatant,supernatant,UPA,parent,1,MEASURED,5,,5,,5,5
+SYN_V6_001,wash_01,wash,UPA,parent,1,MEASURED,1.5,,1.5,,1.5,1.5
+SYN_V6_001,precipitate,precipitate,UPA,parent,1,MEASURED,0.3,,0.3,,0.3,0.3
+SYN_V6_001,filter_rinse,filter_rinse,UPA,parent,1,BELOW_LOQ_INTERVAL,,,,,0,1e-05
+SYN_V6_001,vessel_rinse,vessel_rinse,UPA,parent,1,MEASURED,0.1,,0.1,,0.1,0.1

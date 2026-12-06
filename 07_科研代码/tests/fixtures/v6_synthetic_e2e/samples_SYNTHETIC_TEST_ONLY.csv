@@ -1,0 +1,2 @@
+sample_id,batch_id,material,process_replicate,initial_mass_mg,initial_mass_unit,drug_form,assay_fraction,assay_basis,initial_mass_sd_mg,initial_mass_sd_unit,assay_fraction_sd,carrier_mass_mg,carrier_mass_unit,carrier_mass_sd_mg,carrier_mass_sd_unit,curve_id,expected_fraction_ids,expected_analytes
+SYN_V6_001,SYNTHETIC_BATCH_A,SYNTHETIC_CARRIER,R1,20000,µg,hemihydrate,0.98,drug_form,10,µg,0.001,40000,µg,10,µg,SYN_V6_CURVE,bound_solid;loading_supernatant;wash_01;precipitate;filter_rinse;vessel_rinse,UPA

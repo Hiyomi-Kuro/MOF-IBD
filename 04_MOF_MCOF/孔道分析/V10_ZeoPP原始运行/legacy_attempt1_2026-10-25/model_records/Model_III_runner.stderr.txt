@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Download\Codex\MOF_IBD\07_科研代码\scripts\run_zeopp_open_framework.py", line 273, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\Download\Codex\MOF_IBD\07_科研代码\scripts\run_zeopp_open_framework.py", line 95, in main
+    audit = audit_cif(source_cif, data_block_name)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Download\Codex\MOF_IBD\07_科研代码\scripts\deep_cif_audit.py", line 56, in audit_cif
+    block = select_coordinate_block(doc, data_block_name)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Download\Codex\MOF_IBD\07_科研代码\src\mof_ibd\structure_import.py", line 261, in select_coordinate_block
+    raise StructureImportError(
+mof_ibd.structure_import.StructureImportError: requested data block 'MOF-808_cell' is not a unique coordinate block; available=['I']

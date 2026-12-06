@@ -1,0 +1,3 @@
+﻿material,metric,batch_n,mean_of_batch_means,sd_between_batches,cv_percent,status
+SYNTHETIC_CARRIER,dl_parent_percent,1,23.07692308,,,INSUFFICIENT_BATCHES
+SYNTHETIC_CARRIER,ee_parent_percent,1,62.6730949,,,INSUFFICIENT_BATCHES

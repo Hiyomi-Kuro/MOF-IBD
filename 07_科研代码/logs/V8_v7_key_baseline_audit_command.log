@@ -1,0 +1,2 @@
+COMMAND=inline SHA-256 check of 14 V7 baseline paths against the preserved V7 manifest; manifest self-hash recorded separately
+EXIT_CODE=0

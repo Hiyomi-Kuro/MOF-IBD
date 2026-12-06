@@ -1,0 +1,2 @@
+﻿curve_id,analyte,slope_area_per_mg_ml,intercept_area,r_squared_descriptive_only,n_standard_points,n_nonzero_levels,min_positive_level_mg_ml,max_level_mg_ml,acceptance_threshold,acceptance_status
+SYN_V6_CURVE,UPA,2000000,100,1,5,5,0.01,0.05,0.995,WITHIN_CONFIGURED_THRESHOLD

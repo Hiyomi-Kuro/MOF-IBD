@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "updated_utc": "2026-10-25T03:34:10.867357+00:00",
+  "inputs": {
+    "1967053.cif": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+    "1967054.cif": "06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba",
+    "1967055.cif": "a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02",
+    "d1ma00330e2_suppl.zip": "2b296dafcb71e58627b7f98b16c43bc1d820587053071b5783f3145dddfe1053",
+    "external_metadata/V9_structure_import_metadata.json": "2ef6c82b9ab7d4a91aa2d80059a676daf5f784ad3c0d757f22ff0dfeed54f7d3"
+  },
+  "last_event_status": "NEW_OR_CHANGED_SOURCE_EVENT",
+  "last_run_status": "INTAKE_RECORDED_REVIEW_REQUIRED"
+}

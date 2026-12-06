@@ -1,0 +1,12 @@
+﻿timestamp_utc,source,destination,file_count,bytes,status,note
+2026-10-27T05:21:07.145900+00:00,90_临时文件/cygwin_packages,.tmp/清理归档_2026-10-27/90_临时文件/cygwin_packages,130,161460043,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:08.780340+00:00,90_临时文件/eigen_327_source,.tmp/清理归档_2026-10-27/90_临时文件/eigen_327_source,1389,7926500,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:11.879998+00:00,90_临时文件/micromamba_root,.tmp/清理归档_2026-10-27/90_临时文件/micromamba_root,13,488816618,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:18.543541+00:00,90_临时文件/python_packages,.tmp/清理归档_2026-10-27/90_临时文件/python_packages,3010,141966615,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.174688+00:00,90_临时文件/V9_pdf_text,.tmp/清理归档_2026-10-27/90_临时文件/V9_pdf_text,16,754154,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.210726+00:00,90_临时文件/待清理归档_2026-10-26,.tmp/清理归档_2026-10-27/90_临时文件/待清理归档_2026-10-26,0,0,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.218241+00:00,90_临时文件/eigen-3.2.7.tar.bz2,.tmp/清理归档_2026-10-27/90_临时文件/eigen-3.2.7.tar.bz2,1,1156608,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.240949+00:00,90_临时文件/micromamba-2.9.0-0.exe,.tmp/清理归档_2026-10-27/90_临时文件/micromamba-2.9.0-0.exe,1,11454464,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.264311+00:00,90_临时文件/setup-2.940.x86_64.exe,.tmp/清理归档_2026-10-27/90_临时文件/setup-2.940.x86_64.exe,1,1603728,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.273620+00:00,90_临时文件/setup-2.940.x86_64.exe.sig,.tmp/清理归档_2026-10-27/90_临时文件/setup-2.940.x86_64.exe.sig,1,566,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained
+2026-10-27T05:21:26.280892+00:00,90_临时文件ccdc_search_preview.html,.tmp/清理归档_2026-10-27/90_临时文件ccdc_search_preview.html,1,19875,ARCHIVED_SHA256_VERIFIED,Reviewed old cache or preview; preserved under .tmp; original hierarchy retained

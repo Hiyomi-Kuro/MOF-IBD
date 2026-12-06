@@ -1,0 +1,8 @@
+file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/verify_stage5_workbooks.mjs:58
+  throw new Error(`GI workbook contains non-template or nonblank result data: ${JSON.stringify({
+        ^
+
+Error: GI workbook contains non-template or nonblank result data: {"releaseStatusesOnlyPlanned":false,"leachStatusesOnlyPlanned":false,"releaseMeasurementsBlank":true,"leachMeasurementsBlank":true,"releaseRows":201,"leachRows":301,"releaseCheckCells":["Actual_Time_min",null,"Raw_Response",null],"leachCheckCells":["Raw_Signal",null,"Raw_Concentration",null]}
+    at file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/verify_stage5_workbooks.mjs:58:9
+
+Node.js v24.18.0

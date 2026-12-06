@@ -1,0 +1,9 @@
+file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks.mjs:236
+    throw new Error(`synthetic workbook formula QA failed: ${JSON.stringify({ initial: samples.getRange('Q2').values, summary: syntheticSummary })}`);
+          ^
+
+Error: synthetic workbook formula QA failed: {"initial":[[10]],"summary":["SYNTHETIC_QA_ONLY","完整",10,2,2.05,20,20.5,2,2.05,2,2,20,20,1.9607843137254901,1.9607843137254901,"已核算；低于LOQ请看区间"]}
+    at buildQualityBalance (file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks.mjs:236:11)
+    at file:///D:/Download/Codex/MOF_IBD/90_%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6/stage5_artifact_build/build_stage5_workbooks.mjs:387:36
+
+Node.js v24.18.0

@@ -1,0 +1,34 @@
+{
+  "evidence_label": "SYNTHETIC_TEST_ONLY",
+  "method": "Independent Decimal arithmetic using the fixture's stated constants; not computed by mof_ibd.quality_balance or serial_sampling.",
+  "absolute_tolerance": 1e-8,
+  "mass_balance": {
+    "initial_upa_free_base_equivalent_mg": 19.14697210950742205557553033026863218,
+    "quantified_output_lower_mg": 18.9,
+    "censored_output_upper_mg": 18.90001,
+    "percent_lower": 98.71012446200416125228155303343273268,
+    "percent_upper": 98.71017668958324167776369709774650698,
+    "direct_solid_extract_ee_percent": 62.67309489651057857287717652916363980,
+    "direct_solid_extract_dl_percent": 23.07692307692307692307692307692307692
+  },
+  "calibration": {
+    "slope_area_per_mg_ml": 2000000.0,
+    "intercept_area": 100.0,
+    "peak_area_48100_concentration_mg_ml": 0.024,
+    "r_squared": 1.0
+  },
+  "serial_sampling": {
+    "T0_cumulative_release_lower_mg": 0.0,
+    "T0_cumulative_release_upper_mg": 0.00001,
+    "T1_cumulative_release_lower_mg": 0.2,
+    "T1_cumulative_release_upper_mg": 0.2,
+    "T2_cumulative_release_lower_mg": 0.0019999,
+    "T2_cumulative_release_upper_mg": 0.0020199,
+    "T2_volume_balance_delta_ml": 0.0
+  },
+  "example_qc_only": {
+    "illustrative_calibration_r_squared_minimum": 0.995,
+    "illustrative_mass_balance_closure_window_percent": [95.0, 102.0],
+    "status": "SOFTWARE_FLOW_FIXTURE_ONLY_NOT_A_METHOD_ACCEPTANCE_CRITERION"
+  }
+}

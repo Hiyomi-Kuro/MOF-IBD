@@ -1,0 +1,42 @@
+{
+  "file": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\CIF\\MOF-808_COD-4121463.cif",
+  "sha256": "d114abff4615254ed37cb0fafd82af7dc0d8884878f1de5445c3502d3b955da7",
+  "bytes": 18881,
+  "gemmi_version": "0.7.5",
+  "data_blocks": [
+    {
+      "data_block": "4121463",
+      "metadata": {
+        "_chemical_formula_sum": "'C24 H6 O44.35 Zr6'",
+        "_cell_length_a": "35.0764(10)",
+        "_cell_length_b": "35.0764(10)",
+        "_cell_length_c": "35.0764(10)",
+        "_cell_angle_alpha": "90",
+        "_cell_angle_beta": "90",
+        "_cell_angle_gamma": "90",
+        "_cell_volume": "43156(2)",
+        "_space_group_name_H-M_alt": "'F d -3 m'",
+        "_space_group_IT_number": "227",
+        "_symmetry_space_group_name_H-M": "'F d -3 m :2'",
+        "_journal_paper_doi": "10.1021/ja500330a",
+        "_audit_creation_date": "2013-12-18"
+      },
+      "atom_site_rows_in_asymmetric_unit": 25,
+      "element_site_row_counts": {
+        "Zr": 1,
+        "O": 18,
+        "C": 5,
+        "H": 1
+      },
+      "partial_occupancy_site_rows": 19,
+      "disorder_group_labels": [
+        "1",
+        "2"
+      ],
+      "fractional_coordinate_rows": 25,
+      "basic_integrity_checks": "PASS",
+      "issues": [],
+      "scope_note": "Metadata, cell, symmetry and atom-site sanity checks only. Does not expand symmetry, detect framework bonds, validate disorder chemically, or compute PLD/LCD/accessible surface area."
+    }
+  ]
+}

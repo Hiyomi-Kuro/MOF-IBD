@@ -1,0 +1,965 @@
+{
+  "model_id": "YANG2021_MOF808_PRISTINE_MODEL_I",
+  "material": "MOF-808",
+  "phase_id": "YANG2021_MOF808_PRISTINE_MODEL_I",
+  "source_phase_id": "YANG2021_MOF808_PRISTINE_MODEL_I",
+  "model_type": "PERIODIC_DFT",
+  "source_url": "https://doi.org/10.1039/D1MA00330E",
+  "source_doi": "10.1039/D1MA00330E",
+  "source_accession": "Yang2021 SI periodic model I",
+  "source_member_path": "d1ma00330e2_suppl.zip!SI-structures/01 periodic MOF-808 models/I.cif",
+  "source_cif_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\I.cif",
+  "source_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+  "data_block_name": "mof808",
+  "license": "UNKNOWN_PENDING_SOURCE_LICENSE_REVIEW",
+  "candidate_association": "NOT_ESTABLISHED",
+  "batch_match_status": "PENDING_BATCH_MATCH",
+  "expert_approval_pending": true,
+  "guest_state": "none_reported",
+  "guest_state_evidence": "Yang et al. DOI 10.1039/D1MA00330E pp. 3-4 describe pristine model I as a periodic DFT framework; the source CIF contains only framework atoms and no separately assigned pore guest. Bound formate and node oxo/hydroxo groups are framework chemistry.",
+  "activation_assumption": "AS_SOURCE_DFT_COORDINATES; no atom deletion, guest removal, or hypothetical activation model performed.",
+  "expected_unit_cell_composition": {
+    "C": 96,
+    "H": 64,
+    "O": 128,
+    "Zr": 24
+  },
+  "expected_formula": "C96 H64 O128 Zr24 (derived from the periodic CIF atom sites; source model label and node motif supported by Yang et al.)",
+  "ligand_identity": "BTC linkers and six formate ligands per Zr6 node; source paper p.4",
+  "node_terminal_groups": "All six formates per Zr6 node are reported as mu2-bridging in model I; source paper p.4. Core Zr6O4(OH)4 motif follows the paper's model description.",
+  "charge_state": "CIF atom-site partial charges sum to near zero per asymmetric unit; sum is a rounded force-field/DFT charge model, not formal-charge proof.",
+  "charge_sum_asymmetric_unit_e": -1.740000000030606e-05,
+  "zr_o_geometry_screen": {
+    "cutoff_A": 2.5,
+    "coordination_histogram": {
+      "8": 24
+    },
+    "bond_distance_range_A": [
+      2.05114,
+      2.26098
+    ],
+    "expanded_Zr_sites": [
+      {
+        "zirconium_label": "Zr96",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O0",
+            "distance_A": 2.21342
+          },
+          {
+            "oxygen_label": "O1",
+            "distance_A": 2.21737
+          },
+          {
+            "oxygen_label": "O82",
+            "distance_A": 2.20449
+          },
+          {
+            "oxygen_label": "O83",
+            "distance_A": 2.21864
+          },
+          {
+            "oxygen_label": "O97",
+            "distance_A": 2.25226
+          },
+          {
+            "oxygen_label": "O123",
+            "distance_A": 2.05936
+          },
+          {
+            "oxygen_label": "O139",
+            "distance_A": 2.06091
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.25505
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr98",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O2",
+            "distance_A": 2.2224
+          },
+          {
+            "oxygen_label": "O3",
+            "distance_A": 2.21423
+          },
+          {
+            "oxygen_label": "O86",
+            "distance_A": 2.2196
+          },
+          {
+            "oxygen_label": "O87",
+            "distance_A": 2.21759
+          },
+          {
+            "oxygen_label": "O99",
+            "distance_A": 2.25463
+          },
+          {
+            "oxygen_label": "O121",
+            "distance_A": 2.06075
+          },
+          {
+            "oxygen_label": "O141",
+            "distance_A": 2.06233
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.25661
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr100",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O4",
+            "distance_A": 2.21546
+          },
+          {
+            "oxygen_label": "O5",
+            "distance_A": 2.21498
+          },
+          {
+            "oxygen_label": "O80",
+            "distance_A": 2.20748
+          },
+          {
+            "oxygen_label": "O81",
+            "distance_A": 2.21645
+          },
+          {
+            "oxygen_label": "O101",
+            "distance_A": 2.24728
+          },
+          {
+            "oxygen_label": "O125",
+            "distance_A": 2.06399
+          },
+          {
+            "oxygen_label": "O143",
+            "distance_A": 2.06181
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.25786
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr102",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O6",
+            "distance_A": 2.20458
+          },
+          {
+            "oxygen_label": "O7",
+            "distance_A": 2.21883
+          },
+          {
+            "oxygen_label": "O84",
+            "distance_A": 2.2142
+          },
+          {
+            "oxygen_label": "O85",
+            "distance_A": 2.21868
+          },
+          {
+            "oxygen_label": "O103",
+            "distance_A": 2.25392
+          },
+          {
+            "oxygen_label": "O127",
+            "distance_A": 2.06011
+          },
+          {
+            "oxygen_label": "O137",
+            "distance_A": 2.06112
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25423
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr104",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O8",
+            "distance_A": 2.21549
+          },
+          {
+            "oxygen_label": "O9",
+            "distance_A": 2.2171
+          },
+          {
+            "oxygen_label": "O76",
+            "distance_A": 2.20429
+          },
+          {
+            "oxygen_label": "O77",
+            "distance_A": 2.21948
+          },
+          {
+            "oxygen_label": "O105",
+            "distance_A": 2.25281
+          },
+          {
+            "oxygen_label": "O129",
+            "distance_A": 2.06156
+          },
+          {
+            "oxygen_label": "O143",
+            "distance_A": 2.06052
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.25337
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr106",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O10",
+            "distance_A": 2.22185
+          },
+          {
+            "oxygen_label": "O11",
+            "distance_A": 2.21565
+          },
+          {
+            "oxygen_label": "O72",
+            "distance_A": 2.21505
+          },
+          {
+            "oxygen_label": "O73",
+            "distance_A": 2.21724
+          },
+          {
+            "oxygen_label": "O107",
+            "distance_A": 2.25718
+          },
+          {
+            "oxygen_label": "O135",
+            "distance_A": 2.05907
+          },
+          {
+            "oxygen_label": "O141",
+            "distance_A": 2.06163
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.25353
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr108",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O12",
+            "distance_A": 2.21085
+          },
+          {
+            "oxygen_label": "O13",
+            "distance_A": 2.2157
+          },
+          {
+            "oxygen_label": "O78",
+            "distance_A": 2.21296
+          },
+          {
+            "oxygen_label": "O79",
+            "distance_A": 2.21704
+          },
+          {
+            "oxygen_label": "O109",
+            "distance_A": 2.24747
+          },
+          {
+            "oxygen_label": "O133",
+            "distance_A": 2.06206
+          },
+          {
+            "oxygen_label": "O137",
+            "distance_A": 2.06157
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25634
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr110",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O14",
+            "distance_A": 2.20287
+          },
+          {
+            "oxygen_label": "O15",
+            "distance_A": 2.21972
+          },
+          {
+            "oxygen_label": "O74",
+            "distance_A": 2.2137
+          },
+          {
+            "oxygen_label": "O75",
+            "distance_A": 2.21818
+          },
+          {
+            "oxygen_label": "O111",
+            "distance_A": 2.255
+          },
+          {
+            "oxygen_label": "O131",
+            "distance_A": 2.06199
+          },
+          {
+            "oxygen_label": "O139",
+            "distance_A": 2.06271
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.25557
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr112",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O16",
+            "distance_A": 2.22133
+          },
+          {
+            "oxygen_label": "O17",
+            "distance_A": 2.21558
+          },
+          {
+            "oxygen_label": "O88",
+            "distance_A": 2.20785
+          },
+          {
+            "oxygen_label": "O89",
+            "distance_A": 2.21805
+          },
+          {
+            "oxygen_label": "O113",
+            "distance_A": 2.24856
+          },
+          {
+            "oxygen_label": "O127",
+            "distance_A": 2.05938
+          },
+          {
+            "oxygen_label": "O133",
+            "distance_A": 2.05989
+          },
+          {
+            "oxygen_label": "O147",
+            "distance_A": 2.25706
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr114",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O18",
+            "distance_A": 2.21919
+          },
+          {
+            "oxygen_label": "O19",
+            "distance_A": 2.21455
+          },
+          {
+            "oxygen_label": "O92",
+            "distance_A": 2.21743
+          },
+          {
+            "oxygen_label": "O93",
+            "distance_A": 2.21482
+          },
+          {
+            "oxygen_label": "O115",
+            "distance_A": 2.25454
+          },
+          {
+            "oxygen_label": "O121",
+            "distance_A": 2.06053
+          },
+          {
+            "oxygen_label": "O135",
+            "distance_A": 2.06179
+          },
+          {
+            "oxygen_label": "O145",
+            "distance_A": 2.25519
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr116",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O20",
+            "distance_A": 2.21375
+          },
+          {
+            "oxygen_label": "O21",
+            "distance_A": 2.21597
+          },
+          {
+            "oxygen_label": "O90",
+            "distance_A": 2.2131
+          },
+          {
+            "oxygen_label": "O91",
+            "distance_A": 2.21495
+          },
+          {
+            "oxygen_label": "O117",
+            "distance_A": 2.24595
+          },
+          {
+            "oxygen_label": "O123",
+            "distance_A": 2.06123
+          },
+          {
+            "oxygen_label": "O131",
+            "distance_A": 2.06202
+          },
+          {
+            "oxygen_label": "O144",
+            "distance_A": 2.25914
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr118",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O22",
+            "distance_A": 2.20559
+          },
+          {
+            "oxygen_label": "O23",
+            "distance_A": 2.21792
+          },
+          {
+            "oxygen_label": "O94",
+            "distance_A": 2.22272
+          },
+          {
+            "oxygen_label": "O95",
+            "distance_A": 2.21431
+          },
+          {
+            "oxygen_label": "O119",
+            "distance_A": 2.24878
+          },
+          {
+            "oxygen_label": "O125",
+            "distance_A": 2.06013
+          },
+          {
+            "oxygen_label": "O129",
+            "distance_A": 2.06089
+          },
+          {
+            "oxygen_label": "O146",
+            "distance_A": 2.25764
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr120",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O24",
+            "distance_A": 2.21211
+          },
+          {
+            "oxygen_label": "O25",
+            "distance_A": 2.22575
+          },
+          {
+            "oxygen_label": "O58",
+            "distance_A": 2.21755
+          },
+          {
+            "oxygen_label": "O59",
+            "distance_A": 2.22222
+          },
+          {
+            "oxygen_label": "O99",
+            "distance_A": 2.25415
+          },
+          {
+            "oxygen_label": "O115",
+            "distance_A": 2.25175
+          },
+          {
+            "oxygen_label": "O121",
+            "distance_A": 2.05612
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.06148
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr122",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O26",
+            "distance_A": 2.21607
+          },
+          {
+            "oxygen_label": "O27",
+            "distance_A": 2.22609
+          },
+          {
+            "oxygen_label": "O62",
+            "distance_A": 2.20263
+          },
+          {
+            "oxygen_label": "O63",
+            "distance_A": 2.22392
+          },
+          {
+            "oxygen_label": "O97",
+            "distance_A": 2.25239
+          },
+          {
+            "oxygen_label": "O117",
+            "distance_A": 2.25696
+          },
+          {
+            "oxygen_label": "O123",
+            "distance_A": 2.05535
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.0645
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr124",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O28",
+            "distance_A": 2.20531
+          },
+          {
+            "oxygen_label": "O29",
+            "distance_A": 2.22483
+          },
+          {
+            "oxygen_label": "O56",
+            "distance_A": 2.21169
+          },
+          {
+            "oxygen_label": "O57",
+            "distance_A": 2.22529
+          },
+          {
+            "oxygen_label": "O101",
+            "distance_A": 2.25589
+          },
+          {
+            "oxygen_label": "O119",
+            "distance_A": 2.25286
+          },
+          {
+            "oxygen_label": "O125",
+            "distance_A": 2.05425
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.06279
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr126",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O30",
+            "distance_A": 2.20683
+          },
+          {
+            "oxygen_label": "O31",
+            "distance_A": 2.22434
+          },
+          {
+            "oxygen_label": "O60",
+            "distance_A": 2.21579
+          },
+          {
+            "oxygen_label": "O61",
+            "distance_A": 2.22133
+          },
+          {
+            "oxygen_label": "O103",
+            "distance_A": 2.25531
+          },
+          {
+            "oxygen_label": "O113",
+            "distance_A": 2.25812
+          },
+          {
+            "oxygen_label": "O127",
+            "distance_A": 2.05544
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.0624
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr128",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O32",
+            "distance_A": 2.21467
+          },
+          {
+            "oxygen_label": "O33",
+            "distance_A": 2.22451
+          },
+          {
+            "oxygen_label": "O52",
+            "distance_A": 2.20587
+          },
+          {
+            "oxygen_label": "O53",
+            "distance_A": 2.22139
+          },
+          {
+            "oxygen_label": "O105",
+            "distance_A": 2.25209
+          },
+          {
+            "oxygen_label": "O119",
+            "distance_A": 2.26098
+          },
+          {
+            "oxygen_label": "O129",
+            "distance_A": 2.05431
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.06056
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr130",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O34",
+            "distance_A": 2.20744
+          },
+          {
+            "oxygen_label": "O35",
+            "distance_A": 2.22324
+          },
+          {
+            "oxygen_label": "O48",
+            "distance_A": 2.21378
+          },
+          {
+            "oxygen_label": "O49",
+            "distance_A": 2.22595
+          },
+          {
+            "oxygen_label": "O111",
+            "distance_A": 2.252
+          },
+          {
+            "oxygen_label": "O117",
+            "distance_A": 2.25704
+          },
+          {
+            "oxygen_label": "O131",
+            "distance_A": 2.05397
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.06105
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr132",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O36",
+            "distance_A": 2.21171
+          },
+          {
+            "oxygen_label": "O37",
+            "distance_A": 2.22451
+          },
+          {
+            "oxygen_label": "O54",
+            "distance_A": 2.20142
+          },
+          {
+            "oxygen_label": "O55",
+            "distance_A": 2.22472
+          },
+          {
+            "oxygen_label": "O109",
+            "distance_A": 2.25592
+          },
+          {
+            "oxygen_label": "O113",
+            "distance_A": 2.25318
+          },
+          {
+            "oxygen_label": "O133",
+            "distance_A": 2.05517
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.06268
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr134",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O38",
+            "distance_A": 2.21691
+          },
+          {
+            "oxygen_label": "O39",
+            "distance_A": 2.22169
+          },
+          {
+            "oxygen_label": "O50",
+            "distance_A": 2.21757
+          },
+          {
+            "oxygen_label": "O51",
+            "distance_A": 2.22674
+          },
+          {
+            "oxygen_label": "O107",
+            "distance_A": 2.25279
+          },
+          {
+            "oxygen_label": "O115",
+            "distance_A": 2.25259
+          },
+          {
+            "oxygen_label": "O135",
+            "distance_A": 2.05588
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.0604
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr136",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O40",
+            "distance_A": 2.2096
+          },
+          {
+            "oxygen_label": "O41",
+            "distance_A": 2.22292
+          },
+          {
+            "oxygen_label": "O64",
+            "distance_A": 2.21892
+          },
+          {
+            "oxygen_label": "O65",
+            "distance_A": 2.22313
+          },
+          {
+            "oxygen_label": "O103",
+            "distance_A": 2.2515
+          },
+          {
+            "oxygen_label": "O109",
+            "distance_A": 2.25727
+          },
+          {
+            "oxygen_label": "O137",
+            "distance_A": 2.05241
+          },
+          {
+            "oxygen_label": "O151",
+            "distance_A": 2.06052
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr138",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O42",
+            "distance_A": 2.20746
+          },
+          {
+            "oxygen_label": "O43",
+            "distance_A": 2.22033
+          },
+          {
+            "oxygen_label": "O68",
+            "distance_A": 2.21306
+          },
+          {
+            "oxygen_label": "O69",
+            "distance_A": 2.22141
+          },
+          {
+            "oxygen_label": "O97",
+            "distance_A": 2.25736
+          },
+          {
+            "oxygen_label": "O111",
+            "distance_A": 2.25751
+          },
+          {
+            "oxygen_label": "O139",
+            "distance_A": 2.05517
+          },
+          {
+            "oxygen_label": "O149",
+            "distance_A": 2.06176
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr140",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O44",
+            "distance_A": 2.21112
+          },
+          {
+            "oxygen_label": "O45",
+            "distance_A": 2.21831
+          },
+          {
+            "oxygen_label": "O66",
+            "distance_A": 2.22068
+          },
+          {
+            "oxygen_label": "O67",
+            "distance_A": 2.22285
+          },
+          {
+            "oxygen_label": "O99",
+            "distance_A": 2.26025
+          },
+          {
+            "oxygen_label": "O107",
+            "distance_A": 2.25392
+          },
+          {
+            "oxygen_label": "O141",
+            "distance_A": 2.05931
+          },
+          {
+            "oxygen_label": "O148",
+            "distance_A": 2.06323
+          }
+        ]
+      },
+      {
+        "zirconium_label": "Zr142",
+        "oxygen_neighbors_lt_2p5A": 8,
+        "distances": [
+          {
+            "oxygen_label": "O46",
+            "distance_A": 2.21513
+          },
+          {
+            "oxygen_label": "O47",
+            "distance_A": 2.2255
+          },
+          {
+            "oxygen_label": "O70",
+            "distance_A": 2.211
+          },
+          {
+            "oxygen_label": "O71",
+            "distance_A": 2.22605
+          },
+          {
+            "oxygen_label": "O101",
+            "distance_A": 2.25865
+          },
+          {
+            "oxygen_label": "O105",
+            "distance_A": 2.24698
+          },
+          {
+            "oxygen_label": "O143",
+            "distance_A": 2.05114
+          },
+          {
+            "oxygen_label": "O150",
+            "distance_A": 2.05784
+          }
+        ]
+      }
+    ],
+    "interpretation": "Geometric distance shell only; chemical bond/connectivity review remains provisional."
+  },
+  "chemistry_connectivity_review": {
+    "status": "PROVISIONAL_MODEL_CHEMISTRY",
+    "reviewer": "",
+    "evidence": "Automatic source CIF atom-site/symmetry audit, explicit no-partial-occupancy result, near-neutral listed charges, and Zr-O distance-shell screen; source paper p.4 describes model I as six mu2-formates per Zr6 node and identifies its DFT-optimized periodic geometry. No independent human reviewer has signed off."
+  },
+  "atom_radii_definition": "Explicit CCDC-table Zeo++ radii passed via .rad: H 1.09, C 1.70, O 1.52, Zr 2.00 A; no other host elements occur in this CIF.",
+  "output_prefix": "YANG2021_MODEL_I",
+  "model_scope": "MODEL_GEOMETRIC_POROSITY only; not an experimental single-crystal model, project batch, UPA loading, or stability result."
+}

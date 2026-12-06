@@ -1,0 +1,5 @@
+{"event":"render_complete","scenario":"render-multi"}
+{"event":"build_complete","scenario":"render-multi","sheetNames":["Render1","Render2","Render3","Render4","Render5"]}
+Inspect result written to file: D:\Download\Codex\MOF_IBD\90_临时文件\stage5_artifact_repro_2026-10-23\minimal\render-multi\result.xlsx.inspect.ndjson
+{"event":"save_complete","output":"D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\minimal\\render-multi\\result.xlsx"}
+{"event":"reimport_complete","structure":"{\"kind\":\"workbook\",\"id\":\"wb/noc983\",\"sheets\":5}\n{\"kind\":\"sheet\",\"id\":\"ws/98rpcv\",\"name\":\"Render1\",\"index\":0,\"range\":\"A1:D16\",\"address\":\"A1:D16\"}\n{\"kind\":\"sheet\",\"id\":\"ws/2p5vj5\",\"name\":\"Render2\",\"index\":1,\"range\":\"A1:D16\",\"address\":\"A1:D16\"}\n{\"kind\":\"sheet\",\"id\":\"ws/1a2mnb\",\"name\":\"Render3\",\"index\":2,\"range\":\"A1:D16\",\"address\":\"A1:D16\"}\n{\"kind\":\"sheet\",\"id\":\"ws/9nbhdt\",\"name\":\"Render4\",\"index\":3,\"range\":\"A1:D16\",\"address\":\"A1:D16\"}\n{\"kind\":\"sheet\",\"id\":\"ws/i983ux\",\"name\":\"Render5\",\"index\":4,\"range\":\"A1:D16\",\"address\":\"A1:D16\"}"}

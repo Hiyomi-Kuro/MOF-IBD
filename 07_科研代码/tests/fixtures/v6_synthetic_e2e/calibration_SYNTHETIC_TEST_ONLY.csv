@@ -1,0 +1,6 @@
+curve_id,analyte,concentration_value,concentration_unit,peak_area,standard_replicate_id
+SYN_V6_CURVE,UPA,10,µg/mL,20100,STD01
+SYN_V6_CURVE,UPA,20,µg/mL,40100,STD02
+SYN_V6_CURVE,UPA,30,µg/mL,60100,STD03
+SYN_V6_CURVE,UPA,40,µg/mL,80100,STD04
+SYN_V6_CURVE,UPA,50,µg/mL,100100,STD05

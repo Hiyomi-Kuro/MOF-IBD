@@ -1,0 +1,11 @@
+V7 no-render workbook build attempt — 2026-10-23
+
+Command:
+node .\07_科研代码\scripts\build_stage5_workbooks_safe.mjs --output-dir .\07_科研代码\logs\V7_safe_workbook_output
+
+Exit code: 1.
+Failure: the installed @oai/artifact-tool package could not import its referenced WASM runtime file `@oai/walnut/wasm/dotnet.runtime.sv8x6wte7f.js` from the Codex runtime dependency directory (ERR_MODULE_NOT_FOUND).
+
+The command did not enter the workbook build and wrote no workbook files to V7_safe_workbook_output. Neither source workbook in 08_实验研究设计 was modified. No render call was made.
+
+Read-only fallback evidence: the prior successful V6 no-render output was independently re-imported and snapshot-compared in the V7 suite (`test_safe_builder_output_matches_existing_workbooks`, PASS); the source workbook structure/formula/blank-response checks also passed. See workbook_export_c1_2026-10-23.log and V7_full_tests_2026-10-23.log. This is not a fresh V7 builder exit-0 result.

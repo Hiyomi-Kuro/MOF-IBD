@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "checked_local": "2026-10-25T12:04:25.157989+08:00",
+  "protected_inputs": [
+    {
+      "path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967053.cif",
+      "expected_sha256": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+      "actual_sha256": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+      "bytes": 331793,
+      "status": "MATCH_UNCHANGED"
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967054.cif",
+      "expected_sha256": "06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba",
+      "actual_sha256": "06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba",
+      "bytes": 966223,
+      "status": "MATCH_UNCHANGED"
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967055.cif",
+      "expected_sha256": "a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02",
+      "actual_sha256": "a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02",
+      "bytes": 1522814,
+      "status": "MATCH_UNCHANGED"
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/用户补充原始结构/d1ma00330e2_suppl.zip",
+      "expected_sha256": "2b296dafcb71e58627b7f98b16c43bc1d820587053071b5783f3145dddfe1053",
+      "actual_sha256": "2b296dafcb71e58627b7f98b16c43bc1d820587053071b5783f3145dddfe1053",
+      "bytes": 149383,
+      "status": "MATCH_UNCHANGED"
+    },
+    {
+      "path": "01_科研文献/综合文献数据库.xlsx",
+      "expected_sha256": "8bdae24912294c8f21737ded14a05b2c1b7f56f3d88e84006c114dd8f943e5fc",
+      "actual_sha256": "8bdae24912294c8f21737ded14a05b2c1b7f56f3d88e84006c114dd8f943e5fc",
+      "bytes": 39206,
+      "status": "MATCH_UNCHANGED"
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/V8_导入运行/source_event_ledger.json",
+      "expected_sha256": "7bd25429c715e65867d41c372bce573632557b3af7be400a570b254be7adbe99",
+      "actual_sha256": "7bd25429c715e65867d41c372bce573632557b3af7be400a570b254be7adbe99",
+      "bytes": 196,
+      "status": "MATCH_UNCHANGED"
+    }
+  ],
+  "all_match": true
+}

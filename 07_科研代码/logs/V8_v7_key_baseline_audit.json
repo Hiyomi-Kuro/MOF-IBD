@@ -1,0 +1,129 @@
+{
+  "status": "PASS_KEY_V7_BASELINE_PRESENT_WITH_EXPECTED_V8_CHANGES_AND_SELF_HASH_EXEMPTION",
+  "entry_count": 14,
+  "missing": 0,
+  "not_in_manifest": 1,
+  "intentionally_modified_v8": [
+    "07_科研代码/scripts/import_user_structures.py",
+    "07_科研代码/scripts/ingest_experiment_bundle.py"
+  ],
+  "current_hash_matches_manifest": 11,
+  "details": [
+    {
+      "path": "99_执行报告/第七阶段真实候选结构推进与实验交接报告.md",
+      "exists": true,
+      "current_sha256": "21f97cd48e10b4c9f9d35854977414ebd1100c06e91bb361c78d606a9a86dde2",
+      "in_v7_manifest": true,
+      "v7_sha256": "21f97cd48e10b4c9f9d35854977414ebd1100c06e91bb361c78d606a9a86dde2",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "99_执行报告/V7_成果与复现文件SHA256_2026-10-23.csv",
+      "exists": true,
+      "current_sha256": "98de6baa07f9305822e70cf64dc0134b4b9fd9931c2d2d929debd42adc196ed0",
+      "in_v7_manifest": false,
+      "v7_sha256": null,
+      "matches_v7_sha256": false
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/V7_结构自动导入与人工下载入口.md",
+      "exists": true,
+      "current_sha256": "31a7bb5632a1396d9da2126072ccad473fb4ce6ea82f5451b7e99d3552e4a6f6",
+      "in_v7_manifest": true,
+      "v7_sha256": "31a7bb5632a1396d9da2126072ccad473fb4ce6ea82f5451b7e99d3552e4a6f6",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "04_MOF_MCOF/结构文件/V7_计算模型来源与候选关联.csv",
+      "exists": true,
+      "current_sha256": "e32fee63fe9acd89716585c456aecaab9d6ca8c156b92987735169daf40eee5b",
+      "in_v7_manifest": true,
+      "v7_sha256": "e32fee63fe9acd89716585c456aecaab9d6ca8c156b92987735169daf40eee5b",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "04_MOF_MCOF/孔道分析/V7_真实候选或相关备选孔隙结果.csv",
+      "exists": true,
+      "current_sha256": "2c0e905ae2acc49b060c1c666b7414a4cb64abb7a254079777b3adcb2cc38ae0",
+      "in_v7_manifest": true,
+      "v7_sha256": "2c0e905ae2acc49b060c1c666b7414a4cb64abb7a254079777b3adcb2cc38ae0",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "05_载药计算/V7_UPA可容纳与几何路径证据.md",
+      "exists": true,
+      "current_sha256": "5f39d8a1a9e7c924c4bdc088d70b88cfa2f0a33f992914840d5935dc2891ba4f",
+      "in_v7_manifest": true,
+      "v7_sha256": "5f39d8a1a9e7c924c4bdc088d70b88cfa2f0a33f992914840d5935dc2891ba4f",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "08_实验研究设计/V7_第一批最小UPA载药实验执行清单.md",
+      "exists": true,
+      "current_sha256": "c236bf52676a452cc6730f50caadb7566a3497c14ba36e53f454808d6f21e9d5",
+      "in_v7_manifest": true,
+      "v7_sha256": "c236bf52676a452cc6730f50caadb7566a3497c14ba36e53f454808d6f21e9d5",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "07_科研代码/V7_结构导入与实验数据校验说明.md",
+      "exists": true,
+      "current_sha256": "789a2732738ff48cabc2297a3c432e1e12da076f2fbe27afd1f495e119c59c37",
+      "in_v7_manifest": true,
+      "v7_sha256": "789a2732738ff48cabc2297a3c432e1e12da076f2fbe27afd1f495e119c59c37",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "09_候选材料筛选/V7_证据分层与下一实验GO_NO_GO决策.md",
+      "exists": true,
+      "current_sha256": "ef5e0b7e68f358c14878fc7058ae3bac6972dc7eddf0f8eefa453700e1369371",
+      "in_v7_manifest": true,
+      "v7_sha256": "ef5e0b7e68f358c14878fc7058ae3bac6972dc7eddf0f8eefa453700e1369371",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "00_项目管理/V7_用户需提供的文件与实验测量清单.md",
+      "exists": true,
+      "current_sha256": "0d29d7f43b1a336305e8855f17eec8bfb6ee36edb3b10bfd81c1b7f9ab7b6cb8",
+      "in_v7_manifest": true,
+      "v7_sha256": "0d29d7f43b1a336305e8855f17eec8bfb6ee36edb3b10bfd81c1b7f9ab7b6cb8",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "07_科研代码/scripts/import_user_structures.py",
+      "exists": true,
+      "current_sha256": "d4b06f42f22827b899c8c34787e9d85e0971217f6ff0998202a7c52c567711f4",
+      "in_v7_manifest": true,
+      "v7_sha256": "91cbe8f3a782a8f2f2111c963f9c47a7ad439edef36dd02527a57f4ce6e60ecf",
+      "matches_v7_sha256": false
+    },
+    {
+      "path": "07_科研代码/scripts/ingest_experiment_bundle.py",
+      "exists": true,
+      "current_sha256": "4ff883522dfff68153464b751411c38ea3b4e4ad1ebff3f508a2228cd96bcee0",
+      "in_v7_manifest": true,
+      "v7_sha256": "3e97107c7fc790b4342b9cadaa5b856483add193e5a3e53691ad3660a6fdd9c5",
+      "matches_v7_sha256": false
+    },
+    {
+      "path": "07_科研代码/src/mof_ibd/configuration_space.py",
+      "exists": true,
+      "current_sha256": "3bb61095b9851fff5f820a881ac378aa8f72c0393df47c15c6a05ad35d7ff2ea",
+      "in_v7_manifest": true,
+      "v7_sha256": "3bb61095b9851fff5f820a881ac378aa8f72c0393df47c15c6a05ad35d7ff2ea",
+      "matches_v7_sha256": true
+    },
+    {
+      "path": "07_科研代码/logs/V7_safe_workbook_builder_attempt.log",
+      "exists": true,
+      "current_sha256": "1deebdaf312107e3e3f30e9efee5db9f78da339ed0fe9840374eb7ba6db86032",
+      "in_v7_manifest": true,
+      "v7_sha256": "1deebdaf312107e3e3f30e9efee5db9f78da339ed0fe9840374eb7ba6db86032",
+      "matches_v7_sha256": true
+    }
+  ],
+  "expected_not_in_manifest": [
+    "99_执行报告/V7_成果与复现文件SHA256_2026-10-23.csv (manifest cannot include its own SHA without circularity)"
+  ],
+  "all_other_key_entries_match_v7_manifest": true
+}

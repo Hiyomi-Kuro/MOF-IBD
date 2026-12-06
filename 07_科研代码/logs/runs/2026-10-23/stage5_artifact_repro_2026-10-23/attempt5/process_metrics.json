@@ -1,0 +1,11 @@
+{
+  "command": "node --expose-gc D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_build\\build_stage5_workbooks_repro_c1_attempt5.mjs",
+  "pid": 32396,
+  "exit_code": 0,
+  "peak_working_set_bytes_sampled": 1126432768,
+  "peak_private_bytes_sampled": 1202511872,
+  "samples": 442,
+  "wall_time_seconds": 48.282,
+  "stdout": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt5\\stdout.txt",
+  "stderr": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt5\\stderr.txt"
+}

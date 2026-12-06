@@ -1,0 +1,11 @@
+{
+  "command": "node D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_build\\build_stage5_workbooks_repro_c1_attempt2.mjs",
+  "pid": 19344,
+  "exit_code": -1073740791,
+  "peak_working_set_bytes_sampled": 1339084800,
+  "peak_private_bytes_sampled": 1401032704,
+  "samples": 452,
+  "wall_time_seconds": 49.654,
+  "stdout": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt2\\stdout.txt",
+  "stderr": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\attempt2\\stderr.txt"
+}

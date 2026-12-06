@@ -1,0 +1,141 @@
+{
+  "model": "XVIII",
+  "status": "BLOCKED_REASON",
+  "blocking_reasons": [
+    "TABLE_S1_DERIVED_ATOM_COUNTS_MISMATCH",
+    "TABLE_S1_PORE_WATER_COUNT_MISMATCH"
+  ],
+  "source": {
+    "path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\XVIII.cif",
+    "sha256": "5d3911be0e2f082f269532bc7c509af8ac2baf02381cc36cdc4fec3070f5a205",
+    "bytes": 18383,
+    "derived_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\XVIII.cif",
+    "derived_sha256": "5d3911be0e2f082f269532bc7c509af8ac2baf02381cc36cdc4fec3070f5a205",
+    "derived_bytes": 18383,
+    "format_repair_verified_add_occupancy_only": false
+  },
+  "cell": {
+    "data_block_name": "MOF-808_cell",
+    "a_A": 25.154,
+    "b_A": 24.941,
+    "c_A": 25.199,
+    "alpha_deg": 59.89,
+    "beta_deg": 59.19,
+    "gamma_deg": 59.98,
+    "volume_A3": 11097.807254594221,
+    "cubic_equivalent_a_A_from_4x_primitive_volume": 35.40780920271881,
+    "Table_S1_a_eq_b_eq_c_A": 35.409,
+    "cubic_equivalent_minus_Table_S1_A": -0.0011907972811897594
+  },
+  "composition": {
+    "actual_atom_counts": {
+      "C": 72,
+      "H": 132,
+      "O": 138,
+      "Zr": 24
+    },
+    "expected_from_Table_S1": {
+      "C": 72,
+      "H": 112,
+      "O": 128,
+      "Zr": 24
+    },
+    "actual_site_rows": 366,
+    "expected_atom_count_from_Table_S1": 336,
+    "actual_atom_count": 366,
+    "counts_match": false
+  },
+  "node_chemistry": {
+    "Zr_atom_count": 24,
+    "Zr_O_neighbors_lt_2p50A_per_Zr": {
+      "8": 24
+    },
+    "Zr_O_distance_range_lt_2p50A": [
+      2.046820808648376,
+      2.3185566717113124
+    ],
+    "expected_formates_per_Zr6_node_from_Table_S1": {
+      "aqua": 6,
+      "hydroxo": 6
+    },
+    "expected_periodic_cell_formate_counts_from_Table_S1": {
+      "μ2-formate": 0,
+      "κ1-formate": 0,
+      "κ2-formate": 0
+    },
+    "observed_formate_coordination_counts": {},
+    "formate_count_match": true,
+    "explicit_O_H_Zr_coordination_patterns": {
+      "H1_Zr1": 24,
+      "H1_Zr3": 16,
+      "H2_Zr0": 10,
+      "H2_Zr1": 24
+    },
+    "terminal_aqua_O_count": 24,
+    "terminal_hydroxo_O_count": 24,
+    "unbound_H2O_guest_count_diagnostic": 10,
+    "table_H2O_in_pore_count_as_printed": 0,
+    "expected_H2O_in_pore_from_Table_S1_per_CIF_cell_under_two_cage_inference": 0,
+    "pore_water_multiplicity_interpretation": "No Table S1 pore-water guest listed.",
+    "pore_water_match": false,
+    "formate_site_diagnostics": [],
+    "partial_charge_column_present": false,
+    "sum_of_atom_site_charge_values_if_present": null,
+    "charge_interpretation": "CIF atom-site charges, if present, are partial/model charges and are not formal oxidation states or a proof of neutral framework stoichiometry.",
+    "formal_oxidation_states_or_framework_formal_charge_from_CIF": "NOT_ESTABLISHED",
+    "periodic_connectivity_scope": "Distance-graph diagnostic with triclinic minimum images; 7-9 O contacts per Zr at 2.50 A are retained as model-dependent diagnostics, not a formal coordination-number assignment or independent human approval."
+  },
+  "patch_check": null,
+  "table_s1_visual_transcription": {
+    "source_document": "d1ma00330e1_suppl.pdf",
+    "printed_page": "S2 (PDF page 2)",
+    "manual_visual_check": true,
+    "row": [
+      {
+        "zr_i": "1",
+        "zr_j": "2",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      },
+      {
+        "zr_i": "2",
+        "zr_j": "3",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      },
+      {
+        "zr_i": "3",
+        "zr_j": "4",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      },
+      {
+        "zr_i": "4",
+        "zr_j": "5",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      },
+      {
+        "zr_i": "5",
+        "zr_j": "6",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      },
+      {
+        "zr_i": "6",
+        "zr_j": "1",
+        "alpha_printed": "aqua",
+        "beta_printed": "hydroxo",
+        "edge_bridge_printed": ""
+      }
+    ],
+    "pore_H2O_as_printed": "—",
+    "average_cubic_lattice_constant_A_as_printed": 35.409,
+    "fact_vs_inference": "Table transcription is a source fact; atom counts, node coordination and eligibility below are independent CIF-derived diagnostics."
+  }
+}

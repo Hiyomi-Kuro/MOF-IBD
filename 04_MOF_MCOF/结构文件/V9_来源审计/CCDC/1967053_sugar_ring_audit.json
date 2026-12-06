@@ -1,0 +1,42 @@
+{
+  "source_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构\\1967053.cif",
+  "source_sha256": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+  "data_block": "mof23ktol",
+  "method": "CIF _geom_bond intramolecular identity-symmetry rows; full-occupancy C/O covalent graph; enumerate six-atom simple cycles containing five C and one O",
+  "gemmi_version": "0.7.5",
+  "atom_site_rows": 108,
+  "bond_table_rows": 119,
+  "accepted_full_occupancy_intramolecular_CO_bonds": 46,
+  "recognized_glucopyranose_like_six_member_cycles_in_asymmetric_unit": 3,
+  "cycle_atom_labels": [
+    [
+      "C1",
+      "C19",
+      "C2",
+      "C6",
+      "C7",
+      "O9"
+    ],
+    [
+      "C12",
+      "C18",
+      "C22",
+      "C3",
+      "C8",
+      "O18"
+    ],
+    [
+      "C13",
+      "C20",
+      "C21",
+      "C4",
+      "C5",
+      "O4"
+    ]
+  ],
+  "limitations": [
+    "The result counts only six-member C5O cycles in the reported intramolecular bond table and does not by itself identify a unique complete cyclodextrin molecule.",
+    "Disordered/partial-occupancy sites are excluded; symmetry-expanded full-cell ring count is not inferred by multiplying without site-symmetry analysis.",
+    "Human chemical review is still required to connect the individual glucose residues into the complete macrocycle and resolve the CCDC refcode/name conflict."
+  ]
+}

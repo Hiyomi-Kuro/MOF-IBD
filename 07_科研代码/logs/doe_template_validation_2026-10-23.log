@@ -1,0 +1,48 @@
+{
+  "status": "DESIGN_VALID",
+  "runs": 15,
+  "factor_codes": [
+    "A_coded",
+    "B_coded",
+    "C_coded"
+  ],
+  "center_points": 3,
+  "seed": 20261023,
+  "randomized_standard_order": [
+    11,
+    10,
+    14,
+    9,
+    15,
+    5,
+    8,
+    4,
+    3,
+    7,
+    6,
+    1,
+    13,
+    12,
+    2
+  ],
+  "responses": {
+    "complete_upa_loading_mg_g": {
+      "observed": 0,
+      "missing": 15
+    },
+    "ee_percent": {
+      "observed": 0,
+      "missing": 15
+    },
+    "complete_upa_mass_recovery_percent": {
+      "observed": 0,
+      "missing": 15
+    },
+    "loading_intact_upa_percent": {
+      "observed": 0,
+      "missing": 15
+    }
+  },
+  "model_fit": "NOT_RUN_NO_RESPONSE_SELECTED"
+}
+EXIT_CODE=0

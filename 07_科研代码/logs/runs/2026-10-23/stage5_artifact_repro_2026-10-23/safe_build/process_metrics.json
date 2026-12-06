@@ -1,0 +1,11 @@
+{
+  "command": "node --expose-gc D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\scripts\\build_stage5_workbooks_safe.mjs --output-dir D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\safe_build\\output",
+  "pid": 6880,
+  "exit_code": 0,
+  "peak_working_set_bytes_sampled": 1000386560,
+  "peak_private_bytes_sampled": 1062125568,
+  "samples": 483,
+  "wall_time_seconds": 52.896,
+  "stdout": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\safe_build\\stdout.txt",
+  "stderr": "D:\\Download\\Codex\\MOF_IBD\\90_临时文件\\stage5_artifact_repro_2026-10-23\\safe_build\\stderr.txt"
+}

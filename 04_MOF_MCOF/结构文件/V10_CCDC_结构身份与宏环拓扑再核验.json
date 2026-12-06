@@ -1,0 +1,2832 @@
+{
+  "schema_version": "1.0",
+  "scope": "CCDC identity, phase, solvent, symmetry-expanded composition and cyclodextrin topology evidence; not a pore calculation.",
+  "paper_source": "D:\\Download\\Codex\\MOF_IBD\\01_科研文献\\新增候选材料证据\\SI\\crystals-10-00037-v2.pdf",
+  "paper_facts": {
+    "nomenclature": "α/β/δ/ε name crystal phases of γ-CD-MOF-1; they do not name α/β/γ-cyclodextrin molecules.",
+    "γ_CD_formula": "C48H80O40 (eight glucopyranose units)",
+    "paper_structure_descriptions": {
+      "epsilon": "four symmetry-independent glucose units, twofold C2 arrangement",
+      "delta": "two symmetry-independent glucose moieties, fourfold C4 arrangement"
+    },
+    "phase_cells": {
+      "1967053": [
+        15.8765,
+        20.1735,
+        28.1409
+      ],
+      "1967054": [
+        15.7898,
+        20.2381,
+        28.1282
+      ],
+      "1967055": [
+        15.26298,
+        23.80929,
+        23.80929
+      ]
+    },
+    "identity_chain": "CCDC webpage connects each deposit to Crystals 2020 DOI 10.3390/cryst10010037; local CIFs do not carry the displayed refcode, so the page-to-file mapping is not independently proven by a refcode field in CIF."
+  },
+  "records": [
+    {
+      "identifier": "1967053",
+      "local_cif_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构\\1967053.cif",
+      "local_cif_sha256": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+      "bytes": 331793,
+      "ccdc_page_url": "https://www.ccdc.cam.ac.uk/structures/Search?Ccdcid=1967053&DatabaseToSearch=Published",
+      "ccdc_page_facts": {
+        "refcode_from_page": "ZUGDAJ",
+        "description_from_page": "tri-potassium tris(hydroxide) α-cyclodextrin toluene unknown solvate hentriacontahydrate",
+        "ccdc_doi_from_page": "10.5517/ccdc.csd.cc240wbd"
+      },
+      "ccdc_web_page_refcode_verified": true,
+      "refcode": "ZUGDAJ",
+      "cif_data_block": "mof23ktol",
+      "cif_deposition_ccdc_id": "CCDC 1967053",
+      "cif_doi": "10.5517/ccdc.csd.cc240wbd",
+      "associated_paper_doi": "10.3390/cryst10010037",
+      "paper_phase_mapping": "ε·tol",
+      "mapping_basis": "paper Table 1 cell lengths match after b/c axis permutation",
+      "space_group": "I 2 2 2",
+      "temperature_K": 150.0,
+      "cell_A": {
+        "a": 15.8765,
+        "b": 28.1409,
+        "c": 20.1735,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume_A3": 9013.1
+      },
+      "cell_formula_units_Z": 2,
+      "chemical_formula_sum_as_deposited": "C103 H160 K3 O114",
+      "C_atom_count_from_formula_times_Z": 206,
+      "formula_vs_gamma_CD_carbon_balance_diagnostic": "C206 = 4 x C48 (gamma-CD) + 2 x C7 (toluene), consistent with the paper's epsilon-toluene phase formula balance; unknown solvate/water and partial occupancy remain unresolved, so this is a consistency check, not a unique identity proof.",
+      "ccdc_component_description_retained_verbatim": "tri-potassium tris(hydroxide) α-cyclodextrin toluene unknown solvate hentriacontahydrate",
+      "asymmetric_unit_atom_site_counts": {
+        "C": 28,
+        "H": 46,
+        "K": 2,
+        "O": 32
+      },
+      "asymmetric_unit_occupancy_weighted_counts": {
+        "C": 26.5,
+        "H": 43.0,
+        "K": 2.0,
+        "O": 28.75
+      },
+      "symmetry_expanded_cell_site_rows_including_alternatives": 838,
+      "symmetry_expanded_occupancy_weighted_counts": {
+        "C": 206.0,
+        "H": 342.0,
+        "K": 6.0,
+        "O": 228.0
+      },
+      "partial_occupancy_site_rows": 15,
+      "occupancy_min": 0.25,
+      "SQUEEZE_record_present": false,
+      "full_occupancy_C5O_six_member_cycles_in_reported_asymmetric_unit_bond_graph": 3,
+      "ring_graph_method": "CIF _geom_bond intramolecular identity-symmetry rows; full-occupancy C/O covalent graph; enumerate six-atom simple cycles containing five C and one O",
+      "paper_glucose_unit_and_symmetry_description": "paper: one γ-CD ring has four symmetry-independent glucose units and twofold (C2) arrangement, implying 8 units when symmetry is applied",
+      "macrocycle_topology_result": "PENDING_NO_COMPLETE_C48O40_COMPONENT_FROM_FULL_OCCUPANCY_GRAPH",
+      "macrocycle_topology_diagnostic": {
+        "status": "PENDING_NO_COMPLETE_C48O40_COMPONENT_FROM_FULL_OCCUPANCY_GRAPH",
+        "symmetry_operation_count": 8,
+        "expanded_full_occupancy_C_O_site_orbit_count_per_cell": 404,
+        "finite_supercell_shape": [
+          3,
+          3,
+          3
+        ],
+        "geom_bond_rows_total": 119,
+        "full_occupancy_C_O_bond_rows_accepted": 51,
+        "unresolved_symmetry_codes": [],
+        "central_cell_candidate_gamma_CD_components": 0,
+        "central_cell_component_count_interpretation": "Number of distinct complete C48O40 components in the finite 3x3x3 supercell that touch the central unit cell; not the gamma-CD multiplicity per unit cell because molecules can cross cell boundaries.",
+        "central_cell_confirmed_eight_unit_cycles": 0,
+        "candidate_components": [],
+        "method_limitations": [
+          "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+          "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+        ]
+      },
+      "macrocycle_topology_pending_reason": [
+        "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+        "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+      ],
+      "identity_conflict_status": "PENDING_CCDC_REFCode_AND_COMPONENT_NAME_RECONCILIATION",
+      "quantitative_porosity_status": "NO_GO_FOR_QUANTITATIVE_POROSITY"
+    },
+    {
+      "identifier": "1967054",
+      "local_cif_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构\\1967054.cif",
+      "local_cif_sha256": "06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba",
+      "bytes": 966223,
+      "ccdc_page_url": "https://www.ccdc.cam.ac.uk/structures/Search?Ccdcid=1967054&DatabaseToSearch=Published",
+      "ccdc_page_facts": {
+        "refcode_from_page": "ZUGDEN",
+        "description_from_page": "tri-potassium tris(hydroxide) α-cyclodextrin dichloromethane unknown solvate tetradecahydrate",
+        "ccdc_doi_from_page": "10.5517/ccdc.csd.cc240wcf"
+      },
+      "ccdc_web_page_refcode_verified": true,
+      "refcode": "ZUGDEN",
+      "cif_data_block": "232",
+      "cif_deposition_ccdc_id": "CCDC 1967054",
+      "cif_doi": "10.5517/ccdc.csd.cc240wcf",
+      "associated_paper_doi": "10.3390/cryst10010037",
+      "paper_phase_mapping": "ε",
+      "mapping_basis": "paper Table 1 cell lengths match",
+      "space_group": "I 2 2 2",
+      "temperature_K": 170.0,
+      "cell_A": {
+        "a": 15.7898,
+        "b": 20.2381,
+        "c": 28.1282,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume_A3": 8988.52
+      },
+      "cell_formula_units_Z": 8,
+      "chemical_formula_sum_as_deposited": "C24 H41 K0.75 O25 [+ solvent]",
+      "C_atom_count_from_formula_times_Z": 192,
+      "formula_vs_gamma_CD_carbon_balance_diagnostic": "C192 / 48 = 4 gamma-CD formula units per cell by carbon count; this supports, but does not replace, a symmetry-expanded covalent macrocycle proof.",
+      "ccdc_component_description_retained_verbatim": "tri-potassium tris(hydroxide) α-cyclodextrin dichloromethane unknown solvate tetradecahydrate",
+      "asymmetric_unit_atom_site_counts": {
+        "C": 24,
+        "H": 41,
+        "K": 2,
+        "O": 25
+      },
+      "asymmetric_unit_occupancy_weighted_counts": {
+        "C": 24.0,
+        "H": 41.0,
+        "K": 2.0,
+        "O": 25.0
+      },
+      "symmetry_expanded_cell_site_rows_including_alternatives": 726,
+      "symmetry_expanded_occupancy_weighted_counts": {
+        "C": 192.0,
+        "H": 328.0,
+        "K": 6.0,
+        "O": 200.0
+      },
+      "partial_occupancy_site_rows": 0,
+      "occupancy_min": 1.0,
+      "SQUEEZE_record_present": true,
+      "full_occupancy_C5O_six_member_cycles_in_reported_asymmetric_unit_bond_graph": 4,
+      "ring_graph_method": "CIF _geom_bond intramolecular identity-symmetry rows; full-occupancy C/O covalent graph; enumerate six-atom simple cycles containing five C and one O",
+      "paper_glucose_unit_and_symmetry_description": "paper: one γ-CD ring has four symmetry-independent glucose units and twofold (C2) arrangement, implying 8 units when symmetry is applied",
+      "macrocycle_topology_result": "CONFIRMED_FULL_OCCUPANCY_8_GLUCOSE_CYCLIC_TOPOLOGY",
+      "macrocycle_topology_diagnostic": {
+        "status": "CONFIRMED_FULL_OCCUPANCY_8_GLUCOSE_CYCLIC_TOPOLOGY",
+        "symmetry_operation_count": 8,
+        "expanded_full_occupancy_C_O_site_orbit_count_per_cell": 392,
+        "finite_supercell_shape": [
+          3,
+          3,
+          3
+        ],
+        "geom_bond_rows_total": 101,
+        "full_occupancy_C_O_bond_rows_accepted": 48,
+        "unresolved_symmetry_codes": [],
+        "central_cell_candidate_gamma_CD_components": 10,
+        "central_cell_component_count_interpretation": "Number of distinct complete C48O40 components in the finite 3x3x3 supercell that touch the central unit cell; not the gamma-CD multiplicity per unit cell because molecules can cross cell boundaries.",
+        "central_cell_confirmed_eight_unit_cycles": 10,
+        "candidate_components": [
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  2
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 88,
+            "bridge_records": [
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 88,
+            "bridge_records": [
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 3,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O16",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 2,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O23",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 4,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O9",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O30",
+                "first_sugar_cycle": 5,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          }
+        ],
+        "method_limitations": [
+          "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+          "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+        ]
+      },
+      "macrocycle_topology_pending_reason": [
+        "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+        "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+      ],
+      "identity_conflict_status": "PENDING_CCDC_REFCode_AND_COMPONENT_NAME_RECONCILIATION",
+      "quantitative_porosity_status": "NO_GO_FOR_QUANTITATIVE_POROSITY"
+    },
+    {
+      "identifier": "1967055",
+      "local_cif_path": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构\\1967055.cif",
+      "local_cif_sha256": "a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02",
+      "bytes": 1522814,
+      "ccdc_page_url": "https://www.ccdc.cam.ac.uk/structures/Search?Ccdcid=1967055&DatabaseToSearch=Published",
+      "ccdc_page_facts": {
+        "refcode_from_page": "ZUGDIR",
+        "description_from_page": "tri-potassium tris(hydroxide) α-cyclodextrin trihydrate unknown solvate",
+        "ccdc_doi_from_page": "10.5517/ccdc.csd.cc240wdg"
+      },
+      "ccdc_web_page_refcode_verified": true,
+      "refcode": "ZUGDIR",
+      "cif_data_block": "23ke",
+      "cif_deposition_ccdc_id": "CCDC 1967055",
+      "cif_doi": "10.5517/ccdc.csd.cc240wdg",
+      "associated_paper_doi": "10.3390/cryst10010037",
+      "paper_phase_mapping": "δ",
+      "mapping_basis": "paper Table 1 cell lengths match after axis permutation",
+      "space_group": "I 4",
+      "temperature_K": 170.0,
+      "cell_A": {
+        "a": 23.80929,
+        "b": 23.80929,
+        "c": 15.26298,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume_A3": 8652.31
+      },
+      "cell_formula_units_Z": 8,
+      "chemical_formula_sum_as_deposited": "C24 H29 K O23 [+ solvent]",
+      "C_atom_count_from_formula_times_Z": 192,
+      "formula_vs_gamma_CD_carbon_balance_diagnostic": "C192 / 48 = 4 gamma-CD formula units per cell by carbon count; this supports, but does not replace, a symmetry-expanded covalent macrocycle proof.",
+      "ccdc_component_description_retained_verbatim": "tri-potassium tris(hydroxide) α-cyclodextrin trihydrate unknown solvate",
+      "asymmetric_unit_atom_site_counts": {
+        "C": 24,
+        "H": 29,
+        "K": 1,
+        "O": 23
+      },
+      "asymmetric_unit_occupancy_weighted_counts": {
+        "C": 24.0,
+        "H": 29.0,
+        "K": 1.0,
+        "O": 23.0
+      },
+      "symmetry_expanded_cell_site_rows_including_alternatives": 616,
+      "symmetry_expanded_occupancy_weighted_counts": {
+        "C": 192.0,
+        "H": 232.0,
+        "K": 8.0,
+        "O": 184.0
+      },
+      "partial_occupancy_site_rows": 0,
+      "occupancy_min": 1.0,
+      "SQUEEZE_record_present": true,
+      "full_occupancy_C5O_six_member_cycles_in_reported_asymmetric_unit_bond_graph": 4,
+      "ring_graph_method": "CIF _geom_bond intramolecular identity-symmetry rows; full-occupancy C/O covalent graph; enumerate six-atom simple cycles containing five C and one O",
+      "paper_glucose_unit_and_symmetry_description": "paper: two symmetry-independent glucose moieties with fourfold (C4) arrangement, implying 8 units when symmetry is applied",
+      "macrocycle_topology_result": "CONFIRMED_FULL_OCCUPANCY_8_GLUCOSE_CYCLIC_TOPOLOGY",
+      "macrocycle_topology_diagnostic": {
+        "status": "CONFIRMED_FULL_OCCUPANCY_8_GLUCOSE_CYCLIC_TOPOLOGY",
+        "symmetry_operation_count": 8,
+        "expanded_full_occupancy_C_O_site_orbit_count_per_cell": 376,
+        "finite_supercell_shape": [
+          3,
+          3,
+          3
+        ],
+        "geom_bond_rows_total": 83,
+        "full_occupancy_C_O_bond_rows_accepted": 48,
+        "unresolved_symmetry_codes": [],
+        "central_cell_candidate_gamma_CD_components": 15,
+        "central_cell_component_count_interpretation": "Number of distinct complete C48O40 components in the finite 3x3x3 supercell that touch the central unit cell; not the gamma-CD multiplicity per unit cell because molecules can cross cell boundaries.",
+        "central_cell_confirmed_eight_unit_cycles": 15,
+        "candidate_components": [
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 22,
+            "bridge_records": [
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 8,
+            "bridge_records": [
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 80,
+            "bridge_records": [
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O68",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O38",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 1,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 21,
+            "bridge_records": [
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 1,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  0
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 21,
+            "bridge_records": [
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  0,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 1,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 21,
+            "bridge_records": [
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 1,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 21,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  2,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          },
+          {
+            "C_atom_count": 48,
+            "O_atom_count": 40,
+            "glucopyranose_C5O_cycle_count": 8,
+            "exocyclic_O_bridge_count_linking_distinct_sugar_cycles": 8,
+            "sugar_cycle_graph_component_count": 1,
+            "sugar_cycle_graph_degrees": {
+              "0": 2,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 2
+            },
+            "central_unit_cell_atom_rows_in_component": 88,
+            "bridge_records": [
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 4,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 0,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 5,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 3,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O12",
+                "first_sugar_cycle": 1,
+                "second_sugar_cycle": 7,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "oxygen_label": "O55",
+                "first_sugar_cycle": 2,
+                "second_sugar_cycle": 6,
+                "oxygen_cell": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "eight_unit_cyclic_topology_confirmed": true
+          }
+        ],
+        "method_limitations": [
+          "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+          "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+        ]
+      },
+      "macrocycle_topology_pending_reason": [
+        "Uses only deposited _geom_bond rows, full-occupancy non-disordered C/O atoms, and an expanded 3x3x3 cell graph.",
+        "A confirmed topology demonstrates an ordered C48O40 eight-sugar cycle in this CIF atom graph; it does not resolve CCDC name/refcode identity, unknown solvent, omitted hydrogen chemistry, or the partially occupied 1967053 alternatives."
+      ],
+      "identity_conflict_status": "PENDING_CCDC_REFCode_AND_COMPONENT_NAME_RECONCILIATION",
+      "quantitative_porosity_status": "NO_GO_FOR_QUANTITATIVE_POROSITY"
+    }
+  ],
+  "exact_questions_for_CCDC_or_authors": [
+    "For deposition 1967053, is official refcode ZUGDAJ the ε·tol structure of γ-CD-MOF-1 reported in Crystals 2020, despite the CCDC component description naming α-cyclodextrin? Please confirm the correct deposited component identity and refcode-to-phase mapping.",
+    "For 1967053, can the full-occupancy and disordered atom-site symmetry mapping be supplied for every glucose residue in the complete γ-CD macrocycles, including the partially occupied positions and toluene/other solvent sites?",
+    "For 1967054 and 1967055, what are the SQUEEZE solvent identities, electron counts, and corresponding cell mass/composition needed for a chemically meaningful activated-state model?"
+  ]
+}

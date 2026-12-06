@@ -1,0 +1,4 @@
+﻿material,batch_id,metric,independent_sample_n,mean,sd_between_samples,cv_percent,status
+SYNTHETIC_CARRIER,SYNTHETIC_BATCH_A,mass_balance_percent,0,,,,UNMEASURED
+SYNTHETIC_CARRIER,SYNTHETIC_BATCH_A,ee_parent_percent,1,62.6730949,,,CALCULATED
+SYNTHETIC_CARRIER,SYNTHETIC_BATCH_A,dl_parent_percent,1,23.07692308,,,CALCULATED

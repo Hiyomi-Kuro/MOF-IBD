@@ -1,0 +1,9 @@
+test_independent_synthetic_formula_consistency (07_科研代码.tests.test_workbook_reexport.WorkbookReexportTests.test_independent_synthetic_formula_consistency) ... ok
+test_quality_balance_data_dictionary_formulas_and_blank_results (07_科研代码.tests.test_workbook_reexport.WorkbookReexportTests.test_quality_balance_data_dictionary_formulas_and_blank_results) ... ok
+test_reexport_preserves_both_stage5_workbooks (07_科研代码.tests.test_workbook_reexport.WorkbookReexportTests.test_reexport_preserves_both_stage5_workbooks) ... ok
+test_safe_builder_output_matches_existing_workbooks (07_科研代码.tests.test_workbook_reexport.WorkbookReexportTests.test_safe_builder_output_matches_existing_workbooks) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.753s
+
+OK

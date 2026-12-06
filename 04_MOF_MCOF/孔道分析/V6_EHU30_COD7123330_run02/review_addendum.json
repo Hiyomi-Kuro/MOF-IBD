@@ -1,0 +1,7 @@
+{
+  "status": "CONDITIONAL_GEOMETRY_RUN_ONLY",
+  "basis": "CIF formula and expanded atom sites were compared with the source-published EHU-30 cluster composition.",
+  "finding": "The CIF lists C24 H12 O16 Zr3 per reported formula, whereas the source-published [Zr6O4(OH)4(BDC)6] half-node composition is C24 H14 O16 Zr3. The CIF includes linker hydrogen sites but no coordinates for the expected mu3-OH protons. Therefore atom completeness and the exact steric model are not fully established.",
+  "disposition": "Retain raw Zeo++ output files as a geometry execution trace only. Do not use the pore diameters, accessible surface/volume, or mass-normalized fields as an accepted scientific result. Use the separately gated MOF-5 model for V6 open-framework method validation.",
+  "unreviewed_result_json_sha256": "3e06ee7e2d190f912411de78ae2a74bdfa3e028b77760d748d62424343819ca3"
+}

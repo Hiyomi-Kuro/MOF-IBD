@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-10-25T03:34:10.833710+00:00",
+  "input_dir": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\用户补充原始结构",
+  "metadata_path": "D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\logs\\V9_structure_import_metadata.json",
+  "source_event_status": "NEW_OR_CHANGED_SOURCE_EVENT",
+  "zeopp_requested": true,
+  "candidate_cif_count": 30,
+  "supporting_document_count": 0,
+  "rejected_source_count": 0,
+  "overall_status": "INTAKE_RECORDED_REVIEW_REQUIRED",
+  "zeopp_runs": [],
+  "source_snapshot_sha256": "451362332e7db9d814684bed2079e0ee3903f4e9cbed5ee4fa99e0844323c534",
+  "stop_reason": "REVIEW_SOURCE_IDENTITY_AND_CHEMISTRY_GATES_BEFORE_CANDIDATE_POROSITY",
+  "science_scope": "Model-level geometry only; no candidate phase/batch match, uptake, loading, release, or safety is inferred."
+}

@@ -1,0 +1,283 @@
+{
+  "input": {
+    "file": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\CIF\\MOF-808_COD-4121463.cif",
+    "sha256": "d114abff4615254ed37cb0fafd82af7dc0d8884878f1de5445c3502d3b955da7",
+    "bytes": 18881,
+    "data_block": "4121463",
+    "source_doi": "10.1021/ja500330a"
+  },
+  "software": {
+    "gemmi": "0.7.5",
+    "python": "3.12.10"
+  },
+  "reported_composition": "C24 H6 O44.35 Zr6",
+  "unit_cell": {
+    "a_A": 35.0764,
+    "b_A": 35.0764,
+    "c_A": 35.0764,
+    "alpha_deg": 90.0,
+    "beta_deg": 90.0,
+    "gamma_deg": 90.0,
+    "volume_A3_calculated_from_cell": 43156.383326743744,
+    "reported_volume_A3": 43156.0,
+    "space_group_hm": "F d -3 m",
+    "space_group_number": "227"
+  },
+  "asymmetric_unit": {
+    "site_rows": 25,
+    "element_row_counts": {
+      "Zr": 1,
+      "O": 18,
+      "C": 5,
+      "H": 1
+    },
+    "partial_occupancy_rows": 19,
+    "occupancy_min": 0.1,
+    "occupancy_max": 1.0,
+    "disorder_group_labels": [
+      "1",
+      "2"
+    ],
+    "fractional_coordinate_rows_outside_unit_interval": [
+      {
+        "label": "O14",
+        "fractional_xyz_as_reported": [
+          1.502,
+          1.002,
+          -0.252
+        ]
+      }
+    ]
+  },
+  "symmetry_expansion": {
+    "site_count_including_disorder_alternatives": 2960,
+    "element_site_counts_including_alternatives": {
+      "Zr": 96,
+      "O": 2192,
+      "C": 576,
+      "H": 96
+    },
+    "expanded_disorder_group_site_counts": {
+      "0": 1744,
+      "1": 704,
+      "2": 512
+    },
+    "occupancy_weighted_atoms_per_conventional_cell": {
+      "C": 384.0,
+      "H": 96.0,
+      "O": 709.6,
+      "Zr": 96.0
+    },
+    "warning": "Symmetry expansion replicates listed alternatives; occupancy weighting does not create a unique ordered framework model."
+  },
+  "coordination_diagnostics": {
+    "reported_geom_bond_table_present": true,
+    "reported_Zr_O_bond_records": [
+      {
+        "label_1": "Zr1",
+        "label_2": "O2",
+        "distance_A_as_reported": "2.0361(12)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 1
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O1",
+        "distance_A_as_reported": "2.2132(15)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O1",
+        "distance_A_as_reported": "2.2131(15)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 0,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O3",
+        "distance_A_as_reported": "2.154(6)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 1
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O4",
+        "distance_A_as_reported": "2.251(8)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O4",
+        "distance_A_as_reported": "2.251(8)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O0AA",
+        "distance_A_as_reported": "2.232(4)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O7",
+        "distance_A_as_reported": "2.097(6)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O7",
+        "distance_A_as_reported": "2.061(3)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O7",
+        "distance_A_as_reported": "2.061(3)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 2
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O6",
+        "distance_A_as_reported": "2.201(9)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 1
+      },
+      {
+        "label_1": "Zr1",
+        "label_2": "O6",
+        "distance_A_as_reported": "2.201(9)",
+        "occupancy_1": 1.0,
+        "occupancy_2": 0.5,
+        "disorder_group_1": 0,
+        "disorder_group_2": 1
+      },
+      {
+        "label_1": "O2",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.0362(12)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 1,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O2",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.0362(12)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 1,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O3",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.304(4)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 1,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O3",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.304(4)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 1,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O0AA",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.232(4)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 2,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O0AA",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.232(4)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 2,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O7",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.061(3)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 2,
+        "disorder_group_2": 0
+      },
+      {
+        "label_1": "O7",
+        "label_2": "Zr1",
+        "distance_A_as_reported": "2.061(3)",
+        "occupancy_1": 0.5,
+        "occupancy_2": 1.0,
+        "disorder_group_1": 2,
+        "disorder_group_2": 0
+      }
+    ],
+    "reported_Zr_O_distance_range_A": [
+      2.0361,
+      2.304
+    ],
+    "nearest_expanded_Zr_to_O_distance_range_A_diagnostic_only": [
+      2.0360895773259338,
+      2.0360895773259355
+    ],
+    "formal_atom_charge_tags_present": false,
+    "formal_charge_and_node_capping_validated": false,
+    "framework_periodic_connectivity_validated": false
+  },
+  "guest_solvent_assessment": {
+    "explicit_guest_or_solvent_component_assignment_found": false,
+    "status": "unresolved",
+    "reason": "The CIF contains highly partial O/C sites and disorder, but this audit did not infer solvent identities from positions alone."
+  },
+  "pore_calculation_readiness": {
+    "eligible": false,
+    "reasons": [
+      "partial occupancy requires an explicit disorder model",
+      "explicit disorder groups require a chemically resolved model"
+    ],
+    "final_decision": "REJECT_FOR_PLd_LCD_UNTIL_CHEMICALLY_RESOLVED_ORDERED_MODEL_IS_VALIDATED"
+  },
+  "scope": "Reproducible crystallographic diagnostic audit; not an ordered structure repair, bond-graph validation, charge validation, solvent assignment, or PLD/LCD calculation."
+}

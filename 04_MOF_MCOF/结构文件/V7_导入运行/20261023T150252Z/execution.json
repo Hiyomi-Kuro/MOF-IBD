@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\Kaori Izuki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\scripts\\import_user_structures.py",
+    "--run-zeopp"
+  ],
+  "python": "3.12.10",
+  "started_utc": "2026-10-23T15:02:52.403104+00:00",
+  "finished_utc": "2026-10-23T15:02:52.421181+00:00",
+  "exit_code": 0,
+  "error": "",
+  "run_report": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V7_导入运行\\20261023T150252Z\\structure_import_report.json"
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\Kaori Izuki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "D:\\Download\\Codex\\MOF_IBD\\07_科研代码\\scripts\\import_user_structures.py",
+    "--input-dir",
+    "04_MOF_MCOF\\结构文件\\用户补充原始结构",
+    "--metadata",
+    "07_科研代码\\logs\\V9_structure_import_metadata.json",
+    "--event-ledger",
+    "04_MOF_MCOF\\结构文件\\V9_导入运行\\source_event_ledger.json",
+    "--outdir",
+    "04_MOF_MCOF\\结构文件\\V9_导入运行\\20261025T113500SG",
+    "--run-zeopp"
+  ],
+  "python": "3.12.10",
+  "started_utc": "2026-10-25T03:34:09.292095+00:00",
+  "finished_utc": "2026-10-25T03:34:10.869294+00:00",
+  "exit_code": 0,
+  "error": "",
+  "event_ledger": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_导入运行\\source_event_ledger.json",
+  "run_report": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_导入运行\\20261025T113500SG\\structure_import_report.json"
+}

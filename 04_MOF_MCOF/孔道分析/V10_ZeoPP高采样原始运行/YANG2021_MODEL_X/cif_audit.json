@@ -1,0 +1,82 @@
+{
+  "input": {
+    "file": "D:\\Download\\Codex\\MOF_IBD\\04_MOF_MCOF\\结构文件\\V9_来源派生结构\\Yang2021_SI原始CIF\\SI-structures\\01 periodic MOF-808 models\\X.cif",
+    "sha256": "e9482d7a837662d32b9e06155886068dfe850b45dbfeef057e8b298cbc7a5f52",
+    "bytes": 17674,
+    "data_block": "I",
+    "source_doi": null
+  },
+  "software": {
+    "gemmi": "0.7.5",
+    "python": "3.12.10"
+  },
+  "reported_composition": null,
+  "unit_cell": {
+    "a_A": 25.042,
+    "b_A": 24.985,
+    "c_A": 24.986,
+    "alpha_deg": 59.67,
+    "beta_deg": 59.69,
+    "gamma_deg": 59.66,
+    "volume_A3_calculated_from_cell": 10972.230959892504,
+    "reported_volume_A3": null,
+    "space_group_hm": null,
+    "space_group_number": null
+  },
+  "asymmetric_unit": {
+    "site_rows": 324,
+    "element_row_counts": {
+      "O": 132,
+      "Zr": 24,
+      "C": 96,
+      "H": 72
+    },
+    "partial_occupancy_rows": 0,
+    "occupancy_min": 1.0,
+    "occupancy_max": 1.0,
+    "disorder_group_labels": [],
+    "fractional_coordinate_rows_outside_unit_interval": []
+  },
+  "symmetry_expansion": {
+    "site_count_including_disorder_alternatives": 324,
+    "element_site_counts_including_alternatives": {
+      "O": 132,
+      "Zr": 24,
+      "C": 96,
+      "H": 72
+    },
+    "expanded_disorder_group_site_counts": {
+      "0": 324
+    },
+    "occupancy_weighted_atoms_per_conventional_cell": {
+      "C": 96.0,
+      "H": 72.0,
+      "O": 132.0,
+      "Zr": 24.0
+    },
+    "warning": "Symmetry expansion replicates listed alternatives; occupancy weighting does not create a unique ordered framework model."
+  },
+  "coordination_diagnostics": {
+    "reported_geom_bond_table_present": false,
+    "reported_Zr_O_bond_records": [],
+    "reported_Zr_O_distance_range_A": null,
+    "nearest_expanded_Zr_to_O_distance_range_A_diagnostic_only": [
+      2.050315319952493,
+      2.0625195647542176
+    ],
+    "formal_atom_charge_tags_present": false,
+    "formal_charge_and_node_capping_validated": false,
+    "framework_periodic_connectivity_validated": false
+  },
+  "guest_solvent_assessment": {
+    "explicit_guest_or_solvent_component_assignment_found": false,
+    "status": "unresolved",
+    "reason": "The CIF contains highly partial O/C sites and disorder, but this audit did not infer solvent identities from positions alone."
+  },
+  "pore_calculation_readiness": {
+    "eligible": true,
+    "reasons": [],
+    "final_decision": "ELIGIBLE_FOR_TOOL_BENCHMARK"
+  },
+  "scope": "Reproducible crystallographic diagnostic audit; not an ordered structure repair, bond-graph validation, charge validation, solvent assignment, or PLD/LCD calculation."
+}

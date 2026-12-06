@@ -1,0 +1,6 @@
+2019_ASR_public: rows=12020 sha256=085cae290d9eb34bd6d0307ccd319e089e3241ac1d7ec31843b54b7d2a190650 doi=10.5281/zenodo.7691378 version=1.1.4
+2019_FSR_public: rows=7061 sha256=e7f20a302b0fe6b25a1f43cb9979bd5b0898a430671e5f426ca733a62e92cefc doi=10.5281/zenodo.7691378 version=1.1.4
+2024_ASR_public: rows=12021 sha256=96313c412ff018990a23c5e54ed1f0850025f70f2ea8c896c3edc7377719c58d doi=10.5281/zenodo.14184621 version=2.0.1
+2024_FSR_public: rows=7061 sha256=a9347c749e90a1d3a895d8eb8d6cbb1a468a43a121aba558948b83545a7927b9 doi=10.5281/zenodo.14184621 version=2.0.1
+wrote 40 bounded index/query rows to D:\Download\Codex\MOF_IBD\04_MOF_MCOF\�ṹ�ļ�\V7_CoRE_index_search.csv; no CIF archives downloaded
+EXIT_CODE=0

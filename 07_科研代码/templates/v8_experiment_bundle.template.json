@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.1",
+  "sample_id_policy": "MOFIBD__<study_id>__<material_code>__<upa_lot>__<material_batch_id>__<process_batch_id>__<process_replicate>__<group_id>__<timepoint_id>",
+  "measurement_record_key": "sample_id + fraction_id + analyte + technical_replicate_id",
+  "data_class": "REAL_EXPERIMENTAL_DATA",
+  "bundle_id": "",
+  "study_id": "",
+  "sample_collection_started_utc": "",
+  "method": {
+    "method_id": "",
+    "method_version": "",
+    "method_status": "IN_DEVELOPMENT",
+    "validation_record_id": "",
+    "serial_volume_tolerance_ml": ""
+  },
+  "upa_coa": {
+    "coa_id": "",
+    "upa_lot": "",
+    "drug_form": "",
+    "assay_fraction": "",
+    "assay_basis": "",
+    "coa_record_id": ""
+  },
+  "raw_artifacts": [],
+  "samples": [],
+  "calibration": [],
+  "feed_measurements": [],
+  "measurements": [],
+  "qc_records": [],
+  "serial_sampling": [],
+  "elemental_leaching": [],
+  "analysis_events": []
+}

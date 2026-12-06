@@ -1,0 +1,61 @@
+{
+  "upa_geometry_source": "RDKit ETKDGv3/MMFF94s conformers of neutral free base; geometry only, no solvent or crystal dynamics",
+  "upa_best_bbox_A": [
+    16.44,
+    8.944,
+    6.905
+  ],
+  "upa_cross_section_min_A": 6.905,
+  "caveat": "Heuristic comparison to nominal literature pore windows. Not kinetic diameter, Zeo++ PLD/LCD, adsorption, docking, MD, or loading prediction.",
+  "candidates": [
+    {
+      "name": "MOF-808",
+      "window_A": 14.0,
+      "cage_A": 18.4,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2773058124000346",
+      "note": "Window plausible; main-cage length is close to UPA long-axis span."
+    },
+    {
+      "name": "gamma-CD-K MOF",
+      "window_A": 8.0,
+      "cage_A": 17.0,
+      "url": "https://doi.org/10.1002/adhm.202501160",
+      "note": "Reported 4-8 A aperture range; upper end only approaches cross-section."
+    },
+    {
+      "name": "MIL-101(Fe)",
+      "window_A": 12.0,
+      "cage_A": 29.0,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021979726001451",
+      "note": "Nominal window likely fits; Fe stability/UPA compatibility untested."
+    },
+    {
+      "name": "Cu-DT MCOF",
+      "window_A": 36.9,
+      "cage_A": 36.9,
+      "url": "https://doi.org/10.1002/eem2.12732",
+      "note": "Primary-paper pore around 3.69 nm; actual accessible pore and stacking unverified."
+    },
+    {
+      "name": "UiO-66-NH2",
+      "window_A": 6.0,
+      "cage_A": 11.0,
+      "url": "https://doi.org/10.1021/ja8057953",
+      "note": "Nominal aperture below estimated cross-section; defects could change access."
+    },
+    {
+      "name": "MIL-100(Fe)",
+      "window_A": 8.6,
+      "cage_A": 29.0,
+      "url": "https://doi.org/10.1021/jacs.5c12269",
+      "note": "Large window marginal; small window blocks; Fe compatibility unknown."
+    },
+    {
+      "name": "ZIF-8",
+      "window_A": 3.4,
+      "cage_A": 11.6,
+      "url": "https://doi.org/10.1126/science.1152516",
+      "note": "Window much smaller than intact UPA cross-section estimate."
+    }
+  ]
+}

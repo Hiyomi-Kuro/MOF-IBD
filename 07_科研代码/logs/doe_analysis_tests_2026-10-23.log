@@ -1,0 +1,19 @@
+test_recovers_known_synthetic_full_quadratic_coefficients (test_doe_analysis.DoeAnalysisTests.test_recovers_known_synthetic_full_quadratic_coefficients) ... ok
+test_refuses_quadratic_fit_when_response_is_missing (test_doe_analysis.DoeAnalysisTests.test_refuses_quadratic_fit_when_response_is_missing) ... ok
+test_rejects_duplicate_or_missing_run_order (test_doe_analysis.DoeAnalysisTests.test_rejects_duplicate_or_missing_run_order) ... ok
+test_rejects_factor_code_actual_value_mismatch (test_doe_analysis.DoeAnalysisTests.test_rejects_factor_code_actual_value_mismatch) ... FAIL
+test_source_seed_reproduces_registered_15_run_randomization (test_doe_analysis.DoeAnalysisTests.test_source_seed_reproduces_registered_15_run_randomization) ... ok
+
+======================================================================
+FAIL: test_rejects_factor_code_actual_value_mismatch (test_doe_analysis.DoeAnalysisTests.test_rejects_factor_code_actual_value_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Download\Codex\MOF_IBD\07_���д���\tests\test_doe_analysis.py", line 59, in test_rejects_factor_code_actual_value_mismatch
+    with self.assertRaisesRegex(DoeInputError, "requires"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: DoeInputError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+FAILED (failures=1)

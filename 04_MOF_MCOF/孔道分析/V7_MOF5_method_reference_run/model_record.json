@@ -1,0 +1,25 @@
+{
+  "model_id": "COD-1516287_MOF5_280K_AS_DEPOSITED",
+  "material": "MOF-5 (Zn4O(BDC)3), independent open-framework method-validation structure",
+  "project_candidate_status": "NOT_IN_CURRENT_TOP3; independent software/model validation only",
+  "phase_id": "MOF-5 cubic framework, COD 1516287, 280 K",
+  "source_phase_id": "MOF-5 cubic framework, COD 1516287, 280 K",
+  "source_url": "https://www.crystallography.net/cod/1516287.cif",
+  "source_paper_url": "https://doi.org/10.1021/jp103212z",
+  "source_paper_doi": "10.1021/jp103212z",
+  "source_deposition_id": "COD 1516287",
+  "source_cif_sha256": "4da88094b25093673f33a8bce2705eabd1e03732d58f5b2fbc63e5057e93e2bd",
+  "source_crystallographic_temperature_K": 280,
+  "guest_state": "none_reported",
+  "guest_state_evidence": "The untouched COD CIF contains only the MOF-5 framework species Zn/O/C/H, reports formula C24 H12 O13 Zn4, and has no separate solvent/guest atom sites. This is a guest-free crystallographic host-model input; it does not establish that a material sample was activated or solvent-free.",
+  "chemistry_connectivity_review": {
+    "status": "PASS",
+    "evidence": "Independent review of the source CIF finds 7 fully occupied asymmetric-unit sites and no disorder groups. Symmetry expansion gives C192 H96 O104 Zn32, exactly 8 times Zn4O(C8H4O4)3. The deposited symmetry-coded geom_bond table reports Zn1-O2 1.935(2) A (three symmetry-linked carboxylate O contacts) and Zn1-O1 1.9469(5) A (central oxide contact), O2-C1 1.254(3) A, C1-C2 1.494(5) A, aromatic C-C 1.367-1.370 A, and C-H 0.93 A. These support a Zn4O-carboxylate node and complete BDC linker geometry for this source-deposited framework model. This manual local-geometry review is not an atomistic refinement or sample activation certificate.",
+    "limitations": "No defects or guests are included. This idealized host model does not represent the project material batch, hydrolysis, or biological-media stability."
+  },
+  "atom_radii_definition": "Explicit Zeo++ built-in CCDC van der Waals table values from pinned source networkinfo.cc at commit e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9: H 1.09, C 1.70, O 1.52, Zn 1.39 A; written to a .rad file and passed with -r.",
+  "atom_radii_file_sha256": "f5e64ac85e58459f653b2756d0dbe84be2df2c36fd223e709ea44c38fe209ceb",
+  "data_license_evidence": "The COD CIF itself states that all data on the site have been placed in the public domain by contributors.",
+  "scope_limitations": "MOF-5 is only an independent method-validation structure, not a UPA candidate or TOP3 member. No UPA molecule placement, adsorption energy, loading, release, hydrolysis, safety, or biological result is claimed. Zn release and moisture sensitivity make it unsuitable for advancing as an oral IBD material without a separate safety and stability case.",
+  "output_prefix": "MOF5_280K"
+}
