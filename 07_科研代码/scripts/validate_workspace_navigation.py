@@ -7,7 +7,6 @@ import re
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = [
     "README.md",
-    "AGENT.md",
     "AGENTS.md",
     "00_项目管理/研究资料导航_2026-10-27.md",
     "00_项目管理/跨电脑复制与环境重建说明.md",

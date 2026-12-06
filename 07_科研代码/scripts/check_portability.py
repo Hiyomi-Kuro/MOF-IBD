@@ -42,7 +42,6 @@ TMP_REL = ".tmp"
 REQUIRED_PATHS = [
     "README.md",
     "AGENTS.md",
-    "AGENT.md",
     "00_项目管理/研究资料导航_2026-10-27.md",
     "00_项目管理/跨电脑复制与环境重建说明.md",
     "90_临时文件/README.md",
@@ -73,7 +72,6 @@ CODE_SCAN_SUFFIXES = {".py", ".ps1", ".mjs", ".js", ".json", ".yaml", ".yml", ".
 ACTIVE_DOCS = [
     "README.md",
     "AGENTS.md",
-    "AGENT.md",
     "00_项目管理/研究资料导航_2026-10-27.md",
     "00_项目管理/环境与复现说明.md",
     "00_项目管理/跨电脑复制与环境重建说明.md",

@@ -1,0 +1,2 @@
+timestamp_utc,source,destination,file_count,bytes,sha256,reference_assessment,status,rollback
+2026-12-06T17:07:39Z,AGENT.md,.tmp/清理归档_2026-12-07/AGENT.md,1,353,0e087bd5f2d710cdd4fe46c688f0eb100938d80e66ceff4ef2ad3451055a5e7f,"Compatibility pointer only; active links in README and navigation updated; validation/portability required-path lists updated; historical mentions retained as historical backticks",ARCHIVED_SHA256_VERIFIED,"Move .tmp/清理归档_2026-12-07/AGENT.md back to AGENT.md after SHA-256 verification"
