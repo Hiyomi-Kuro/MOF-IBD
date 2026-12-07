@@ -1,0 +1,19 @@
+﻿model,terminal_group,pore_water_per_cell,ASA_1.0_m2_g,ASA_1.2_m2_g,ASA_1.5_m2_g,AV_1.0_cm3_g,AV_1.2_cm3_g,AV_1.5_cm3_g,channel_dimensionality_1.0,channel_dimensionality_1.2,channel_dimensionality_1.5,note
+I,mu2-formate,0,1938.54,1956.19,1958.09,0.700402,0.657563,0.599851,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+II,mixed formate,0,2058.32,2054.06,1991.83,0.662771,0.624388,0.5589,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+III,mixed formate,0,2058.07,1967.32,1835.55,0.627332,0.590638,0.531188,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+IV,aqua/hydroxo,0,1951.96,1956.47,1966.64,0.723375,0.681794,0.623673,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+V,aqua/hydroxo,0,1944.34,1949.23,1949.38,0.710191,0.672935,0.61098,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+VI,aqua/hydroxo,0,,,,,,,,,,NOT_CALCULATED: TABLE_S1_DERIVED_ATOM_COUNTS_MISMATCH
+VII,kappa1-formate,0,,,,,,,,,,NOT_CALCULATED: PERIODIC_FORMATE_CONNECTIVITY_COUNTS_MISMATCH
+VIII,kappa2-formate,0,1986.51,1866.34,1735.3,0.684159,0.647321,0.58976,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+IX,mu2-formate,2,1924.17,1942.01,1942.57,0.688222,0.649453,0.58975,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+X,mu2-formate,4,1911.53,1928.99,1930.83,0.690727,0.64801,0.589703,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XI,mu2-formate,6,1898.83,1915.15,1914.41,0.676113,0.640211,0.581202,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XII,mu2-formate,8,1886.27,1901.25,1896.76,0.666494,0.631838,0.570441,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XIII,mu2-formate,10,1872.6,1884.72,1874.83,0.656566,0.620342,0.563519,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XIV,mu2-formate,12,1858.11,1867.54,1854.22,0.648205,0.612134,0.556459,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XV,aqua/hydroxo,0,1855.12,1761.31,1644.46,0.599695,0.563389,0.515409,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XVI,aqua/hydroxo,10,1735.37,1652.09,1542.64,0.555145,0.52759,0.476478,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XVII,aqua/hydroxo,0,2031.17,1990.32,1906.39,0.642919,0.595568,0.541298,[3],[3],[3],rebuilt 2026-12-07 from sensitivity_1p0_1p2_1p5 JSON in the high-sampling comparison CSV
+XVIII,aqua/hydroxo,10,,,,,,,,,,NOT_CALCULATED: TABLE_S1_DERIVED_ATOM_COUNTS_MISMATCH;TABLE_S1_PORE_WATER_COUNT_MISMATCH
