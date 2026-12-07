@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "check": "empty_atom_count",
+      "expected": 1248,
+      "actual": 1248,
+      "status": "PASS"
+    },
+    {
+      "check": "hydrated_atom_count",
+      "expected": 4368,
+      "actual": 4368,
+      "status": "PASS"
+    },
+    {
+      "check": "water_oxygen_count",
+      "expected": 1040,
+      "actual": 1040,
+      "status": "PASS"
+    },
+    {
+      "check": "empty_total_charge",
+      "expected": 0.0,
+      "actual": 0.991936,
+      "status": "KNOWN_SOURCE_DEFECT"
+    },
+    {
+      "check": "hydrated_total_charge",
+      "expected": 0.0,
+      "actual": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "hydrated_vs_SI_max_charge_delta",
+      "expected": "<= 1e-6",
+      "actual": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "water_OH_length_A",
+      "expected": 0.9572,
+      "actual": 0.95721,
+      "status": "PASS"
+    },
+    {
+      "check": "MOF_LJ_like_pairs_present",
+      "expected": 11,
+      "actual": 11,
+      "status": "PASS"
+    }
+  ],
+  "empty_total_charge": 0.9919360000000046,
+  "hydrated_total_charge": 4.6629367034256575e-15,
+  "charge_delta_vs_SI": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0
+  },
+  "water_oh_mean_A": 0.9572097083379769,
+  "box_hydrated_A": 35.15457346895522,
+  "source_sha256": {
+    "mof808_empty.data": "26dbe3ae6177b515d157c15fe17edd12a98b2ce73efaea6c3669fc2fe11973a3",
+    "mof808_1040wat.data": "bbb18072123c6f03e24af59628e7f7e533139a147b964a5f363fd0f1840a8802",
+    "coefficients": "e0a2791896fbede1b6d50fc2514e96b15fdaf37bffb621189c9c32184596c54d",
+    "PAIR_COEFFICIENTS_EMPTY_MOF": "33427d4dc09a10c5382c58ea795c61f39473ef17d67d348842c2a9bfb129673c"
+  },
+  "water_box": {
+    "molecules": 512,
+    "box_A": 24.8,
+    "density_g_cm3": 1.0041654543721257
+  },
+  "water_image_fix": {
+    "atoms": 4368,
+    "bonds": 3776,
+    "small_components": 1040,
+    "water_bonds": 2080,
+    "max_OH_after_A": 0.9572
+  },
+  "generated_files": {
+    "coefficients_mof": {
+      "bytes": 4370,
+      "sha256": "e0a2791896fbede1b6d50fc2514e96b15fdaf37bffb621189c9c32184596c54d"
+    },
+    "in.bulk_water_tip4pew": {
+      "bytes": 1192,
+      "sha256": "1a9e15d7e8769342d8193d28dd89c938de6a9c4d2c52e09fd54ce3ec062c8155"
+    },
+    "in.empty_mof_nvt": {
+      "bytes": 1946,
+      "sha256": "523b8d93c73c3c9daa7b7dc917f57656120419f9c16d50cbb267621a8909833c"
+    },
+    "in.mof808_1040wat_tip4pew": {
+      "bytes": 1840,
+      "sha256": "dff1444833299b62a1e393a3f0f324f77ad012d24c9c99712223d507d7f6d9e6"
+    },
+    "mof808_1040wat.data": {
+      "bytes": 1140703,
+      "sha256": "bbb18072123c6f03e24af59628e7f7e533139a147b964a5f363fd0f1840a8802"
+    },
+    "mof808_1040wat_fixed.data": {
+      "bytes": 1110004,
+      "sha256": "5b4657a4eebf4b196c4fb89696e125859707dcc924dcfca1ee84afb619d514d6"
+    },
+    "mof808_1040wat_unwrapped.data": {
+      "bytes": 1113388,
+      "sha256": "9ecbb1d7b56a2336a058b2908e0cf870a10d1316126bd5e37f9adf3856f0d80b"
+    },
+    "mof808_empty.data": {
+      "bytes": 1047895,
+      "sha256": "26dbe3ae6177b515d157c15fe17edd12a98b2ce73efaea6c3669fc2fe11973a3"
+    },
+    "mof808_empty_derived.data": {
+      "bytes": 603794,
+      "sha256": "38b5b48aed0cabaa4ac8ba5484d62f08657df8e6fd86e4e0b1b2c41bd4cfc1ad"
+    },
+    "pair_coeff_empty_tip4pew.dat": {
+      "bytes": 3503,
+      "sha256": "1cf5d0a6b13bf44ee8b01f8f891544aa74385898ceb396805ab0a71df7cfb214"
+    },
+    "pair_coeff_hydrated_tip4pew.dat": {
+      "bytes": 3498,
+      "sha256": "d163225d7cbfab9afb36769f83527a3a7d6a68321cdb2f3b44772ea4f14e1d40"
+    },
+    "phase13_md_input_validation.json": {
+      "bytes": 4263,
+      "sha256": "ea835790f76a6559059b9e3fe1e89f77f8d465ac7dab66f2f0edebe4f8db6791"
+    },
+    "water_box_512.data": {
+      "bytes": 97225,
+      "sha256": "89481e0e7e7846d393723f8235775b93f86b92a5b0ee3c826021191170c6bf14"
+    }
+  },
+  "tip4p_ew": {
+    "qH": 0.52422,
+    "qM": -1.04844,
+    "sigma": 3.16435,
+    "epsilon": 0.16275,
+    "rOH": 0.9572,
+    "theta": 104.52,
+    "qdist": 0.125
+  }
+}

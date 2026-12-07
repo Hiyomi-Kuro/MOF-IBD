@@ -1,0 +1,13 @@
+/opt/micromamba/envs/cp2k/bin/cp2k.popt: error while loading shared libraries: libint2.so.3: failed to map segment from shared object
+/opt/micromamba/envs/cp2k/bin/cp2k.popt: error while loading shared libraries: libint2.so.3: failed to map segment from shared object
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 15 RUNNING AT HiyomiKuro-XiaoXinAir2021
+=   EXIT CODE: 15
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Terminated (signal 15)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

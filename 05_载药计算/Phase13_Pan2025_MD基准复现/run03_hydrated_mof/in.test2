@@ -1,0 +1,3 @@
+units real
+atom_style full
+read_data test_novel.data

@@ -1,0 +1,10 @@
+# Derive a periodic-image-consistent empty MOF-808 framework from the author's
+# 1040-water data file (the standalone empty_mof.data lacks image flags and
+# carries legacy non-neutral c2/h charges).
+units real
+atom_style full
+boundary p p p
+read_data mof808_1040wat.data
+group water type 12 13
+delete_atoms group water
+write_data mof808_empty_derived.data nocoeff

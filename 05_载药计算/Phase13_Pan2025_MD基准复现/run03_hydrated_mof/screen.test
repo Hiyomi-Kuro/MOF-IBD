@@ -1,0 +1,181 @@
+--------------------------------------------------------------------------
+WARNING: Linux kernel CMA support was requested via the
+btl_vader_single_copy_mechanism MCA variable, but CMA support is
+not available due to restrictive ptrace settings.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: HiyomiKuro-XiaoXinAir2021
+--------------------------------------------------------------------------
+LAMMPS (7 Feb 2024 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread. (src/comm.cpp:98)
+  using 1 OpenMP thread(s) per MPI task
+Reading data file ...
+  triclinic box = (-0.039271234 -0.039271234 -0.039271234) to (35.115302 35.115302 35.115302) with tilt (0 0 0)
+  2 by 2 by 2 MPI processor grid
+  reading atoms ...
+  4368 atoms
+  reading velocities ...
+  4368 velocities
+  scanning bonds ...
+  8 = max bonds/atom
+  scanning angles ...
+  28 = max angles/atom
+  scanning dihedrals ...
+  74 = max dihedrals/atom
+  scanning impropers ...
+  1 = max impropers/atom
+  reading bonds ...
+  3776 bonds
+  reading angles ...
+  5840 angles
+  reading dihedrals ...
+  11328 dihedrals
+  reading impropers ...
+  288 impropers
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.003 seconds
+  read_data CPU = 0.210 seconds
+3120 atoms in group water
+1248 atoms in group mof
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0.5     
+  special bond factors coul:  0        0        0.8333333333333334
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.003 seconds
+Finding SHAKE clusters ...
+       0 = # of size 2 clusters
+       0 = # of size 3 clusters
+       0 = # of size 4 clusters
+    1040 = # of frozen angles
+  find clusters CPU = 0.003 seconds
+PPPM initialization ...
+  extracting TIP4P info from pair style
+  using 12-bit tables for long-range coulomb (src/kspace.cpp:342)
+  G vector (1/distance) = 0.30835295
+  grid = 32 32 32
+  stencil order = 5
+  estimated absolute RMS force accuracy = 0.003345081
+  estimated relative force accuracy = 1.0073612e-05
+  using double precision FFTW3
+  3d grid and FFT values/proc = 12167 4096
+WARNING: Communication cutoff 0 is shorter than a bond length based estimate of 7.462939250000001. This may lead to errors. (src/comm.cpp:723)
+WARNING: Increasing communication cutoff to 13.0822 for TIP4P pair style (src/KSPACE/pair_lj_cut_tip4p_long.cpp:478)
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 14
+  ghost atom cutoff = 14
+  binsize = 7, bins = 6 6 6
+  5 neighbor lists, perpetual/occasional/extra = 1 4 0
+  (1) pair lj/cut/tip4p/long, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton/tri
+      stencil: half/bin/3d/tri
+      bin: standard
+  (2) compute rdf, occasional, copy from (1)
+      attributes: half, newton on
+      pair build: copy
+      stencil: none
+      bin: none
+  (3) compute rdf, occasional, copy from (1)
+      attributes: half, newton on
+      pair build: copy
+      stencil: none
+      bin: none
+  (4) compute rdf, occasional, copy from (1)
+      attributes: half, newton on
+      pair build: copy
+      stencil: none
+      bin: none
+  (5) compute rdf, occasional, copy from (1)
+      attributes: half, newton on
+      pair build: copy
+      stencil: none
+      bin: none
+Setting up Verlet run ...
+  Unit style    : real
+  Current step  : 0
+  Time step     : 1
+WARNING: Communication cutoff adjusted to 14 (src/comm.cpp:732)
+WARNING: Inconsistent image flags (src/domain.cpp:814)
+Per MPI rank memory allocation (min/avg/max) = 50.41 | 50.41 | 50.41 Mbytes
+   Step          Time           Temp          Press          Volume        Density         PotEng         KinEng         TotEng    
+         0   0              391.34988     -48.516442      43445.57       1.5500737     -62456.019      3881.0774     -58574.941    
+       100   100            299.70501     -476.48895      43464.503      1.5493985     -62467.396      2972.2211     -59495.175    
+       200   200            294.23605     -275.25888      43499.963      1.5481354     -62453.58       2917.9845     -59535.595    
+[HiyomiKuro-XiaoXinAir2021:00010] 7 more processes have sent help message help-btl-vader.txt / cma-permission-denied
+[HiyomiKuro-XiaoXinAir2021:00010] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+       300   300            294.65516      1320.9712      43545.031      1.5465331     -62537.889      2922.1409     -59615.749    
+       400   400            293.14027      228.51495      43643.989      1.5430265     -62529.302      2907.1175     -59622.185    
+       500   500            303.30481      606.79538      43659.035      1.5424948     -62545.551      3007.9208     -59537.63     
+       600   600            300.51886     -34.753487      43641.736      1.5431062     -62496.096      2980.2922     -59515.804    
+       700   700            292.58335      278.54145      43633.761      1.5433882     -62443.977      2901.5944     -59542.382    
+       800   800            295.39638      405.11301      43587.064      1.5450417     -62519.207      2929.4917     -59589.716    
+       900   900            295.18074      39.058396      43554.337      1.5462027     -62600.178      2927.3532     -59672.825    
+      1000   1000           291.14641     -424.52991      43595.635      1.544738      -62588.65       2887.344      -59701.306    
+Loop time of 28.6203 on 8 procs for 1000 steps with 4368 atoms
+
+Performance: 3.019 ns/day, 7.950 hours/ns, 34.940 timesteps/s, 152.619 katom-step/s
+78.0% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 15.269     | 15.873     | 16.115     |   6.2 | 55.46
+Bond    | 0.23507    | 0.24485    | 0.25991    |   1.5 |  0.86
+Kspace  | 6.5211     | 6.7423     | 7.4119     |  10.2 | 23.56
+Neigh   | 2.3472     | 2.3895     | 2.416      |   1.4 |  8.35
+Comm    | 1.2696     | 1.3709     | 1.4698     |   5.5 |  4.79
+Output  | 0.0021935  | 0.0057538  | 0.0064537  |   1.8 |  0.02
+Modify  | 1.5895     | 1.5995     | 1.608      |   0.5 |  5.59
+Other   |            | 0.3943     |            |       |  1.38
+
+Nlocal:            546 ave         557 max         520 min
+Histogram: 1 0 0 0 0 1 1 1 1 3
+Nghost:        8835.88 ave        8906 max        8753 min
+Histogram: 1 0 0 1 2 1 1 0 1 1
+Neighs:         314019 ave      321416 max      295751 min
+Histogram: 1 0 0 0 0 1 1 1 2 2
+
+Total # of neighbors = 2512151
+Ave neighs/atom = 575.12614
+Ave special neighs/atom = 7.3479853
+Neighbor list builds = 47
+Dangerous builds = 0
+System init for write_data ...
+PPPM initialization ...
+  extracting TIP4P info from pair style
+  using 12-bit tables for long-range coulomb (src/kspace.cpp:342)
+  G vector (1/distance) = 0.30826962
+  grid = 32 32 32
+  stencil order = 5
+  estimated absolute RMS force accuracy = 0.0033565605
+  estimated relative force accuracy = 1.0108182e-05
+  using double precision FFTW3
+  3d grid and FFT values/proc = 12167 4096
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+System init for write_restart ...
+PPPM initialization ...
+  extracting TIP4P info from pair style
+  using 12-bit tables for long-range coulomb (src/kspace.cpp:342)
+  G vector (1/distance) = 0.30826962
+  grid = 32 32 32
+  stencil order = 5
+  estimated absolute RMS force accuracy = 0.0033565605
+  estimated relative force accuracy = 1.0108182e-05
+  using double precision FFTW3
+  3d grid and FFT values/proc = 12167 4096
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Total wall time: 0:00:29

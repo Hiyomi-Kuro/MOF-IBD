@@ -1,0 +1,36 @@
+# Phase 13 - bulk TIP4P-Ew water benchmark
+# 512 molecules, NPT 298.15 K / 1 atm, 1 fs, LJ 12 A, Coulomb 10 A, PPPM.
+# MODEL_ONLY; this is a water-model implementation check, not project data.
+units           real
+atom_style      full
+boundary        p p p
+
+read_data       water_box_512.data
+bond_style      harmonic
+angle_style     harmonic
+bond_coeff      1 0.0 0.9572
+angle_coeff     1 0.0 104.52
+special_bonds   amber
+
+pair_style      lj/cut/tip4p/long 1 2 1 1 0.1250 12.0 10.0
+pair_coeff      1 1 0.16275 3.16435
+pair_coeff      1 2 0.0 0.0
+pair_coeff      2 2 0.0 0.0
+kspace_style    pppm/tip4p 1.0e-5
+
+fix             sh all shake 1.0e-4 20 0 b 1 a 1
+neighbor        2.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        1.0
+
+thermo          200
+thermo_style    custom step time temp press vol density pe ke etotal
+thermo_modify   flush yes
+
+variable        seed index 20261207
+variable        steps index 5000
+velocity        all create 298.15 ${seed} rot yes dist gaussian
+fix             npt all npt temp 298.15 298.15 100.0 iso 1.0 1.0 1000.0 tchain 4 pchain 3
+run             ${steps}
+
+write_data      final_water_box.data nocoeff

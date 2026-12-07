@@ -1,0 +1,18 @@
+units real
+atom_style full
+boundary p p p
+read_data mof808_empty_derived.data
+bond_style harmonic
+angle_style harmonic
+dihedral_style harmonic
+improper_style cvff
+include coefficients_mof
+bond_coeff 12 0.0 0.0
+angle_coeff 28 0.0 0.0
+special_bonds 0 0 0.5
+pair_style lj/cut/coul/long 12.0 10.0
+include pair_coeff_empty_tip4pew.dat
+kspace_style pppm 1.0e-5
+thermo 1
+thermo_style custom step temp press pe evdwl ecoul ebond eangle elong
+run 0

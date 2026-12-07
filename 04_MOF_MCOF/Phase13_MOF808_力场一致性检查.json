@@ -1,0 +1,15 @@
+{
+  "total": 138,
+  "by_class": {
+    "nonbonded_charge_LJ": 36,
+    "bond": 11,
+    "angle": 27,
+    "dihedral": 29,
+    "improper": 3,
+    "protocol_setting": 32
+  },
+  "cross_check": {
+    "MATCH": 106,
+    "NOT_APPLICABLE": 32
+  }
+}

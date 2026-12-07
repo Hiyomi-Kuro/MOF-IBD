@@ -1,0 +1,28 @@
+{
+  "cif": "04_MOF_MCOF/\u7ed3\u6784\u6587\u4ef6/V9_\u6765\u6e90\u6d3e\u751f\u7ed3\u6784/Yang2021_SI\u539f\u59cbCIF/SI-structures/01 periodic MOF-808 models/I.cif",
+  "atoms": 312,
+  "elements": {
+    "Zr": 24,
+    "O": 128,
+    "C": 96,
+    "H": 64
+  },
+  "cell": {
+    "_cell_length_a": 25.001,
+    "_cell_length_b": 25.0,
+    "_cell_length_c": 24.997,
+    "_cell_angle_alpha": 59.7,
+    "_cell_angle_beta": 59.72,
+    "_cell_angle_gamma": 59.77
+  },
+  "files": {
+    "mof808_modelI_pbesol_d3_prod.inp": {
+      "bytes": 18347,
+      "sha256": "7120bdf0b31713d6a5ab761fb5b747dee311959b4b6af05433901b04068fbe37"
+    },
+    "mof808_modelI_pbesol_d3_smoke.inp": {
+      "bytes": 18347,
+      "sha256": "8382c5eef9261965fd882be08a552c4c359a9bb572c59b4a7d0de6371726fe12"
+    }
+  }
+}
