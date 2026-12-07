@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-07T08:20:41+00:00",
+  "source_pdf": "01_科研文献/Phase12_补充资料/MD/supporting_information/Pan_2025_MOF808_ion_uptake_SI_10.1039-d5sc01596k.pdf",
+  "source_pdf_sha256": "2a4a12b4f7c9a3c1fe8a3a1bc955836646a8912a82b075c05a16213fbdb1d4fc",
+  "row_counts": {
+    "nonbonded_rows": 36,
+    "bond_rows": 11,
+    "angle_rows": 27,
+    "dihedral_rows": 29,
+    "improper_rows": 3,
+    "protocol_rows": 32,
+    "total": 138
+  },
+  "transcription_failures": [],
+  "provenance_gaps": [
+    "Partial-charge derivation method (e.g. CM5) is NOT stated in the local Pan 2025 main text or SI.",
+    "Electronic-structure level used for the GA bonded-parameter fit is NOT stated in the local files.",
+    "The UFF attribution for the Zr LJ parameters is NOT stated in the local files.",
+    "Pan 2025 SI §1.1 states the force field is based on Frank & Paesani 2024 (SI ref 1); that full text is not in the workspace.",
+    "No drug parameters and no drug-MOF cross terms are provided; production drug MD/PMF remains blocked."
+  ],
+  "validation_status": {
+    "framework_water_ion_parameters": "TRANSCRIBED_AND_TEXT_VERIFIED_LOCAL",
+    "project_reproduction_of_Pan_2025": "NOT_RUN_SOFTWARE_AND_FULL_METHOD_PROVENANCE_MISSING",
+    "independent_validation": "NO"
+  }
+}

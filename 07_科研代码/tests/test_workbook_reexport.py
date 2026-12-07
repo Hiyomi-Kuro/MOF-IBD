@@ -23,7 +23,10 @@ from reexport_validated_workbooks import (  # noqa: E402
 class WorkbookReexportTests(unittest.TestCase):
     def test_reexport_preserves_both_stage5_workbooks(self) -> None:
         input_dir = Path(os.environ.get("WORKBOOK_EXPORT_INPUT_DIR", ROOT / "08_实验研究设计"))
-        temp_root = ROOT / ".tmp" / "runs" / "2026-10-27" / "test_workbook_reexport"
+        # Keep test scratch files outside the synced project tree by default; an
+        # explicit MOF_IBD_TEST_TMPDIR can pin another local scratch root.
+        scratch_root = Path(os.environ.get("MOF_IBD_TEST_TMPDIR", tempfile.gettempdir()))
+        temp_root = scratch_root / "mof_ibd_test_workbook_reexport"
         temp_root.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix="workbook_reexport_test_", dir=temp_root) as temp:
             output_dir = Path(temp)

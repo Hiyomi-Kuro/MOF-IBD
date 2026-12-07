@@ -1,0 +1,1074 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-07T08:58:27+00:00",
+  "software": {
+    "binary": "07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe",
+    "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+    "source_commit": "e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9",
+    "flags": "-ha -r framework_CCDC_radii.rad"
+  },
+  "parameters": {
+    "probe_radius_A": 1.2,
+    "radii_A": {
+      "H": 1.09,
+      "C": 1.7,
+      "O": 1.52,
+      "Zr": 2.0
+    },
+    "area_tiers_per_atom": [
+      10000,
+      50000,
+      100000,
+      50000
+    ],
+    "volume_tiers_per_cell": [
+      20000,
+      100000,
+      200000,
+      100000
+    ],
+    "seed": "Zeo++ built-in default randSeed=994879221; no CLI seed"
+  },
+  "interpretation": [
+    "Di/Df/Dif come from the deterministic .res geometry and do not depend on Monte Carlo sampling.",
+    "ASA/AV are Monte Carlo estimates; the tier sweep and repeat show sampling scatter, not a confidence interval.",
+    "Abbreviations: Di=largest included sphere; Df=largest free sphere (project PLD alias); Dif=largest included sphere on the free-sphere path."
+  ],
+  "models": [
+    {
+      "model": "I",
+      "status": "PASS_REPRODUCED",
+      "source_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+      "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+      "probe_radius_A": 1.2,
+      "area_tiers": [
+        "sa_area10k",
+        "sa_area50k",
+        "sa_area100k",
+        "sa_area50k_repeat"
+      ],
+      "volume_tiers": [
+        "vol_vol20k",
+        "vol_vol100k",
+        "vol_vol200k",
+        "vol_vol100k_repeat"
+      ],
+      "runs": [
+        {
+          "label": "res",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-res",
+            "YANG2021_MODEL_I.res",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I.res",
+          "output_bytes": 52,
+          "output_sha256": "e323d38fecc6242d3e507b72507eb938c179a754a8170feee8c7a972fc3de53e",
+          "stdout_sha256": "7b2df47872cb16d55cfafdc5db2fb5ce6e82b5bed554236b43e5585e782ecc2a",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area10k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "10000",
+            "YANG2021_MODEL_I_sa_area10k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_sa_area10k.sa",
+          "output_bytes": 322,
+          "output_sha256": "d06a44b2b668f642fa03ca2b5d7823cb5352e438737c4d904157dacc27739a96",
+          "stdout_sha256": "f22985cdce596a12d8ceea7875ca698d23fa284f2d3e52c80ebf4747bdd22330",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_I_sa_area50k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_sa_area50k.sa",
+          "output_bytes": 322,
+          "output_sha256": "f0b60e4876d53c9f49f44521226066d0110f330e97ec108adaf47587dd35ad63",
+          "stdout_sha256": "f22985cdce596a12d8ceea7875ca698d23fa284f2d3e52c80ebf4747bdd22330",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_I_sa_area100k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_sa_area100k.sa",
+          "output_bytes": 319,
+          "output_sha256": "20b5285de1c29f012b8cf618964a9fd6d09f4041aaf1ea09ea6cae371ec788ab",
+          "stdout_sha256": "f22985cdce596a12d8ceea7875ca698d23fa284f2d3e52c80ebf4747bdd22330",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol20k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "20000",
+            "YANG2021_MODEL_I_vol_vol20k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_vol_vol20k.vol",
+          "output_bytes": 322,
+          "output_sha256": "0b957b7dfbf9ae1facb7b6516e764e4d368cff1d2c70f12aeddf5e484e012d46",
+          "stdout_sha256": "f2853d528b32b841439a43dc8d22ca31e04baabfee3dc54ce0b185f314a8d569",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_I_vol_vol100k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_vol_vol100k.vol",
+          "output_bytes": 326,
+          "output_sha256": "65c387cb5d072035082c2170f170d151b472bdd3fdb6ec30bc75f2a0eea982ad",
+          "stdout_sha256": "f2853d528b32b841439a43dc8d22ca31e04baabfee3dc54ce0b185f314a8d569",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol200k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "200000",
+            "YANG2021_MODEL_I_vol_vol200k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_vol_vol200k.vol",
+          "output_bytes": 326,
+          "output_sha256": "e47a6a8752e9705e165a2eeb9a98bce923baa0a57675ea541d1a41c14cd62bed",
+          "stdout_sha256": "f2853d528b32b841439a43dc8d22ca31e04baabfee3dc54ce0b185f314a8d569",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_I_sa_area50k_repeat.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_sa_area50k_repeat.sa",
+          "output_bytes": 329,
+          "output_sha256": "29f6d2f283103927e6af3b443ac13e51b953e42da547d9be00936931e5e1b4cc",
+          "stdout_sha256": "f22985cdce596a12d8ceea7875ca698d23fa284f2d3e52c80ebf4747bdd22330",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_I_vol_vol100k_repeat.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_I_vol_vol100k_repeat.vol",
+          "output_bytes": 333,
+          "output_sha256": "bccb2c644c0bdd2d025d051b04c98fd76ecec5ad8ea6a70019f77e6032f007ef",
+          "stdout_sha256": "f2853d528b32b841439a43dc8d22ca31e04baabfee3dc54ce0b185f314a8d569",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "model": "II",
+      "status": "PASS_REPRODUCED",
+      "source_cif_sha256": "e59a41e1c477b8ff305962788be36a9a2de6877c3debf7787284c4203ddbcc73",
+      "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+      "probe_radius_A": 1.2,
+      "area_tiers": [
+        "sa_area10k",
+        "sa_area50k",
+        "sa_area100k",
+        "sa_area50k_repeat"
+      ],
+      "volume_tiers": [
+        "vol_vol20k",
+        "vol_vol100k",
+        "vol_vol200k",
+        "vol_vol100k_repeat"
+      ],
+      "runs": [
+        {
+          "label": "res",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-res",
+            "YANG2021_MODEL_II.res",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II.res",
+          "output_bytes": 53,
+          "output_sha256": "124a31cd9deab8714e4134ab92deb41dd59f818e1c48a7af2680a687e3fa82c9",
+          "stdout_sha256": "951f31ff7ec5c4ea4dda19ac647cdec7be3cbd8167b1d208bd2d9451874b3456",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area10k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "10000",
+            "YANG2021_MODEL_II_sa_area10k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_sa_area10k.sa",
+          "output_bytes": 321,
+          "output_sha256": "ad75ef3ee978e8e66f9e13c03e039af1f2ef0513265703b23d2e91f57f1e843f",
+          "stdout_sha256": "266308d8e66971e308294dad77482502ae738e431679fdcaa9d55582400034bc",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_II_sa_area50k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_sa_area50k.sa",
+          "output_bytes": 322,
+          "output_sha256": "36e8946600b7aef9ca5508cde07c8fdda31ed6370a2bf83673c0197f4d5cfa55",
+          "stdout_sha256": "266308d8e66971e308294dad77482502ae738e431679fdcaa9d55582400034bc",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_II_sa_area100k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_sa_area100k.sa",
+          "output_bytes": 322,
+          "output_sha256": "f5935df384efece6ac79bbad0fd855a3140824c20eaf918d0cda740cc3f3ba38",
+          "stdout_sha256": "266308d8e66971e308294dad77482502ae738e431679fdcaa9d55582400034bc",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol20k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "20000",
+            "YANG2021_MODEL_II_vol_vol20k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_vol_vol20k.vol",
+          "output_bytes": 324,
+          "output_sha256": "6d3471e8fbe84296b3c60b7d1b044c8e6233543089819acaa7fbcbdc604475a4",
+          "stdout_sha256": "ca2fca3b2131f8f112572f399b93b738d0fac464884aced7dca6ae1ec63c7b1b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_II_vol_vol100k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_vol_vol100k.vol",
+          "output_bytes": 326,
+          "output_sha256": "7f6a8c7cdf5047ff032da3361054c573ba955d6683074c2427663efa53bb2318",
+          "stdout_sha256": "ca2fca3b2131f8f112572f399b93b738d0fac464884aced7dca6ae1ec63c7b1b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol200k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "200000",
+            "YANG2021_MODEL_II_vol_vol200k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_vol_vol200k.vol",
+          "output_bytes": 328,
+          "output_sha256": "fc5d4ea513337e88c42e31bef6681002819a54adacadf646299d0a1f27bacf62",
+          "stdout_sha256": "ca2fca3b2131f8f112572f399b93b738d0fac464884aced7dca6ae1ec63c7b1b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_II_sa_area50k_repeat.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_sa_area50k_repeat.sa",
+          "output_bytes": 329,
+          "output_sha256": "fa028bfc2693aa2fcee7736f0a65cd8123009206240c79daf50c2b513f6cad91",
+          "stdout_sha256": "266308d8e66971e308294dad77482502ae738e431679fdcaa9d55582400034bc",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_II_vol_vol100k_repeat.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_II_vol_vol100k_repeat.vol",
+          "output_bytes": 333,
+          "output_sha256": "de762ea0e1e6aa927da7ec1f19875bcc1607b485d0e87900ccabc7b78641bf8a",
+          "stdout_sha256": "ca2fca3b2131f8f112572f399b93b738d0fac464884aced7dca6ae1ec63c7b1b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "model": "V",
+      "status": "PASS_REPRODUCED",
+      "source_cif_sha256": "15503919401a7efca6677ccf683a334cc699703763a10f9094397cd38869a492",
+      "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+      "probe_radius_A": 1.2,
+      "area_tiers": [
+        "sa_area10k",
+        "sa_area50k",
+        "sa_area100k",
+        "sa_area50k_repeat"
+      ],
+      "volume_tiers": [
+        "vol_vol20k",
+        "vol_vol100k",
+        "vol_vol200k",
+        "vol_vol100k_repeat"
+      ],
+      "runs": [
+        {
+          "label": "res",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-res",
+            "YANG2021_MODEL_V.res",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V.res",
+          "output_bytes": 52,
+          "output_sha256": "89fe5e74089f1f2d38c78e888b3e7b1bc82f9afe8201df5cb34edeefc36d5055",
+          "stdout_sha256": "e6c3ce0bd2882c26cb7768a113984a52aff11ae4f3c85e42009d6113964d8081",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area10k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "10000",
+            "YANG2021_MODEL_V_sa_area10k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_sa_area10k.sa",
+          "output_bytes": 320,
+          "output_sha256": "cfdaa6639e2c22327fff28555d9460e8ea2d0b6635d89661343b7a55f83518a0",
+          "stdout_sha256": "00b5b6740f1f9ba1e63ffdf949e5b72aa5c12a9f3982fd3b7044c0a3577c76c7",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_V_sa_area50k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_sa_area50k.sa",
+          "output_bytes": 322,
+          "output_sha256": "91fec01e6e68f059c9a7a21e55e1f569abc1b2ee5b41c93b949b496d7f25f827",
+          "stdout_sha256": "00b5b6740f1f9ba1e63ffdf949e5b72aa5c12a9f3982fd3b7044c0a3577c76c7",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_V_sa_area100k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_sa_area100k.sa",
+          "output_bytes": 321,
+          "output_sha256": "d27c189b483387190c0166be3293896e1ba6085de0b3d04d366de95685936988",
+          "stdout_sha256": "00b5b6740f1f9ba1e63ffdf949e5b72aa5c12a9f3982fd3b7044c0a3577c76c7",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol20k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "20000",
+            "YANG2021_MODEL_V_vol_vol20k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_vol_vol20k.vol",
+          "output_bytes": 325,
+          "output_sha256": "594c766801e2a93761bbc645bc087ddd83086489e5674beef09aa8c7b83aa064",
+          "stdout_sha256": "77d00e29237ef08a8f4c19522726aa15f51db3fe3c188b7cae1b8cf8703ecd16",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_V_vol_vol100k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_vol_vol100k.vol",
+          "output_bytes": 325,
+          "output_sha256": "39794bff44ef7a38a7dba1d0e11a98fba5f33f0bdc18890f1a3ad1a8ad31f21d",
+          "stdout_sha256": "77d00e29237ef08a8f4c19522726aa15f51db3fe3c188b7cae1b8cf8703ecd16",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol200k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "200000",
+            "YANG2021_MODEL_V_vol_vol200k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_vol_vol200k.vol",
+          "output_bytes": 326,
+          "output_sha256": "7f06fe5c7db6a2195f6d3c9879259bd9bcb3f40d83208d942b38a94895520bb4",
+          "stdout_sha256": "77d00e29237ef08a8f4c19522726aa15f51db3fe3c188b7cae1b8cf8703ecd16",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_V_sa_area50k_repeat.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_sa_area50k_repeat.sa",
+          "output_bytes": 329,
+          "output_sha256": "e9a7378ee807a8c3d154b54e925502adb111a12233a53e2463218acba019aac2",
+          "stdout_sha256": "00b5b6740f1f9ba1e63ffdf949e5b72aa5c12a9f3982fd3b7044c0a3577c76c7",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_V_vol_vol100k_repeat.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_V_vol_vol100k_repeat.vol",
+          "output_bytes": 332,
+          "output_sha256": "2606dd290fe0929d2da05fbe4fd8ce43ba56646c529bbb50dd6044df872f98f6",
+          "stdout_sha256": "77d00e29237ef08a8f4c19522726aa15f51db3fe3c188b7cae1b8cf8703ecd16",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "model": "VIII",
+      "status": "PASS_REPRODUCED",
+      "source_cif_sha256": "db9c980ac0adef4d8cb5f66c52018536a5c24b8787c7f93f8d2db1da50b9d65b",
+      "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+      "probe_radius_A": 1.2,
+      "area_tiers": [
+        "sa_area10k",
+        "sa_area50k",
+        "sa_area100k",
+        "sa_area50k_repeat"
+      ],
+      "volume_tiers": [
+        "vol_vol20k",
+        "vol_vol100k",
+        "vol_vol200k",
+        "vol_vol100k_repeat"
+      ],
+      "runs": [
+        {
+          "label": "res",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-res",
+            "YANG2021_MODEL_VIII.res",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII.res",
+          "output_bytes": 55,
+          "output_sha256": "021926ffef6eadc8c56a4ce3f8fbdd583c00ec750ce812b8107b7a07e22435e0",
+          "stdout_sha256": "edc364fe2200f675975e0fd24565809656d309467a35b924f750f7a800db2bbd",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area10k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "10000",
+            "YANG2021_MODEL_VIII_sa_area10k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_sa_area10k.sa",
+          "output_bytes": 375,
+          "output_sha256": "84708a434e4667e1336d6ba17dbbd8ba6554180ff4ec3a06c1af874fbf16e81a",
+          "stdout_sha256": "3cfa4eb6fe6b4bc30f80e6e5874510bb8a03cc91c0bf6af5513cff15bf4bd77e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_VIII_sa_area50k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_sa_area50k.sa",
+          "output_bytes": 374,
+          "output_sha256": "37ba2c11d5504db6f2fbbd816d4b01895ca370c1af27a64316d8fc87c3282cab",
+          "stdout_sha256": "3cfa4eb6fe6b4bc30f80e6e5874510bb8a03cc91c0bf6af5513cff15bf4bd77e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_VIII_sa_area100k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_sa_area100k.sa",
+          "output_bytes": 375,
+          "output_sha256": "e739ecd5d3192ced1b82d5f7bc3fe87398c5d7e88ee9c49f6b68e486aef0cf8f",
+          "stdout_sha256": "3cfa4eb6fe6b4bc30f80e6e5874510bb8a03cc91c0bf6af5513cff15bf4bd77e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol20k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "20000",
+            "YANG2021_MODEL_VIII_vol_vol20k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_vol_vol20k.vol",
+          "output_bytes": 341,
+          "output_sha256": "26d26084357489d6ddbf0f5ab6c7ed2e18b28b038e48dd912d4f3d3ad95167f2",
+          "stdout_sha256": "317b038da4354d1027af5d9e6086222ea3617745ae8770d9e6d01b5baef63a68",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_VIII_vol_vol100k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_vol_vol100k.vol",
+          "output_bytes": 350,
+          "output_sha256": "0dfcf36604952df64fad6533ed17092c6e8db70674fd8c72f32ee44a4ab58ff8",
+          "stdout_sha256": "317b038da4354d1027af5d9e6086222ea3617745ae8770d9e6d01b5baef63a68",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol200k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "200000",
+            "YANG2021_MODEL_VIII_vol_vol200k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_vol_vol200k.vol",
+          "output_bytes": 354,
+          "output_sha256": "f61186d49e3e1459fcd3bee3d26fa54e1ca8f7f8517c3fdeea93a08576e1b45e",
+          "stdout_sha256": "317b038da4354d1027af5d9e6086222ea3617745ae8770d9e6d01b5baef63a68",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_VIII_sa_area50k_repeat.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_sa_area50k_repeat.sa",
+          "output_bytes": 381,
+          "output_sha256": "0a16297ab2a4fc33e02a47fa8ae4188813122d09ddf27a91a239241085ea9238",
+          "stdout_sha256": "3cfa4eb6fe6b4bc30f80e6e5874510bb8a03cc91c0bf6af5513cff15bf4bd77e",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_VIII_vol_vol100k_repeat.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_VIII_vol_vol100k_repeat.vol",
+          "output_bytes": 357,
+          "output_sha256": "60428ee50a975d653cff56523273d3c9c3e6f65f28bb8991f12ee7e23dfe5378",
+          "stdout_sha256": "317b038da4354d1027af5d9e6086222ea3617745ae8770d9e6d01b5baef63a68",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "model": "XVI",
+      "status": "PASS_REPRODUCED",
+      "source_cif_sha256": "bddb9ac8a38fbc2913bda0e029dec6baf0bd25ccad5f8c288c4b491bf1a0b179",
+      "binary_sha256": "1d07f47fe0dafbe0ed936d2b8526d4f7adcb64ccb689a7aab9d0c51d67769663",
+      "probe_radius_A": 1.2,
+      "area_tiers": [
+        "sa_area10k",
+        "sa_area50k",
+        "sa_area100k",
+        "sa_area50k_repeat"
+      ],
+      "volume_tiers": [
+        "vol_vol20k",
+        "vol_vol100k",
+        "vol_vol200k",
+        "vol_vol100k_repeat"
+      ],
+      "runs": [
+        {
+          "label": "res",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-res",
+            "YANG2021_MODEL_XVI.res",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI.res",
+          "output_bytes": 54,
+          "output_sha256": "929582da3f7718ca3c101704787ccd65cf2b52c7d49c2f572c3615b3826c57fc",
+          "stdout_sha256": "dbdac4ef14e577e03e68af099148d78c5e4356a53b3e026844c6995e0ad1bcb9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area10k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "10000",
+            "YANG2021_MODEL_XVI_sa_area10k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_sa_area10k.sa",
+          "output_bytes": 288,
+          "output_sha256": "218ae7ed5713eddd0df304761fa4b4c53931da937db6d4cbae72e778861788f5",
+          "stdout_sha256": "8b958681cb2ed7408ad371a75b1fd3584e9c4c9c25e3afe3752745a37381d9f9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_XVI_sa_area50k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_sa_area50k.sa",
+          "output_bytes": 288,
+          "output_sha256": "af611dbd8667ab05c81eb7449ed9022c552db3b8a0c265620a9b98e6683a4923",
+          "stdout_sha256": "8b958681cb2ed7408ad371a75b1fd3584e9c4c9c25e3afe3752745a37381d9f9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_XVI_sa_area100k.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_sa_area100k.sa",
+          "output_bytes": 289,
+          "output_sha256": "b273869b04db43b56c0b16f28481627e7501d9b3df578eb9d758691ce64f4b27",
+          "stdout_sha256": "8b958681cb2ed7408ad371a75b1fd3584e9c4c9c25e3afe3752745a37381d9f9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol20k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "20000",
+            "YANG2021_MODEL_XVI_vol_vol20k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_vol_vol20k.vol",
+          "output_bytes": 287,
+          "output_sha256": "4cdee173a1fdefc542cb0b21f2b1c110910b45c3e409abfff24d3fed305facbb",
+          "stdout_sha256": "c8ae0529954a7f89320ea095a9cbe9dad7e19bedbcfeca28aaae7a679b6c9df8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_XVI_vol_vol100k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_vol_vol100k.vol",
+          "output_bytes": 289,
+          "output_sha256": "88c6dcf880b5f213f7353176a69713e95e87e2e33b49c2ddb9e581974601c3de",
+          "stdout_sha256": "c8ae0529954a7f89320ea095a9cbe9dad7e19bedbcfeca28aaae7a679b6c9df8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol200k",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "200000",
+            "YANG2021_MODEL_XVI_vol_vol200k.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_vol_vol200k.vol",
+          "output_bytes": 289,
+          "output_sha256": "0a03fc58ba43e553ae69ae022e70838868cece2f58cb9774b69d899ad3e85e58",
+          "stdout_sha256": "c8ae0529954a7f89320ea095a9cbe9dad7e19bedbcfeca28aaae7a679b6c9df8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "sa_area50k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-sa",
+            "1.2",
+            "1.2",
+            "50000",
+            "YANG2021_MODEL_XVI_sa_area50k_repeat.sa",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_sa_area50k_repeat.sa",
+          "output_bytes": 295,
+          "output_sha256": "55e6869c8535a03d6753c96de48851337356918b58701b1989072237cbab004b",
+          "stdout_sha256": "8b958681cb2ed7408ad371a75b1fd3584e9c4c9c25e3afe3752745a37381d9f9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "label": "vol_vol100k_repeat",
+          "command": [
+            "D:\\BaiduSyncdisk\\MOF_IBD\\07_科研代码\\environments\\zeopp-lsmo-cygwin\\runtime\\network.exe",
+            "-ha",
+            "-r",
+            "framework_CCDC_radii.rad",
+            "-vol",
+            "1.2",
+            "1.2",
+            "100000",
+            "YANG2021_MODEL_XVI_vol_vol100k_repeat.vol",
+            "source_model.cif"
+          ],
+          "exit_code": 0,
+          "output": "YANG2021_MODEL_XVI_vol_vol100k_repeat.vol",
+          "output_bytes": 296,
+          "output_sha256": "6bfe9c52349cb08b04c3a52a750d62114518922154f21367df5752ac2e1e3bbd",
+          "stdout_sha256": "c8ae0529954a7f89320ea095a9cbe9dad7e19bedbcfeca28aaae7a679b6c9df8",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-07T08:24:56+00:00",
+  "rows": 33,
+  "sources": {
+    "FDA_ClinPharm": "01_科研文献/Phase12_补充资料/PBPK_UPA/web_pages/FDA_2019_211675_ClinPharmR.pdf",
+    "Riad_2026": "01_科研文献/UPA文献索引/pdf/ (local PDF, 9 pages)",
+    "Favaron_2024": "MISSING - PAYWALL_USER_ACCESS_REQUIRED"
+  },
+  "explicit_exclusions": [
+    "No parameter was inferred from an abstract.",
+    "No ER-tablet parameter is presented as a validated MOF/hydrogel parameter.",
+    "No colonic local exposure value is claimed."
+  ]
+}

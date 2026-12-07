@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-07T08:17:42+00:00",
+  "rdkit_version": "2026.09.1",
+  "candidates_checked": 13,
+  "identity_match": 13,
+  "identity_mismatch": 0,
+  "retained_microstate_files": 17,
+  "regenerated_phase11_conformers": "NO",
+  "ellagic_acid": {
+    "pubchem": {
+      "cid": 5281855,
+      "molecular_formula": "C14H6O8",
+      "molecular_weight": 302.19,
+      "xlogp3": 1.1,
+      "tpsa": 134,
+      "hbd": 4,
+      "hba": 8,
+      "rotatable_bonds": 0
+    },
+    "rdkit_neutral": {
+      "formula": "C14H6O8",
+      "inchi_key": "AFSDNFLWKVMVRB-UHFFFAOYSA-N",
+      "canonical_isomeric_smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+      "molwt": 302.194,
+      "tpsa": 141.34,
+      "mol_logp": 1.31,
+      "hbd_lipinski": 4,
+      "hba_lipinski": 8,
+      "rotatable_bonds": 0
+    },
+    "phenolic_oh_sites_enumerated": 4,
+    "unique_monoanions": 2,
+    "unique_dianions": 4,
+    "descriptor_source_warning": "PubChem Cactvs TPSA/HBA and RDKit Lipinski values use different definitions; both are kept and never averaged.",
+    "lactone_opening": "Above pH ~9.6 the dilactone opens; that is a degradation/stability issue, not a protonation microstate, and is excluded from the SDF set."
+  },
+  "limitations": [
+    "Identity checks are chemical-graph checks; they do not prove a sample's salt/hydrate form, purity or CoA.",
+    "Ellagic acid mono/dianion site assignment is a candidate enumeration, not an experimentally resolved speciation.",
+    "MMFF94s single-conformer energies are minimization diagnostics only and are not comparable between charge states.",
+    "No Phase 11 conformer was regenerated; the retained SDF bytes and SHA-256 are the reference objects."
+  ]
+}

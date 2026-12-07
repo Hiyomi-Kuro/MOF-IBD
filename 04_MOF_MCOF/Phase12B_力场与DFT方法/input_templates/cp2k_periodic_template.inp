@@ -1,0 +1,107 @@
+# CP2K periodic template: MOF-808 Model I (Yang 2021)
+# TEMPLATE ONLY - NOT RUN IN PHASE 12B
+#
+# Replace every <...> placeholder. The CIF must be the verified Yang 2021 derived model
+# with its SHA-256 recorded. This template reproduces the published PBEsol-D3 setup; it
+# does not by itself validate a new model.
+
+&GLOBAL
+  PROJECT MOF808_ModelI
+  RUN_TYPE GEO_OPT
+  PRINT_LEVEL MEDIUM
+&END GLOBAL
+
+&FORCE_EVAL
+  METHOD Quickstep
+
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT
+    POTENTIAL_FILE_NAME GTH_POTENTIALS
+    CHARGE 0
+    MULTIPLICITY 1
+    UKS FALSE
+
+    &MGRID
+      CUTOFF 200
+      NGRIDS 5
+    &END MGRID
+
+    &QS
+      EPS_DEFAULT 1.0E-10
+    &END QS
+
+    &SCF
+      SCF_GUESS ATOMIC
+      EPS_SCF 1.0E-6
+      MAX_SCF 200
+      &OT
+        MINIMIZER DIIS
+        PRECONDITIONER FULL_SINGLE_INVERSE
+      &END OT
+    &END SCF
+
+    &XC
+      &XC_FUNCTIONAL PBEsol
+      &END XC_FUNCTIONAL
+      &VDW_POTENTIAL
+        POTENTIAL_TYPE PAIR_POTENTIAL
+        &PAIR_POTENTIAL
+          TYPE DFTD3(BJ)
+          PARAMETER_FILE_NAME dftd3.dat
+          REFERENCE_FUNCTIONAL PBEsol
+        &END PAIR_POTENTIAL
+      &END VDW_POTENTIAL
+    &END XC
+
+    &PRINT
+      &MULLIKEN OFF
+      &END MULLIKEN
+      &HIRSHFELD OFF
+      &END HIRSHFELD
+    &END PRINT
+  &END DFT
+
+  &SUBSYS
+    &CELL
+      ABC <A> <B> <C>
+      ALPHA_BETA_GAMMA <ALPHA> <BETA> <GAMMA>
+      PERIODIC XYZ
+    &END CELL
+
+    &COORD
+      # paste the verified fractional/Cartesian coordinates here
+    &END COORD
+
+    &KIND Zr
+      BASIS_SET DZVP-MOLOPT-SR-GTH
+      POTENTIAL GTH-PBE-q12
+    &END KIND
+    &KIND C
+      BASIS_SET TZVP-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q4
+    &END KIND
+    &KIND H
+      BASIS_SET TZVP-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q1
+    &END KIND
+    &KIND O
+      BASIS_SET TZVP-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q6
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL
+
+&MOTION
+  &GEO_OPT
+    OPTIMIZER BFGS
+    MAX_ITER 500
+    MAX_FORCE 4.5E-4
+  &END GEO_OPT
+&END MOTION
+
+# Notes
+# - Basis/potential names must be checked against the local CP2K data directory.
+# - Alpha/beta/gamma are triclinic values from the source CIF (about 59.7 degrees for
+#   the Yang primitive cells); do not assume 90 degrees.
+# - A lattice-constant comparison requires NPT or a cell-optimization protocol, not a
+#   fixed-cell GEO_OPT.

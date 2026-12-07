@@ -1,0 +1,23 @@
+# ORCA cluster template: MOF-808 Zr6 node T1 (Zr6O4(OH)4(HCOO)6(OAc)6)
+# TEMPLATE ONLY - NOT RUN IN PHASE 12B
+#
+# Replace every <...> placeholder. Record the substituted input and its SHA-256.
+# Charge 0 and multiplicity 1 are the T1 bookkeeping; re-check before use.
+
+! <FUNCTIONAL> <BASIS> D3BJ CPCM(WATER) Opt Freq TightSCF
+%pal nprocs <NPROC> end
+%maxcore 4000
+
+%scf
+  MaxIter 300
+  ConvForced false
+end
+
+* xyzfile <CHARGE> <MULTIPLICITY> cluster_T1.xyz
+
+# Notes
+# - Zr: use SDD/def2 effective core potential or def2-TZVP(-PP) consistently.
+# - Fix the acetate methyl carbons with the ORCA constraint block when reproducing
+#   Yang 2021; do not freeze the whole carboxylate.
+# - Freq is needed to confirm a minimum (no imaginary frequency).
+# - Do NOT compare absolute energies across charge states or across cluster sizes.

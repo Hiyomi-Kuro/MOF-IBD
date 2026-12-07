@@ -1,0 +1,8 @@
+﻿microstate_label,formal_charge,formula,inchi_key,canonical_isomeric_smiles,rdkit_molwt,rdkit_tpsa,rdkit_mol_logp,rdkit_hbd_lipinski,rdkit_hba_lipinski,rdkit_rotatable_bonds,mmff94s_single_conformer_energy_kcal_mol,energy_comparison_across_charge_states,microstate_is_experimental_population
+neutral,0,C14H6O8,AFSDNFLWKVMVRB-UHFFFAOYSA-N,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,302.194,141.34,1.31,4,8,0,64.2583,NOT_PERFORMED,NO
+monoanion_1,-1,C14H5O8-,AFSDNFLWKVMVRB-UHFFFAOYSA-M,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c([O-])cc1c4c23,301.186,144.17,0.68,3,8,0,39.4198,NOT_PERFORMED,NO
+monoanion_2,-1,C14H5O8-,AFSDNFLWKVMVRB-UHFFFAOYSA-M,O=c1oc2c(O)c(O)cc3c(=O)oc4c([O-])c(O)cc1c4c23,301.186,144.17,0.68,3,8,0,36.8982,NOT_PERFORMED,NO
+dianion_1,-2,C14H4O8-2,AFSDNFLWKVMVRB-UHFFFAOYSA-L,O=c1oc2c(O)c(O)cc3c(=O)oc4c([O-])c([O-])cc1c4c23,300.178,147.0,0.05,2,8,0,128.9968,NOT_PERFORMED,NO
+dianion_2,-2,C14H4O8-2,AFSDNFLWKVMVRB-UHFFFAOYSA-L,O=c1oc2c(O)c([O-])cc3c(=O)oc4c([O-])c(O)cc1c4c23,300.178,147.0,0.05,2,8,0,79.2557,NOT_PERFORMED,NO
+dianion_3,-2,C14H4O8-2,AFSDNFLWKVMVRB-UHFFFAOYSA-L,O=c1oc2c(O)c([O-])cc3c(=O)oc4c(O)c([O-])cc1c4c23,300.178,147.0,0.05,2,8,0,79.4116,NOT_PERFORMED,NO
+dianion_4,-2,C14H4O8-2,AFSDNFLWKVMVRB-UHFFFAOYSA-L,O=c1oc2c([O-])c(O)cc3c(=O)oc4c([O-])c(O)cc1c4c23,300.178,147.0,0.05,2,8,0,56.6732,NOT_PERFORMED,NO

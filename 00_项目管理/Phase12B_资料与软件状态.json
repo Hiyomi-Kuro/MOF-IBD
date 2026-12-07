@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-07T07:46:39+00:00",
+  "root": "project root resolved from __file__",
+  "summaries": {
+    "migration_ledger": {
+      "ledger_rows": 6,
+      "matched": 6,
+      "mismatched": 0,
+      "missing": 0
+    },
+    "upa_corpus": {
+      "ledger_rows": 37,
+      "sha_match": 35,
+      "missing": 2,
+      "hash_mismatch": 0
+    },
+    "p0_source": {
+      "present": 12,
+      "missing": 0,
+      "mismatch": 0
+    },
+    "software": {
+      "available": 1,
+      "missing": 16
+    },
+    "python_modules": {
+      "available": 7,
+      "missing": 0
+    }
+  },
+  "interpretation": [
+    "A present file with a matching SHA-256 is verified as the recorded byte object; it is not a scientific result.",
+    "A runnable binary does not imply a validated MOF-808 force field, validated charges, or a validated liquid-phase MC method.",
+    "MISSING software is recorded only; Phase 12B did not install or upgrade any dependency."
+  ]
+}

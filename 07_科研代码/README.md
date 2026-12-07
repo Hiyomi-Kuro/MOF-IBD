@@ -198,3 +198,30 @@ python -m unittest discover -s .\07_科研代码\tests -p 'test_*.py' -v
 ```
 
 V9 does not provide UPA loading, release, safety or in-vivo data, and does not promote a theoretical model to an experimental candidate.
+
+## Phase 12B scripts (2026-12-07)
+
+New maintained scripts; all resolve the project root from `__file__` and write only to
+explicit output paths.
+
+| Script | Purpose | Output |
+|---|---|---|
+| `phase12b_verify_inputs_and_software.py` | Re-verify P0 source SHA-256 and inventory software | `00_项目管理/Phase12B_资料与软件状态.csv` + `.json` |
+| `phase12b_upa_path_regression.py` | Same-input V9/V10 criterion regression + grid/orientation/radius sensitivity | `05_载药计算/Phase12B_几何算法勘误与收敛性/` |
+| `phase12b_zeopp_convergence.py` | Zeo++ sampling-convergence re-check on models I/II/V/VIII/XVI | `04_MOF_MCOF/孔道分析/Phase12B_ZeoPP收敛性复核_run01/` |
+| `phase12b_molecular_identity.py` | RDKit identity / microstate verification and ellagic-acid microstates | `03_UPA分子研究/Phase12B_分子身份与微观态核验/` |
+| `phase12b_build_forcefield_manifest.py` | Transcribe and text-verify the Pan 2025 MOF-808 force field | `04_MOF_MCOF/Phase12B_力场与DFT方法/` |
+| `phase12b_build_pbpk_audit.py` | Build the UPA PBPK parameter audit | `00_项目管理/Phase12B_UPA_PBPK_parameter_audit.csv` |
+
+```powershell
+. .\07_科研代码\scripts\set_workspace_env.ps1
+python .\07_科研代码\scripts\phase12b_verify_inputs_and_software.py
+python .\07_科研代码\scripts\phase12b_upa_path_regression.py --models I V VIII XVI
+python .\07_科研代码\scripts\phase12b_zeopp_convergence.py --models I II V VIII XVI
+python .\07_科研代码\scripts\phase12b_molecular_identity.py
+python .\07_科研代码\scripts\phase12b_build_forcefield_manifest.py
+python .\07_科研代码\scripts\phase12b_build_pbpk_audit.py
+```
+
+Tests: `tests/test_phase12b_contracts.py` validates the generated artifacts, not the
+scientific interpretation. DFT/MD/MC production runs remain blocked (no software).
