@@ -1,0 +1,4 @@
+example=1_MC_Methane_in_Box
+exit_code=0
+wall_seconds=104
+run_dir=/opt/raspa_runs/ex1_clean

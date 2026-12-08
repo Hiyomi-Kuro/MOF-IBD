@@ -1,0 +1,18 @@
+﻿software_id,software,version,build_or_source,executable,sha256,license,install_location,detected_by,run_status,notes,evidence_tag
+LAMMPS_WSL,lmp (Ubuntu),7 Feb 2024 - Update 1,Ubuntu 24.04 universe package 20240207+dfsg-1.1build3,/usr/bin/lmp,4737d6fcd66a7c0dc37bd9bf61b43b8abbec096e134433065cd423ca45a337c0,GPL-2.0,WSL1 phase13-ubuntu,sha256sum; lmp -h,VERIFIED_BY_RUN_2026_12_08,no MBX package; used for Phase 14 TIP4P-Ew production,MODEL_ONLY
+OPENMPI,Open MPI,4.1.6,Ubuntu package,/usr/bin/mpirun,not_recorded,BSD-3-Clause,WSL1 phase13-ubuntu,mpirun --version,VERIFIED_BY_RUN,8 ranks oversubscribed on 4 physical cores,MODEL_ONLY
+CP2K,CP2K,2026.2,conda-forge source rev 7bdc449,/opt/micromamba/envs/cp2k/bin/cp2k.psmp,a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4,GPL-2.0,WSL1 phase13-ubuntu,sha256sum; cp2k.popt --version,SMOKE_OK_LARGE_SYSTEM_BLOCKED,H2O SCF converged in Phase 13; 312-atom periodic SCF ENOMEM at 6-9 GB available,MODEL_ONLY
+RASPA2,RASPA2,2.0.47 source / binary string 2.0.41,source tag v2.0.47 built with gcc 13.3,/opt/src/RASPA2-2.0.47/src/.libs/simulate,c3406da2ab2a3d3d476311b2a10d88e2da23de5413fc32de11d22fa5547a744e,MIT,WSL1 phase13-ubuntu,sha256sum; simulate -v,PARTIAL_SEGFAULT,official methane-in-box example segfaults; water-box example under test,MODEL_ONLY
+MBX,MBX,v1.4.0,github.com/paesanilab/MBX master tarball 2026-12-01,not_installed,FC1B722A8D96A8E901FD52A907AAAD5914554C9CB1125D9BA369AC61D7ED3E2A,UC academic/non-profit license,/opt/src/MBX-master,tarball sha256; autoreconf+configure,UNDER_TEST,gcc 13 WSL1 ICE on huge generated 2b TU; -O0 fallback needed,MODEL_ONLY
+GCC,g++,13.3.0,Ubuntu 24.04 build-essential,/usr/bin/g++,not_recorded,GPL-3.0,WSL1 phase13-ubuntu,g++ --version,AVAILABLE,cc1plus mmap failure on poly_2b_A1B3_A1B3_deg4_grad at -O1/-O2 under WSL1,MODEL_ONLY
+PYTHON,Project Python,3.12.10,local pythoncore,%LOCALAPPDATA%\Python\pythoncore-3.12-64\python.exe,not_recorded,PSF,local,py -0p; unittest,VERIFIED_BY_TESTS,109 tests 108 pass 1 skip 0 fail,MODEL_ONLY
+RDKIT,RDKit,2026.09.1,project site-packages snapshot,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,project,import rdkit,VERIFIED_BY_IMPORT,molecular identity / MMFF94s conformers,MODEL_ONLY
+NUMPY,NumPy,2.5.4,project site-packages snapshot,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,project,import numpy,VERIFIED_BY_IMPORT,numeric core,MODEL_ONLY
+SCIPY,SciPy,1.18.1,project site-packages snapshot,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,project,import scipy,VERIFIED_BY_IMPORT,block averaging / statistics,MODEL_ONLY
+GEMMI,Gemmi,0.7.5,project site-packages snapshot,07_科研代码/environments/python-3.12.10-site-packages,n/a,MPL-2.0,project,import gemmi,VERIFIED_BY_IMPORT,CIF parsing for Model I audit,MODEL_ONLY
+AMBERTOOLS,AmberTools,missing,-,-,-,Amber license,-,command -v antechamber sqm tleap parmchk2,MISSING,GAFF2 + AM1-BCC route blocked,MODEL_ONLY
+OPENFF,OpenFF Toolkit / OpenMM / Interchange,missing,-,-,-,MIT/LGPL,-,python import,MISSING,OpenFF Sage route blocked,MODEL_ONLY
+ORCA,ORCA,missing,-,-,-,Academic license,-,command -v orca,MISSING,cluster DFT route blocked,MODEL_ONLY
+GIT_WSL,git,missing,-,-,-,GPL-2.0,-,command -v git,MISSING,source download done on Windows side,MODEL_ONLY
+GDB,gdb,missing,-,-,-,GPL-3.0,-,command -v gdb,MISSING,no local segfault backtrace,MODEL_ONLY
+WSL1_DISTRO,Ubuntu,24.04.3 LTS,phase13-ubuntu WSL1,phase13-ubuntu,n/a,Ubuntu licensing,WSL1,cat /etc/os-release,IN_USE,kernel 4.4.0-22621-Microsoft; no python3,MODEL_ONLY

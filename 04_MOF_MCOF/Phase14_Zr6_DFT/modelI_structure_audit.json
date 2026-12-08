@@ -1,0 +1,58 @@
+{
+  "source_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+  "source_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+  "spacegroup": "'P 1'",
+  "cell": {
+    "a": 25.001,
+    "b": 25.0,
+    "c": 24.997,
+    "alpha": 59.7,
+    "beta": 59.72,
+    "gamma": 59.77,
+    "volume_A3": 10979.908
+  },
+  "atom_counts": {
+    "C": 96,
+    "H": 64,
+    "O": 128,
+    "Zr": 24
+  },
+  "total_atoms": 312,
+  "cif_charge_sum": -1.7e-05,
+  "cutoffs_A": {
+    "Zr-O": 2.55,
+    "O-H": 1.25,
+    "C-O": 1.4,
+    "C-C": 1.65,
+    "C-H": 1.25
+  },
+  "zr_coordination_number_distribution": {
+    "8": 24
+  },
+  "zr_o_bond_length": {
+    "n": 192,
+    "mean": 2.1867,
+    "min": 2.0511,
+    "max": 2.261
+  },
+  "oxygen_classes": {
+    "mu3-O": 16,
+    "mu3-OH": 16,
+    "terminal-O": 96
+  },
+  "carbon_classes": {
+    "carboxylate_C_of_linker": 24,
+    "formate_C": 24,
+    "hydrocarbon_C": 48
+  },
+  "zr6_nodes": {
+    "n_nodes": 4,
+    "node_sizes": [
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "interpretation_note": "Connectivity audit only. Cutoffs are bookkeeping cutoffs, not a force-field definition. Model I is a theoretical RASPA-generated structure, not an experimental MOF-808 batch."
+}

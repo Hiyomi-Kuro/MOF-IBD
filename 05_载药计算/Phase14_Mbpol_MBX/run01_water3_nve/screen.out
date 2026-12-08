@@ -1,0 +1,111 @@
+
+WARNING: LAMMPS is run with superuser or administrator privileges.
+WARNING: This is STRONGLY discouraged, because typos or mistakes in an
+WARNING: input file or errors in LAMMPS itself can damage the entire
+WARNING: system to the point of requiring a re-installation.
+For more information see https://docs.lammps.org/err0040
+
+LAMMPS (13 Nov 2026)
+  using 4 OpenMP thread(s) per MPI task
+Reading data file ...
+  orthogonal box = (0 0 0) to (30 30 30)
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  9 atoms
+  scanning bonds ...
+  2 = max bonds/atom
+  scanning angles ...
+  1 = max angles/atom
+  orthogonal box = (0 0 0) to (30 30 30)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  6 bonds
+  reading angles ...
+  3 angles
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     2 = max # of 1-2 neighbors
+     1 = max # of 1-3 neighbors
+     1 = max # of 1-4 neighbors
+     2 = max # of special neighbors
+  special bonds CPU = 0.000 seconds
+  read_data CPU = 0.014 seconds
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+Your simulation uses code contributions which should be cited:
+- pair mbx command:
+The log file lists these citations in BibTeX format.
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+Generated 0 of 1 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 102
+  ghost atom cutoff = 102
+  binsize = 51, bins = 1 1 1
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair mbx, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton
+      stencil: half/bin/3d
+      bin: standard
+Setting up Verlet run ...
+  Unit style    : real
+  Current step  : 0
+  Time step     : 0.5
+Per MPI rank memory allocation (min/avg/max) = 10.39 | 10.39 | 10.39 Mbytes
+   Step          Time           Temp          PotEng         KinEng         TotEng    
+         0   0              300            6.4733265      7.1539441      13.627271    
+        10   5              318.15616      6.0475939      7.5869046      13.634499    
+        20   10             212.45426      8.5984692      5.0662863      13.664755    
+        30   15             340.17714      5.5499633      8.1120276      13.661991    
+        40   20             351.72496      5.2754362      8.3874023      13.662838    
+        50   25             531.75398      0.94793002     12.680461      13.628391    
+        60   30             569.82966      0.037044584    13.588432      13.625476    
+        70   35             664.11522     -2.2116585      15.83681       13.625152    
+        80   40             619.44929     -1.1216119      14.771685      13.650073    
+        90   45             642.0047      -1.6583231      15.309552      13.651229    
+       100   50             500.03985      1.7443262      11.92419       13.668517    
+       110   55             576.30666     -0.096401955    13.742885      13.646483    
+       120   60             496.88856      1.8005554      11.849043      13.649599    
+       130   65             582.83761     -0.26965126     13.898626      13.628974    
+       140   70             522.64894      1.1796844      12.463338      13.643022    
+       150   75             654.73103     -1.9808355      15.613031      13.632195    
+       160   80             559.97781      0.29958899     13.3535        13.653089    
+       170   85             614.75882     -1.0060589      14.659834      13.653775    
+       180   90             515.16618      1.3788192      12.2849        13.663719    
+       190   95             561.03135      0.26207149     13.378623      13.640695    
+       200   100            522.49991      1.1737429      12.459784      13.633527    
+Loop time of 0.886835 on 4 procs for 200 steps with 9 atoms
+
+Performance: 9.743 ns/day, 2.463 hours/ns, 225.521 timesteps/s, 2.030 katom-step/s
+385.9% CPU use with 1 MPI tasks x 4 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 0.72376    | 0.72376    | 0.72376    |   0.0 | 81.61
+Bond    | 0.0005867  | 0.0005867  | 0.0005867  |   0.0 |  0.07
+Neigh   | 6.61e-05   | 6.61e-05   | 6.61e-05   |   0.0 |  0.01
+Comm    | 0.0003884  | 0.0003884  | 0.0003884  |   0.0 |  0.04
+Output  | 0.002672   | 0.002672   | 0.002672   |   0.0 |  0.30
+Modify  | 0.15853    | 0.15853    | 0.15853    |   0.0 | 17.88
+Other   |            | 0.0008263  |            |       |  0.09
+
+Nlocal:              9 ave           9 max           9 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Nghost:              0 ave           0 max           0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Neighs:             27 ave          27 max          27 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+
+Total # of neighbors = 27
+Ave neighs/atom = 3
+Ave special neighs/atom = 2
+Neighbor list builds = 4
+Dangerous builds = 0
+Total wall time: 0:00:00

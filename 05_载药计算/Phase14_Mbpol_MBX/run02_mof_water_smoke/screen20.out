@@ -1,0 +1,168 @@
+
+WARNING: LAMMPS is run with superuser or administrator privileges.
+WARNING: This is STRONGLY discouraged, because typos or mistakes in an
+WARNING: input file or errors in LAMMPS itself can damage the entire
+WARNING: system to the point of requiring a re-installation.
+For more information see https://docs.lammps.org/err0040
+
+LAMMPS (13 Nov 2026)
+  using 4 OpenMP thread(s) per MPI task
+
+The 'box' command has been removed and will be ignored
+
+Reading data file ...
+  triclinic box = (-0.039271234 -0.039271234 -0.039271234) to (35.115302 35.115302 35.115302) with tilt (0 0 0)
+  1 by 1 by 1 MPI processor grid
+  reading atoms ...
+  4368 atoms
+  reading velocities ...
+  4368 velocities
+  scanning bonds ...
+  8 = max bonds/atom
+  scanning angles ...
+  28 = max angles/atom
+  scanning dihedrals ...
+  74 = max dihedrals/atom
+  scanning impropers ...
+  1 = max impropers/atom
+  triclinic box = (-0.039271234 -0.039271234 -0.039271234) to (35.115302 35.115302 35.115302) with tilt (0 0 0)
+  1 by 1 by 1 MPI processor grid
+  reading bonds ...
+  3776 bonds
+  reading angles ...
+  5840 angles
+  reading dihedrals ...
+  11328 dihedrals
+  reading impropers ...
+  288 impropers
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.016 seconds
+  read_data CPU = 0.294 seconds
+1248 atoms in group mof
+3120 atoms in group h2o
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0.5     
+  special bond factors coul:  0        0        0.8333333333333334
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.010 seconds
+Finding SHAKE clusters ...
+     256 = # of size 2 clusters
+       0 = # of size 3 clusters
+       0 = # of size 4 clusters
+       0 = # of frozen angles
+  find clusters CPU = 0.004 seconds
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+Your simulation uses code contributions which should be cited:
+- pair mbx command:
+The log file lists these citations in BibTeX format.
+
+CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE-CITE
+
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 1 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 11
+  ghost atom cutoff = 11
+  binsize = 5.5, bins = 7 7 7
+  3 neighbor lists, perpetual/occasional/extra = 3 0 0
+  (1) pair mbx, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton/tri
+      stencil: half/bin/3d/tri
+      bin: standard
+  (2) pair lj/cut, perpetual, skip from (1)
+      attributes: half, newton on
+      pair build: skip
+      stencil: none
+      bin: none
+  (3) pair coul/exclude, perpetual, skip from (1)
+      attributes: half, newton on
+      pair build: skip
+      stencil: none
+      bin: none
+Setting up Verlet run ...
+  Unit style    : real
+  Current step  : 0
+  Time step     : 0.5
+WARNING: Inconsistent image flags
+For more information see https://docs.lammps.org/err0027 (src/lammps-develop/src/domain.cpp:1045)
+SHAKE stats (type/ave/delta/count) on step 0
+Bond:    5   0.97301   5.91677e-07       64
+Bond:    7   1.10501   8.16793e-07       96
+Bond:   11   1.08601   6.55344e-07       96
+Per MPI rank memory allocation (min/avg/max) = 100.8 | 100.8 | 100.8 Mbytes
+   Step          Time           Temp          Cella          Cellb          Cellc          Volume         PotEng         KinEng         TotEng         Press     
+         0   0              226.4813       35.154573      35.154573      35.154573      43445.57      -61358.843      2890.5435     -58468.3        18284.825    
+         1   0.5            227.5054       35.154573      35.154573      35.154573      43445.57      -61372.387      2903.6139     -58468.773      17555.85     
+         2   1              230.94741      35.154573      35.154573      35.154573      43445.57      -61417.5        2947.5436     -58469.957      15412.991    
+         3   1.5            235.20495      35.154573      35.154573      35.154573      43445.57      -61473.025      3001.882      -58471.143      12138.75     
+         4   2              238.49545      35.154573      35.154573      35.154573      43445.57      -61515.533      3043.878      -58471.655      8155.834     
+         5   2.5            239.67894      35.154573      35.154573      35.154573      43445.57      -61530.092      3058.9828     -58471.109      3948.7894    
+         6   3              238.69185      35.154573      35.154573      35.154573      43445.57      -61516.007      3046.3847     -58469.623     -4.6909716    
+         7   3.5            236.45575      35.154573      35.154573      35.154573      43445.57      -61485.443      3017.8457     -58467.598     -3286.7959    
+         8   4              234.39255      35.154573      35.154573      35.154573      43445.57      -61457.1        2991.5134     -58465.587     -5574.2613    
+         9   4.5            233.80334      35.154573      35.154573      35.154573      43445.57      -61447.984      2983.9935     -58463.99      -6656.048     
+SHAKE stats (type/ave/delta/count) on step 10
+Bond:    5   0.973     1.61953e-07       64
+Bond:    7   1.105     9.49431e-08       96
+Bond:   11   1.086     1.25525e-07       96
+        10   5              235.35385      35.154573      35.154573      35.154573      43445.57      -61466.748      3003.7824     -58462.966     -6440.5833    
+        11   5.5            238.82394      35.154573      35.154573      35.154573      43445.57      -61510.551      3048.0705     -58462.481     -4957.2858    
+        12   6              243.18207      35.154573      35.154573      35.154573      43445.57      -61565.858      3103.6927     -58462.165     -2354.0534    
+        13   6.5            246.95878      35.154573      35.154573      35.154573      43445.57      -61613.539      3151.8941     -58461.644      1107.7158    
+        14   7              248.81082      35.154573      35.154573      35.154573      43445.57      -61635.956      3175.5315     -58460.424      5066.7237    
+        15   7.5            248.09026      35.154573      35.154573      35.154573      43445.57      -61624.565      3166.3351     -58458.23       9086.0882    
+        16   8              245.18486      35.154573      35.154573      35.154573      43445.57      -61584.391      3129.254      -58455.137      12694.082    
+        17   8.5            241.43368      35.154573      35.154573      35.154573      43445.57      -61532.989      3081.3782     -58451.611      15440.962    
+        18   9              238.58261      35.154573      35.154573      35.154573      43445.57      -61493.349      3044.9905     -58448.358      16965.125    
+        19   9.5            237.99098      35.154573      35.154573      35.154573      43445.57      -61483.37       3037.4397     -58445.93       17055.148    
+SHAKE stats (type/ave/delta/count) on step 20
+Bond:    5   0.973     1.59087e-07       64
+Bond:    7   1.105     2.7747e-07        96
+Bond:   11   1.086     2.61754e-07       96
+        20   10             239.98644      35.154573      35.154573      35.154573      43445.57      -61507.318      3062.9073     -58444.411      15689.958    
+Loop time of 37.4815 on 4 procs for 20 steps with 4368 atoms
+
+Performance: 0.023 ns/day, 1041.152 hours/ns, 0.534 timesteps/s, 2.331 katom-step/s
+355.0% CPU use with 1 MPI tasks x 4 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 37.308     | 37.308     | 37.308     |   0.0 | 99.54
+Bond    | 0.05758    | 0.05758    | 0.05758    |   0.0 |  0.15
+Neigh   | 0          | 0          | 0          |   0.0 |  0.00
+Comm    | 0.0037141  | 0.0037141  | 0.0037141  |   0.0 |  0.01
+Output  | 0.035267   | 0.035267   | 0.035267   |   0.0 |  0.09
+Modify  | 0.076254   | 0.076254   | 0.076254   |   0.0 |  0.20
+Other   |            | 0.001057   |            |       |  0.00
+
+Nlocal:           4368 ave        4368 max        4368 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Nghost:          14630 ave       14630 max       14630 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Neighs:    1.22265e+06 ave 1.22265e+06 max 1.22265e+06 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+
+Total # of neighbors = 1222653
+Ave neighs/atom = 279.9114
+Ave special neighs/atom = 7.3479853
+Neighbor list builds = 0
+Dangerous builds = 0
+System init for write_data ...
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+System init for write_restart ...
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Total wall time: 0:00:40

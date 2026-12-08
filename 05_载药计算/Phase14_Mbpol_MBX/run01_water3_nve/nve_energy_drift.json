@@ -1,0 +1,20 @@
+{
+  "run": "05_载药计算/Phase14_Mbpol_MBX/run01_water3_nve",
+  "n_steps": 200,
+  "time_fs": 100.0,
+  "n_atoms": 9,
+  "E_total_first_kcal_per_mol": 13.627271,
+  "E_total_last_kcal_per_mol": 13.633527,
+  "max_abs_deviation_kcal_per_mol": 0.041246,
+  "linear_drift_kcal_per_mol_per_ps": 0.02312,
+  "drift_per_atom_kcal_per_mol_per_ps": 0.002569,
+  "temperature_first_last_K": [
+    300.0,
+    522.5
+  ],
+  "temperature_min_max_K": [
+    212.45,
+    664.12
+  ],
+  "note": "3-water MB-pol cluster, NVE, 0.5 fs, non-periodic, MBX cutoff 100 A. Machinery/energy-conservation test only."
+}

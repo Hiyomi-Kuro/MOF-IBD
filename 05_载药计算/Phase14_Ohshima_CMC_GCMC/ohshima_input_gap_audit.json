@@ -1,0 +1,23 @@
+{
+  "source_pdf": "01_科研文献/Phase13_公开资料/Ohshima2026/Ohshima2026_SI_ao5c12120_si_001.pdf",
+  "pages": 16,
+  "transcribed_rows": 25,
+  "numbers_not_found_in_pdf_text": [],
+  "charge_sums_e": {
+    "5-FU": -0.0,
+    "EtOH": 0.0,
+    "MeOH": 0.0018,
+    "hexane": 0.0
+  },
+  "gaps": {
+    "ZIF-8_structure": "not in SI; SI cites ref 74 for the fixed structure",
+    "ZIF-8_charges": "Mulliken charges not in SI",
+    "5-FU_coordinates": "not in SI",
+    "5-FU_bonded_terms": "not in SI (UFF atom types given only)",
+    "EtOH_bonded_terms": "not in SI; cites ref 5 (Guevara-Carrion 2021)",
+    "MeOH_bonded_terms": "not in SI; cites ref 6",
+    "RASPA_molecule_definitions": "not provided",
+    "fugacity_table": "only Figure S5, no numeric table"
+  },
+  "conclusion": "LJ parameters and charges are recoverable; coordinates, bonded terms and the ZIF-8 structure/charges are not.  A CMC-GCMC reproduction therefore remains BLOCKED_BY_MISSING_INPUT."
+}

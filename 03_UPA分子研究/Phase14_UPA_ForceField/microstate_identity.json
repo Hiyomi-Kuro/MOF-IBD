@@ -1,0 +1,201 @@
+{
+  "source_sdf": "03_UPA分子研究/高级构象分析/UPA_3_modeled_protomers_low_energy_MMFF94s.sdf",
+  "source_sdf_sha256": "875653de774dd4197a71ce0bec7a83b3daade53775285814ead097b60637eb6d",
+  "reference_neutral_sdf": "03_UPA分子研究/UPA_neutral_free_base_lowest_MMFF94s.sdf",
+  "reference_neutral_sdf_sha256": "edea62813859d0fb5db6d37aec54237cb5ec424e40594ba101d2d82364d30563",
+  "target_formula": "C17H19F3N6O",
+  "n_records": 15,
+  "n_groups_by_inchi_key_block": 3,
+  "groups": {
+    "charge+0|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12": {
+      "n_conformers": 5,
+      "formal_charges": [
+        0
+      ],
+      "formulas": [
+        "C17H19F3N6O"
+      ],
+      "energies_kcal_per_mol": [
+        9.0505,
+        9.0505,
+        9.0505,
+        9.1818,
+        9.1818
+      ],
+      "energy_range_kcal_per_mol": 0.1313,
+      "isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12"
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12": {
+      "n_conformers": 5,
+      "formal_charges": [
+        1
+      ],
+      "formulas": [
+        "C17H20F3N6O+"
+      ],
+      "energies_kcal_per_mol": [
+        64.3581,
+        64.3581,
+        64.3581,
+        64.3581,
+        64.3581
+      ],
+      "energy_range_kcal_per_mol": 0.0,
+      "isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12"
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12": {
+      "n_conformers": 5,
+      "formal_charges": [
+        1
+      ],
+      "formulas": [
+        "C17H20F3N6O+"
+      ],
+      "energies_kcal_per_mol": [
+        18.2639,
+        18.2639,
+        18.2639,
+        18.8657,
+        19.1626
+      ],
+      "energy_range_kcal_per_mol": 0.8987,
+      "isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12"
+    }
+  },
+  "conformer_rmsd_A": {
+    "charge+0|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12": {
+      "pairwise_best_rms": [
+        0.0,
+        0.0,
+        0.97,
+        0.97,
+        0.0,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.0
+      ],
+      "max_pairwise_best_rms": 0.97
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12": {
+      "pairwise_best_rms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_pairwise_best_rms": 0.0
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12": {
+      "pairwise_best_rms": [
+        0.0,
+        0.0,
+        1.018,
+        0.87,
+        0.0,
+        1.018,
+        0.87,
+        1.018,
+        0.87,
+        1.346
+      ],
+      "max_pairwise_best_rms": 1.346
+    }
+  },
+  "cation_protonation_sites": {
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12": [
+      {
+        "atom_index": 9,
+        "is_aromatic": true,
+        "in_ring_5": true,
+        "in_ring_6": false,
+        "neighbor_elements": [
+          "C",
+          "C",
+          "H"
+        ]
+      }
+    ],
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12": [
+      {
+        "atom_index": 17,
+        "is_aromatic": false,
+        "in_ring_5": false,
+        "in_ring_6": true,
+        "neighbor_elements": [
+          "C",
+          "C",
+          "H"
+        ]
+      }
+    ]
+  },
+  "boundary_note": "The three SDF blocks are project-modelled microstates (neutral, N9+, N17+). The pKa ~4.7 value is literature/FDA-derived, not measured here. None of the microstates is established as the dominant solution species.",
+  "neutral_reference_check": {
+    "reference_isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12",
+    "reference_inchi_key": "WYQFJHHDOKWSHR-MNOVXSKESA-N",
+    "neutral_group_isomeric_smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12",
+    "match": true
+  },
+  "gasteiger_charge_sums": {
+    "charge+0|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12": {
+      "formal_charge": 0,
+      "gasteiger_sum": -0.0,
+      "abs_deviation": 0.0
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12": {
+      "formal_charge": 1,
+      "gasteiger_sum": 1.0,
+      "abs_deviation": 0.0
+    },
+    "charge+1|CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12": {
+      "formal_charge": 1,
+      "gasteiger_sum": 1.0,
+      "abs_deviation": 0.0
+    }
+  },
+  "group_label_assignment": {
+    "N9_cation": "formal charge +1, protonated aromatic N at SDF atom index 9 (5-membered ring)",
+    "N17_cation": "formal charge +1, protonated N at SDF atom index 17 (6-membered ring)",
+    "basis": "SDF atom indices of the unique protonated nitrogen; the index numbers coincide with the project N9/N17 labels. Ring membership is reported, not assumed."
+  },
+  "stereocenters": {
+    "neutral": [
+      {
+        "atom_index": 2,
+        "cip": "S"
+      },
+      {
+        "atom_index": 6,
+        "cip": "R"
+      }
+    ],
+    "cation_1": [
+      {
+        "atom_index": 2,
+        "cip": "S"
+      },
+      {
+        "atom_index": 6,
+        "cip": "R"
+      }
+    ],
+    "cation_2": [
+      {
+        "atom_index": 2,
+        "cip": "S"
+      },
+      {
+        "atom_index": 6,
+        "cip": "R"
+      }
+    ]
+  }
+}

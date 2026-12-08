@@ -1,0 +1,3 @@
+exit_code=0
+wall_seconds=1255
+run_dir=/opt/raspa_runs/ex7_clean

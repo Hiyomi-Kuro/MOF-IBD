@@ -1,0 +1,36 @@
+{
+  "gasteiger_is_not_am1_bcc": true,
+  "mmff_is_not_gaff2": true,
+  "routes": {
+    "A_GAFF2_AM1BCC": {
+      "required": [
+        "AmberTools antechamber",
+        "sqm",
+        "parmchk2"
+      ],
+      "available": false,
+      "status": "BLOCKED_BY_MISSING_SOFTWARE"
+    },
+    "B_OpenFF_Sage": {
+      "required": [
+        "openff-toolkit",
+        "openff-interchange",
+        "openmm"
+      ],
+      "available": false,
+      "status": "BLOCKED_BY_MISSING_SOFTWARE"
+    }
+  },
+  "what_was_done": [
+    "identity/formula/charge/H-completeness audit",
+    "MMFF94s single-point energies (within-microstate only)",
+    "Gasteiger and MMFF94 partial charges as diagnostics only",
+    "parameterization-ready explicit-H 3D SDF split per microstate"
+  ],
+  "what_was_not_done": [
+    "no GAFF2 atom typing",
+    "no AM1-BCC charges",
+    "no OpenFF Sage parameters",
+    "no UPA-MOF cross terms"
+  ]
+}

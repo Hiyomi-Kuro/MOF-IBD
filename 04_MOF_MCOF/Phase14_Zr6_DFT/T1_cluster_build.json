@@ -1,0 +1,87 @@
+{
+  "source_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+  "source_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+  "node_zr_labels": [
+    "Zr96",
+    "Zr110",
+    "Zr116",
+    "Zr122",
+    "Zr130",
+    "Zr138"
+  ],
+  "n_zr": 6,
+  "n_mu3_O": 4,
+  "n_mu3_OH": 4,
+  "n_formate": 6,
+  "n_linker_arms_capped_with_acetate": 6,
+  "composition": {
+    "C": 18,
+    "H": 28,
+    "O": 32,
+    "Zr": 6
+  },
+  "total_atoms": 84,
+  "target_formula": "Zr6(mu3-O)4(mu3-OH)4(HCOO)6(CH3COO)6",
+  "target_atom_count": 84,
+  "formal_charge": 0,
+  "multiplicity": 1,
+  "construction": "geometric cut + acetate methyl cap at 1.52 A along the original C-C vector",
+  "caps": [
+    {
+      "carboxylate_C": "C152",
+      "cut_C_C_to": "C153",
+      "methyl_C_xyz": [
+        36.2512,
+        18.0263,
+        7.5429
+      ]
+    },
+    {
+      "carboxylate_C": "C166",
+      "cut_C_C_to": "C167",
+      "methyl_C_xyz": [
+        30.7514,
+        18.0084,
+        7.5393
+      ]
+    },
+    {
+      "carboxylate_C": "C172",
+      "cut_C_C_to": "C173",
+      "methyl_C_xyz": [
+        33.5371,
+        22.7481,
+        7.5474
+      ]
+    },
+    {
+      "carboxylate_C": "C178",
+      "cut_C_C_to": "C179",
+      "methyl_C_xyz": [
+        33.4514,
+        16.6225,
+        -2.6567
+      ]
+    },
+    {
+      "carboxylate_C": "C186",
+      "cut_C_C_to": "C187",
+      "methyl_C_xyz": [
+        36.0276,
+        21.0319,
+        -2.666
+      ]
+    },
+    {
+      "carboxylate_C": "C194",
+      "cut_C_C_to": "C195",
+      "methyl_C_xyz": [
+        30.9152,
+        21.0295,
+        -2.656
+      ]
+    }
+  ],
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "note": "Coordinates are a direct geometric cut from the theoretical Model I cell. No optimisation, no random placement, no added water/hydroxide. Must be reviewed by a structural chemist before any production DFT."
+}

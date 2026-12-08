@@ -1,0 +1,31 @@
+﻿id,category,name,spec_or_version,location,sha256_or_value,status,notes
+HW_CPU,hardware,CPU,Intel Core i5-1135G7 @ 2.40 GHz,host,4C/8T,MEASURED,unchanged from Phase 13
+HW_RAM,hardware,Physical RAM,15.80 GiB,host,16969424896 bytes,MEASURED,Windows visible 16571704 KB
+HW_GPU1,hardware,Intel Iris Xe Graphics,driver 30.0.101.1692,host,shared,MEASURED,not used for compute
+HW_GPU2,hardware,NVIDIA GeForce MX450,driver 32.0.15.9144,host,2 GB,MEASURED,not used
+HW_DISK_C,hardware,System disk,90.3 GB free,host,90.3 GB,MEASURED,2026-12-08 02:15
+HW_DISK_D,hardware,Project disk,54.6 GB free,host,54.6 GB,MEASURED,2026-12-08 02:15
+WSL_MEM,resource,WSL1 Ubuntu 24.04 MemTotal,16183 MB,phase13-ubuntu,MemAvailable 8981 MB at audit,MEASURED,not Windows nominal
+WSL_KERNEL,resource,WSL kernel,4.4.0-22621-Microsoft,phase13-ubuntu,n/a,MEASURED,WSL1
+LAMMPS_WSL,software,LAMMPS,7 Feb 2024 - Update 1,/usr/bin/lmp,4737d6fcd66a7c0dc37bd9bf61b43b8abbec096e134433065cd423ca45a337c0,VERIFIED_BY_RUN,no MBX package
+LAMMPS_MBX,software,LAMMPS + PKG_MBX,13 Nov 2026 develop,/opt/src/lammps-develop/build-mbx/lmp,11a89279bffc1b1b969391c2c3c39e8f6f5fdc210c72752eab2cbe97d11f9b39,BUILT_SERIAL,PKG_MBX=yes; BUILD_MPI=no
+MBX,software,MBX,1.4.0,/opt/mbx,FC1B722A8D96A8E901FD52A907AAAD5914554C9CB1125D9BA369AC61D7ED3E2A (tarball),34_OF_34_TESTS_PASS,7 huge TUs at -O0
+MBX_LIB,software,libmbx.a,1.4.0,/opt/mbx/lib/libmbx.a,32671bb2e07291c82e25c00698cb5a2000ffe412b261b2f1f4c8440947c2914c,BUILT,static library
+CP2K,software,CP2K,2026.2,/opt/micromamba/envs/cp2k/bin/cp2k.psmp,a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4,SMOKE_OK_LARGE_SYSTEM_BLOCKED,84-atom 50 Ry diagnostic converged
+RASPA2,software,RASPA2,2.0.47 source / 2.0.41 internal,/opt/src/RASPA2-2.0.47/src/.libs/simulate,c3406da2ab2a3d3d476311b2a10d88e2da23de5413fc32de11d22fa5547a744e,TWO_OFFICIAL_EXAMPLES_PASS,native Linux dir required
+OPENMPI,software,Open MPI,4.1.6,/usr/bin/mpirun,not_recorded,AVAILABLE,8 ranks for TIP4P-Ew
+GCC,software,g++,13.3.0,/usr/bin/g++,not_recorded,AVAILABLE,cc1plus mmap limit on huge TUs
+PYTHON,software,Project Python,3.12.10,%LOCALAPPDATA%\Python\pythoncore-3.12-64\python.exe,not_recorded,VERIFIED_BY_TESTS,109 tests 108 pass 1 skip
+RDKIT,software,RDKit,2026.09.1,07_科研代码/environments/python-3.12.10-site-packages,n/a,VERIFIED,identity/CIP/MMFF94s
+AMBERTOOLS,software,AmberTools,missing,-,-,MISSING,GAFF2/AM1-BCC blocked
+OPENFF,software,OpenFF Toolkit/OpenMM,missing,-,-,MISSING,OpenFF Sage blocked
+ORCA,software,ORCA,missing,-,-,MISSING,cluster DFT blocked
+GIT_WSL,software,git,missing,-,-,MISSING,source download done on Windows
+GDB,software,gdb,installed 2026-12-08,/usr/bin/gdb,not_recorded,AVAILABLE,used for RASPA backtrace
+WP_P0,work_package,P0 baseline and hardware audit,-,-,-,PASS,109 tests match baseline
+WP_P1,work_package,P1 TIP4P-Ew multi-seed,-,-,-,CONDITIONAL_PASS,seed 1 done; seeds 2-3 running
+WP_P2,work_package,P2 MB-pol/MBX,-,-,-,CONDITIONAL_PASS,toolchain proven; production not feasible
+WP_P3,work_package,P3 UPA parameterization,-,-,-,PARTIAL,identity audited; force field blocked
+WP_P4,work_package,P4 Zr6 / DFT,-,-,-,BLOCKED_BY_MEMORY,T1 audit pending sign-off
+WP_P5,work_package,P5 CMC-GCMC,-,-,-,PARTIAL,RASPA2 verified; inputs missing
+WP_P6,work_package,P6 integration,-,-,-,DONE,see gate matrix

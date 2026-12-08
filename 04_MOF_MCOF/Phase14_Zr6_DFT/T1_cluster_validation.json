@@ -1,0 +1,79 @@
+{
+  "file": "04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz",
+  "total_atoms": 84,
+  "composition": {
+    "C": 18,
+    "H": 28,
+    "O": 32,
+    "Zr": 6
+  },
+  "expected_composition": {
+    "Zr": 6,
+    "O": 32,
+    "C": 18,
+    "H": 28
+  },
+  "composition_matches_T1": true,
+  "zr_coordination_numbers": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "all_zr_cn_8": true,
+  "zr_o_bonds": {
+    "n": 48,
+    "min": 2.054,
+    "max": 2.2591,
+    "mean": 2.1863
+  },
+  "shortest_contacts_A": {
+    "C-C": 1.52,
+    "C-H": 1.09,
+    "C-O": 1.269,
+    "C-Zr": 3.205,
+    "H-H": 1.541,
+    "H-O": 0.974,
+    "H-Zr": 2.808,
+    "O-O": 2.272,
+    "O-Zr": 2.054,
+    "Zr-Zr": 3.507
+  },
+  "acetate_C_C_bonds_A": [
+    1.52,
+    1.52,
+    1.52,
+    1.52,
+    1.52,
+    1.52
+  ],
+  "methyl_C_H_bonds_A": [
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.09,
+    1.1122,
+    1.1122,
+    1.1123,
+    1.1125,
+    1.1127,
+    1.1128
+  ],
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING"
+}

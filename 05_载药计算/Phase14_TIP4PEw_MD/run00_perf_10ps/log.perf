@@ -1,0 +1,369 @@
+LAMMPS (7 Feb 2024 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread. (src/comm.cpp:98)
+  using 1 OpenMP thread(s) per MPI task
+# Phase 14 P1 performance test: 10 ps NPT on the frozen 1040-water system.
+units           real
+atom_style      full
+boundary        p p p
+
+read_data       ../00_inputs/equilibrated_20ps.data
+Reading data file ...
+  triclinic box = (-0.072143641 -0.072143641 -0.072143641) to (35.148175 35.148175 35.148175) with tilt (0 0 0)
+  2 by 2 by 2 MPI processor grid
+  reading atoms ...
+  4368 atoms
+  reading velocities ...
+  4368 velocities
+  scanning bonds ...
+  8 = max bonds/atom
+  scanning angles ...
+  28 = max angles/atom
+  scanning dihedrals ...
+  74 = max dihedrals/atom
+  scanning impropers ...
+  1 = max impropers/atom
+  reading bonds ...
+  3776 bonds
+  reading angles ...
+  5840 angles
+  reading dihedrals ...
+  11328 dihedrals
+  reading impropers ...
+  288 impropers
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0       
+  special bond factors coul:  0        0        0       
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.005 seconds
+  read_data CPU = 0.299 seconds
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  harmonic
+improper_style  cvff
+include         ../00_inputs/coefficients_mof
+bond_coeff      1      75.5145315        2.427973 # Zr  o1
+bond_coeff      2      75.5145315        2.427973 # Zr  o2
+bond_coeff      3      75.0071765        2.327502 # Zr  oh
+bond_coeff      4       76.085807        2.328376 # Zr  o
+bond_coeff      5           371.4      0.97300000 # oh  ho
+bond_coeff      6           345.9      1.49100000 # c  ca
+bond_coeff      7           319.7      1.10500000 # c2  h
+bond_coeff      8           637.5      1.21800000 # c  o1
+bond_coeff      9           637.5      1.21800000 # c2  o2
+bond_coeff     10           461.1      1.39800000 # ca  ca
+bond_coeff     11           345.8      1.08600000 # ca  ha
+angle_coeff    1     50.6472595     123.423885 # Zr-o1-c
+angle_coeff    2     50.6472595     123.423885 # Zr-o2-c2
+angle_coeff    3     63.8510835      95.231331 # Zr-oh-ho
+angle_coeff    4      56.349093     109.516511 # Zr-oh-Zr
+angle_coeff    5     51.5985505      93.903706 # Zr-o-Zr
+angle_coeff    6     52.4038815      67.064993 # o1-Zr-o1
+angle_coeff    7     52.4038815      67.064993 # o2-Zr-o2
+angle_coeff    8     52.4038815      67.064993 # o1-Zr-o2
+angle_coeff    9     53.9239445     115.332880 # o1-Zr-o2
+angle_coeff   10       53.26567      67.286309 # o1-Zr-o
+angle_coeff   11     51.6618745     134.721336 # o1-Zr-o
+angle_coeff   12       53.26567      67.286309 # o2-Zr-o
+angle_coeff   13     51.6618745     134.721336 # o2-Zr-o
+angle_coeff   14     50.6234175      74.981579 # o1-Zr-oh
+angle_coeff   15     50.1015185     130.035024 # o1-Zr-oh
+angle_coeff   16     50.6234175      74.981579 # o2-Zr-oh
+angle_coeff   17     50.1015185     130.035024 # o2-Zr-oh
+angle_coeff   18     50.0836375      57.325756 # o-Zr-oh
+angle_coeff   19     50.4097465      92.912620 # oh-Zr-oh
+angle_coeff   20      51.591255     102.024026 # o-Zr-o
+angle_coeff   21           64.3     120.300000 # c-ca-ca
+angle_coeff   22           68.7     122.600000 # ca-c-o1
+angle_coeff   23           53.7     123.650000 # h-c2-o2
+angle_coeff   24           66.6     120.000000 # ca-ca-ca
+angle_coeff   25           48.2     119.900000 # ca-ca-ha
+angle_coeff   26           77.9     130.200000 # o1-c-o1
+angle_coeff   27           77.9     130.250000 # o2-c2-o2
+dihedral_coeff    1         0.0000         1         2 # Zr-o2-c2-h
+dihedral_coeff    2         0.0000         1         2 # Zr-o1-c-ca
+dihedral_coeff    3         0.0000         1         2 # Zr-o1-c-o1
+dihedral_coeff    4         0.0000         1         2 # Zr-o2-c2-o2
+dihedral_coeff    5         0.0000         1         2 # Zr-o-Zr-oh
+dihedral_coeff    6         0.0000         1         2 # Zr-o-Zr-o
+dihedral_coeff    7         0.0000         1         2 # Zr-oh-Zr-o
+dihedral_coeff    8         0.0000         1         2 # Zr-oh-Zr-oh
+dihedral_coeff    9         0.0000         1         2 # o1-Zr-o1-c
+dihedral_coeff   10         0.0000         1         2 # o1-Zr-o2-c2
+dihedral_coeff   11         0.0000         1         2 # o1-Zr-oh-ho
+dihedral_coeff   12         0.0000         1         2 # o2-Zr-o2-c2
+dihedral_coeff   13         0.0000         1         2 # o2-Zr-o1-c
+dihedral_coeff   14         0.0000         1         2 # o2-Zr-oh-ho
+dihedral_coeff   15         0.0000         1         2 # o1-Zr-o-Zr
+dihedral_coeff   16         0.0000         1         2 # o2-Zr-o-Zr
+dihedral_coeff   17         0.0000         1         2 # o1-Zr-oh-Zr
+dihedral_coeff   18         0.0000         1         2 # o2-Zr-oh-Zr
+dihedral_coeff   19         0.0000         1         2 # o-Zr-oh-ho
+dihedral_coeff   20         0.0000         1         2 # oh-Zr-oh-ho
+dihedral_coeff   21         0.0000         1         2 # o-Zr-o1-c
+dihedral_coeff   22         0.0000         1         2 # o-Zr-o2-c2
+dihedral_coeff   23         0.0000         1         2 # oh-Zr-o1-c
+dihedral_coeff   24         0.0000         1         2 # oh-Zr-o2-c2
+dihedral_coeff   25         3.6250        -1         2 # c-ca-ca-ca
+dihedral_coeff   26         3.6250        -1         2 # c-ca-ca-ha
+dihedral_coeff   27         3.6250        -1         2 # ca-ca-ca-ca
+dihedral_coeff   28         3.6250        -1         2 # ca-ca-ca-ha
+dihedral_coeff   29         1.0000        -1         2 # o1-c-ca-ca
+improper_coeff    1    1.1000        -1         2 # ca-c-o1-o1
+improper_coeff    2    1.1000        -1         2 # c-ca-ca-ca
+improper_coeff    3    1.1000        -1         2 # ca-ca-ca-ha
+bond_coeff      12 0.0 0.9572
+angle_coeff     28 0.0 104.52
+
+group           water  type 12 13
+3120 atoms in group water
+group           waterO type 12
+1040 atoms in group waterO
+group           mof    type 1 2 3 4 5 6 7 8 9 10 11
+1248 atoms in group mof
+group           zr     type 1
+96 atoms in group zr
+
+special_bonds   amber
+Finding 1-2 1-3 1-4 neighbors ...
+  special bond factors lj:    0        0        0.5     
+  special bond factors coul:  0        0        0.8333333333333334
+     8 = max # of 1-2 neighbors
+    21 = max # of 1-3 neighbors
+    78 = max # of 1-4 neighbors
+    42 = max # of special neighbors
+  special bonds CPU = 0.003 seconds
+pair_style      lj/cut/tip4p/long 12 13 12 28 0.1250 12.0 10.0
+include         ../00_inputs/pair_coeff_hydrated_tip4pew.dat
+# Generated by phase13_prepare_md_inputs.py
+# Plain-LAMMPS pair coefficients (no hybrid sub-style token).
+# Units: epsilon kcal/mol, sigma Angstrom.
+pair_coeff  1  1 0.069000 2.783000
+pair_coeff  1  2 0.077032 3.091500
+pair_coeff  1  3 0.077032 3.091500
+pair_coeff  1  4 0.077032 3.091500
+pair_coeff  1  5 0.032171 2.691500
+pair_coeff  1  6 0.000000 0.000000
+pair_coeff  1  7 0.032171 2.602200
+pair_coeff  1  8 0.120374 2.871500
+pair_coeff  1  9 0.120374 2.871500
+pair_coeff  1 10 0.120374 2.871500
+pair_coeff  1 11 0.120374 2.871500
+pair_coeff  2  2 0.086000 3.400000
+pair_coeff  2  3 0.086000 3.400000
+pair_coeff  2  4 0.086000 3.400000
+pair_coeff  2  5 0.035917 3.000000
+pair_coeff  2  6 0.000000 0.000000
+pair_coeff  2  7 0.035917 2.910700
+pair_coeff  2  8 0.134387 3.180000
+pair_coeff  2  9 0.134387 3.180000
+pair_coeff  2 10 0.134387 3.180000
+pair_coeff  2 11 0.134387 3.180000
+pair_coeff  3  3 0.086000 3.400000
+pair_coeff  3  4 0.086000 3.400000
+pair_coeff  3  5 0.035917 3.000000
+pair_coeff  3  6 0.000000 0.000000
+pair_coeff  3  7 0.035917 2.910700
+pair_coeff  3  8 0.134387 3.180000
+pair_coeff  3  9 0.134387 3.180000
+pair_coeff  3 10 0.134387 3.180000
+pair_coeff  3 11 0.134387 3.180000
+pair_coeff  4  4 0.086000 3.400000
+pair_coeff  4  5 0.035917 3.000000
+pair_coeff  4  6 0.000000 0.000000
+pair_coeff  4  7 0.035917 2.910700
+pair_coeff  4  8 0.134387 3.180000
+pair_coeff  4  9 0.134387 3.180000
+pair_coeff  4 10 0.134387 3.180000
+pair_coeff  4 11 0.134387 3.180000
+pair_coeff  5  5 0.015000 2.600000
+pair_coeff  5  6 0.000000 0.000000
+pair_coeff  5  7 0.015000 2.510700
+pair_coeff  5  8 0.056125 2.780000
+pair_coeff  5  9 0.056125 2.780000
+pair_coeff  5 10 0.056125 2.780000
+pair_coeff  5 11 0.056125 2.780000
+pair_coeff  6  6 0.000000 0.000000
+pair_coeff  6  7 0.000000 0.000000
+pair_coeff  6  8 0.000000 0.000000
+pair_coeff  6  9 0.000000 0.000000
+pair_coeff  6 10 0.000000 0.000000
+pair_coeff  6 11 0.000000 0.000000
+pair_coeff  7  7 0.015000 2.421400
+pair_coeff  7  8 0.056125 2.690700
+pair_coeff  7  9 0.056125 2.690700
+pair_coeff  7 10 0.056125 2.690700
+pair_coeff  7 11 0.056125 2.690700
+pair_coeff  8  8 0.210000 2.960000
+pair_coeff  8  9 0.210000 2.960000
+pair_coeff  8 10 0.210000 2.960000
+pair_coeff  8 11 0.210000 2.960000
+pair_coeff  9  9 0.210000 2.960000
+pair_coeff  9 10 0.210000 2.960000
+pair_coeff  9 11 0.210000 2.960000
+pair_coeff 10 10 0.210000 2.960000
+pair_coeff 10 11 0.210000 2.960000
+pair_coeff 11 11 0.210000 2.960000
+pair_coeff  1 12 0.105970515 2.973675
+pair_coeff  1 13 0.000000000 0.000000
+pair_coeff  2 12 0.118306805 3.282175
+pair_coeff  2 13 0.000000000 0.000000
+pair_coeff  3 12 0.118306805 3.282175
+pair_coeff  3 13 0.000000000 0.000000
+pair_coeff  4 12 0.118306805 3.282175
+pair_coeff  4 13 0.000000000 0.000000
+pair_coeff  5 12 0.049409007 2.882175
+pair_coeff  5 13 0.000000000 0.000000
+pair_coeff  6 12 0.000000000 1.582175
+pair_coeff  6 13 0.000000000 0.000000
+pair_coeff  7 12 0.049409007 2.792875
+pair_coeff  7 13 0.000000000 0.000000
+pair_coeff  8 12 0.184871577 3.062175
+pair_coeff  8 13 0.000000000 0.000000
+pair_coeff  9 12 0.184871577 3.062175
+pair_coeff  9 13 0.000000000 0.000000
+pair_coeff 10 12 0.184871577 3.062175
+pair_coeff 10 13 0.000000000 0.000000
+pair_coeff 11 12 0.184871577 3.062175
+pair_coeff 11 13 0.000000000 0.000000
+pair_coeff 12 12 0.16275 3.16435
+pair_coeff 12 13 0.000000000 0.000000
+pair_coeff 13 13 0.000000000 0.000000
+kspace_style    pppm/tip4p 1.0e-5
+
+neighbor        2.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        1.0
+
+thermo          250
+thermo_style    custom step time temp press vol density pe ke etotal lx
+thermo_modify   flush yes
+
+variable        seed index 2026120801
+velocity        all create 298.15 ${seed} rot yes dist gaussian
+velocity        all create 298.15 2026120801 rot yes dist gaussian
+fix             sh  water shake 1.0e-4 20 0 b 12 a 28
+Finding SHAKE clusters ...
+       0 = # of size 2 clusters
+       0 = # of size 3 clusters
+       0 = # of size 4 clusters
+    1040 = # of frozen angles
+  find clusters CPU = 0.003 seconds
+fix             npt all npt temp 298.15 298.15 100.0 iso 1.0 1.0 1000.0 tchain 4 pchain 3
+run             10000
+PPPM initialization ...
+  extracting TIP4P info from pair style
+  using 12-bit tables for long-range coulomb (src/kspace.cpp:342)
+  G vector (1/distance) = 0.30821747
+  grid = 32 32 32
+  stencil order = 5
+  estimated absolute RMS force accuracy = 0.0033637626
+  estimated relative force accuracy = 1.0129871e-05
+  using double precision FFTW3
+  3d grid and FFT values/proc = 12167 4096
+WARNING: Communication cutoff 0 is shorter than a bond length based estimate of 7.462939250000001. This may lead to errors. (src/comm.cpp:723)
+WARNING: Increasing communication cutoff to 13.0822 for TIP4P pair style (src/KSPACE/pair_lj_cut_tip4p_long.cpp:478)
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 14
+  ghost atom cutoff = 14
+  binsize = 7, bins = 6 6 6
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair lj/cut/tip4p/long, perpetual
+      attributes: half, newton on
+      pair build: half/bin/newton/tri
+      stencil: half/bin/3d/tri
+      bin: standard
+WARNING: Communication cutoff adjusted to 14 (src/comm.cpp:732)
+WARNING: Inconsistent image flags (src/domain.cpp:814)
+Per MPI rank memory allocation (min/avg/max) = 44.3 | 44.3 | 44.31 Mbytes
+   Step          Time           Temp          Press          Volume        Density         PotEng         KinEng         TotEng           Lx      
+         0   0              391.34988     -2833.2748      43689.777      1.5414094     -62497.519      3881.0774     -58616.441      35.220318    
+       250   250            294.34194     -388.42051      43441.969      1.5502021     -62564.787      2919.0347     -59645.752      35.153602    
+       500   500            301.22822     -698.73227      43647.714      1.5428948     -62489.752      2987.327      -59502.425      35.209012    
+       750   750            296.68875      568.62802      43514.366      1.547623      -62551.521      2942.3083     -59609.213      35.173119    
+      1000   1000           296.73804      158.85922      43586.323      1.545068      -62570.729      2942.7972     -59627.931      35.192497    
+      1250   1250           303.3355       698.51745      43499.89       1.548138      -62539.188      3008.2252     -59530.962      35.169219    
+      1500   1500           298.41        -1142.5943      43851.865      1.535712      -62452.597      2959.3782     -59493.218      35.26382     
+      1750   1750           301.58385      1258.2936      43413.583      1.5512158     -62635.926      2990.8538     -59645.072      35.145944    
+      2000   2000           303.72626     -761.47406      43812.238      1.537101      -62549.431      3012.1005     -59537.331      35.253195    
+      2250   2250           304.1931      -145.48949      43679.332      1.541778      -62603.154      3016.7302     -59586.424      35.217511    
+      2500   2500           294.02944      115.37677      43653.274      1.5426983     -62578.877      2915.9355     -59662.942      35.210507    
+      2750   2750           298.55895     -975.9927       43505.721      1.5479305     -62464.427      2960.8554     -59503.571      35.17079     
+      3000   3000           297.07151     -1232.2735      43512.918      1.5476745     -62548.825      2946.1042     -59602.721      35.172729    
+      3250   3250           302.49237      178.44944      43426.466      1.5507556     -62489.42       2999.8637     -59489.556      35.14942     
+      3500   3500           298.8333       742.13889      43609.588      1.5442438     -62519.28       2963.5761     -59555.704      35.198757    
+      3750   3750           290.61151      219.75789      43619.279      1.5439007     -62499.343      2882.0394     -59617.303      35.201364    
+      4000   4000           306.22347      1166.1228      43435.135      1.550446      -62509.088      3036.8656     -59472.223      35.151759    
+      4250   4250           296.78164     -297.88299      43754.607      1.5391255     -62591.884      2943.2295     -59648.655      35.237731    
+      4500   4500           297.54469      718.56302      43430.644      1.5506064     -62511.69       2950.7969     -59560.893      35.150547    
+      4750   4750           297.13712     -1097.176       43768.002      1.5386545     -62632.296      2946.7549     -59685.541      35.241326    
+      5000   5000           303.1659       1022.5957      43310.994      1.5548901     -62623.894      3006.5433     -59617.351      35.118238    
+      5250   5250           296.18472     -1184.4004      43731.491      1.5399391     -62607.898      2937.3098     -59670.588      35.231524    
+      5500   5500           298.23955      374.01157      43582.41       1.5452067     -62654.849      2957.6879     -59697.162      35.191444    
+      5750   5750           303.6183       41.632865      43662.677      1.5423661     -62606.673      3011.0297     -59595.643      35.213035    
+      6000   6000           298.11467      201.44484      43729.941      1.5399937     -62635.931      2956.4494     -59679.482      35.231108    
+      6250   6250           296.57338      525.41597      43562.234      1.5459224     -62660.015      2941.1642     -59718.851      35.186012    
+      6500   6500           299.93842     -68.216334      43564.255      1.5458507     -62573.471      2974.5359     -59598.935      35.186556    
+      6750   6750           294.90391     -819.5023       43663.108      1.5423509     -62610.727      2924.6078     -59686.12       35.21315     
+      7000   7000           298.99594      245.16399      43497.366      1.5482278     -62492.127      2965.1891     -59526.938      35.168539    
+      7250   7250           297.38149     -414.30105      43617.659      1.543958      -62585.223      2949.1784     -59636.045      35.200929    
+      7500   7500           297.36523     -965.10058      43815.504      1.5369864     -62586.056      2949.0171     -59637.039      35.254071    
+      7750   7750           303.67612      840.56343      43560.494      1.5459841     -62572.336      3011.6032     -59560.733      35.185544    
+      8000   8000           292.83234     -457.52854      43858.573      1.5354771     -62539.948      2904.0637     -59635.884      35.265618    
+      8250   8250           302.4395       418.51841      43543.987      1.5465702     -62544.952      2999.3394     -59545.613      35.181099    
+      8500   8500           297.01489      521.54169      43623.319      1.5437577     -62633.253      2945.5427     -59687.71       35.202451    
+      8750   8750           300.51645     -391.9495       43770.99       1.5385495     -62593.26       2980.2682     -59612.992      35.242128    
+      9000   9000           294.03505      68.783707      43696.366      1.541177      -62623.386      2915.9911     -59707.395      35.222089    
+      9250   9250           290.35696     -487.56982      43678.847      1.5417951     -62616.829      2879.515      -59737.314      35.217381    
+      9500   9500           301.85116      658.07091      43666.085      1.5422457     -62598.806      2993.5048     -59605.301      35.213951    
+      9750   9750           292.75947      160.74495      43712.104      1.5406221     -62688.232      2903.3411     -59784.891      35.226317    
+     10000   10000          298.96718      1249.1271      43416.914      1.5510967     -62623.991      2964.9039     -59659.087      35.146843    
+Loop time of 474.591 on 8 procs for 10000 steps with 4368 atoms
+
+Performance: 1.821 ns/day, 13.183 hours/ns, 21.071 timesteps/s, 92.037 katom-step/s
+55.7% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 175.34     | 177.28     | 179.94     |  11.4 | 37.35
+Bond    | 2.7521     | 2.8093     | 2.8728     |   2.2 |  0.59
+Kspace  | 174.12     | 176.96     | 179.61     |  14.2 | 37.29
+Neigh   | 36.489     | 36.924     | 37.84      |   6.8 |  7.78
+Comm    | 48.425     | 49.436     | 50.356     |  10.1 | 10.42
+Output  | 0.0075378  | 0.0084605  | 0.012989   |   1.9 |  0.00
+Modify  | 22.034     | 22.133     | 22.229     |   1.4 |  4.66
+Other   |            | 9.047      |            |       |  1.91
+
+Nlocal:            546 ave         560 max         521 min
+Histogram: 1 1 0 0 0 0 0 3 2 1
+Nghost:         8850.5 ave        8898 max        8805 min
+Histogram: 1 2 1 0 0 0 1 1 0 2
+Neighs:         315369 ave      323097 max      299694 min
+Histogram: 1 1 0 0 0 0 0 1 2 3
+
+Total # of neighbors = 2522951
+Ave neighs/atom = 577.59867
+Ave special neighs/atom = 7.3479853
+Neighbor list builds = 463
+Dangerous builds = 0
+
+write_data      final_perf.data nocoeff
+System init for write_data ...
+PPPM initialization ...
+  extracting TIP4P info from pair style
+  using 12-bit tables for long-range coulomb (src/kspace.cpp:342)
+  G vector (1/distance) = 0.3083689
+  grid = 32 32 32
+  stencil order = 5
+  estimated absolute RMS force accuracy = 0.003342889
+  estimated relative force accuracy = 1.0067011e-05
+  using double precision FFTW3
+  3d grid and FFT values/proc = 12167 4096
+Generated 0 of 78 mixed pair_coeff terms from geometric mixing rule
+Total wall time: 0:07:55
