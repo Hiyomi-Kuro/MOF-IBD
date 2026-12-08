@@ -1,0 +1,119 @@
+{
+  "source_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+  "source_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+  "source_t1": "04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz",
+  "source_t1_sha256": "cb3670034616565c7323851b930ca90a6c32f408e048feb07c90ed89b2c0ef74",
+  "candidate": "04_MOF_MCOF/Phase16_T1_review_packet/BTC_edge/T1_BTC_edge_candidate.xyz",
+  "candidate_sha256": "9af645e76360665b1b64bfad8bff8ef1f7bea31298ef3a61588505cacb1f234d",
+  "n_atoms": 97,
+  "composition": {
+    "C": 25,
+    "H": 30,
+    "O": 36,
+    "Zr": 6
+  },
+  "formula": "C25H30O36Zr6 (nominal, from C18H28O32Zr6 - CH3 + C8H5O4)",
+  "formal_charge": 0,
+  "construction": "T1_v3 minus one acetate methyl cap + the full BTC ring bearing C152, with the two remote carboxylates protonated as COOH",
+  "ring_atoms": [
+    "C153",
+    "C165",
+    "C171",
+    "C200",
+    "C212",
+    "C218"
+  ],
+  "ring_bond_lengths_A": [
+    1.3986,
+    1.3988,
+    1.3994,
+    1.3997,
+    1.4,
+    1.4001
+  ],
+  "ring_plane_max_deviation_A": 0.0018,
+  "C152_C153_A": 1.492,
+  "remote_carboxylate_caps": [
+    {
+      "carboxylate_C": "C164",
+      "protonated_O": "O12",
+      "carbonyl_O": "O84",
+      "original_C_O_A": [
+        1.2763,
+        1.277
+      ],
+      "A_original_O_Zr_contacts": [
+        "Zr108"
+      ],
+      "B_original_O_Zr_contacts": [
+        "Zr102"
+      ],
+      "new_C_OH_A": 1.31,
+      "new_C_O_A": 1.21,
+      "new_O_H_A": 0.98,
+      "chosen_O_min_distance_to_T1_A": 3.985,
+      "other_O_min_distance_to_T1_A": 3.159,
+      "note": "both O were Zr-bound in the periodic CIF; in the isolated edge model the protonated O replaces one Zr-O contact. Choice is by exposure, not by a chemical distinction between the two O."
+    },
+    {
+      "carboxylate_C": "C170",
+      "protonated_O": "O72",
+      "carbonyl_O": "O18",
+      "original_C_O_A": [
+        1.2763,
+        1.2763
+      ],
+      "A_original_O_Zr_contacts": [
+        "Zr106"
+      ],
+      "B_original_O_Zr_contacts": [
+        "Zr114"
+      ],
+      "new_C_OH_A": 1.31,
+      "new_C_O_A": 1.21,
+      "new_O_H_A": 0.98,
+      "chosen_O_min_distance_to_T1_A": 4.015,
+      "other_O_min_distance_to_T1_A": 3.216,
+      "note": "both O were Zr-bound in the periodic CIF; in the isolated edge model the protonated O replaces one Zr-O contact. Choice is by exposure, not by a chemical distinction between the two O."
+    }
+  ],
+  "min_added_to_T1_distance_A": 1.4915,
+  "min_added_to_T1_pair": [
+    "C153",
+    43,
+    "C",
+    1.491517633320979
+  ],
+  "min_nonbonded_added_to_T1_A": 2.3616,
+  "min_nonbonded_added_to_T1_pair": [
+    "C153",
+    42,
+    "O",
+    2.3615535507504797
+  ],
+  "cap_H_min_T1_contacts": [
+    {
+      "H": "H_cap_O12",
+      "min_T1_distance_A": 5.48,
+      "T1_atom": 43,
+      "T1_element": "C"
+    },
+    {
+      "H": "H_cap_O72",
+      "min_T1_distance_A": 5.486,
+      "T1_atom": 43,
+      "T1_element": "C"
+    }
+  ],
+  "dropped_methyl_cap": {
+    "C": 45,
+    "H": [
+      46,
+      47,
+      48
+    ]
+  },
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "boundary": "Optional edge model only. The two COOH caps required an explicit C-O adjustment (1.31/1.21 A) and a protonation choice between two O that were both Zr-bound in the periodic CIF. The model is not DFT-optimised and is not approved for binding-energy production."
+}

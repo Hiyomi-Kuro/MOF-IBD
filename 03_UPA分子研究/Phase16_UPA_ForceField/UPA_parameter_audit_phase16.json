@@ -1,0 +1,971 @@
+{
+  "states": {
+    "neutral": {
+      "n_atoms_mol2": 46,
+      "sqm_step": 1,
+      "am1_mulliken_reported_total": -0.0,
+      "am1_mulliken_displayed_sum_3dp": 0.0,
+      "pre_ac_charge_sum": 1e-06,
+      "bcc_increment_sum": -0.0,
+      "bcc_increment_max_abs": 0.526,
+      "mol2_charge_sum": 1e-06,
+      "prmtop_charge_sum": 1.002e-06,
+      "target_net_charge": 0.0,
+      "deviation_mol2": 1e-06,
+      "one_to_one_atom_mapping": true,
+      "atom_mapping": {
+        "prmtop_name_match": true,
+        "sdf_coord_match_within_1e-3": true
+      },
+      "pre_vs_sqm_max_abs_delta": 0.0205,
+      "root_cause": "AM1 Mulliken charges are written from sqm.out with 3 decimal places; their displayed sum is the value antechamber carries forward. The BCC increment sum is ~0, so the deficit is a charge-output-precision artefact, not a BCC charge-conservation or atom-mapping error.",
+      "atom_types": [
+        "c",
+        "c3",
+        "c5",
+        "cc",
+        "cd",
+        "f",
+        "h1",
+        "h4",
+        "ha",
+        "hc",
+        "hn",
+        "n",
+        "na",
+        "nd",
+        "ns",
+        "o"
+      ],
+      "c16_c17": [
+        {
+          "state": "neutral",
+          "atom_index": 25,
+          "atom_name": "C16",
+          "mol2_type": "cd",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5",
+          "n_fused_rings": 1,
+          "neighbor_names": "C:24;C:26;H:46"
+        },
+        {
+          "state": "neutral",
+          "atom_index": 26,
+          "atom_name": "C17",
+          "mol2_type": "cc",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5;6",
+          "n_fused_rings": 2,
+          "neighbor_names": "C:25;N:27;C:22"
+        }
+      ],
+      "impropers": [
+        {
+          "index": 1,
+          "types": "c-c5-n-c5",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "n",
+          "n_matches": 1,
+          "matches_atom_indices": "5/4/6/14",
+          "matches_atom_names": "N1/C4/C5/C8",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 2,
+          "types": "n-ns-c-o",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X- c- o, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "c",
+          "n_matches": 1,
+          "matches_atom_indices": "6/5/7/8",
+          "matches_atom_names": "C5/N1/O1/N2",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 3,
+          "types": "c-c3-ns-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Same as c -c3-n -hn, penalty score=  0.0)",
+          "source_class": "SPECIFIC_ANALOG",
+          "penalty": 0.0,
+          "center_type": "ns",
+          "n_matches": 1,
+          "matches_atom_indices": "8/6/9/36",
+          "matches_atom_names": "N2/C5/C6/H9",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 4,
+          "types": "c5-cd-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "16/15/17/27",
+          "matches_atom_names": "C10/C9/C11/N6",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 5,
+          "types": "cc-h4-cd-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "17/16/18/42",
+          "matches_atom_names": "C11/C10/N3/H15",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 6,
+          "types": "cc-na-cc-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "19/18/20/27",
+          "matches_atom_names": "C12/N3/C13/N6",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 7,
+          "types": "cc-h4-cc-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "20/19/21/43",
+          "matches_atom_names": "C13/C12/N4/H16",
+          "center_ring_sizes": [
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "types": "cc-na-cd-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "22/21/23/26",
+          "matches_atom_names": "C14/N4/N5/C17",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 9,
+          "types": "cc-cd-na-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-na-hn, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "na",
+          "n_matches": 1,
+          "matches_atom_indices": "23/22/24/44",
+          "matches_atom_names": "N5/C14/C15/H17",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 10,
+          "types": "cd-h4-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "24/23/25/45",
+          "matches_atom_names": "C15/N5/C16/H18",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 11,
+          "types": "cc-cc-cd-ha",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "25/24/26/46",
+          "matches_atom_names": "C16/C15/C17/H19",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 12,
+          "types": "cd-cd-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "26/25/27/22",
+          "matches_atom_names": "C17/C16/N6/C14",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 13,
+          "types": "cc-cc-na-cc",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "na",
+          "n_matches": 1,
+          "matches_atom_indices": "27/26/16/19",
+          "matches_atom_names": "N6/C17/C10/C12",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        }
+      ],
+      "acceptance": {
+        "molecular_identity": "PASS (46/47 atoms, C17H19F3N6O / C17H20F3N6O+)",
+        "net_formal_charge": "PASS (target +0, encoded by -nc)",
+        "partial_charge_sum": "PASS",
+        "atom_types": "ATOMTYPE_UNVERIFIED for C16/C17",
+        "bond_parameters": "PASS (no BOND supplement)",
+        "angle_parameters": "PASS (no ANGLE supplement)",
+        "dihedral_parameters": "PASS (no DIHEDRAL supplement)",
+        "improper": "PARTIAL (12/13 generic fallback)",
+        "lj": "PASS (no NONBON supplement)",
+        "topology": "PASS (tleap 0 errors; charge warning expected from 0.996/0.997)",
+        "energy": "PASS (sander finite, no NaN/Inf)",
+        "geometry": "PASS (no pathological bond length/angle)",
+        "qm_reference": "NOT_DONE (no high-level QM run in Phase 15/16)",
+        "overall": "PARTIAL"
+      }
+    },
+    "N9_plus": {
+      "n_atoms_mol2": 47,
+      "sqm_step": 1,
+      "am1_mulliken_reported_total": 1.0,
+      "am1_mulliken_displayed_sum_3dp": 0.996,
+      "pre_ac_charge_sum": 0.996,
+      "bcc_increment_sum": -0.0,
+      "bcc_increment_max_abs": 0.526,
+      "mol2_charge_sum": 0.996,
+      "prmtop_charge_sum": 0.996000002,
+      "target_net_charge": 1.0,
+      "deviation_mol2": -0.004,
+      "one_to_one_atom_mapping": true,
+      "atom_mapping": {
+        "prmtop_name_match": true,
+        "sdf_coord_match_within_1e-3": true
+      },
+      "pre_vs_sqm_max_abs_delta": 0.028667,
+      "root_cause": "AM1 Mulliken charges are written from sqm.out with 3 decimal places; their displayed sum is the value antechamber carries forward. The BCC increment sum is ~0, so the deficit is a charge-output-precision artefact, not a BCC charge-conservation or atom-mapping error.",
+      "atom_types": [
+        "c",
+        "c3",
+        "c5",
+        "cc",
+        "cd",
+        "f",
+        "h1",
+        "h4",
+        "ha",
+        "hc",
+        "hn",
+        "n",
+        "na",
+        "nd",
+        "ns",
+        "o"
+      ],
+      "c16_c17": [
+        {
+          "state": "N9_plus",
+          "atom_index": 25,
+          "atom_name": "C16",
+          "mol2_type": "cd",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5",
+          "n_fused_rings": 1,
+          "neighbor_names": "C:24;C:26;H:47"
+        },
+        {
+          "state": "N9_plus",
+          "atom_index": 26,
+          "atom_name": "C17",
+          "mol2_type": "cc",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5;6",
+          "n_fused_rings": 2,
+          "neighbor_names": "C:25;N:27;C:22"
+        }
+      ],
+      "impropers": [
+        {
+          "index": 1,
+          "types": "c-c5-n-c5",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "n",
+          "n_matches": 1,
+          "matches_atom_indices": "5/4/6/14",
+          "matches_atom_names": "N1/C4/C5/C8",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 2,
+          "types": "n-ns-c-o",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X- c- o, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "c",
+          "n_matches": 1,
+          "matches_atom_indices": "6/5/7/8",
+          "matches_atom_names": "C5/N1/O1/N2",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 3,
+          "types": "c-c3-ns-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Same as c -c3-n -hn, penalty score=  0.0)",
+          "source_class": "SPECIFIC_ANALOG",
+          "penalty": 0.0,
+          "center_type": "ns",
+          "n_matches": 1,
+          "matches_atom_indices": "8/6/9/36",
+          "matches_atom_names": "N2/C5/C6/H9",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 4,
+          "types": "c5-cd-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "16/15/17/27",
+          "matches_atom_names": "C10/C9/C11/N6",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 5,
+          "types": "cc-h4-cd-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "17/16/18/42",
+          "matches_atom_names": "C11/C10/N3/H15",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 6,
+          "types": "cc-cd-na-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-na-hn, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "na",
+          "n_matches": 2,
+          "matches_atom_indices": "18/17/19/43;23/22/24/45",
+          "matches_atom_names": "N3/C11/C12/H16;N5/C14/C15/H18",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 7,
+          "types": "cc-na-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "19/18/20/27",
+          "matches_atom_names": "C12/N3/C13/N6",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "types": "cc-h4-cc-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "20/19/21/44",
+          "matches_atom_names": "C13/C12/N4/H17",
+          "center_ring_sizes": [
+            6
+          ]
+        },
+        {
+          "index": 9,
+          "types": "cc-na-cd-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "22/21/23/26",
+          "matches_atom_names": "C14/N4/N5/C17",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 10,
+          "types": "cd-h4-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "24/23/25/46",
+          "matches_atom_names": "C15/N5/C16/H19",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 11,
+          "types": "cc-cc-cd-ha",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "25/24/26/47",
+          "matches_atom_names": "C16/C15/C17/H20",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 12,
+          "types": "cd-cd-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "26/25/27/22",
+          "matches_atom_names": "C17/C16/N6/C14",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 13,
+          "types": "cc-cc-na-cc",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "na",
+          "n_matches": 1,
+          "matches_atom_indices": "27/26/16/19",
+          "matches_atom_names": "N6/C17/C10/C12",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        }
+      ],
+      "acceptance": {
+        "molecular_identity": "PASS (46/47 atoms, C17H19F3N6O / C17H20F3N6O+)",
+        "net_formal_charge": "PASS (target +1, encoded by -nc)",
+        "partial_charge_sum": "ROUNDING_ARTEFACT_0.004",
+        "atom_types": "ATOMTYPE_UNVERIFIED for C16/C17",
+        "bond_parameters": "PASS (no BOND supplement)",
+        "angle_parameters": "PASS (no ANGLE supplement)",
+        "dihedral_parameters": "PASS (no DIHEDRAL supplement)",
+        "improper": "PARTIAL (12/13 generic fallback)",
+        "lj": "PASS (no NONBON supplement)",
+        "topology": "PASS (tleap 0 errors; charge warning expected from 0.996/0.997)",
+        "energy": "PASS (sander finite, no NaN/Inf)",
+        "geometry": "PASS (no pathological bond length/angle)",
+        "qm_reference": "NOT_DONE (no high-level QM run in Phase 15/16)",
+        "overall": "PARTIAL"
+      }
+    },
+    "N17_plus": {
+      "n_atoms_mol2": 47,
+      "sqm_step": 1,
+      "am1_mulliken_reported_total": 1.0,
+      "am1_mulliken_displayed_sum_3dp": 0.997,
+      "pre_ac_charge_sum": 0.997002,
+      "bcc_increment_sum": 0.0,
+      "bcc_increment_max_abs": 0.3731,
+      "mol2_charge_sum": 0.997002,
+      "prmtop_charge_sum": 0.997002001,
+      "target_net_charge": 1.0,
+      "deviation_mol2": -0.002998,
+      "one_to_one_atom_mapping": true,
+      "atom_mapping": {
+        "prmtop_name_match": true,
+        "sdf_coord_match_within_1e-3": true
+      },
+      "pre_vs_sqm_max_abs_delta": 0.0155,
+      "root_cause": "AM1 Mulliken charges are written from sqm.out with 3 decimal places; their displayed sum is the value antechamber carries forward. The BCC increment sum is ~0, so the deficit is a charge-output-precision artefact, not a BCC charge-conservation or atom-mapping error.",
+      "atom_types": [
+        "c",
+        "c3",
+        "c5",
+        "cc",
+        "cd",
+        "f",
+        "h1",
+        "h4",
+        "ha",
+        "hc",
+        "hn",
+        "n",
+        "na",
+        "nd",
+        "ns",
+        "o"
+      ],
+      "c16_c17": [
+        {
+          "state": "N17_plus",
+          "atom_index": 25,
+          "atom_name": "C16",
+          "mol2_type": "cd",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5",
+          "n_fused_rings": 1,
+          "neighbor_names": "C:24;C:26;H:47"
+        },
+        {
+          "state": "N17_plus",
+          "atom_index": 26,
+          "atom_name": "C17",
+          "mol2_type": "cd",
+          "rdkit_element": "C",
+          "aromatic": true,
+          "degree": 3,
+          "hybridization": "SP2",
+          "ring_sizes": "5;6",
+          "n_fused_rings": 2,
+          "neighbor_names": "C:25;N:27;C:22"
+        }
+      ],
+      "impropers": [
+        {
+          "index": 1,
+          "types": "c-c5-n-c5",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "n",
+          "n_matches": 1,
+          "matches_atom_indices": "5/4/6/14",
+          "matches_atom_names": "N1/C4/C5/C8",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 2,
+          "types": "n-ns-c-o",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X- c- o, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "c",
+          "n_matches": 1,
+          "matches_atom_indices": "6/5/7/8",
+          "matches_atom_names": "C5/N1/O1/N2",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 3,
+          "types": "c-c3-ns-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Same as c -c3-n -hn, penalty score=  0.0)",
+          "source_class": "SPECIFIC_ANALOG",
+          "penalty": 0.0,
+          "center_type": "ns",
+          "n_matches": 1,
+          "matches_atom_indices": "8/6/9/36",
+          "matches_atom_names": "N2/C5/C6/H9",
+          "center_ring_sizes": []
+        },
+        {
+          "index": 4,
+          "types": "c5-cd-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "16/15/17/27",
+          "matches_atom_names": "C10/C9/C11/N6",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 5,
+          "types": "cc-h4-cd-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "17/16/18/42",
+          "matches_atom_names": "C11/C10/N3/H15",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 6,
+          "types": "cc-na-cc-nd",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "19/18/20/27",
+          "matches_atom_names": "C12/N3/C13/N6",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 7,
+          "types": "cc-h4-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "20/19/21/43",
+          "matches_atom_names": "C13/C12/N4/H16",
+          "center_ring_sizes": [
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "types": "cc-cc-na-hn",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-na-hn, penalty score=  6.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 6.0,
+          "center_type": "na",
+          "n_matches": 2,
+          "matches_atom_indices": "21/20/22/44;23/22/24/45",
+          "matches_atom_names": "N4/C13/C14/H17;N5/C14/C15/H18",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 9,
+          "types": "cd-na-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "22/21/23/26",
+          "matches_atom_names": "C14/N4/N5/C17",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 10,
+          "types": "cd-h4-cc-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cc",
+          "n_matches": 1,
+          "matches_atom_indices": "24/23/25/46",
+          "matches_atom_names": "C15/N5/C16/H19",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 11,
+          "types": "cc-cd-cd-ha",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "25/24/26/47",
+          "matches_atom_names": "C16/C15/C17/H20",
+          "center_ring_sizes": [
+            5
+          ]
+        },
+        {
+          "index": 12,
+          "types": "cc-cd-cd-na",
+          "K": "10.5",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+          "source_class": "GENERIC_X_X_TYPE_X",
+          "penalty": 9.0,
+          "center_type": "cd",
+          "n_matches": 1,
+          "matches_atom_indices": "26/25/27/22",
+          "matches_atom_names": "C17/C16/N6/C14",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        },
+        {
+          "index": 13,
+          "types": "cc-cc-na-cd",
+          "K": "1.1",
+          "phase": "180.0",
+          "pn": "2.0",
+          "source": "Using the default value",
+          "source_class": "GENERIC_DEFAULT",
+          "penalty": null,
+          "center_type": "na",
+          "n_matches": 1,
+          "matches_atom_indices": "27/26/16/19",
+          "matches_atom_names": "N6/C17/C10/C12",
+          "center_ring_sizes": [
+            5,
+            6
+          ]
+        }
+      ],
+      "acceptance": {
+        "molecular_identity": "PASS (46/47 atoms, C17H19F3N6O / C17H20F3N6O+)",
+        "net_formal_charge": "PASS (target +1, encoded by -nc)",
+        "partial_charge_sum": "ROUNDING_ARTEFACT_0.004",
+        "atom_types": "ATOMTYPE_UNVERIFIED for C16/C17",
+        "bond_parameters": "PASS (no BOND supplement)",
+        "angle_parameters": "PASS (no ANGLE supplement)",
+        "dihedral_parameters": "PASS (no DIHEDRAL supplement)",
+        "improper": "PARTIAL (12/13 generic fallback)",
+        "lj": "PASS (no NONBON supplement)",
+        "topology": "PASS (tleap 0 errors; charge warning expected from 0.996/0.997)",
+        "energy": "PASS (sander finite, no NaN/Inf)",
+        "geometry": "PASS (no pathological bond length/angle)",
+        "qm_reference": "NOT_DONE (no high-level QM run in Phase 15/16)",
+        "overall": "PARTIAL"
+      }
+    }
+  },
+  "small_molecule_charge_sums": [
+    {
+      "molecule": "acetamide",
+      "formula": null,
+      "net_charge": null,
+      "raw_charge_sum": null,
+      "deviation": 0.000999,
+      "n_atoms": 9
+    },
+    {
+      "molecule": "imidazolium",
+      "formula": null,
+      "net_charge": null,
+      "raw_charge_sum": null,
+      "deviation": 0.001,
+      "n_atoms": 10
+    },
+    {
+      "molecule": "pyridine",
+      "formula": null,
+      "net_charge": null,
+      "raw_charge_sum": null,
+      "deviation": 0.001,
+      "n_atoms": 11
+    },
+    {
+      "molecule": "pyrrolidine",
+      "formula": null,
+      "net_charge": null,
+      "raw_charge_sum": null,
+      "deviation": -0.0,
+      "n_atoms": 14
+    },
+    {
+      "molecule": "trifluoroethane",
+      "formula": null,
+      "net_charge": null,
+      "raw_charge_sum": null,
+      "deviation": 0.001,
+      "n_atoms": 8
+    }
+  ],
+  "conclusion": {
+    "charge_deficit_root_cause": "sqm.out prints per-atom Mulliken charges to 3 decimals.  The full-precision total is 1.000, but the printed/parsed per-atom values sum to 0.996 (N9+) / 0.997002 (N17+).  antechamber carries these rounded values into the BCC correction; the BCC increments themselves sum to ~0.  The deficit is therefore an output-precision artefact, not a BCC charge-conservation failure and not an atom-mapping error.",
+    "strict_threshold": "A <=1e-4 e threshold cannot be met from 3-decimal sqm charges (47 atoms).",
+    "normalisation": "The Phase 15 uniform residual distribution is a documented post-processing correction; it is not original AM1-BCC and must be labelled as such.",
+    "c16_c17": "C16/C17 are the fused 5-ring carbons (ring 4) shared with the 6-ring.  Both are aromatic sp2 carbons; antechamber flags the cc/cd choice as heuristic-ambiguous.  They are marked ATOMTYPE_UNVERIFIED pending an independent QM/reference check.",
+    "impropers": "All 13 per-state impropers are generic GAFF2 fallbacks except the C-C3-NS-HN case (specific analog, penalty 0).  The aromatic X-X-cc-X / X-X-cd-X restraints (K=10.5) act on the fused ring; the amide X-X-c-o and X-X-na-hn restraints are the other chemically important fallbacks."
+  },
+  "status": "PARTIAL",
+  "approval": "NO_HUMAN_QFF_REVIEW"
+}

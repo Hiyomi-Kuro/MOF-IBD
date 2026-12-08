@@ -1,0 +1,21 @@
+{
+  "source": {
+    "UPA": "GAFF2/AM1-BCC Phase 15 prmtop (parmed extraction)",
+    "MOF": "Pan et al. 2025 SI / author repository, Phase 13 106/106 verified",
+    "water": "TIP4P-Ew (Phase 13 branch)",
+    "mixing": "Lorentz-Berthelot arithmetic sigma / geometric epsilon (candidate only)"
+  },
+  "charge_models": {
+    "UPA": "AM1-BCC (neutral 1e-6; N9+ 0.996; N17+ 0.997002)",
+    "MOF": "CM5 (Frank 2024 / Pan 2025); ligand GAFF, Zr LJ UFF, Zr bonded GA-fitted"
+  },
+  "key_risks": [
+    "GAFF (MOF ligand) vs GAFF2 (UPA) are not the same parameter set.",
+    "MOF CM5 and UPA AM1-BCC are different charge models; no joint validation.",
+    "Zr is UFF-derived LJ plus GA-fitted bonded terms; Zr-O/N/F cross terms are unvalidated.",
+    "A +1 UPA (N9+) in a neutral MOF requires a counterion or neutralizing background.",
+    "Lorentz-Berthelot is a candidate, not a validated rule for Zr-O/N or H-bond donor H.",
+    "No DFT reference UPA-Zr6 interaction energy exists yet; no LJ fit is justified."
+  ],
+  "decision": "NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD"
+}

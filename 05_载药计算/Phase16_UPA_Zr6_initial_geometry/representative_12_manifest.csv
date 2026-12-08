@@ -1,0 +1,13 @@
+name,state,direction,rotation_deg,n_atoms,net_charge,guest_centroid_to_host_centroid_A,host_radius_A,min_guest_host_heavy_atom_A,closest_guest_atom,closest_host_atom,n_guest_host_heavy_contacts_lt_2p5A,closest_H_to_host_ON_A,closest_H_guest_atom,closest_H_host_atom,status,boundary
+neutral_px_rot0,neutral,+x,0,130,0,17.341,6.537,5.357,F2(F),35:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+neutral_mx_rot90,neutral,-x,90,130,0,17.341,6.537,5.371,F2(F),23:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+neutral_py_rot90,neutral,+y,90,130,0,17.341,6.537,6.091,F2(F),28:O:carboxylate_O,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+neutral_my_rot90,neutral,-y,90,130,0,17.341,6.537,6.355,F2(F),39:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+neutral_pz_rot90,neutral,+z,90,130,0,17.341,6.537,5.492,F2(F),59:C:other_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+neutral_mz_rot0,neutral,-z,0,130,0,17.341,6.537,5.188,F2(F),80:C:other_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_px_rot0,N9_plus,+x,0,131,1,16.082,6.537,5.417,F3(F),35:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_mx_rot0,N9_plus,-x,0,131,1,16.082,6.537,5.419,F3(F),23:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_py_rot90,N9_plus,+y,90,131,1,16.082,6.537,6.247,F3(F),31:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_my_rot0,N9_plus,-y,0,131,1,16.082,6.537,6.241,F3(F),19:C:formate_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_pz_rot0,N9_plus,+z,0,131,1,16.082,6.537,5.126,F3(F),52:C:other_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+N9_plus_mz_rot90,N9_plus,-z,90,131,1,16.082,6.537,5.033,F3(F),80:C:other_C,0,,,,INITIAL_GEOMETRY_ONLY,"No energy, no adsorption claim; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."

@@ -1,9 +1,9 @@
 # AGENTS.md｜MOF_IBD 工作区规范
 
-> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-06。
+> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-08。
 
 ## 0. 永久约束
-1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 V10，本项目尚无载药、释放、稳定性、细胞或动物湿实验数据。
+1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 16（2026-12-08），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（V10 时亦无；“V10”是历史阶段，不是当前基线）。
 2. **不得静默删改**：论文 PDF、CIF/CCDC 原件、原始实验数据、SDF/CSV/JSON、完整计算运行原始文件、科研源代码、配置、测试、许可证及 V6—V10 历史 SHA-256 清单应保留来源与字节。旧哈希清单是历史快照，不能因移动文件而重写。
 3. **需要清理的文件或目录一律移动到项目内 `.tmp/`，禁止直接永久删除。** `.tmp` 是可恢复归档，不代表可随意清空；不得覆盖既有同名档案。不得将用户提供的未知独立证据视作缓存。
 4. **移动前后查引用并校验**：检查 `src/`、`scripts/`、`tests/`、配置、README、Markdown 相对链接和历史哈希清单。若仍存在不可维护的运行依赖，暂不移动，报告原因；归档时保留旧相对路径、逐文件 SHA-256、迁移映射与恢复方法。
@@ -11,7 +11,7 @@
 6. **可移植性**：受维护代码、配置、模板与活动文档中的路径必须相对项目根解析（Python 用 `Path(__file__).resolve()`，PowerShell 用 `$PSScriptRoot`，Node 用 `import.meta.url`），不得新增盘符绝对路径、用户目录路径或 Codex 运行时缓存路径；外部工具改由命令行参数或 `MOF_IBD_*` 环境变量传入。历史日志、历史 CSV/JSON 与历史执行报告中的旧盘符路径属于来源记录，不因换机重写；新文件不得复制这种写法。
 
 ## 1. 每次任务的固定流程
-1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 V10 基线、受保护源文件。
+1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 16 基线（V10 为历史阶段）、受保护源文件。
 2. **分类**：标识文件为【原始来源】【可复现代码/环境】【正式计算原始证据】【当前主报告/正式交付】【历史阶段报告】【可再生成中间物/安装缓存】。不凭文件名、时间戳或“旧”字判断可以清理。
 3. **制定路径**：最终可阅读的 Markdown 只保留一个该主题主入口；新结果写到对应主题目录已有主文档或明确版本化结果，不能在根目录生成 `final2`/`新版本`/`最终最终` 等散文件。临时调试输出与下载缓存在 `.tmp/runs/YYYY-MM-DD/<任务名>/`；`90_临时文件/` 是历史兼容入口，只保留迁移说明，不再用作活动脚本输出目录。
 4. **合并**：对重复的叙述性 Markdown 可建立主题归并版，注明每个来源路径、版本日期、过时观点、证据等级和当前结论。历史原文可以归并阅读，但原始科研证据不能只因摘要覆盖就移动。禁止把原始 CSV、CIF、SDF、PDF、工作簿、运行 JSON 混合改写成“合并真值”。
@@ -59,7 +59,8 @@
 
 ## 5. 科研边界与交付检查
 - 分清原始实验、文献、来源 CIF、理论周期模型、几何硬球筛选、质量平衡合成单测与预注册计划；不得把任一种冒充另一种。
-- V10 的 15/18 个 MOF-808 pristine 理论模型通过 Zeo++ 模型层孔道计算，另外 3 个结构门控阻断；7 个代表模型的 UPA 几何不是载药/扩散/动物证据。
+- **当前阶段（Phase 16，2026-12-08）**：T1_v3 候选已建立但仍 `STRUCTURE_CHEMISTRY_REVIEW_PENDING`（无人工签字、无 DFT 优化/频率）；UPA GAFF2/AM1-BCC 为 `PARTIAL`（电荷和 0.996/0.997 已定位为 sqm 3 位小数输出精度；C16/C17 `ATOMTYPE_UNVERIFIED`；12/13 improper 为通用回退）；Phase 15 T1 DFT 实际为 **PBEsol-D3(0)**（不是 D3(BJ)），50/60 Ry 差 5.909 Ha，`METHOD_DIAGNOSTIC_ONLY`；UPA–Zr6 仍无 E_int；交叉项 `NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD`。三个门控：A 局部 QM=`BLOCKED`，B 交叉力场=`NO_GO`，C 生产 MD=`NO_GO`。仍无湿实验。
+- **V10 历史结论（保留，不是当前状态）**：V10 的 15/18 个 MOF-808 pristine 理论模型通过 Zeo++ 模型层孔道计算，另外 3 个结构门控阻断；7 个代表模型的 UPA 几何不是载药/扩散/动物证据。
 - 每轮收工确保根 README “从这里开始阅读”仍可打开；当前主报告能够追溯数据、脚本、原件。任何清理若影响复现必须先修复，不能用“已归并”作为丢失原件的借口。
 - 每轮收工运行 `python 07_科研代码/scripts/check_portability.py` 与 `python 07_科研代码/scripts/validate_workspace_navigation.py`，两者应以退出码 0 结束（`.tmp` 中允许 warning）；涉及 Python/数据路径调整时再跑全量 unittest 并记录通过/失败/跳过数。
 
@@ -67,5 +68,15 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 92 项测试（91 通过、1 跳过）。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **116 项测试（115 通过、1 跳过；Phase 16 新增 7 项证据测试）**；Phase 14/15 的 92/109 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
+
+## 7. 当前阶段状态（Phase 16，2026-12-08）
+- **当前主报告**：`99_执行报告/Phase16_Zr6节点确证与UPA宿主客体相互作用执行报告.md`；门控见 `00_项目管理/Phase16_计算推进与门控矩阵.md`；基线见 `00_项目管理/Phase16_基线与差异审计.md`。
+- **T1**：v1/v2 永久保留；v3 候选（`04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz`）仅修正甲基 H 扭转目标函数；仍 `STRUCTURE_CHEMISTRY_REVIEW_PENDING`，无人工签字、无 DFT 优化/频率。BTC-edge 候选带 COOH 封端假设，不得当作完整孔壁。
+- **UPA**：GAFF2/AM1-BCC `PARTIAL`；电荷和 0.996/0.997 的根因是 `sqm.out` 3 位小数；C16/C17 `ATOMTYPE_UNVERIFIED`；12/13 improper 为通用回退。保留原始拓扑与归一化拓扑两套文件，禁止把归一化拓扑称为原始 AM1-BCC。
+- **DFT**：Phase 15 T1 实际为 **PBEsol-D3(0)**；50/60 Ry 差 5.909 Ha，`METHOD_DIAGNOSTIC_ONLY`；本机 `BLOCKED_BY_MEMORY`；生产模板在 `04_MOF_MCOF/Phase16_DFT/`（250 Ry/TZV2P/D3(BJ)），未提交。
+- **P4**：只有 `INITIAL_GEOMETRY_ONLY`，无 E_int；`BLOCKED_BY_T1_CHEMISTRY_REVIEW` + `BLOCKED_BY_DFT_CONVERGENCE`。
+- **交叉项**：只有 LB 风险表，`NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD`。
+- **测试基线**：116 项（115 通过、1 跳过）；navigation 305/0；portability PASS 10/FAIL 1（`__pycache__`，不重写旧哈希）。
+- **禁止**：生产级 UPA@MOF-808 MD/PMF/GCMC、把真空 E_int 写成水相吸附自由能、把文献/模型值写成本项目实测、Git commit/push。

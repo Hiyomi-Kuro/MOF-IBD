@@ -1,0 +1,82 @@
+{
+  "n_atoms": 84,
+  "role_counts": {
+    "C_H": 24,
+    "O_H": 4,
+    "Zr_node": 6,
+    "acetate_carboxyl_C": 6,
+    "acetate_methyl_C": 6,
+    "carboxylate_O": 24,
+    "formate_C": 6,
+    "mu3_O": 4,
+    "mu3_OH": 4
+  },
+  "formal_charge_sum": 0,
+  "n_zr_cn": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "bond_stats": {
+    "Zr-O": {
+      "n": 48,
+      "min": 2.054,
+      "max": 2.2591,
+      "mean": 2.1863
+    },
+    "C-O": {
+      "n": 24,
+      "min": 1.2687,
+      "max": 1.2772,
+      "mean": 1.2728
+    },
+    "C-C": {
+      "n": 6,
+      "min": 1.52,
+      "max": 1.52,
+      "mean": 1.52
+    },
+    "C-H": {
+      "n": 24,
+      "min": 1.09,
+      "max": 1.1128,
+      "mean": 1.0956
+    },
+    "O-H": {
+      "n": 4,
+      "min": 0.9743,
+      "max": 0.9751,
+      "mean": 0.9747
+    },
+    "Zr-Zr": {
+      "n": 12,
+      "min": 3.5069,
+      "max": 3.52,
+      "mean": 3.513
+    }
+  },
+  "max_displacement_v1_to_v3_A": 1.3852,
+  "max_displacement_v2_to_v3_A": 2.054,
+  "heavy_atom_max_displacement_v1_to_v3_A": 0.0,
+  "btc_edge": {
+    "n_added_atoms": 17,
+    "n_nonbonded_pairs": 1355,
+    "min_ratio": 0.8577,
+    "worst": {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 2.7619,
+      "vdw_sum_A": 3.22,
+      "ratio": 0.8577
+    },
+    "n_severe_ratio_lt_0_75": 0,
+    "n_moderate_ratio_lt_0_85": 0
+  },
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST"
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/complex_n9plus_single_point.inp",
+    "bytes": 2644,
+    "sha256": "fbf5ef130f9b84c0a1110944dcd9bbe7c8a7c8a26afd78e7ff2f29152a7e3306"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/complex_neutral_single_point.inp",
+    "bytes": 2646,
+    "sha256": "d6779fea1399e9e2cc3dfb873a360e0d62f3bbc96de1e4d234afda97cfcca0fe"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/FAILED_xc_pbe_explicit.inp",
+    "bytes": 1085,
+    "sha256": "fd7ab8c320bac9549d1cfffcf8bcaf7cb51626034ee22c8e4857c53588ee4395"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/FAILED_xc_pbe_explicit.out",
+    "bytes": 1106,
+    "sha256": "5426a12f8b0b5c2a05afa13bb283d2313646f34760cca1a8e4a1b1bc518e4173"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/FAILED_xc_pbesol_shortcut.inp",
+    "bytes": 1028,
+    "sha256": "f7a13d080a14c86556544a89557e4a9cbc7a67d671656547e8e97e0ce22798d9"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/FAILED_xc_pbesol_shortcut.out",
+    "bytes": 1073,
+    "sha256": "1e971b31fb161eb796d36038cc2c902670037d6baeeb72870ef6587cfa1d149e"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/README.md",
+    "bytes": 4091,
+    "sha256": "334fa047037335c2dd232d1a5bf6bae524713fd19c0f2b6da87a8fd131f9302e"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_dimer_d3bj.inp",
+    "bytes": 1535,
+    "sha256": "580184a406c3fe41864238fad791aeabc89ff71b7c14a18e5f3f2900d5682257"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_dimer_d3bj.out",
+    "bytes": 65923,
+    "sha256": "0fa0ff8fd996fd0320ece83b02b21651c6eb4ff87a4235059e48decb44128864"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_dimer_d3zero.inp",
+    "bytes": 1533,
+    "sha256": "4a43db1e49bbe58d4e154f31be27585e155a17663b49e4598185d195d4475994"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_dimer_d3zero.out",
+    "bytes": 65725,
+    "sha256": "fb0d7839ebc3bbe49862a915d7cbbd67c03ef41e3a9ae349d4d6dc3a08972ab6"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_norel_nod3.inp",
+    "bytes": 1075,
+    "sha256": "16dc89ac3c27a5a7f19422700028370a99976462d978d775cfe0531903c99108"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_norel_nod3.out",
+    "bytes": 63167,
+    "sha256": "4467300f80056fe025116042452924a9d2fbd45798daf755b0c2905000fe4a90"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_rel50_nod3.inp",
+    "bytes": 1094,
+    "sha256": "a883cdfce8d5dd60054639393d090e15be393ef3dc400ce88fa94828b61608a4"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_rel50_nod3.out",
+    "bytes": 62357,
+    "sha256": "95ea6232a5ea4826e6047e37a55162b3eb330cf96b86e38fdd1bc565ae50afa5"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_rel60_nod3.inp",
+    "bytes": 1094,
+    "sha256": "dda9f397a481ba35b661f593eda170def72af65acd38b214b7655a52906faf84"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/rel_water_rel60_nod3.out",
+    "bytes": 62438,
+    "sha256": "dfe4db440d3e8853f90c7efb56f0620e3f8da26e91cbba2b0eb329112d75a888"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/t1_cut50_d3zero_verbose.inp",
+    "bytes": 6297,
+    "sha256": "2028de875cd4e5e44e35346691748b659dd6a6986c67d93cd3712b2fe80a0350"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/t1_cut50_d3zero_verbose_partial.dftd",
+    "bytes": 4232,
+    "sha256": "cf1aff6a70989caa7a87ebd949072b1d4aa0c2d3debbc7fdd8cd5084ac7d8b34"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_pbe_only.inp",
+    "bytes": 1018,
+    "sha256": "cfa079cb00fead36789fe596ac1bfd14db3f7ecac7b1a6165d62754338e5deeb"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_pbe_only.out",
+    "bytes": 62313,
+    "sha256": "374acd8d150765d02f55690aa6685f4a659943438dd3f7adb96c92c77d9e621b"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_pbesol_explicit_nonoshortcut.inp",
+    "bytes": 1100,
+    "sha256": "8fbc7d653fe80a779330691ba7349b8e80cec14f0be7d81a787bdb57446b72b6"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_pbesol_explicit_nonoshortcut.out",
+    "bytes": 62761,
+    "sha256": "3cda74c87f0459f1b11e29e508cf1b7aaffa03e03c304eaf3fedac4f46519fbc"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_phase15_style.inp",
+    "bytes": 1089,
+    "sha256": "f6bed5b629e0ea0d3429b395a393c785385730312bebffefb42893ff9b4ac5b0"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/diagnostics/xc_phase15_style.out",
+    "bytes": 62916,
+    "sha256": "4ba5a058f0d5f52f22fa728a048c6584acc9ce22f8c69b7e7b88e725b4e0ff00"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/interaction_energy_protocol.md",
+    "bytes": 1476,
+    "sha256": "8ccec3215dd0ec499a274f8762cb7c606841413491918a8c5e3a5d4e7bd2399a"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/README.md",
+    "bytes": 1933,
+    "sha256": "f4b2a66036c322a8a3994289beaf88c039ab917e4cb6545e68459ceba61cbfc5"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/batch_configurations.slurm",
+    "bytes": 826,
+    "sha256": "b80f854dd1724c9a7aeebea7945e2546d8fbfa92d3b7b7aa03101f83f595b8af"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/complex_single_point.slurm",
+    "bytes": 796,
+    "sha256": "72f03d7a5f72db6775e8f0fcbd3379bd79ef7db4020206b2484aa1b9e47d4060"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/t1_frequency.slurm",
+    "bytes": 707,
+    "sha256": "8a4086fa7de2abc78cd9bc41546f54c7fb793f7ea178f8f72dd10b410ba8400a"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/t1_geo_opt.slurm",
+    "bytes": 694,
+    "sha256": "db81e9225489dce7f97ac80bfc55dc1276055895af254abcbfcd2cc894688d1a"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/t1_single_point.slurm",
+    "bytes": 724,
+    "sha256": "13a2792f8a50aca09efc4462babd5ff14497a235d107a1766684966916b5a87d"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/slurm/upa_qm.slurm",
+    "bytes": 734,
+    "sha256": "e7bd6ae8d701c0f0825aa2b5c83782d4cc5468aa8166d5c40a41744d526af7a0"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/t1_frequency.inp",
+    "bytes": 6922,
+    "sha256": "5ac0f684dfa6e14067ffe34fb626cce633d68ef409cc55f7f72fa1c69b122f66"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt.inp",
+    "bytes": 6991,
+    "sha256": "f5d339b71c43e9bce8caefad895e244b60e5ab4a29313a6b545a4eb242c999f7"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt_stage1_h_only.inp",
+    "bytes": 7333,
+    "sha256": "a0225283382824f96653b4b099e0257d1eadaa681f19b2cf2f4bed36f5596357"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/t1_single_point.inp",
+    "bytes": 6851,
+    "sha256": "ab76a4bf8bec8b36a696e120ad080c5957b51453b05032ebb4cd3c4034ece83f"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/upa_n9plus_energy.inp",
+    "bytes": 4974,
+    "sha256": "50cdca85bf1a896b1e675c9dcea9edf979ef7cfecc2c738e3560bdf1cd651864"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/upa_neutral_energy.inp",
+    "bytes": 4921,
+    "sha256": "a494c6e9e8ff9d084ac2b0162852922cd300fe8b9c22307f089f4ec0705e7f93"
+  },
+  {
+    "path": "04_MOF_MCOF/Phase16_DFT/upa_neutral_geo_opt.inp",
+    "bytes": 5048,
+    "sha256": "b2040dbacc26036aca9793869c92bcb475f2769cd5ebdcef18f258f7c7e54f35"
+  }
+]

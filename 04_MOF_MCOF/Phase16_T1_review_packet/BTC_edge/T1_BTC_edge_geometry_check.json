@@ -1,0 +1,380 @@
+{
+  "summary": {
+    "n_added_atoms": 17,
+    "n_nonbonded_pairs": 1355,
+    "min_ratio": 0.8577,
+    "worst": {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 2.7619,
+      "vdw_sum_A": 3.22,
+      "ratio": 0.8577
+    },
+    "n_severe_ratio_lt_0_75": 0,
+    "n_moderate_ratio_lt_0_85": 0
+  },
+  "contact_rows": [
+    {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 2.7619,
+      "vdw_sum_A": 3.22,
+      "ratio": 0.8577
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 2.7749,
+      "vdw_sum_A": 3.22,
+      "ratio": 0.8618
+    },
+    {
+      "added_atom": 95,
+      "added_element": "H",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 2.4352,
+      "vdw_sum_A": 2.72,
+      "ratio": 0.8953
+    },
+    {
+      "added_atom": 94,
+      "added_element": "H",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 2.4537,
+      "vdw_sum_A": 2.72,
+      "ratio": 0.9021
+    },
+    {
+      "added_atom": 95,
+      "added_element": "H",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 2.7069,
+      "vdw_sum_A": 2.9,
+      "ratio": 0.9334
+    },
+    {
+      "added_atom": 94,
+      "added_element": "H",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 2.7182,
+      "vdw_sum_A": 2.9,
+      "ratio": 0.9373
+    },
+    {
+      "added_atom": 87,
+      "added_element": "C",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 3.7825,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.1125
+    },
+    {
+      "added_atom": 88,
+      "added_element": "C",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 3.7886,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.1143
+    },
+    {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 3.6277,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.1266
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 3.6317,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.1279
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 11,
+      "t1_element": "H",
+      "distance_A": 3.5414,
+      "vdw_sum_A": 2.9,
+      "ratio": 1.2212
+    },
+    {
+      "added_atom": 91,
+      "added_element": "C",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 4.2868,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.2608
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 10,
+      "t1_element": "O",
+      "distance_A": 4.0842,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.2684
+    },
+    {
+      "added_atom": 87,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 4.1576,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.2912
+    },
+    {
+      "added_atom": 88,
+      "added_element": "C",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 4.1717,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.2956
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 2,
+      "t1_element": "Zr",
+      "distance_A": 4.5303,
+      "vdw_sum_A": 3.45,
+      "ratio": 1.3131
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 0,
+      "t1_element": "Zr",
+      "distance_A": 4.5309,
+      "vdw_sum_A": 3.45,
+      "ratio": 1.3133
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 52,
+      "t1_element": "O",
+      "distance_A": 4.5388,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4096
+    },
+    {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 47,
+      "t1_element": "O",
+      "distance_A": 4.5514,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4135
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 52,
+      "t1_element": "O",
+      "distance_A": 4.5535,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4141
+    },
+    {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 0,
+      "t1_element": "Zr",
+      "distance_A": 4.8877,
+      "vdw_sum_A": 3.45,
+      "ratio": 1.4167
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 2,
+      "t1_element": "Zr",
+      "distance_A": 4.8998,
+      "vdw_sum_A": 3.45,
+      "ratio": 1.4202
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 47,
+      "t1_element": "O",
+      "distance_A": 4.5742,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4206
+    },
+    {
+      "added_atom": 94,
+      "added_element": "H",
+      "t1_atom": 52,
+      "t1_element": "O",
+      "distance_A": 3.9074,
+      "vdw_sum_A": 2.72,
+      "ratio": 1.4365
+    },
+    {
+      "added_atom": 95,
+      "added_element": "H",
+      "t1_atom": 47,
+      "t1_element": "O",
+      "distance_A": 3.915,
+      "vdw_sum_A": 2.72,
+      "ratio": 1.4393
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 8,
+      "t1_element": "O",
+      "distance_A": 4.663,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4481
+    },
+    {
+      "added_atom": 95,
+      "added_element": "H",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 3.9692,
+      "vdw_sum_A": 2.72,
+      "ratio": 1.4593
+    },
+    {
+      "added_atom": 94,
+      "added_element": "H",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 3.9787,
+      "vdw_sum_A": 2.72,
+      "ratio": 1.4628
+    },
+    {
+      "added_atom": 90,
+      "added_element": "C",
+      "t1_atom": 11,
+      "t1_element": "H",
+      "distance_A": 4.2524,
+      "vdw_sum_A": 2.9,
+      "ratio": 1.4664
+    },
+    {
+      "added_atom": 92,
+      "added_element": "C",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 4.9877,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.467
+    },
+    {
+      "added_atom": 95,
+      "added_element": "H",
+      "t1_atom": 0,
+      "t1_element": "Zr",
+      "distance_A": 4.3287,
+      "vdw_sum_A": 2.95,
+      "ratio": 1.4673
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 11,
+      "t1_element": "H",
+      "distance_A": 4.2617,
+      "vdw_sum_A": 2.9,
+      "ratio": 1.4696
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 36,
+      "t1_element": "O",
+      "distance_A": 4.7382,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4715
+    },
+    {
+      "added_atom": 93,
+      "added_element": "C",
+      "t1_atom": 43,
+      "t1_element": "C",
+      "distance_A": 5.0039,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.4717
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 18,
+      "t1_element": "O",
+      "distance_A": 4.7396,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4719
+    },
+    {
+      "added_atom": 94,
+      "added_element": "H",
+      "t1_atom": 2,
+      "t1_element": "Zr",
+      "distance_A": 4.3481,
+      "vdw_sum_A": 2.95,
+      "ratio": 1.4739
+    },
+    {
+      "added_atom": 87,
+      "added_element": "C",
+      "t1_atom": 44,
+      "t1_element": "O",
+      "distance_A": 4.7801,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4845
+    },
+    {
+      "added_atom": 88,
+      "added_element": "C",
+      "t1_atom": 42,
+      "t1_element": "O",
+      "distance_A": 4.7806,
+      "vdw_sum_A": 3.22,
+      "ratio": 1.4846
+    },
+    {
+      "added_atom": 89,
+      "added_element": "C",
+      "t1_atom": 56,
+      "t1_element": "H",
+      "distance_A": 4.3445,
+      "vdw_sum_A": 2.9,
+      "ratio": 1.4981
+    },
+    {
+      "added_atom": 86,
+      "added_element": "C",
+      "t1_atom": 53,
+      "t1_element": "C",
+      "distance_A": 5.097,
+      "vdw_sum_A": 3.4,
+      "ratio": 1.4991
+    }
+  ]
+}

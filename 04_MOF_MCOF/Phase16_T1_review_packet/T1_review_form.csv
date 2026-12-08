@@ -1,0 +1,8 @@
+﻿item,question,reviewer_decision,reviewer_name,reviewer_date,comments
+1,T1 是否代表合理的 MOF-808 Zr6 节点？,PENDING,,,
+2,乙酸帽（acetate cap）作为 BTC 连接子的截断是否可以接受？,PENDING,,,
+3,是否需要 BTC 扩展片段（T1_BTC_edge）作为补充模型？,PENDING,,,
+4,T1_v3 的甲基氢修正（109.47°/1.09 A，修正后的扭转选择）是否合理？,PENDING,,,
+5,"Zr(IV)/闭壳层单线态（charge 0, multiplicity 1）假设是否合理？",PENDING,,,
+6,是否允许 T1 用于局部 UPA 相互作用计算（不是周期吸附/载药）？,PENDING,,,
+7,是否需要完整 DFT 几何优化/频率后才能批准？,PENDING,,,

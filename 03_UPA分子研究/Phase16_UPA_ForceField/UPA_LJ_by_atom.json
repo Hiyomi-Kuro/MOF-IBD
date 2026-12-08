@@ -1,0 +1,1524 @@
+{
+  "summary": {
+    "neutral": {
+      "n_atoms": 46,
+      "charge_sum": 1e-06,
+      "types": {
+        "c": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 1
+        },
+        "c3": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "c5": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "cc": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 5
+        },
+        "cd": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 3
+        },
+        "f": {
+          "sigma": 3.0342,
+          "epsilon": 0.0832,
+          "count": 3
+        },
+        "h1": {
+          "sigma": 2.422,
+          "epsilon": 0.0208,
+          "count": 6
+        },
+        "h4": {
+          "sigma": 2.5364,
+          "epsilon": 0.0161,
+          "count": 3
+        },
+        "ha": {
+          "sigma": 2.6255,
+          "epsilon": 0.0161,
+          "count": 1
+        },
+        "hc": {
+          "sigma": 2.6002,
+          "epsilon": 0.0208,
+          "count": 7
+        },
+        "hn": {
+          "sigma": 1.1065,
+          "epsilon": 0.01,
+          "count": 2
+        },
+        "n": {
+          "sigma": 3.1809,
+          "epsilon": 0.1636,
+          "count": 1
+        },
+        "na": {
+          "sigma": 3.2058,
+          "epsilon": 0.2042,
+          "count": 2
+        },
+        "nd": {
+          "sigma": 3.3842,
+          "epsilon": 0.0941,
+          "count": 2
+        },
+        "ns": {
+          "sigma": 3.27,
+          "epsilon": 0.1174,
+          "count": 1
+        },
+        "o": {
+          "sigma": 3.0481,
+          "epsilon": 0.1463,
+          "count": 1
+        }
+      }
+    },
+    "N9_plus": {
+      "n_atoms": 47,
+      "charge_sum": 0.996,
+      "types": {
+        "c": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 1
+        },
+        "c3": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "c5": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "cc": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 5
+        },
+        "cd": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 3
+        },
+        "f": {
+          "sigma": 3.0342,
+          "epsilon": 0.0832,
+          "count": 3
+        },
+        "h1": {
+          "sigma": 2.422,
+          "epsilon": 0.0208,
+          "count": 6
+        },
+        "h4": {
+          "sigma": 2.5364,
+          "epsilon": 0.0161,
+          "count": 3
+        },
+        "ha": {
+          "sigma": 2.6255,
+          "epsilon": 0.0161,
+          "count": 1
+        },
+        "hc": {
+          "sigma": 2.6002,
+          "epsilon": 0.0208,
+          "count": 7
+        },
+        "hn": {
+          "sigma": 1.1065,
+          "epsilon": 0.01,
+          "count": 3
+        },
+        "n": {
+          "sigma": 3.1809,
+          "epsilon": 0.1636,
+          "count": 1
+        },
+        "na": {
+          "sigma": 3.2058,
+          "epsilon": 0.2042,
+          "count": 3
+        },
+        "nd": {
+          "sigma": 3.3842,
+          "epsilon": 0.0941,
+          "count": 1
+        },
+        "ns": {
+          "sigma": 3.27,
+          "epsilon": 0.1174,
+          "count": 1
+        },
+        "o": {
+          "sigma": 3.0481,
+          "epsilon": 0.1463,
+          "count": 1
+        }
+      }
+    },
+    "N17_plus": {
+      "n_atoms": 47,
+      "charge_sum": 0.997002,
+      "types": {
+        "c": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 1
+        },
+        "c3": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "c5": {
+          "sigma": 3.3977,
+          "epsilon": 0.1078,
+          "count": 4
+        },
+        "cc": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 5
+        },
+        "cd": {
+          "sigma": 3.3152,
+          "epsilon": 0.0988,
+          "count": 3
+        },
+        "f": {
+          "sigma": 3.0342,
+          "epsilon": 0.0832,
+          "count": 3
+        },
+        "h1": {
+          "sigma": 2.422,
+          "epsilon": 0.0208,
+          "count": 6
+        },
+        "h4": {
+          "sigma": 2.5364,
+          "epsilon": 0.0161,
+          "count": 3
+        },
+        "ha": {
+          "sigma": 2.6255,
+          "epsilon": 0.0161,
+          "count": 1
+        },
+        "hc": {
+          "sigma": 2.6002,
+          "epsilon": 0.0208,
+          "count": 7
+        },
+        "hn": {
+          "sigma": 1.1065,
+          "epsilon": 0.01,
+          "count": 3
+        },
+        "n": {
+          "sigma": 3.1809,
+          "epsilon": 0.1636,
+          "count": 1
+        },
+        "na": {
+          "sigma": 3.2058,
+          "epsilon": 0.2042,
+          "count": 3
+        },
+        "nd": {
+          "sigma": 3.3842,
+          "epsilon": 0.0941,
+          "count": 1
+        },
+        "ns": {
+          "sigma": 3.27,
+          "epsilon": 0.1174,
+          "count": 1
+        },
+        "o": {
+          "sigma": 3.0481,
+          "epsilon": 0.1463,
+          "count": 1
+        }
+      }
+    }
+  },
+  "atoms": [
+    {
+      "state": "neutral",
+      "idx": 1,
+      "name": "C1",
+      "type": "c3",
+      "charge": -0.0941,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 2,
+      "name": "C2",
+      "type": "c3",
+      "charge": -0.0804,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 3,
+      "name": "C3",
+      "type": "c5",
+      "charge": -0.0667,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 4,
+      "name": "C4",
+      "type": "c5",
+      "charge": 0.064,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 5,
+      "name": "N1",
+      "type": "n",
+      "charge": -0.4338,
+      "sigma_A": 3.1809,
+      "epsilon_kcal": 0.1636
+    },
+    {
+      "state": "neutral",
+      "idx": 6,
+      "name": "C5",
+      "type": "c",
+      "charge": 0.7441,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 7,
+      "name": "O1",
+      "type": "o",
+      "charge": -0.6181,
+      "sigma_A": 3.0481,
+      "epsilon_kcal": 0.1463
+    },
+    {
+      "state": "neutral",
+      "idx": 8,
+      "name": "N2",
+      "type": "ns",
+      "charge": -0.5439,
+      "sigma_A": 3.27,
+      "epsilon_kcal": 0.1174
+    },
+    {
+      "state": "neutral",
+      "idx": 9,
+      "name": "C6",
+      "type": "c3",
+      "charge": 0.061,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 10,
+      "name": "C7",
+      "type": "c3",
+      "charge": 0.5809,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 11,
+      "name": "F1",
+      "type": "f",
+      "charge": -0.2383,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "neutral",
+      "idx": 12,
+      "name": "F2",
+      "type": "f",
+      "charge": -0.2383,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "neutral",
+      "idx": 13,
+      "name": "F3",
+      "type": "f",
+      "charge": -0.2383,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "neutral",
+      "idx": 14,
+      "name": "C8",
+      "type": "c5",
+      "charge": 0.076,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 15,
+      "name": "C9",
+      "type": "c5",
+      "charge": -0.0035,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "neutral",
+      "idx": 16,
+      "name": "C10",
+      "type": "cc",
+      "charge": -0.1513,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 17,
+      "name": "C11",
+      "type": "cd",
+      "charge": 0.0016,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 18,
+      "name": "N3",
+      "type": "nd",
+      "charge": -0.2496,
+      "sigma_A": 3.3842,
+      "epsilon_kcal": 0.0941
+    },
+    {
+      "state": "neutral",
+      "idx": 19,
+      "name": "C12",
+      "type": "cc",
+      "charge": -0.1756,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 20,
+      "name": "C13",
+      "type": "cc",
+      "charge": 0.4722,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 21,
+      "name": "N4",
+      "type": "nd",
+      "charge": -0.639,
+      "sigma_A": 3.3842,
+      "epsilon_kcal": 0.0941
+    },
+    {
+      "state": "neutral",
+      "idx": 22,
+      "name": "C14",
+      "type": "cd",
+      "charge": 0.3558,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 23,
+      "name": "N5",
+      "type": "na",
+      "charge": -0.2401,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "neutral",
+      "idx": 24,
+      "name": "C15",
+      "type": "cc",
+      "charge": -0.1131,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 25,
+      "name": "C16",
+      "type": "cd",
+      "charge": -0.1832,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 26,
+      "name": "C17",
+      "type": "cc",
+      "charge": -0.1484,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "neutral",
+      "idx": 27,
+      "name": "N6",
+      "type": "na",
+      "charge": 0.0627,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "neutral",
+      "idx": 28,
+      "name": "H1",
+      "type": "hc",
+      "charge": 0.035367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 29,
+      "name": "H2",
+      "type": "hc",
+      "charge": 0.035367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 30,
+      "name": "H3",
+      "type": "hc",
+      "charge": 0.035367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 31,
+      "name": "H4",
+      "type": "hc",
+      "charge": 0.0557,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 32,
+      "name": "H5",
+      "type": "hc",
+      "charge": 0.0557,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 33,
+      "name": "H6",
+      "type": "hc",
+      "charge": 0.0597,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 34,
+      "name": "H7",
+      "type": "h1",
+      "charge": 0.0522,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 35,
+      "name": "H8",
+      "type": "h1",
+      "charge": 0.0522,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 36,
+      "name": "H9",
+      "type": "hn",
+      "charge": 0.3125,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "neutral",
+      "idx": 37,
+      "name": "H10",
+      "type": "h1",
+      "charge": 0.1062,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 38,
+      "name": "H11",
+      "type": "h1",
+      "charge": 0.1062,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 39,
+      "name": "H12",
+      "type": "h1",
+      "charge": 0.0767,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 40,
+      "name": "H13",
+      "type": "h1",
+      "charge": 0.0767,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 41,
+      "name": "H14",
+      "type": "hc",
+      "charge": 0.0727,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "neutral",
+      "idx": 42,
+      "name": "H15",
+      "type": "h4",
+      "charge": 0.19,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "neutral",
+      "idx": 43,
+      "name": "H16",
+      "type": "h4",
+      "charge": 0.0551,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "neutral",
+      "idx": 44,
+      "name": "H17",
+      "type": "hn",
+      "charge": 0.3177,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "neutral",
+      "idx": 45,
+      "name": "H18",
+      "type": "h4",
+      "charge": 0.177,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "neutral",
+      "idx": 46,
+      "name": "H19",
+      "type": "ha",
+      "charge": 0.165,
+      "sigma_A": 2.6255,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N9_plus",
+      "idx": 1,
+      "name": "C1",
+      "type": "c3",
+      "charge": -0.0971,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 2,
+      "name": "C2",
+      "type": "c3",
+      "charge": -0.0824,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 3,
+      "name": "C3",
+      "type": "c5",
+      "charge": -0.0757,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 4,
+      "name": "C4",
+      "type": "c5",
+      "charge": 0.063,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 5,
+      "name": "N1",
+      "type": "n",
+      "charge": -0.4508,
+      "sigma_A": 3.1809,
+      "epsilon_kcal": 0.1636
+    },
+    {
+      "state": "N9_plus",
+      "idx": 6,
+      "name": "C5",
+      "type": "c",
+      "charge": 0.7401,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 7,
+      "name": "O1",
+      "type": "o",
+      "charge": -0.5871,
+      "sigma_A": 3.0481,
+      "epsilon_kcal": 0.1463
+    },
+    {
+      "state": "N9_plus",
+      "idx": 8,
+      "name": "N2",
+      "type": "ns",
+      "charge": -0.5339,
+      "sigma_A": 3.27,
+      "epsilon_kcal": 0.1174
+    },
+    {
+      "state": "N9_plus",
+      "idx": 9,
+      "name": "C6",
+      "type": "c3",
+      "charge": 0.049,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 10,
+      "name": "C7",
+      "type": "c3",
+      "charge": 0.5859,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 11,
+      "name": "F1",
+      "type": "f",
+      "charge": -0.233967,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N9_plus",
+      "idx": 12,
+      "name": "F2",
+      "type": "f",
+      "charge": -0.233967,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N9_plus",
+      "idx": 13,
+      "name": "F3",
+      "type": "f",
+      "charge": -0.233967,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N9_plus",
+      "idx": 14,
+      "name": "C8",
+      "type": "c5",
+      "charge": 0.068,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 15,
+      "name": "C9",
+      "type": "c5",
+      "charge": -0.0205,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N9_plus",
+      "idx": 16,
+      "name": "C10",
+      "type": "cc",
+      "charge": -0.0643,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 17,
+      "name": "C11",
+      "type": "cd",
+      "charge": -0.0931,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 18,
+      "name": "N3",
+      "type": "na",
+      "charge": -0.1646,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N9_plus",
+      "idx": 19,
+      "name": "C12",
+      "type": "cc",
+      "charge": -0.0656,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 20,
+      "name": "C13",
+      "type": "cc",
+      "charge": 0.4092,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 21,
+      "name": "N4",
+      "type": "nd",
+      "charge": -0.54,
+      "sigma_A": 3.3842,
+      "epsilon_kcal": 0.0941
+    },
+    {
+      "state": "N9_plus",
+      "idx": 22,
+      "name": "C14",
+      "type": "cd",
+      "charge": 0.3588,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 23,
+      "name": "N5",
+      "type": "na",
+      "charge": -0.2151,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N9_plus",
+      "idx": 24,
+      "name": "C15",
+      "type": "cc",
+      "charge": -0.0461,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 25,
+      "name": "C16",
+      "type": "cd",
+      "charge": -0.1712,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 26,
+      "name": "C17",
+      "type": "cc",
+      "charge": -0.1384,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N9_plus",
+      "idx": 27,
+      "name": "N6",
+      "type": "na",
+      "charge": 0.1187,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N9_plus",
+      "idx": 28,
+      "name": "H1",
+      "type": "hc",
+      "charge": 0.039367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 29,
+      "name": "H2",
+      "type": "hc",
+      "charge": 0.039367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 30,
+      "name": "H3",
+      "type": "hc",
+      "charge": 0.039367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 31,
+      "name": "H4",
+      "type": "hc",
+      "charge": 0.0537,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 32,
+      "name": "H5",
+      "type": "hc",
+      "charge": 0.0537,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 33,
+      "name": "H6",
+      "type": "hc",
+      "charge": 0.0797,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 34,
+      "name": "H7",
+      "type": "h1",
+      "charge": 0.0812,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 35,
+      "name": "H8",
+      "type": "h1",
+      "charge": 0.0812,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 36,
+      "name": "H9",
+      "type": "hn",
+      "charge": 0.3085,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N9_plus",
+      "idx": 37,
+      "name": "H10",
+      "type": "h1",
+      "charge": 0.1157,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 38,
+      "name": "H11",
+      "type": "h1",
+      "charge": 0.1157,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 39,
+      "name": "H12",
+      "type": "h1",
+      "charge": 0.0607,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 40,
+      "name": "H13",
+      "type": "h1",
+      "charge": 0.0607,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 41,
+      "name": "H14",
+      "type": "hc",
+      "charge": 0.0877,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N9_plus",
+      "idx": 42,
+      "name": "H15",
+      "type": "h4",
+      "charge": 0.229,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N9_plus",
+      "idx": 43,
+      "name": "H16",
+      "type": "hn",
+      "charge": 0.3587,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N9_plus",
+      "idx": 44,
+      "name": "H17",
+      "type": "h4",
+      "charge": 0.0791,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N9_plus",
+      "idx": 45,
+      "name": "H18",
+      "type": "hn",
+      "charge": 0.3457,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N9_plus",
+      "idx": 46,
+      "name": "H19",
+      "type": "h4",
+      "charge": 0.213,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N9_plus",
+      "idx": 47,
+      "name": "H20",
+      "type": "ha",
+      "charge": 0.209,
+      "sigma_A": 2.6255,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N17_plus",
+      "idx": 1,
+      "name": "C1",
+      "type": "c3",
+      "charge": -0.1021,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 2,
+      "name": "C2",
+      "type": "c3",
+      "charge": -0.0814,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 3,
+      "name": "C3",
+      "type": "c5",
+      "charge": -0.0727,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 4,
+      "name": "C4",
+      "type": "c5",
+      "charge": 0.052,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 5,
+      "name": "N1",
+      "type": "n",
+      "charge": -0.4148,
+      "sigma_A": 3.1809,
+      "epsilon_kcal": 0.1636
+    },
+    {
+      "state": "N17_plus",
+      "idx": 6,
+      "name": "C5",
+      "type": "c",
+      "charge": 0.7391,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 7,
+      "name": "O1",
+      "type": "o",
+      "charge": -0.6341,
+      "sigma_A": 3.0481,
+      "epsilon_kcal": 0.1463
+    },
+    {
+      "state": "N17_plus",
+      "idx": 8,
+      "name": "N2",
+      "type": "ns",
+      "charge": -0.5269,
+      "sigma_A": 3.27,
+      "epsilon_kcal": 0.1174
+    },
+    {
+      "state": "N17_plus",
+      "idx": 9,
+      "name": "C6",
+      "type": "c3",
+      "charge": 0.048,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 10,
+      "name": "C7",
+      "type": "c3",
+      "charge": 0.5909,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 11,
+      "name": "F1",
+      "type": "f",
+      "charge": -0.230633,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N17_plus",
+      "idx": 12,
+      "name": "F2",
+      "type": "f",
+      "charge": -0.230633,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N17_plus",
+      "idx": 13,
+      "name": "F3",
+      "type": "f",
+      "charge": -0.230633,
+      "sigma_A": 3.0342,
+      "epsilon_kcal": 0.0832
+    },
+    {
+      "state": "N17_plus",
+      "idx": 14,
+      "name": "C8",
+      "type": "c5",
+      "charge": 0.058,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 15,
+      "name": "C9",
+      "type": "c5",
+      "charge": -0.0475,
+      "sigma_A": 3.3977,
+      "epsilon_kcal": 0.1078
+    },
+    {
+      "state": "N17_plus",
+      "idx": 16,
+      "name": "C10",
+      "type": "cc",
+      "charge": -0.0263,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 17,
+      "name": "C11",
+      "type": "cd",
+      "charge": 0.0436,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 18,
+      "name": "N3",
+      "type": "nd",
+      "charge": -0.1636,
+      "sigma_A": 3.3842,
+      "epsilon_kcal": 0.0941
+    },
+    {
+      "state": "N17_plus",
+      "idx": 19,
+      "name": "C12",
+      "type": "cc",
+      "charge": -0.1673,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 20,
+      "name": "C13",
+      "type": "cc",
+      "charge": 0.1127,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 21,
+      "name": "N4",
+      "type": "na",
+      "charge": -0.1331,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N17_plus",
+      "idx": 22,
+      "name": "C14",
+      "type": "cc",
+      "charge": -0.0785,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 23,
+      "name": "N5",
+      "type": "na",
+      "charge": -0.1354,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N17_plus",
+      "idx": 24,
+      "name": "C15",
+      "type": "cc",
+      "charge": -0.0691,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 25,
+      "name": "C16",
+      "type": "cd",
+      "charge": -0.1512,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 26,
+      "name": "C17",
+      "type": "cd",
+      "charge": -0.0661,
+      "sigma_A": 3.3152,
+      "epsilon_kcal": 0.0988
+    },
+    {
+      "state": "N17_plus",
+      "idx": 27,
+      "name": "N6",
+      "type": "na",
+      "charge": 0.0927,
+      "sigma_A": 3.2058,
+      "epsilon_kcal": 0.2042
+    },
+    {
+      "state": "N17_plus",
+      "idx": 28,
+      "name": "H1",
+      "type": "hc",
+      "charge": 0.044367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 29,
+      "name": "H2",
+      "type": "hc",
+      "charge": 0.044367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 30,
+      "name": "H3",
+      "type": "hc",
+      "charge": 0.044367,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 31,
+      "name": "H4",
+      "type": "hc",
+      "charge": 0.0482,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 32,
+      "name": "H5",
+      "type": "hc",
+      "charge": 0.0482,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 33,
+      "name": "H6",
+      "type": "hc",
+      "charge": 0.0677,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 34,
+      "name": "H7",
+      "type": "h1",
+      "charge": 0.0742,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 35,
+      "name": "H8",
+      "type": "h1",
+      "charge": 0.0742,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 36,
+      "name": "H9",
+      "type": "hn",
+      "charge": 0.3265,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N17_plus",
+      "idx": 37,
+      "name": "H10",
+      "type": "h1",
+      "charge": 0.1112,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 38,
+      "name": "H11",
+      "type": "h1",
+      "charge": 0.1112,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 39,
+      "name": "H12",
+      "type": "h1",
+      "charge": 0.0917,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 40,
+      "name": "H13",
+      "type": "h1",
+      "charge": 0.0917,
+      "sigma_A": 2.422,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 41,
+      "name": "H14",
+      "type": "hc",
+      "charge": 0.0837,
+      "sigma_A": 2.6002,
+      "epsilon_kcal": 0.0208
+    },
+    {
+      "state": "N17_plus",
+      "idx": 42,
+      "name": "H15",
+      "type": "h4",
+      "charge": 0.255,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N17_plus",
+      "idx": 43,
+      "name": "H16",
+      "type": "h4",
+      "charge": 0.23,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N17_plus",
+      "idx": 44,
+      "name": "H17",
+      "type": "hn",
+      "charge": 0.3387,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N17_plus",
+      "idx": 45,
+      "name": "H18",
+      "type": "hn",
+      "charge": 0.3337,
+      "sigma_A": 1.1065,
+      "epsilon_kcal": 0.01
+    },
+    {
+      "state": "N17_plus",
+      "idx": 46,
+      "name": "H19",
+      "type": "h4",
+      "charge": 0.211,
+      "sigma_A": 2.5364,
+      "epsilon_kcal": 0.0161
+    },
+    {
+      "state": "N17_plus",
+      "idx": 47,
+      "name": "H20",
+      "type": "ha",
+      "charge": 0.192,
+      "sigma_A": 2.6255,
+      "epsilon_kcal": 0.0161
+    }
+  ]
+}

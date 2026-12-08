@@ -1,0 +1,6 @@
+﻿item,relative_path,sha256,bytes
+Yang2021 Model I CIF,04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif,8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933,27108
+T1_v1 (Phase 14),04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz,c1f70787fb2affe864abc2aac7a01ecf024ddf4f86dd4e992a337894f891afa6,4219
+T1_v2 (Phase 15 candidate),04_MOF_MCOF/T1_chemistry_review_packet/T1_v2_candidate.xyz,b9e54ee74182482877f9181f7c40ca0e6d6be0377572cbec05ebb234e0309f03,4259
+T1_v3 (Phase 16 candidate),04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz,cb3670034616565c7323851b930ca90a6c32f408e048feb07c90ed89b2c0ef74,4295
+T1_BTC_edge (Phase 16 optional candidate),04_MOF_MCOF/Phase16_T1_review_packet/BTC_edge/T1_BTC_edge_candidate.xyz,9af645e76360665b1b64bfad8bff8ef1f7bea31298ef3a61588505cacb1f234d,4930

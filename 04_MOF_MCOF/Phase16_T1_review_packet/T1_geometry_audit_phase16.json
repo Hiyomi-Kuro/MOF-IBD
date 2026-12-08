@@ -1,0 +1,709 @@
+{
+  "source_v1": {
+    "path": "04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz",
+    "sha256": "c1f70787fb2affe864abc2aac7a01ecf024ddf4f86dd4e992a337894f891afa6"
+  },
+  "source_v2": {
+    "path": "04_MOF_MCOF/T1_chemistry_review_packet/T1_v2_candidate.xyz",
+    "sha256": "b9e54ee74182482877f9181f7c40ca0e6d6be0377572cbec05ebb234e0309f03"
+  },
+  "candidate_v3": {
+    "path": "04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz",
+    "sha256": "cb3670034616565c7323851b930ca90a6c32f408e048feb07c90ed89b2c0ef74"
+  },
+  "n_atoms": 84,
+  "methyls": [
+    {
+      "methyl_C": 45,
+      "carboxyl_C": 43,
+      "H": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "methyl_C": 52,
+      "carboxyl_C": 50,
+      "H": [
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "methyl_C": 59,
+      "carboxyl_C": 57,
+      "H": [
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "methyl_C": 66,
+      "carboxyl_C": 64,
+      "H": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "methyl_C": 73,
+      "carboxyl_C": 71,
+      "H": [
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "methyl_C": 80,
+      "carboxyl_C": 78,
+      "H": [
+        81,
+        82,
+        83
+      ]
+    }
+  ],
+  "phase15_algorithm_defect": {
+    "location": "07_科研代码/scripts/phase15_t1_cap_correction.py lines 127-129",
+    "old_score": "score = (nclash, min_o, min_h); keep if score < best[0]",
+    "effect": "With nclash tied, keeps the SMALLEST min H...O / H...H, i.e. the least clear torsion.",
+    "missing": [
+      "H...Zr not scored",
+      "no explicit 1-2/1-3 exclusion",
+      "element thresholds ad hoc"
+    ]
+  },
+  "phase16_score": "minimise n_severe; then maximise min overlapping-normalised clearance d/(r_i+r_j)",
+  "vdw_radii_A": {
+    "H": 1.2,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47,
+    "Zr": 1.75
+  },
+  "severe_ratio_threshold": 0.75,
+  "moderate_ratio_threshold": 0.85,
+  "chosen_v3": [
+    {
+      "methyl_C": 45,
+      "carboxyl_C": 43,
+      "chosen_phi_deg": 30,
+      "H_indices": [
+        46,
+        47,
+        48
+      ],
+      "min_ratio": 1.5316,
+      "n_severe": 0,
+      "min_H_O_A": 4.182,
+      "min_H_C_A": 4.6855,
+      "min_H_H_A": 3.6759,
+      "min_H_Zr_A": 4.619
+    },
+    {
+      "methyl_C": 52,
+      "carboxyl_C": 50,
+      "chosen_phi_deg": 30,
+      "H_indices": [
+        53,
+        54,
+        55
+      ],
+      "min_ratio": 1.5403,
+      "n_severe": 0,
+      "min_H_O_A": 4.2062,
+      "min_H_C_A": 4.7341,
+      "min_H_H_A": 3.6967,
+      "min_H_Zr_A": 4.6133
+    },
+    {
+      "methyl_C": 59,
+      "carboxyl_C": 57,
+      "chosen_phi_deg": 30,
+      "H_indices": [
+        60,
+        61,
+        62
+      ],
+      "min_ratio": 1.5379,
+      "n_severe": 0,
+      "min_H_O_A": 4.183,
+      "min_H_C_A": 4.6988,
+      "min_H_H_A": 3.6916,
+      "min_H_Zr_A": 4.6216
+    },
+    {
+      "methyl_C": 66,
+      "carboxyl_C": 64,
+      "chosen_phi_deg": 90,
+      "H_indices": [
+        67,
+        68,
+        69
+      ],
+      "min_ratio": 1.5031,
+      "n_severe": 0,
+      "min_H_O_A": 4.2539,
+      "min_H_C_A": 4.4446,
+      "min_H_H_A": 3.6075,
+      "min_H_Zr_A": 4.7229
+    },
+    {
+      "methyl_C": 73,
+      "carboxyl_C": 71,
+      "chosen_phi_deg": 90,
+      "H_indices": [
+        74,
+        75,
+        76
+      ],
+      "min_ratio": 1.4956,
+      "n_severe": 0,
+      "min_H_O_A": 4.2411,
+      "min_H_C_A": 4.4468,
+      "min_H_H_A": 3.5895,
+      "min_H_Zr_A": 4.7015
+    },
+    {
+      "methyl_C": 80,
+      "carboxyl_C": 78,
+      "chosen_phi_deg": 90,
+      "H_indices": [
+        81,
+        82,
+        83
+      ],
+      "min_ratio": 1.4955,
+      "n_severe": 0,
+      "min_H_O_A": 4.2459,
+      "min_H_C_A": 4.4468,
+      "min_H_H_A": 3.5893,
+      "min_H_Zr_A": 4.7066
+    }
+  ],
+  "v2_vs_v3": [
+    {
+      "methyl_C": 45,
+      "v2_phi_deg": 90,
+      "v3_phi_deg": 30,
+      "phi_changed": true,
+      "v2_min_H_O_A": 4.1315,
+      "v3_min_H_O_A": 4.182,
+      "delta_min_H_O_A": 0.0505,
+      "v2_min_H_H_A": 3.3783,
+      "v3_min_H_H_A": 3.6759,
+      "v2_min_H_C_A": 4.7258,
+      "v3_min_H_C_A": 4.6855,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.619
+    },
+    {
+      "methyl_C": 52,
+      "v2_phi_deg": 90,
+      "v3_phi_deg": 30,
+      "phi_changed": true,
+      "v2_min_H_O_A": 4.1461,
+      "v3_min_H_O_A": 4.2062,
+      "delta_min_H_O_A": 0.0601,
+      "v2_min_H_H_A": 3.4006,
+      "v3_min_H_H_A": 3.6967,
+      "v2_min_H_C_A": 4.7702,
+      "v3_min_H_C_A": 4.7341,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.6133
+    },
+    {
+      "methyl_C": 59,
+      "v2_phi_deg": 90,
+      "v3_phi_deg": 30,
+      "phi_changed": true,
+      "v2_min_H_O_A": 4.1267,
+      "v3_min_H_O_A": 4.183,
+      "delta_min_H_O_A": 0.0563,
+      "v2_min_H_H_A": 3.3734,
+      "v3_min_H_H_A": 3.6916,
+      "v2_min_H_C_A": 4.7456,
+      "v3_min_H_C_A": 4.6988,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.6216
+    },
+    {
+      "methyl_C": 66,
+      "v2_phi_deg": 20,
+      "v3_phi_deg": 90,
+      "phi_changed": true,
+      "v2_min_H_O_A": 3.9737,
+      "v3_min_H_O_A": 4.2539,
+      "delta_min_H_O_A": 0.2802,
+      "v2_min_H_H_A": 3.6153,
+      "v3_min_H_H_A": 3.6075,
+      "v2_min_H_C_A": 4.332,
+      "v3_min_H_C_A": 4.4446,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.7229
+    },
+    {
+      "methyl_C": 73,
+      "v2_phi_deg": 20,
+      "v3_phi_deg": 90,
+      "phi_changed": true,
+      "v2_min_H_O_A": 3.9718,
+      "v3_min_H_O_A": 4.2411,
+      "delta_min_H_O_A": 0.2693,
+      "v2_min_H_H_A": 3.6173,
+      "v3_min_H_H_A": 3.5895,
+      "v2_min_H_C_A": 4.3571,
+      "v3_min_H_C_A": 4.4468,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.7015
+    },
+    {
+      "methyl_C": 80,
+      "v2_phi_deg": 40,
+      "v3_phi_deg": 90,
+      "phi_changed": true,
+      "v2_min_H_O_A": 3.9631,
+      "v3_min_H_O_A": 4.2459,
+      "delta_min_H_O_A": 0.2828,
+      "v2_min_H_H_A": 3.5896,
+      "v3_min_H_H_A": 3.5893,
+      "v2_min_H_C_A": 4.3288,
+      "v3_min_H_C_A": 4.4468,
+      "v2_min_H_Zr_A": null,
+      "v3_min_H_Zr_A": 4.7066
+    }
+  ],
+  "methyl_geometry_v1": {
+    "45": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    },
+    "52": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    },
+    "59": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    },
+    "66": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    },
+    "73": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    },
+    "80": {
+      "H_C_C_deg": [
+        54.74,
+        54.74,
+        54.74
+      ],
+      "H_C_H_deg": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        1.259,
+        1.259,
+        1.259
+      ]
+    }
+  },
+  "methyl_geometry_v2": {
+    "45": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "52": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "59": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "66": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "73": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "80": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    }
+  },
+  "methyl_geometry_v3": {
+    "45": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "52": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "59": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "66": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "73": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    },
+    "80": {
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "H_carboxyl_C_A": [
+        2.145,
+        2.145,
+        2.145
+      ]
+    }
+  },
+  "max_displacement_A": {
+    "v1_to_v2": 2.154967,
+    "v1_to_v3": 1.385232,
+    "v2_to_v3": 2.053958
+  },
+  "heavy_atom_max_displacement_A": {
+    "v1_to_v2": 0.0,
+    "v1_to_v3": 0.0,
+    "v2_to_v3": 0.0
+  },
+  "cluster_nonbonded_audit": {
+    "v2": {
+      "n_below_moderate": 0,
+      "n_severe": 0,
+      "worst": null
+    },
+    "v3": {
+      "n_below_moderate": 0,
+      "n_severe": 0,
+      "worst": null
+    }
+  },
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "boundary": "v3 is a candidate that fixes an objective-function defect in the Phase 15 methyl-H torsion selection. Heavy atoms and Zr coordination are unchanged. It has no DFT optimisation, no frequency, no BSSE and no human sign-off."
+}

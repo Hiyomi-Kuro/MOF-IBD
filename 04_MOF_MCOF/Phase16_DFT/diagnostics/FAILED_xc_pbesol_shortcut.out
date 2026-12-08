@@ -1,0 +1,22 @@
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/                  invalid value for enumeration:PBEsol                *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                     input/input_enumeration_types.F:215 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            7 val_create_parsing
+            6 section_vals_parse
+            5 section_vals_parse
+            4 section_vals_parse
+            3 section_vals_parse
+            2 section_vals_parse
+            1 read_input
