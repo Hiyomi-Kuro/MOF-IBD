@@ -1,0 +1,23 @@
+{
+  "state": "N17_plus",
+  "raw_charge_sum": 0.997002,
+  "residual": 0.002998,
+  "residual_per_atom": 6.379e-05,
+  "normalized_charge_sum": 1.0,
+  "n_atoms": 47,
+  "bond_n": 50,
+  "bond_length_obs_min_max_A": [
+    1.0067,
+    1.5479
+  ],
+  "bond_dev_max_A": 0.1727,
+  "bond_outliers_gt_0p1A": 1,
+  "angle_n": 91,
+  "angle_obs_min_max_deg": [
+    100.92,
+    135.51
+  ],
+  "angle_dev_max_deg": 26.15,
+  "angle_outliers_gt_5deg": 17,
+  "normalized_prmtop": "UPA_N17_plus_charge_normalized.prmtop"
+}

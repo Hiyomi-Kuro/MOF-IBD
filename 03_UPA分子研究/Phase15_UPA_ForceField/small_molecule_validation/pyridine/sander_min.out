@@ -1,0 +1,209 @@
+
+          -------------------------------------------------------
+          Amber 26 SANDER                              2026
+          -------------------------------------------------------
+
+| Run on 12/08/2026 at 11:56:28
+
+|   Executable path: sander
+| Working directory: /opt/phase15_smallmols/pyridine
+|          Hostname: Unknown
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: min.in                                                                
+| MDOUT: sander_min.out                                                        
+|INPCRD: mol.inpcrd                                                            
+|  PARM: mol.prmtop                                                            
+|RESTRT: sander_min.rst                                                        
+|  REFC: refc                                                                  
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: mdcrd                                                                 
+|MDINFO: mdinfo                                                                
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: inptraj                                                               
+
+
+ Here is the input file:
+
+small-molecule route check                                                     
+&cntrl                                                                         
+  imin=1, maxcyc=500, ncyc=250,                                                
+  ntb=0, cut=999.0, igb=0,                                                     
+  ntpr=100, ntwx=0, ntwr=0,                                                    
+/                                                                              
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+|    NONPERIODIC   ntb=0 and igb=0: Setting up nonperiodic simulation
+|  *** cutoff > system size, list only builds once
+|Largest sphere to fit in unit cell has radius =    30.124
+| New format PARM file being parsed.
+| Version =    1.000 Date = 12/08/26 Time = 11:56:28
+ NATOM  =      11 NTYPES =       4 NBONH =       5 MBONA  =       6
+ NTHETH =      10 MTHETA =       6 NPHIH =      19 MPHIA  =       6
+ NHPARM =       0 NPARM  =       0 NNB   =      46 NRES   =       1
+ NBONA  =       6 NTHETA =       6 NPHIA =       6 NUMBND =       4
+ NUMANG =       6 NPTRA  =       4 NATYP =       4 NPHB   =       0
+ IFBOX  =       0 NMXRS  =      11 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+
+|     Memory Use     Allocated
+|     Real              702681
+|     Hollerith             36
+|     Integer            21542
+|     Max Pairs             55
+|     nblistReal           132
+|     nblist Int        839957
+|       Total             8856 kbytes
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+| Duplicated    0 dihedrals
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+MOL                                                                             
+
+General flags:
+     imin    =       1, nmropt  =       0
+
+Nature and format of input:
+     ntx     =       1, irest   =       0, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       2, ntpr    =     100, ntrx    =       1, ntwr    =       1
+     iwrap   =       0, ntwx    =       0, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       0, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     = 999.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       0
+
+Energy minimization:
+     maxcyc  =     500, ncyc    =     250, ntmin   =       1
+     dx0     =   0.01000, drms    =   0.00010
+|  INFO: Old style inpcrd file read
+
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+MOL                                                                             
+ begin time read from input coords =     0.000 ps
+
+ Number of triangulated 3-point waters found:        0
+
+     Sum of charges from parm topology file =   0.00100000
+     Forcing neutrality...
+
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+
+ ---------------------------------------------------
+
+     eedmeth=4: Setting switch to one everywhere
+
+ ---------------------------------------------------
+| Local SIZE OF NONBOND LIST =         11
+| TOTAL SIZE OF NONBOND LIST =         11
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+      1      -1.2165E+01     6.9010E+00     2.2252E+01     C4          5
+
+ BOND    =        0.2684  ANGLE   =        0.2691  DIHED      =        0.0000
+ VDWAALS =       -0.1485  EEL     =        3.5657  HBOND      =        0.0000
+ 1-4 VDW =        3.7926  1-4 EEL =      -19.9121  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    100      -1.2845E+01     4.5387E-04     1.1245E-03     C1          1
+
+ BOND    =        0.0867  ANGLE   =        0.2275  DIHED      =        0.0000
+ VDWAALS =       -0.1453  EEL     =        3.5798  HBOND      =        0.0000
+ 1-4 VDW =        3.4272  1-4 EEL =      -20.0208  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    200      -1.2845E+01     1.1708E-03     2.9009E-03     C1          1
+
+ BOND    =        0.0867  ANGLE   =        0.2275  DIHED      =        0.0000
+ VDWAALS =       -0.1453  EEL     =        3.5798  HBOND      =        0.0000
+ 1-4 VDW =        3.4272  1-4 EEL =      -20.0208  RESTRAINT  =        0.0000
+|  *** cutoff > system size, list only builds once
+|Largest sphere to fit in unit cell has radius =    33.929
+
+
+                    FINAL RESULTS
+
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    254      -1.2845E+01     8.4582E-08     1.8918E-07     C2          2
+
+ BOND    =        0.0867  ANGLE   =        0.2275  DIHED      =        0.0000
+ VDWAALS =       -0.1453  EEL     =        3.5798  HBOND      =        0.0000
+ 1-4 VDW =        3.4272  1-4 EEL =      -20.0208  RESTRAINT  =        0.0000
+
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|    Read coords time           0.01 ( 3.24% of Total)
+|                Build the list             0.00 (76.21% of List )
+|                Other                      0.00 (23.79% of List )
+|             List time                  0.00 (13.09% of Nonbo)
+|                   Short_ene time             0.00 (88.81% of Direc)
+|                   Other                      0.00 (11.19% of Direc)
+|                Direct Ewald time          0.00 (75.79% of Ewald)
+|                Force Adjust               0.00 ( 2.23% of Ewald)
+|                Virial junk                0.00 ( 3.31% of Ewald)
+|                Start synchronizatio       0.00 ( 2.36% of Ewald)
+|                Other                      0.00 (16.31% of Ewald)
+|             Ewald time                 0.00 (76.98% of Nonbo)
+|             IPS excludes               0.00 ( 1.76% of Nonbo)
+|             Other                      0.00 ( 8.16% of Nonbo)
+|          Nonbond force              0.01 (66.39% of Force)
+|          Bond/Angle/Dihedral        0.00 (25.40% of Force)
+|          Other                      0.00 ( 8.21% of Force)
+|       Force time                 0.01 (100.0% of Runmd)
+|    Runmd Time                 0.01 ( 2.04% of Total)
+|    Other                      0.43 (94.71% of Total)
+| Total time                 0.46 (100.0% of ALL  )
+
+| Number of list builds   :          1
+
+| Highest rstack allocated:         20
+| Highest istack allocated:          4
+|           Job began  at 11:56:28.872  on 12/08/2026
+|           Setup done at 11:56:28.946  on 12/08/2026
+|           Run   done at 11:56:29.331  on 12/08/2026
+|     wallclock() was called    5877 times
+
+|3D-RISM memory allocation summary
+|Type          Maximum        Current   
+|Integer       0.00000 GB     0.00000 GB
+|Real          0.00000 GB     0.00000 GB
+|Logical       0.00000 GB     0.00000 GB
+|Character     0.00000 GB     0.00000 GB
+|---------------------------------------
+|Total         0.00000 GB     0.00000 GB

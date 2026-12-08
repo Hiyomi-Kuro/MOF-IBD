@@ -1,0 +1,17 @@
+{
+  "name": "pyridine",
+  "expected_net_charge": 0,
+  "n_atoms": 11,
+  "mol2_charge_sum": 0.001,
+  "deviation": 0.001,
+  "atom_types": [
+    "ca",
+    "h4",
+    "ha",
+    "nb"
+  ],
+  "undefined_types": [],
+  "prmtop_charge_sum": 0.001,
+  "prmtop_bonds": 11,
+  "prmtop_angles": 16
+}

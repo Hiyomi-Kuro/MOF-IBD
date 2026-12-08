@@ -1,0 +1,36 @@
+id,category,name,version,executable_or_path,sha256,license,status,evidence,notes,evidence_tag
+HW_CPU,hardware,CPU,"Intel Core i5-1135G7 @ 2.40 GHz",host,4C/8T,n/a,MEASURED,Win32_Processor,not used for GPU compute,MODEL_ONLY
+HW_RAM,hardware,Physical RAM,15.80 GiB,host,16969424896 bytes,n/a,MEASURED,Win32_ComputerSystem,total physical memory,MODEL_ONLY
+HW_GPU1,hardware,Intel Iris Xe Graphics,driver 30.0.101.1692,host,shared,n/a,MEASURED,Win32_VideoController,not used,MODEL_ONLY
+HW_GPU2,hardware,NVIDIA GeForce MX450,driver 32.0.15.9144,host,2 GB,n/a,MEASURED,Win32_VideoController,not used,MODEL_ONLY
+HW_DISK_C,hardware,System disk,94.8 GB free,host,214748360704 bytes total,n/a,MEASURED,Win32_LogicalDisk,2026-12-08,MODEL_ONLY
+HW_DISK_D,hardware,Project disk,57.6 GB free,host,296022437888 bytes total,n/a,MEASURED,Win32_LogicalDisk,2026-12-08,MODEL_ONLY
+OS_WIN,os,Windows,10.0.22631,host,n/a,n/a,MEASURED,platform.platform,Windows 10 Pro class,MODEL_ONLY
+WSL_DISTRO,resource,WSL distro,Ubuntu 24.04.3 LTS,phase13-ubuntu,n/a,Ubuntu licensing,MEASURED,cat /etc/os-release,WSL1,MODEL_ONLY
+WSL_KERNEL,resource,WSL kernel,4.4.0-22621-Microsoft,phase13-ubuntu,n/a,n/a,MEASURED,uname -r,WSL1,MODEL_ONLY
+WSL_MEM,resource,WSL available memory,16,183 MB total,phase13-ubuntu,5480 MB available at audit,n/a,MEASURED,free -m,varies with Windows load,MODEL_ONLY
+PYTHON,software,Project Python,3.12.10,"%LOCALAPPDATA%\\Python\\pythoncore-3.12-64\\python.exe",not_recorded,PSF,VERIFIED_BY_TESTS,py --version; unittest,109 tests 108 pass 1 skip,MODEL_ONLY
+RDKIT,software,RDKit,2026.09.1,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,VERIFIED_BY_IMPORT,import rdkit,identity/ETKDGv3/MMFF94s,MODEL_ONLY
+NUMPY,software,NumPy,2.5.4,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,VERIFIED_BY_IMPORT,import numpy,numeric core,MODEL_ONLY
+SCIPY,software,SciPy,1.18.1,07_科研代码/environments/python-3.12.10-site-packages,n/a,BSD-3-Clause,VERIFIED_BY_IMPORT,import scipy,statistics,MODEL_ONLY
+GEMMI,software,Gemmi,0.7.5,07_科研代码/environments/python-3.12.10-site-packages,n/a,MPL-2.0,VERIFIED_BY_IMPORT,import gemmi,CIF parsing,MODEL_ONLY
+PYMUPDF,software,PyMuPDF,1.28.2,07_科研代码/environments/python-3.12.10-site-packages,n/a,AGPL-3.0,VERIFIED_BY_IMPORT,import pymupdf,PDF text extraction,MODEL_ONLY
+LAMMPS,software,LAMMPS,7 Feb 2024 - Update 1,/usr/bin/lmp,4737d6fcd66a7c0dc37bd9bf61b43b8abbec096e134433065cd423ca45a337c0,GPL-2.0,VERIFIED_BY_RUN,sha256sum; lmp -h,Phase 14 TIP4P-Ew production,MODEL_ONLY
+CP2K,software,CP2K,2026.2,/opt/micromamba/envs/cp2k/bin/cp2k.popt,a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4,GPL-2.0,SMOKE_OK_LARGE_SYSTEM_BLOCKED,sha256sum; cutoff series,50/60 Ry complete; 70 Ry and 40 A box segfault,MODEL_ONLY
+RASPA2,software,RASPA2,2.0.47 source / 2.0.41 internal string,/opt/src/RASPA2-2.0.47/src/.libs/simulate,c3406da2ab2a3d3d476311b2a10d88e2da23de5413fc32de11d22fa5547a744e,MIT,TWO_OFFICIAL_EXAMPLES_PASS,sha256sum; simulate -v,native Linux dir required,MODEL_ONLY
+OPENMPI_SYS,software,Open MPI,4.1.6,/usr/bin/mpirun,not_recorded,BSD-3-Clause,AVAILABLE,mpirun --version,system MPI; PMIx mismatch with CP2K in WSL1,MODEL_ONLY
+MPICH_HYDRA,software,MPICH Hydra,5.0.2,/opt/micromamba/envs/cp2k/bin/mpiexec.hydra,not_recorded,MPICH license,AVAILABLE,mpiexec.hydra --version,CP2K conda env; direct cp2k.popt used for cutoff runs,MODEL_ONLY
+AMBERTOOLS,software,AmberTools,26.0,/opt/phase15_ambertools,conda-forge ambertools-26.0-cuda_None_nompi_py314h757aa3a_101,AmberTools license (free for academic/non-commercial),INSTALLED,micromamba list,installed 2026-12-08 for GAFF2/AM1-BCC,MODEL_ONLY
+ANTECHAMBER,software,antechamber,26.0,/opt/phase15_ambertools/bin/antechamber,59060c69c5fca305794b10f19d950556fbd18db92d6c7af87252389858214c5d,AmberTools license,VERIFIED_BY_RUN,antechamber -h,GAFF2 atom typing/AM1-BCC,MODEL_ONLY
+SQM,software,sqm,26.0,/opt/phase15_ambertools/bin/sqm,e1c6c176a0ecba787983ed30c4b53cdf8194b6004f51830bad04475b28a761ce,AmberTools license,VERIFIED_BY_RUN,antechamber -c bcc,AM1 semi-empirical,MODEL_ONLY
+PARMCHK2,software,parmchk2,26.0,/opt/phase15_ambertools/bin/parmchk2,c2ef0906b71c64e5277673bcba943512daf75ef334ad9421c0045b6b80b6d7cc,AmberTools license,VERIFIED_BY_RUN,parmchk2 -h,missing-parameter check,MODEL_ONLY
+TLEAP,software,tleap,26.0,/opt/phase15_ambertools/bin/tleap,f1c526e0a24ad1fefc6c82be1279aa33eff5f9557d577c2236aa81437dfb52ac,AmberTools license,VERIFIED_BY_RUN,tleap -f,topology generation,MODEL_ONLY
+SANDER,software,sander,26.0,/opt/phase15_ambertools/bin/sander,ce2cc8fc31529b5a912acfb768b5755329d3644833aa9ab988980783e1276b02,AmberTools license,VERIFIED_BY_RUN,sander -O,energy/minimization check,MODEL_ONLY
+PAMBER_PY,software,AmberTools Python,3.14.10,/opt/phase15_ambertools/bin/python,not_recorded,PSF,VERIFIED_BY_IMPORT,parmed 4.3.1,topology analysis,MODEL_ONLY
+MBX,software,MBX,v1.4.0,/opt/mbx,FC1B722A8D96A8E901FD52A907AAAD5914554C9CB1125D9BA369AC61D7ED3E2A (tarball),UC academic/non-profit license,34_OF_34_TESTS_PASS,autoreconf/configure; tests,compiled Phase 14,MODEL_ONLY
+LIBMBX,software,libmbx.a,v1.4.0,/opt/mbx/lib/libmbx.a,32671bb2e07291c82e25c00698cb5a2000ffe412b261b2f1f4c8440947c2914c,UC academic/non-profit license,BUILT,sha256sum,static library,MODEL_ONLY
+GDB,software,gdb,installed 2026-12-08,/usr/bin/gdb,not_recorded,GPL-3.0,AVAILABLE,command -v gdb,RASPA backtrace,MODEL_ONLY
+OPENFF,software,OpenFF Toolkit / OpenMM / Interchange,missing,-,-,MIT/LGPL,MISSING,python import,not installed; AmberTools route chosen,MODEL_ONLY
+ORCA,software,ORCA,missing,-,-,Academic license,MISSING,command -v orca,cluster DFT route blocked,MODEL_ONLY
+GIT_WSL,software,git (WSL),missing,-,-,GPL-2.0,MISSING,command -v git,source download done on Windows side,MODEL_ONLY
+NETWORK,resource,Public package channels,reachable 2026-12-08,pypi.org / conda.anaconda.org,n/a,n/a,VERIFIED,Invoke-WebRequest HEAD 200,used only for AmberTools install; no private data uploaded,MODEL_ONLY

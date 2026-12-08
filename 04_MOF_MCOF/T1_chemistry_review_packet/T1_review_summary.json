@@ -1,0 +1,444 @@
+{
+  "source_xyz": "04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz",
+  "source_xyz_sha256": "c1f70787fb2affe864abc2aac7a01ecf024ddf4f86dd4e992a337894f891afa6",
+  "n_atoms": 84,
+  "composition": {
+    "C": 18,
+    "H": 28,
+    "O": 32,
+    "Zr": 6
+  },
+  "role_counts": {
+    "Zr_node": 6,
+    "mu3_OH": 4,
+    "O_H": 4,
+    "mu3_O": 4,
+    "carboxylate_O": 24,
+    "formate_C": 6,
+    "C_H": 24,
+    "acetate_carboxyl_C": 6,
+    "acetate_methyl_C": 6
+  },
+  "formal_charge_sum": 0,
+  "target_formula": "Zr6(mu3-O)4(mu3-OH)4(HCOO)6(CH3COO)6",
+  "n_zr_cn": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "bond_stats": {
+    "Zr-O": {
+      "n": 48,
+      "min": 2.054,
+      "max": 2.2591,
+      "mean": 2.1863
+    },
+    "C-O": {
+      "n": 24,
+      "min": 1.2687,
+      "max": 1.2772,
+      "mean": 1.2728
+    },
+    "C-C": {
+      "n": 6,
+      "min": 1.52,
+      "max": 1.52,
+      "mean": 1.52
+    },
+    "C-H": {
+      "n": 24,
+      "min": 1.09,
+      "max": 1.1128,
+      "mean": 1.0956
+    },
+    "O-H": {
+      "n": 4,
+      "min": 0.9743,
+      "max": 0.9751,
+      "mean": 0.9747
+    },
+    "Zr-Zr": {
+      "n": 12,
+      "min": 3.5069,
+      "max": 3.52,
+      "mean": 3.513
+    }
+  },
+  "zr_zr": {
+    "min": 3.5069,
+    "max": 4.9734
+  },
+  "methyl_geometry_defect": {
+    "n_methyls_with_defect": 6,
+    "expected_tetrahedral_deg": 109.47,
+    "tolerance_deg": 10.0,
+    "methyls": [
+      {
+        "methyl_C": 45,
+        "carboxyl_C": 43,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      },
+      {
+        "methyl_C": 52,
+        "carboxyl_C": 50,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      },
+      {
+        "methyl_C": 59,
+        "carboxyl_C": 57,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      },
+      {
+        "methyl_C": 66,
+        "carboxyl_C": 64,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      },
+      {
+        "methyl_C": 73,
+        "carboxyl_C": 71,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      },
+      {
+        "methyl_C": 80,
+        "carboxyl_C": 78,
+        "H_C_C_deg": [
+          54.74,
+          54.74,
+          54.74
+        ],
+        "H_C_H_deg": [
+          90.0,
+          90.0,
+          90.0
+        ],
+        "max_dev_from_tetrahedral_deg": 54.73,
+        "defect": true
+      }
+    ],
+    "note": "Phase 14 generated the 18 methyl H with an ideal-tetrahedron template whose sign/orientation is wrong: each H sits on the C-C axis side, giving H-C-C about 54.7 deg and H-C-H 90 deg. This is a real geometry defect, not a packing clash."
+  },
+  "formate_geometry": [
+    {
+      "formate_C": 19,
+      "O_C_H_deg": [
+        115.93,
+        116.04
+      ],
+      "O_C_O_deg": 128.03
+    },
+    {
+      "formate_C": 23,
+      "O_C_H_deg": [
+        115.96,
+        115.98
+      ],
+      "O_C_O_deg": 128.06
+    },
+    {
+      "formate_C": 27,
+      "O_C_H_deg": [
+        115.9,
+        116.08
+      ],
+      "O_C_O_deg": 128.01
+    },
+    {
+      "formate_C": 31,
+      "O_C_H_deg": [
+        115.9,
+        116.07
+      ],
+      "O_C_O_deg": 128.03
+    },
+    {
+      "formate_C": 35,
+      "O_C_H_deg": [
+        116.01,
+        115.96
+      ],
+      "O_C_O_deg": 128.02
+    },
+    {
+      "formate_C": 39,
+      "O_C_H_deg": [
+        115.93,
+        116.02
+      ],
+      "O_C_O_deg": 128.04
+    }
+  ],
+  "methyl_scan": {
+    "n_methyls": 6,
+    "orientations_per_methyl": 24,
+    "global_min_H_O_outside_acetate_A": 3.194,
+    "global_min_H_H_outside_acetate_A": 2.5355,
+    "max_contact_count_below_vdw_cut": 0,
+    "frozen_cluster_shortest_H_O": [
+      {
+        "H": 82,
+        "O": 77,
+        "distance_A": 1.5696
+      },
+      {
+        "H": 76,
+        "O": 72,
+        "distance_A": 1.5697
+      },
+      {
+        "H": 48,
+        "O": 44,
+        "distance_A": 1.5731
+      },
+      {
+        "H": 54,
+        "O": 49,
+        "distance_A": 1.5736
+      },
+      {
+        "H": 68,
+        "O": 65,
+        "distance_A": 1.581
+      },
+      {
+        "H": 69,
+        "O": 63,
+        "distance_A": 1.5812
+      },
+      {
+        "H": 62,
+        "O": 56,
+        "distance_A": 1.5876
+      },
+      {
+        "H": 61,
+        "O": 58,
+        "distance_A": 1.5887
+      },
+      {
+        "H": 74,
+        "O": 70,
+        "distance_A": 1.5903
+      },
+      {
+        "H": 81,
+        "O": 79,
+        "distance_A": 1.5941
+      }
+    ],
+    "note": "The scan rotates only the 3 methyl H about the methyl-C/carboxyl-C axis; contacts to atoms of the same acetate fragment are excluded. Distances are geometric only."
+  },
+  "surface_atoms": [
+    {
+      "index": 18,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 20,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 22,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 24,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 26,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 28,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 30,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 32,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 34,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 36,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 38,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 40,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 42,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 44,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 45,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    },
+    {
+      "index": 49,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 51,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 52,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    },
+    {
+      "index": 56,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 58,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 59,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    },
+    {
+      "index": 63,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 65,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 66,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    },
+    {
+      "index": 70,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 72,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 73,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    },
+    {
+      "index": 77,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 79,
+      "role": "carboxylate_O",
+      "reason": "carboxylate O bound to only one Zr (terminal in this node cut)"
+    },
+    {
+      "index": 80,
+      "role": "acetate_methyl_C",
+      "reason": "artificial methyl cap replacing linker aromatic C"
+    }
+  ],
+  "orphan_O": [],
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "boundary": "The T1 cluster is a geometric cut from a theoretical Yang 2021 Model I cell; it is not an experimental MOF-808 structure and is not approved for production adsorption calculations."
+}

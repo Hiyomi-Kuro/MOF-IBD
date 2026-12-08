@@ -1,0 +1,49 @@
+-I: Adding /opt/phase15_ambertools/dat/leap/prep to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/lib to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/parm to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/cmd to search path.
+-f: Source tleap.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./tleap.in
+----- Source: /opt/phase15_ambertools/dat/leap/cmd/leaprc.gaff2
+----- Source of /opt/phase15_ambertools/dat/leap/cmd/leaprc.gaff2 done
+Log file: ./leap.log
+Loading parameters: /opt/phase15_ambertools/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.30, Oct 2025)
+Loading parameters: ./mol.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading Mol2 file: ./mol.mol2
+Reading MOLECULE named MOL
+Checking 'MOL'....
+Checking parameters for unit 'MOL'.
+Checking for bond parameters.
+Checking for angle parameters.
+Unit is OK.
+Checking Unit.
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 0 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	MOL	1
+  )
+ (no restraints)
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 0; Notes = 0.

@@ -1,0 +1,19 @@
+{
+  "name": "imidazolium",
+  "expected_net_charge": 1,
+  "n_atoms": 10,
+  "mol2_charge_sum": 1.001,
+  "deviation": 0.001,
+  "atom_types": [
+    "cc",
+    "cd",
+    "h4",
+    "h5",
+    "hn",
+    "na"
+  ],
+  "undefined_types": [],
+  "prmtop_charge_sum": 1.001,
+  "prmtop_bonds": 10,
+  "prmtop_angles": 15
+}

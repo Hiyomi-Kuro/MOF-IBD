@@ -1,0 +1,7 @@
+zr_index,n_O,zr_o_distances_A,o_indices,o_roles,mean_Zr_O_A
+0,8,2.0594;2.0609;2.2045;2.2134;2.2174;2.2186;2.2523;2.2551,8;9;51;42;18;40;6;10,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1852
+1,8,2.0620;2.0627;2.2029;2.2137;2.2182;2.2197;2.2550;2.2556,14;9;49;58;32;22;12;10,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1862
+2,8,2.0612;2.0620;2.2131;2.2137;2.2150;2.2160;2.2459;2.2591,8;14;44;56;36;26;15;10,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1858
+3,8,2.0553;2.0645;2.2026;2.2161;2.2239;2.2261;2.2524;2.2570,8;17;72;63;34;20;6;15,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1872
+4,8,2.0540;2.0610;2.2074;2.2138;2.2232;2.2260;2.2520;2.2570,14;17;70;79;28;30;12;15,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1868
+5,8,2.0552;2.0618;2.2075;2.2131;2.2203;2.2214;2.2574;2.2575,9;17;77;65;24;38;6;12,mu3_O;mu3_O;carboxylate_O;carboxylate_O;carboxylate_O;carboxylate_O;mu3_OH;mu3_OH,2.1868

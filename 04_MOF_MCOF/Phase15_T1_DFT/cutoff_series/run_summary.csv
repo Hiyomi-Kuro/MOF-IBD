@@ -1,0 +1,2 @@
+run,exit_code,wall_s,max_total_rss_kb,energy_hartree,scf_steps
+cut60_box32,0,131,1663352,-913.084526429374591,15

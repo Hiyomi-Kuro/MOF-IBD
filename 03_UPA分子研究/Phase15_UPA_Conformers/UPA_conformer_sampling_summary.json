@@ -1,0 +1,189 @@
+{
+  "script": "07_科研代码/scripts/phase15_upa_conformer_sampling.py",
+  "seeds": [
+    2026120801,
+    2026120802,
+    2026120803
+  ],
+  "n_confs_per_seed": 100,
+  "duplicate_rms_A": 0.05,
+  "cluster_rms_A": 0.5,
+  "microstates": {
+    "neutral": {
+      "smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12",
+      "formula": "C17H19F3N6O",
+      "net_charge": 0,
+      "n_embedded": 300,
+      "n_optimised": 300,
+      "n_failed": 0,
+      "n_unique_geometries": 49,
+      "n_clusters_0p5A": 26,
+      "n_per_seed": {
+        "2026120801": {
+          "optimised": 100,
+          "unique_geometries": 49
+        },
+        "2026120802": {
+          "optimised": 100,
+          "unique_geometries": 49
+        },
+        "2026120803": {
+          "optimised": 100,
+          "unique_geometries": 49
+        }
+      },
+      "energy_min_kcal_per_mol": 9.050488,
+      "energy_max_kcal_per_mol": 17.036805,
+      "energy_span_kcal_per_mol": 7.986317,
+      "rmsd_A": {
+        "min": 0.3283,
+        "p50": 1.6916,
+        "p90": 2.6759,
+        "max": 3.0797
+      },
+      "failures": [],
+      "cluster_sizes": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "N9_plus": {
+      "smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1c[nH+]c2cnc3[nH]ccc3n12",
+      "formula": "C17H20F3N6O+",
+      "net_charge": 1,
+      "n_embedded": 300,
+      "n_optimised": 300,
+      "n_failed": 0,
+      "n_unique_geometries": 34,
+      "n_clusters_0p5A": 18,
+      "n_per_seed": {
+        "2026120801": {
+          "optimised": 100,
+          "unique_geometries": 34
+        },
+        "2026120802": {
+          "optimised": 100,
+          "unique_geometries": 34
+        },
+        "2026120803": {
+          "optimised": 100,
+          "unique_geometries": 34
+        }
+      },
+      "energy_min_kcal_per_mol": 64.358054,
+      "energy_max_kcal_per_mol": 72.057943,
+      "energy_span_kcal_per_mol": 7.699889,
+      "rmsd_A": {
+        "min": 0.3326,
+        "p50": 1.7197,
+        "p90": 2.8978,
+        "max": 3.1989
+      },
+      "failures": [],
+      "cluster_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "N17_plus": {
+      "smiles": "CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2c[nH+]c3[nH]ccc3n12",
+      "formula": "C17H20F3N6O+",
+      "net_charge": 1,
+      "n_embedded": 300,
+      "n_optimised": 300,
+      "n_failed": 0,
+      "n_unique_geometries": 39,
+      "n_clusters_0p5A": 23,
+      "n_per_seed": {
+        "2026120801": {
+          "optimised": 100,
+          "unique_geometries": 39
+        },
+        "2026120802": {
+          "optimised": 100,
+          "unique_geometries": 39
+        },
+        "2026120803": {
+          "optimised": 100,
+          "unique_geometries": 39
+        }
+      },
+      "energy_min_kcal_per_mol": 18.263823,
+      "energy_max_kcal_per_mol": 22.721941,
+      "energy_span_kcal_per_mol": 4.458118,
+      "rmsd_A": {
+        "min": 0.3284,
+        "p50": 1.6566,
+        "p90": 2.7014,
+        "max": 3.3084
+      },
+      "failures": [],
+      "cluster_sizes": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "evidence_tag": "MODEL_ONLY"
+}

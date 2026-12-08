@@ -1,0 +1,23 @@
+{
+  "state": "neutral",
+  "raw_charge_sum": 1e-06,
+  "residual": -1e-06,
+  "residual_per_atom": -2e-08,
+  "normalized_charge_sum": 0.0,
+  "n_atoms": 46,
+  "bond_n": 49,
+  "bond_length_obs_min_max_A": [
+    1.0079,
+    1.5471
+  ],
+  "bond_dev_max_A": 0.03,
+  "bond_outliers_gt_0p1A": 0,
+  "angle_n": 89,
+  "angle_obs_min_max_deg": [
+    101.28,
+    135.21
+  ],
+  "angle_dev_max_deg": 28.11,
+  "angle_outliers_gt_5deg": 14,
+  "normalized_prmtop": "UPA_neutral_charge_normalized.prmtop"
+}

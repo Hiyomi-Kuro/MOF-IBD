@@ -1,0 +1,16 @@
+{
+  "name": "trifluoroethane",
+  "expected_net_charge": 0,
+  "n_atoms": 8,
+  "mol2_charge_sum": 0.001,
+  "deviation": 0.001,
+  "atom_types": [
+    "c3",
+    "f",
+    "hc"
+  ],
+  "undefined_types": [],
+  "prmtop_charge_sum": 0.001,
+  "prmtop_bonds": 7,
+  "prmtop_angles": 12
+}

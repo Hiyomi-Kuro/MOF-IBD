@@ -1,0 +1,18 @@
+{
+  "name": "pyrrolidine",
+  "expected_net_charge": 0,
+  "n_atoms": 14,
+  "mol2_charge_sum": -0.0,
+  "deviation": -0.0,
+  "atom_types": [
+    "c5",
+    "h1",
+    "hc",
+    "hn",
+    "n7"
+  ],
+  "undefined_types": [],
+  "prmtop_charge_sum": -0.0,
+  "prmtop_bonds": 14,
+  "prmtop_angles": 27
+}

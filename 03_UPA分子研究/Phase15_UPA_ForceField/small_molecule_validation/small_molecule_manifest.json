@@ -1,0 +1,45 @@
+{
+  "seed": 20261208,
+  "molecules": [
+    {
+      "name": "pyridine",
+      "smiles": "c1ccncc1",
+      "net_charge": 0,
+      "formula": "C5H5N",
+      "n_atoms": 11,
+      "note": "aromatic N, no H"
+    },
+    {
+      "name": "acetamide",
+      "smiles": "CC(=O)N",
+      "net_charge": 0,
+      "formula": "C2H5NO",
+      "n_atoms": 9,
+      "note": "secondary amide"
+    },
+    {
+      "name": "trifluoroethane",
+      "smiles": "CC(F)(F)F",
+      "net_charge": 0,
+      "formula": "C2H3F3",
+      "n_atoms": 8,
+      "note": "CF3 group"
+    },
+    {
+      "name": "pyrrolidine",
+      "smiles": "C1CCNC1",
+      "net_charge": 0,
+      "formula": "C4H9N",
+      "n_atoms": 14,
+      "note": "saturated 5-membered N ring"
+    },
+    {
+      "name": "imidazolium",
+      "smiles": "c1c[nH+]c[nH]1",
+      "net_charge": 1,
+      "formula": "C3H5N2+",
+      "n_atoms": 10,
+      "note": "protonated aromatic N (UPA imidazole analogue)"
+    }
+  ]
+}

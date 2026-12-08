@@ -1,0 +1,19 @@
+{
+  "name": "acetamide",
+  "expected_net_charge": 0,
+  "n_atoms": 9,
+  "mol2_charge_sum": 0.000999,
+  "deviation": 0.000999,
+  "atom_types": [
+    "c",
+    "c3",
+    "hc",
+    "hn",
+    "nt",
+    "o"
+  ],
+  "undefined_types": [],
+  "prmtop_charge_sum": 0.000999,
+  "prmtop_bonds": 8,
+  "prmtop_angles": 12
+}

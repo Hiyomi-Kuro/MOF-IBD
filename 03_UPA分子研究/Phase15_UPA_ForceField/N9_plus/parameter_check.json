@@ -1,0 +1,64 @@
+{
+  "state": "N9_plus",
+  "expected_net_charge": 1,
+  "n_atoms_mol2": 47,
+  "mol2_charge_sum": 0.996,
+  "mol2_charge_deviation_from_net": -0.004,
+  "atom_types": [
+    "c",
+    "c3",
+    "c5",
+    "cc",
+    "cd",
+    "f",
+    "h1",
+    "h4",
+    "ha",
+    "hc",
+    "hn",
+    "n",
+    "na",
+    "nd",
+    "ns",
+    "o"
+  ],
+  "n_atom_types": 16,
+  "undefined_types": [],
+  "frcmod_section_counts": {
+    "IMPROPER": 13,
+    "NONBON": 0
+  },
+  "frcmod_sections": {
+    "IMPROPER": [
+      "c -c5-n -c5         1.1          180.0         2.0          Using the default value",
+      "n -ns-c -o         10.5          180.0         2.0          Using general improper torsional angle  X- X- c- o, penalty score=  6.0)",
+      "c -c3-ns-hn         1.1          180.0         2.0          Same as c -c3-n -hn, penalty score=  0.0)",
+      "c5-cd-cc-na        10.5          180.0         2.0          Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+      "cc-h4-cd-na        10.5          180.0         2.0          Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+      "cc-cd-na-hn         1.1          180.0         2.0          Using general improper torsional angle  X- X-na-hn, penalty score=  6.0)",
+      "cc-na-cc-na        10.5          180.0         2.0          Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+      "cc-h4-cc-nd        10.5          180.0         2.0          Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+      "cc-na-cd-nd        10.5          180.0         2.0          Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+      "cd-h4-cc-na        10.5          180.0         2.0          Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+      "cc-cc-cd-ha        10.5          180.0         2.0          Using general improper torsional angle  X- X-cd- X, penalty score=  9.0)",
+      "cd-cd-cc-na        10.5          180.0         2.0          Using general improper torsional angle  X- X-cc- X, penalty score=  9.0)",
+      "cc-cc-na-cc         1.1          180.0         2.0          Using the default value"
+    ],
+    "NONBON": []
+  },
+  "prmtop_atoms": 47,
+  "prmtop_charge_sum": 0.996,
+  "prmtop_charge_deviation_from_net": -0.004,
+  "prmtop_bonds": 50,
+  "prmtop_angles": 91,
+  "prmtop_dihedrals": 163,
+  "prmtop_improper_dihedrals": 14,
+  "bond_lengths_min_max_A": [
+    1.0095,
+    1.5483
+  ],
+  "angle_eq_min_max_deg": [
+    103.66,
+    129.11
+  ]
+}

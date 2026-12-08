@@ -1,0 +1,2 @@
+[1796701225.654769] [HiyomiKuro-XiaoXinAir2021:14   :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796701225.654944] [HiyomiKuro-XiaoXinAir2021:14   :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error

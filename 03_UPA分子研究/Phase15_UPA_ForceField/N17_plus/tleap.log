@@ -1,0 +1,61 @@
+-I: Adding /opt/phase15_ambertools/dat/leap/prep to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/lib to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/parm to search path.
+-I: Adding /opt/phase15_ambertools/dat/leap/cmd to search path.
+-f: Source tleap.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./tleap.in
+----- Source: /opt/phase15_ambertools/dat/leap/cmd/leaprc.gaff2
+----- Source of /opt/phase15_ambertools/dat/leap/cmd/leaprc.gaff2 done
+Log file: ./leap.log
+Loading parameters: /opt/phase15_ambertools/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.30, Oct 2025)
+Loading parameters: ./UPA_N17_plus_gaff2.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading Mol2 file: ./UPA_N17_plus_gaff2.mol2
+Reading MOLECULE named MOL
+Checking 'MOL'....
+
+/opt/phase15_ambertools/bin/teLeap: Warning!
+The unperturbed charge of the unit (0.997002) is not zero.
+Checking parameters for unit 'MOL'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 1
+Unit is OK.
+Checking Unit.
+
+/opt/phase15_ambertools/bin/teLeap: Warning!
+The unperturbed charge of the unit (0.997002) is not zero.
+
+/opt/phase15_ambertools/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 14 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	MOL	1
+  )
+ (no restraints)
+Writing pdb file: UPA_N17_plus.pdb
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 2; Notes = 1.

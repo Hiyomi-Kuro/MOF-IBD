@@ -1,0 +1,7 @@
+run,cutoff_Ry,box_A,status,exit_or_signal,wall_s,peak_total_rss_kb,energy_hartree,scf_steps,note
+cut50_box32,50,32,CONVERGED,0,120.5,NA,-918.993779782448883,16,successful run started 11:37:35.998 ended 11:39:36.477
+cut60_box32,60,32,CONVERGED,0,129.6,1663352,-913.084526429374591,15,runner wall 131 s; peak RSS 1663352 kB
+cut70_box32,70,32,SEGFAULT_AT_STARTUP,139,NA,NA,NA,NA,cp2k.F:386; memory/fork failure
+cut50_box40,50,40,SEGFAULT_AT_STARTUP,139,NA,NA,NA,NA,larger box; cp2k.F:386
+cut80_box32,80,32,NOT_RUN,NA,NA,NA,NA,NA,not attempted after 70 Ry failure
+cut100_box32,100,32,NOT_RUN,NA,NA,NA,NA,NA,not attempted after 70 Ry failure

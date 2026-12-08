@@ -1,0 +1,42 @@
+{
+  "geometry": "04_MOF_MCOF/T1_chemistry_review_packet/T1_v2_candidate.xyz",
+  "runs": [
+    {
+      "name": "cut50_box32",
+      "cut": 50,
+      "box": 32.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut50_box32/T1v2_cut50_box32.inp"
+    },
+    {
+      "name": "cut60_box32",
+      "cut": 60,
+      "box": 32.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut60_box32/T1v2_cut60_box32.inp"
+    },
+    {
+      "name": "cut70_box32",
+      "cut": 70,
+      "box": 32.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut70_box32/T1v2_cut70_box32.inp"
+    },
+    {
+      "name": "cut80_box32",
+      "cut": 80,
+      "box": 32.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut80_box32/T1v2_cut80_box32.inp"
+    },
+    {
+      "name": "cut50_box40",
+      "cut": 50,
+      "box": 40.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut50_box40/T1v2_cut50_box40.inp"
+    },
+    {
+      "name": "cut100_box32",
+      "cut": 100,
+      "box": 32.0,
+      "input": "04_MOF_MCOF/Phase15_T1_DFT/cutoff_series/cut100_box32/T1v2_cut100_box32.inp"
+    }
+  ],
+  "note": "Only CUTOFF/box vary; total energies at different cutoffs are not directly comparable."
+}
