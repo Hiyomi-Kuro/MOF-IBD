@@ -1,0 +1,28 @@
+﻿state,index,types,K,matches,chemical_meaning
+neutral,2,n-ns-c-o,10.5,C5/N1/O1/N2,amide carbonyl plane
+neutral,4,c5-cd-cc-na,10.5,C10/C9/C11/N6,fused-ring out-of-plane
+neutral,5,cc-h4-cd-nd,10.5,C11/C10/N3/H15,fused-ring out-of-plane
+neutral,6,cc-na-cc-nd,10.5,C12/N3/C13/N6,fused-ring out-of-plane
+neutral,7,cc-h4-cc-nd,10.5,C13/C12/N4/H16,fused-ring out-of-plane
+neutral,8,cc-na-cd-nd,10.5,C14/N4/N5/C17,fused-ring out-of-plane
+neutral,10,cd-h4-cc-na,10.5,C15/N5/C16/H18,fused-ring out-of-plane
+neutral,11,cc-cc-cd-ha,10.5,C16/C15/C17/H19,fused-ring out-of-plane
+neutral,12,cd-cd-cc-na,10.5,C17/C16/N6/C14,fused-ring out-of-plane
+N9_plus,2,n-ns-c-o,10.5,C5/N1/O1/N2,amide carbonyl plane
+N9_plus,4,c5-cd-cc-na,10.5,C10/C9/C11/N6,fused-ring out-of-plane
+N9_plus,5,cc-h4-cd-na,10.5,C11/C10/N3/H15,fused-ring out-of-plane
+N9_plus,7,cc-na-cc-na,10.5,C12/N3/C13/N6,fused-ring out-of-plane
+N9_plus,8,cc-h4-cc-nd,10.5,C13/C12/N4/H17,fused-ring out-of-plane
+N9_plus,9,cc-na-cd-nd,10.5,C14/N4/N5/C17,fused-ring out-of-plane
+N9_plus,10,cd-h4-cc-na,10.5,C15/N5/C16/H19,fused-ring out-of-plane
+N9_plus,11,cc-cc-cd-ha,10.5,C16/C15/C17/H20,fused-ring out-of-plane
+N9_plus,12,cd-cd-cc-na,10.5,C17/C16/N6/C14,fused-ring out-of-plane
+N17_plus,2,n-ns-c-o,10.5,C5/N1/O1/N2,amide carbonyl plane
+N17_plus,4,c5-cd-cc-na,10.5,C10/C9/C11/N6,fused-ring out-of-plane
+N17_plus,5,cc-h4-cd-nd,10.5,C11/C10/N3/H15,fused-ring out-of-plane
+N17_plus,6,cc-na-cc-nd,10.5,C12/N3/C13/N6,fused-ring out-of-plane
+N17_plus,7,cc-h4-cc-na,10.5,C13/C12/N4/H16,fused-ring out-of-plane
+N17_plus,9,cd-na-cc-na,10.5,C14/N4/N5/C17,fused-ring out-of-plane
+N17_plus,10,cd-h4-cc-na,10.5,C15/N5/C16/H19,fused-ring out-of-plane
+N17_plus,11,cc-cd-cd-ha,10.5,C16/C15/C17/H20,fused-ring out-of-plane
+N17_plus,12,cc-cd-cd-na,10.5,C17/C16/N6/C14,fused-ring out-of-plane

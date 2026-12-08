@@ -1,0 +1,192 @@
+{
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "source_cif": {
+    "path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+    "sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933"
+  },
+  "provenance_check": {
+    "n_atoms": 84,
+    "max_deviation_A": 1e-06,
+    "status": "REPRODUCED_FROM_CIF"
+  },
+  "node_zr_labels": [
+    "Zr96",
+    "Zr110",
+    "Zr116",
+    "Zr122",
+    "Zr130",
+    "Zr138"
+  ],
+  "bond_graph": {
+    "rule": "Zr-O coordination + C-O/C-C/C-H/O-H covalent; Zr-Zr/Zr-C/Zr-H are NOT bonds",
+    "n_bonds": 106,
+    "bond_length_summary_A": {
+      "COORDINATION:O-Zr": {
+        "n": 48,
+        "min": 2.054,
+        "max": 2.2591,
+        "mean": 2.1863
+      },
+      "COVALENT:C-C": {
+        "n": 6,
+        "min": 1.52,
+        "max": 1.52,
+        "mean": 1.52
+      },
+      "COVALENT:C-H": {
+        "n": 24,
+        "min": 1.09,
+        "max": 1.1128,
+        "mean": 1.0956
+      },
+      "COVALENT:C-O": {
+        "n": 24,
+        "min": 1.2687,
+        "max": 1.2772,
+        "mean": 1.2728
+      },
+      "COVALENT:H-O": {
+        "n": 4,
+        "min": 0.9743,
+        "max": 0.9751,
+        "mean": 0.9747
+      }
+    }
+  },
+  "zr_coordination": {
+    "n_zr": 6,
+    "coordination_numbers": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "all_eight": true
+  },
+  "zr_zr": {
+    "n_pairs_within_3p95_A": 12,
+    "min_A": 3.5069,
+    "max_A": 3.52,
+    "classification": "SPATIAL_PROXIMITY_NOT_BOND"
+  },
+  "excluded_pairs": {
+    "n": 12,
+    "by_classification": {
+      "SPATIAL_PROXIMITY_NOT_BOND": 12
+    }
+  },
+  "phase16_vs_phase17": {
+    "n_pairs_reclassified": 123,
+    "n_reclassified_bond_or_1_3_to_1_4": 120,
+    "n_reclassified_to_nonbonded": 3,
+    "n_hidden_that_would_be_severe": 0,
+    "closest_hidden": {
+      "atom_i": 5,
+      "label_i": "Zr138",
+      "elem_i": "Zr",
+      "atom_j": 79,
+      "label_j": "O48",
+      "elem_j": "O",
+      "phase16_separation": 2,
+      "phase17_separation": 3,
+      "distance_A": 3.5818,
+      "ratio": 1.0953,
+      "would_be_severe_if_nonbonded": false,
+      "reason_hidden_by": "Zr-Zr/Zr-C/Zr-H distance bond"
+    },
+    "true_nonbonded_pairs": [
+      {
+        "atom_i": 0,
+        "label_i": "Zr96",
+        "elem_i": "Zr",
+        "atom_j": 4,
+        "label_j": "Zr130",
+        "elem_j": "Zr",
+        "phase16_separation": 2,
+        "phase17_separation": null,
+        "distance_A": 4.9643,
+        "ratio": 1.4184,
+        "would_be_severe_if_nonbonded": false,
+        "reason_hidden_by": "Zr-Zr/Zr-C/Zr-H distance bond"
+      },
+      {
+        "atom_i": 2,
+        "label_i": "Zr116",
+        "elem_i": "Zr",
+        "atom_j": 5,
+        "label_j": "Zr138",
+        "elem_j": "Zr",
+        "phase16_separation": 2,
+        "phase17_separation": null,
+        "distance_A": 4.9667,
+        "ratio": 1.4191,
+        "would_be_severe_if_nonbonded": false,
+        "reason_hidden_by": "Zr-Zr/Zr-C/Zr-H distance bond"
+      },
+      {
+        "atom_i": 1,
+        "label_i": "Zr110",
+        "elem_i": "Zr",
+        "atom_j": 3,
+        "label_j": "Zr122",
+        "elem_j": "Zr",
+        "phase16_separation": 2,
+        "phase17_separation": null,
+        "distance_A": 4.9734,
+        "ratio": 1.421,
+        "would_be_severe_if_nonbonded": false,
+        "reason_hidden_by": "Zr-Zr/Zr-C/Zr-H distance bond"
+      }
+    ]
+  },
+  "nonbonded_audit": {
+    "v3": {
+      "n_below_0p85": 0,
+      "n_severe": 0,
+      "worst": {
+        "atom_i": 11,
+        "elem_i": "H",
+        "label_i": "H306",
+        "atom_j": 43,
+        "elem_j": "C",
+        "label_j": "C152",
+        "distance_A": 2.5459,
+        "vdw_sum_A": 2.9,
+        "ratio": 0.8779,
+        "below_moderate": false,
+        "severe": false
+      }
+    },
+    "phase17_joint": {
+      "n_below_0p85": 0,
+      "n_severe": 0,
+      "worst": {
+        "atom_i": 11,
+        "elem_i": "H",
+        "label_i": "H306",
+        "atom_j": 43,
+        "elem_j": "C",
+        "label_j": "C152",
+        "distance_A": 2.5459,
+        "vdw_sum_A": 2.9,
+        "ratio": 0.8779,
+        "below_moderate": false,
+        "severe": false
+      }
+    }
+  },
+  "functional_group_counts": {
+    "acetate_carboxyl_C": 6,
+    "acetate_methyl_C": 6,
+    "carboxylate_O": 24,
+    "formate_C": 6,
+    "mu3_O": 4,
+    "mu3_OH": 4
+  },
+  "phase16_nonbonded_csv_rows": 0,
+  "phase16_conclusion_reassessed": "Phase 16 reported 0 severe non-bonded contacts, but its CSV had only a header. The corrected graph still finds 0 severe contacts; however the Zr-Zr/Zr-C/Zr-H distance 'bonds' did exclude real non-bonded pairs from the Phase 16 audit.",
+  "boundary": "Connectivity is derived from a theoretical RASPA-generated CIF; no human structural-chemistry sign-off. Bond orders are not assigned."
+}

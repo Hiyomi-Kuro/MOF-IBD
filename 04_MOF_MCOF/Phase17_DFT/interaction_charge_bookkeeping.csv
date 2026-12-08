@@ -1,0 +1,3 @@
+﻿complex,host,guest,complex_charge,host_charge,guest_charge,expected_complex_charge,sum_ok,multiplicities
+complex_neutral_single_point.inp,t1_single_point.inp,upa_neutral_energy.inp,0,0,0,0,True,1/1/1
+complex_n9plus_single_point.inp,t1_single_point.inp,upa_n9plus_energy.inp,1,0,1,1,True,1/1/1

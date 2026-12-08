@@ -1,0 +1,135 @@
+# Phase 17 fragment input - NOT EXECUTED
+# Object : N9plus_B_amideNH_c1_h79_r285 / guest (47 atoms)
+# Charge / multiplicity: 1 / 1
+# Box    : 45.0 A, PERIODIC NONE, PSOLVER ANALYTIC
+# Source complex: N9_plus_B_amideNH_to_carboxylateO_c1_h79_r285.xyz SHA-256 99c49747ecd8181872255df077684d2e43bc8aa9113ee93e3c3300fc8507a5eb
+# Frozen geometry from the complex; no optimisation.
+
+&GLOBAL
+  PROJECT phase17_N9plus_B_amideNH_c1_h79_r285_guest
+  RUN_TYPE ENERGY
+  PRINT_LEVEL MEDIUM
+&END GLOBAL
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT_UCL
+    POTENTIAL_FILE_NAME GTH_POTENTIALS
+    CHARGE 1
+    MULTIPLICITY 1
+    &MGRID
+      CUTOFF 250
+      REL_CUTOFF 80
+      NGRIDS 4
+    &END MGRID
+    &SCF
+      SCF_GUESS ATOMIC
+      EPS_SCF 1.0E-6
+      MAX_SCF 100
+      ADDED_MOS 20
+      &SMEAR ON
+        METHOD FERMI_DIRAC
+        ELECTRONIC_TEMPERATURE 300
+      &END SMEAR
+      &OUTER_SCF
+        EPS_SCF 1.0E-6
+        MAX_SCF 10
+      &END OUTER_SCF
+    &END SCF
+    &XC
+      &XC_FUNCTIONAL
+        &PBE
+          PARAMETRIZATION PBEsol
+        &END PBE
+      &END XC_FUNCTIONAL
+      &VDW_POTENTIAL
+        POTENTIAL_TYPE PAIR_POTENTIAL
+        &PAIR_POTENTIAL
+          TYPE DFTD3(BJ)
+          PARAMETER_FILE_NAME dftd3.dat
+          REFERENCE_FUNCTIONAL PBEsol
+        &END PAIR_POTENTIAL
+      &END VDW_POTENTIAL
+    &END XC
+    &POISSON
+      PERIODIC NONE
+      PSOLVER ANALYTIC
+    &END POISSON
+  &END DFT
+  &SUBSYS
+    &CELL
+      ABC 45.0 45.0 45.0
+      PERIODIC NONE
+    &END CELL
+    &COORD
+      C        2.317697       8.168511      -1.222325
+      C        1.692072       7.992082      -2.598440
+      C        1.430906       6.525709      -2.953493
+      C        1.180665       6.329630      -4.444259
+      N        0.375887       5.126278      -4.546133
+      C        0.155485       4.561943      -5.778028
+      O        0.583554       5.060451      -6.812656
+      N       -0.616969       3.438355      -5.778490
+      C       -1.108815       2.873040      -7.036758
+      C       -2.395914       3.523663      -7.550019
+      F       -2.255605       4.843331      -7.791107
+      F       -3.386264       3.384766      -6.632059
+      F       -2.817145       2.932524      -8.689066
+      C       -0.232051       4.759423      -3.278890
+      C        0.263797       5.785337      -2.266309
+      C       -0.784312       6.593466      -1.567884
+      C       -0.892607       6.699874      -0.185294
+      N       -1.874193       7.606901       0.115095
+      C       -2.425848       8.072910      -1.013290
+      C       -3.453008       9.028746      -1.179648
+      N       -3.969471       9.382176      -2.325940
+      C       -3.399654       8.695299      -3.358029
+      N       -3.803191       8.862177      -4.654694
+      C       -3.085385       8.011615      -5.456106
+      C       -2.202858       7.301751      -4.662024
+      C       -2.383235       7.743216      -3.350772
+      N       -1.808023       7.415841      -2.031008
+      H        2.500277       9.230042      -1.026943
+      H        3.278565       7.647072      -1.162878
+      H        1.676553       7.787318      -0.425499
+      H        0.773375       8.584507      -2.669716
+      H        2.386272       8.417715      -3.334431
+      H        2.345669       5.957762      -2.723749
+      H        0.628789       7.164704      -4.886649
+      H        2.112611       6.210339      -5.008048
+      H       -0.858069       2.977655      -4.916790
+      H       -0.325960       2.955489      -7.798088
+      H       -1.286992       1.808564      -6.853429
+      H        0.119799       3.752868      -3.024316
+      H       -1.321186       4.720036      -3.379941
+      H        0.719661       5.201834      -1.450364
+      H       -0.346638       6.259675       0.633824
+      H       -2.146593       7.897974       1.051247
+      H       -3.826259       9.494848      -0.253961
+      H       -4.530795       9.498012      -4.958701
+      H       -3.267664       7.972363      -6.524227
+      H       -1.549880       6.549509      -5.060123
+    &END COORD
+    &KIND C
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q4
+    &END KIND
+    &KIND F
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q7
+    &END KIND
+    &KIND H
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q1
+    &END KIND
+    &KIND N
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q5
+    &END KIND
+    &KIND O
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q6
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

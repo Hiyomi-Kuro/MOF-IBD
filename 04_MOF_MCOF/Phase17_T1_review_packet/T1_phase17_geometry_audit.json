@@ -1,0 +1,558 @@
+{
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "objective": "GEOMETRIC_CLEARANCE_OPTIMUM",
+  "objective_boundary": "Maximising non-bonded clearance is NOT energy minimisation. No energy model, no DFT, no force field was used. The result must not be called an energy minimum.",
+  "phase16_bug": {
+    "location": "07_绉戠爺浠ｇ爜/scripts/phase16_t1_geometry_audit.py line 277",
+    "code": "metrics = assess_candidate(atoms_v1, cand, m, exclusion)",
+    "effect": "All six methyl scans were evaluated against the v1 coordinates, so corrected H of previously optimised methyls were ignored.",
+    "phase17_fix": "assess against the current full candidate; other five methyls use their updated coordinates."
+  },
+  "inputs": {
+    "v1": {
+      "path": "04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz",
+      "sha256": "c1f70787fb2affe864abc2aac7a01ecf024ddf4f86dd4e992a337894f891afa6"
+    },
+    "v2": {
+      "path": "04_MOF_MCOF/T1_chemistry_review_packet/T1_v2_candidate.xyz",
+      "sha256": "b9e54ee74182482877f9181f7c40ca0e6d6be0377572cbec05ebb234e0309f03"
+    },
+    "v3": {
+      "path": "04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz",
+      "sha256": "cb3670034616565c7323851b930ca90a6c32f408e048feb07c90ed89b2c0ef74"
+    }
+  },
+  "candidate_phase17_joint": {
+    "path": "04_MOF_MCOF/Phase17_T1_review_packet/T1_phase17_joint_candidate.xyz",
+    "sha256": "5941e9be2cb88df398990fb3fdce638293b2a9c17b686d1650cd017a60fd9149"
+  },
+  "n_atoms": 84,
+  "methyls": [
+    {
+      "methyl_C": 45,
+      "carboxyl_C": 43,
+      "H": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "methyl_C": 52,
+      "carboxyl_C": 50,
+      "H": [
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "methyl_C": 59,
+      "carboxyl_C": 57,
+      "H": [
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "methyl_C": 66,
+      "carboxyl_C": 64,
+      "H": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "methyl_C": 73,
+      "carboxyl_C": 71,
+      "H": [
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "methyl_C": 80,
+      "carboxyl_C": 78,
+      "H": [
+        81,
+        82,
+        83
+      ]
+    }
+  ],
+  "torsion_grid_deg": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115
+  ],
+  "n_candidates_per_methyl": 24,
+  "n_candidates_total_per_sweep": 144,
+  "scan_rows_written": 2448,
+  "starts": [
+    {
+      "start": "from_v3",
+      "start_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "stop_reason": "NO_IMPROVEMENT_IN_SWEEP",
+      "sweeps_run": 1,
+      "final_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "final_score": [
+        0,
+        -1.5217689586970666,
+        -1.5302208109035675
+      ],
+      "final_n_severe": 0,
+      "final_min_ratio": 1.52177,
+      "final_mean_ratio": 1.53022
+    },
+    {
+      "start": "all_0",
+      "start_phi": {
+        "45": 0,
+        "52": 0,
+        "59": 0,
+        "66": 0,
+        "73": 0,
+        "80": 0
+      },
+      "stop_reason": "NO_IMPROVEMENT_IN_SWEEP",
+      "sweeps_run": 5,
+      "final_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "final_score": [
+        0,
+        -1.5217689586970666,
+        -1.5302208109035675
+      ],
+      "final_n_severe": 0,
+      "final_min_ratio": 1.52177,
+      "final_mean_ratio": 1.53022
+    },
+    {
+      "start": "all_60",
+      "start_phi": {
+        "45": 60,
+        "52": 60,
+        "59": 60,
+        "66": 60,
+        "73": 60,
+        "80": 60
+      },
+      "stop_reason": "NO_IMPROVEMENT_IN_SWEEP",
+      "sweeps_run": 4,
+      "final_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "final_score": [
+        0,
+        -1.5217689586970666,
+        -1.5302208109035675
+      ],
+      "final_n_severe": 0,
+      "final_min_ratio": 1.52177,
+      "final_mean_ratio": 1.53022
+    },
+    {
+      "start": "all_115",
+      "start_phi": {
+        "45": 115,
+        "52": 115,
+        "59": 115,
+        "66": 115,
+        "73": 115,
+        "80": 115
+      },
+      "stop_reason": "NO_IMPROVEMENT_IN_SWEEP",
+      "sweeps_run": 5,
+      "final_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "final_score": [
+        0,
+        -1.5217689586970666,
+        -1.5302208109035675
+      ],
+      "final_n_severe": 0,
+      "final_min_ratio": 1.52177,
+      "final_mean_ratio": 1.53022
+    },
+    {
+      "start": "from_v2",
+      "start_phi": {
+        "45": 90,
+        "52": 90,
+        "59": 90,
+        "66": 20,
+        "73": 20,
+        "80": 40
+      },
+      "stop_reason": "NO_IMPROVEMENT_IN_SWEEP",
+      "sweeps_run": 2,
+      "final_phi": {
+        "45": 30,
+        "52": 30,
+        "59": 30,
+        "66": 90,
+        "73": 90,
+        "80": 90
+      },
+      "final_score": [
+        0,
+        -1.5217689586970666,
+        -1.5302208109035675
+      ],
+      "final_n_severe": 0,
+      "final_min_ratio": 1.52177,
+      "final_mean_ratio": 1.53022
+    }
+  ],
+  "winning_start": "from_v3",
+  "final_phi": {
+    "45": 30,
+    "52": 30,
+    "59": 30,
+    "66": 90,
+    "73": 90,
+    "80": 90
+  },
+  "final_metrics": {
+    "n_severe": 0,
+    "min_ratio": 1.52177,
+    "mean_ratio": 1.53022
+  },
+  "per_methyl_final": [
+    {
+      "methyl_C": 45,
+      "carboxyl_C": 43,
+      "H": [
+        46,
+        47,
+        48
+      ],
+      "phase17_phi_deg": 30,
+      "v3_phi_deg": 30,
+      "v2_phi_deg": 90,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.53165,
+      "min_H_O_A": 4.182,
+      "min_H_H_A": 3.676,
+      "min_H_C_A": 4.6856,
+      "min_H_Zr_A": 4.619,
+      "worst_pair": {
+        "h_atom": 48,
+        "partner_atom": 11,
+        "partner_element": "H",
+        "distance_A": 3.676,
+        "ratio": 1.53165
+      }
+    },
+    {
+      "methyl_C": 52,
+      "carboxyl_C": 50,
+      "H": [
+        53,
+        54,
+        55
+      ],
+      "phase17_phi_deg": 30,
+      "v3_phi_deg": 30,
+      "v2_phi_deg": 90,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.5403,
+      "min_H_O_A": 4.2062,
+      "min_H_H_A": 3.6967,
+      "min_H_C_A": 4.7341,
+      "min_H_Zr_A": 4.6133,
+      "worst_pair": {
+        "h_atom": 55,
+        "partner_atom": 11,
+        "partner_element": "H",
+        "distance_A": 3.6967,
+        "ratio": 1.5403
+      }
+    },
+    {
+      "methyl_C": 59,
+      "carboxyl_C": 57,
+      "H": [
+        60,
+        61,
+        62
+      ],
+      "phase17_phi_deg": 30,
+      "v3_phi_deg": 30,
+      "v2_phi_deg": 90,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.53788,
+      "min_H_O_A": 4.183,
+      "min_H_H_A": 3.6916,
+      "min_H_C_A": 4.6988,
+      "min_H_Zr_A": 4.6217,
+      "worst_pair": {
+        "h_atom": 60,
+        "partner_atom": 44,
+        "partner_element": "O",
+        "distance_A": 4.183,
+        "ratio": 1.53788
+      }
+    },
+    {
+      "methyl_C": 66,
+      "carboxyl_C": 64,
+      "H": [
+        67,
+        68,
+        69
+      ],
+      "phase17_phi_deg": 90,
+      "v3_phi_deg": 90,
+      "v2_phi_deg": 20,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.52795,
+      "min_H_O_A": 4.2539,
+      "min_H_H_A": 3.6671,
+      "min_H_C_A": 4.4446,
+      "min_H_Zr_A": 4.723,
+      "worst_pair": {
+        "h_atom": 67,
+        "partner_atom": 83,
+        "partner_element": "H",
+        "distance_A": 3.6671,
+        "ratio": 1.52795
+      }
+    },
+    {
+      "methyl_C": 73,
+      "carboxyl_C": 71,
+      "H": [
+        74,
+        75,
+        76
+      ],
+      "phase17_phi_deg": 90,
+      "v3_phi_deg": 90,
+      "v2_phi_deg": 20,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.52177,
+      "min_H_O_A": 4.2411,
+      "min_H_H_A": 3.6522,
+      "min_H_C_A": 4.4468,
+      "min_H_Zr_A": 4.7015,
+      "worst_pair": {
+        "h_atom": 75,
+        "partner_atom": 83,
+        "partner_element": "H",
+        "distance_A": 3.6522,
+        "ratio": 1.52177
+      }
+    },
+    {
+      "methyl_C": 80,
+      "carboxyl_C": 78,
+      "H": [
+        81,
+        82,
+        83
+      ],
+      "phase17_phi_deg": 90,
+      "v3_phi_deg": 90,
+      "v2_phi_deg": 40,
+      "H_C_C_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "H_C_H_deg": [
+        109.47,
+        109.47,
+        109.47
+      ],
+      "C_H_A": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "n_severe": 0,
+      "n_moderate": 0,
+      "min_ratio": 1.52177,
+      "min_H_O_A": 4.2459,
+      "min_H_H_A": 3.6522,
+      "min_H_C_A": 4.4468,
+      "min_H_Zr_A": 4.7066,
+      "worst_pair": {
+        "h_atom": 83,
+        "partner_atom": 75,
+        "partner_element": "H",
+        "distance_A": 3.6522,
+        "ratio": 1.52177
+      }
+    }
+  ],
+  "v3_to_phase17_max_displacement_A": 2.4e-05,
+  "v3_to_phase17_heavy_max_displacement_A": 0.0,
+  "v1_to_phase17_max_displacement_A": 1.385244,
+  "v2_to_phase17_max_displacement_A": 2.05395,
+  "cluster_nonbonded": {
+    "n_contacts_below_1p60": 656,
+    "n_severe": 0,
+    "worst": {
+      "atom_i": 10,
+      "elem_i": "O",
+      "atom_j": 57,
+      "elem_j": "C",
+      "distance_A": 2.8221,
+      "vdw_sum_A": 3.22,
+      "ratio": 0.8764,
+      "hbond_like": false,
+      "severe": false,
+      "bond_separation": "1-4_or_more"
+    }
+  },
+  "vdw_radii_A": {
+    "H": 1.2,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47,
+    "Zr": 1.75
+  },
+  "thresholds": {
+    "severe": 0.75,
+    "moderate": 0.85
+  },
+  "boundary": "v4 changes only the 18 methyl H torsions. Heavy atoms, Zr coordination and formal charge are unchanged. It has no DFT optimisation, no frequency, no BSSE and no human sign-off; T1 remains STRUCTURE_CHEMISTRY_REVIEW_PENDING."
+}

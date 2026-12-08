@@ -1,0 +1,13 @@
+﻿atom_i,label_i,atom_j,label_j,elements,distance_A,classification,reason
+4,Zr130,5,Zr138,Zr-Zr,3.5069,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+0,Zr96,3,Zr122,Zr-Zr,3.509,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+2,Zr116,4,Zr130,Zr-Zr,3.5097,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+2,Zr116,3,Zr122,Zr-Zr,3.5108,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+3,Zr122,5,Zr138,Zr-Zr,3.5112,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+1,Zr110,4,Zr130,Zr-Zr,3.5115,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+0,Zr96,5,Zr138,Zr-Zr,3.5121,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+3,Zr122,4,Zr130,Zr-Zr,3.5148,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+1,Zr110,5,Zr138,Zr-Zr,3.5155,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+0,Zr96,2,Zr116,Zr-Zr,3.516,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+0,Zr96,1,Zr110,Zr-Zr,3.5188,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.
+1,Zr110,2,Zr116,Zr-Zr,3.52,SPATIAL_PROXIMITY_NOT_BOND,metal-metal / metal-ligand proximity; no covalent bond. Zr-Zr is bridged by mu3-O and is not a Zr-Zr bond.

@@ -1,0 +1,51 @@
+{
+  "status": "PRELIMINARY_GEOMETRY_ONLY",
+  "gate": "BLOCKED_BY_T1_CHEMISTRY_REVIEW",
+  "n_attempts": 3600,
+  "n_accepted": 53,
+  "n_rejected": 3547,
+  "by_state_mode": {
+    "neutral:A_carbonyl_to_mu3OH": 3,
+    "neutral:B_amideNH_to_carboxylateO": 6,
+    "neutral:C_N9_to_mu3OH": 1,
+    "N9_plus:B_amideNH_to_carboxylateO": 14,
+    "N9_plus:C_N9H_to_carboxylateO": 20,
+    "N9_plus:A_carbonyl_to_mu3OH": 3,
+    "neutral:D_aromatic_to_BTC": 6
+  },
+  "h_bond_criteria": {
+    "H_A_A": [
+      1.55,
+      2.35
+    ],
+    "D_H_A_deg_min": 150.0,
+    "clash_severe_A": 2.1,
+    "clash_warn_A": 2.45
+  },
+  "host_sites": {
+    "mu3_OH": 4,
+    "mu3_O": 4,
+    "carboxylate_O_one_per_C": 12,
+    "Zr_coordination": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "open_metal_site": "NONE (all Zr are 8-coordinate)"
+  },
+  "modes": {
+    "A": "UPA carbonyl O ... mu3-OH donor",
+    "B": "UPA amide N-H ... carboxylate O acceptor",
+    "C_neutral": "UPA N9 acceptor ... mu3-OH donor",
+    "C_N9plus": "UPA N9-H donor ... carboxylate O acceptor",
+    "D": "UPA aromatic ring ... BTC-edge ring (BTC-edge only)"
+  },
+  "not_attempted": {
+    "Zr_direct_coordination": "All T1 Zr are 8-coordinate; no open metal site.",
+    "N17": "Exploratory microstate only; not part of the Neutral/N9+ main line."
+  },
+  "boundary": "Rigid geometric placement only. No docking score, no MM/QM energy, no minimisation, no adsorption claim. Accepted poses are starting structures for a future gated QM calculation."
+}

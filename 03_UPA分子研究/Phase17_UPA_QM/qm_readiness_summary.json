@@ -1,0 +1,231 @@
+{
+  "status": "QM_REFERENCE_PENDING",
+  "execution": "NOT_EXECUTED",
+  "reason": "No QM runtime available in this environment: CP2K was only inside WSL and WSL fails to start; xtb/ORCA/Psi4/sqm are not installed on Windows PATH.",
+  "software_probe": {
+    "which": {
+      "cp2k": null,
+      "cp2k.popt": null,
+      "cp2k.psmp": null,
+      "xtb": null,
+      "orca": null,
+      "psi4": null,
+      "sqm": null,
+      "antechamber": null,
+      "tleap": null,
+      "parmchk2": null,
+      "sander": null
+    },
+    "any_qm_on_path": false,
+    "wsl": {
+      "command": "wsl -d Ubuntu-24.04 -- echo ok",
+      "ok": false,
+      "detail": "~p��'`Ee�� \u0000\r\u0000\n\u0000\u0019���N\u0001x\u001a� \u0000W\u0000s\u0000l\u0000/\u0000S\u0000e\u0000r\u0000v\u0000i\u0000c\u0000e\u0000/\u0000E\u0000_\u0000U\u0000N\u0000E\u0000X\u0000P\u0000E\u0000C\u0000T\u0000E\u0000D\u0000\r\u0000\n\u0000�Y�gdk\u0019��/f\u000fa\u0016Y\u0019��\f���\u0003�Q�\u001cd\"}�s\tg�\u0016b(W \u0000h\u0000t\u0000t\u0000p\u0000s\u0000:\u0000/\u0000/\u0000g\u0000i\u0000t\u0000h\u0000u\u0000b\u0000.\u0000c\u0000o\u0000m\u0000/\u0000m\u0000i\u0000c\u0000r\u0000o\u0000s\u0000o\u0000f\u0000t\u0000/\u0000W\u0000S\u0000L\u0000/\u0000i\u0000s\u0000s\u0000u\u0000e\u0000s\u0000 \u0000�c�N�e�\u00020\r\u0000\n\u0000",
+      "returncode": 4294967295
+    }
+  },
+  "states": {
+    "neutral": {
+      "identity": {
+        "formula": "C17H19F3N6O",
+        "n_atoms_sdf": 46,
+        "n_atoms_mol2": 46,
+        "net_charge_sdf": 0,
+        "target_charge": 0,
+        "element_order_match": true,
+        "rings": [
+          {
+            "size": 5,
+            "atoms": [
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 5,
+            "atoms": [
+              15,
+              16,
+              17,
+              18,
+              26
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 6,
+            "atoms": [
+              18,
+              19,
+              20,
+              21,
+              25,
+              26
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 5,
+            "atoms": [
+              2,
+              3,
+              4,
+              13,
+              14
+            ],
+            "aromatic": false
+          }
+        ],
+        "N9_site": {
+          "mol2_index": 18,
+          "mol2_name": "N3",
+          "mol2_type": "nd",
+          "element": "N",
+          "aromatic": true,
+          "degree": 2,
+          "n_H": 0,
+          "ring_sizes": [
+            5
+          ]
+        },
+        "N17_site": {
+          "mol2_index": 21,
+          "mol2_name": "N4",
+          "mol2_type": "nd",
+          "element": "N",
+          "aromatic": true,
+          "degree": 2,
+          "n_H": 0,
+          "ring_sizes": [
+            6
+          ]
+        },
+        "amide_C5_O1_N1_N2_plane_dev_A": 0.0029,
+        "fused_ring_atoms": [
+          19,
+          22,
+          26,
+          27
+        ]
+      },
+      "mol2_charge_sum": 1e-06,
+      "target_charge": 0,
+      "charge_deviation": 1e-06,
+      "normalized_charge_sum": 0.0,
+      "residual_per_atom": -2e-08,
+      "point_charge_dipole_D": 6.874,
+      "dipole_boundary": "classical point-charge dipole from mol2 charges, not a QM dipole moment",
+      "n_conformers_selected": 5
+    },
+    "N9_plus": {
+      "identity": {
+        "formula": "C17H20F3N6O+",
+        "n_atoms_sdf": 47,
+        "n_atoms_mol2": 47,
+        "net_charge_sdf": 1,
+        "target_charge": 1,
+        "element_order_match": true,
+        "rings": [
+          {
+            "size": 5,
+            "atoms": [
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 5,
+            "atoms": [
+              15,
+              16,
+              17,
+              18,
+              26
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 6,
+            "atoms": [
+              18,
+              19,
+              20,
+              21,
+              25,
+              26
+            ],
+            "aromatic": true
+          },
+          {
+            "size": 5,
+            "atoms": [
+              2,
+              3,
+              4,
+              13,
+              14
+            ],
+            "aromatic": false
+          }
+        ],
+        "N9_site": {
+          "mol2_index": 18,
+          "mol2_name": "N3",
+          "mol2_type": "na",
+          "element": "N",
+          "aromatic": true,
+          "degree": 3,
+          "n_H": 1,
+          "ring_sizes": [
+            5
+          ]
+        },
+        "N17_site": {
+          "mol2_index": 21,
+          "mol2_name": "N4",
+          "mol2_type": "nd",
+          "element": "N",
+          "aromatic": true,
+          "degree": 2,
+          "n_H": 0,
+          "ring_sizes": [
+            6
+          ]
+        },
+        "amide_C5_O1_N1_N2_plane_dev_A": 0.0127,
+        "fused_ring_atoms": [
+          19,
+          22,
+          26,
+          27
+        ]
+      },
+      "mol2_charge_sum": 0.996,
+      "target_charge": 1,
+      "charge_deviation": -0.004,
+      "normalized_charge_sum": 1.0,
+      "residual_per_atom": 8.511e-05,
+      "point_charge_dipole_D": 12.641,
+      "dipole_boundary": "classical point-charge dipole from mol2 charges, not a QM dipole moment",
+      "n_conformers_selected": 5
+    }
+  },
+  "improper_priority_terms": 27,
+  "n_conformer_inputs": 10,
+  "job_package": "03_UPA分子研究/Phase17_UPA_QM/",
+  "not_claimed": [
+    "QM optimised UPA geometry",
+    "QM relative conformer energies",
+    "QM-validated impropers",
+    "production force field"
+  ],
+  "boundary": "This is a reproducible job package, not a calculation. The Phase 16 charge root cause is not re-derived; only the precision consequence is quantified per atom."
+}

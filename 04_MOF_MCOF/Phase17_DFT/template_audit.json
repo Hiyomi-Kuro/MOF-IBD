@@ -1,0 +1,946 @@
+{
+  "status": "METHOD_DIAGNOSTIC_ONLY",
+  "execution": "NOT_EXECUTED",
+  "reason": "No CP2K runtime is reachable: CP2K existed only in WSL and WSL fails to start (CreateVm/ConfigureGpu/HCS/VM_E_INVALID_STATE); no Windows CP2K binary.",
+  "n_templates": 9,
+  "templates": [
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/complex_n9plus_single_point.inp",
+      "sha256": "fbf5ef130f9b84c0a1110944dcd9bbe7c8a7c8a26afd78e7ff2f29152a7e3306",
+      "project": "complex_n9plus_single_point",
+      "run_type": "ENERGY",
+      "charge": 1,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "45.0",
+          "45.0",
+          "45.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "F": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q7"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "N": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q5"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 0
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/complex_neutral_single_point.inp",
+      "sha256": "d6779fea1399e9e2cc3dfb873a360e0d62f3bbc96de1e4d234afda97cfcca0fe",
+      "project": "complex_neutral_single_point",
+      "run_type": "ENERGY",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "45.0",
+          "45.0",
+          "45.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "F": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q7"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "N": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q5"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 0
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_frequency.inp",
+      "sha256": "5ac0f684dfa6e14067ffe34fb626cce633d68ef409cc55f7f72fa1c69b122f66",
+      "project": "t1_frequency",
+      "run_type": "VIBRATIONAL_ANALYSIS",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "40.0",
+          "40.0",
+          "40.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 84
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt.inp",
+      "sha256": "f5d339b71c43e9bce8caefad895e244b60e5ab4a29313a6b545a4eb242c999f7",
+      "project": "t1_geo_opt",
+      "run_type": "GEO_OPT",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "40.0",
+          "40.0",
+          "40.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 84
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt_stage1_h_only.inp",
+      "sha256": "a0225283382824f96653b4b099e0257d1eadaa681f19b2cf2f4bed36f5596357",
+      "project": "t1_geo_opt_stage1_h_only",
+      "run_type": "GEO_OPT",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "40.0",
+          "40.0",
+          "40.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 84
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_single_point.inp",
+      "sha256": "ab76a4bf8bec8b36a696e120ad080c5957b51453b05032ebb4cd3c4034ece83f",
+      "project": "t1_single_point",
+      "run_type": "ENERGY",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "40.0",
+          "40.0",
+          "40.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        },
+        "Zr": {
+          "basis": "TZV2P-MOLOPT-SR-GTH",
+          "potential": "GTH-PBE-q12"
+        }
+      },
+      "n_coord_atoms": 84
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_n9plus_energy.inp",
+      "sha256": "50cdca85bf1a896b1e675c9dcea9edf979ef7cfecc2c738e3560bdf1cd651864",
+      "project": "upa_n9plus_energy",
+      "run_type": "ENERGY",
+      "charge": 1,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "30.0",
+          "30.0",
+          "30.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "F": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q7"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "N": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q5"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        }
+      },
+      "n_coord_atoms": 47
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_neutral_energy.inp",
+      "sha256": "a494c6e9e8ff9d084ac2b0162852922cd300fe8b9c22307f089f4ec0705e7f93",
+      "project": "upa_neutral_energy",
+      "run_type": "ENERGY",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "30.0",
+          "30.0",
+          "30.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "F": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q7"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "N": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q5"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        }
+      },
+      "n_coord_atoms": 46
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_neutral_geo_opt.inp",
+      "sha256": "b2040dbacc26036aca9793869c92bcb475f2769cd5ebdcef18f258f7c7e54f35",
+      "project": "upa_neutral_geo_opt",
+      "run_type": "GEO_OPT",
+      "charge": 0,
+      "multiplicity": 1,
+      "cutoff_Ry": 250.0,
+      "rel_cutoff_Ry": 80.0,
+      "ngrids": 4,
+      "eps_scf": "1.0E-6",
+      "max_scf": 100,
+      "added_mos": 20,
+      "smear": true,
+      "smear_method": "FERMI_DIRAC",
+      "electronic_temperature_K": "300",
+      "xc_block": "PBEsol",
+      "vdw_type": "DFTD3(BJ)",
+      "reference_functional": "PBEsol",
+      "box_A": [
+        [
+          "30.0",
+          "30.0",
+          "30.0"
+        ]
+      ],
+      "periodic": "NONE",
+      "psolver": "ANALYTIC",
+      "basis_files": [
+        "BASIS_MOLOPT",
+        "BASIS_MOLOPT_UCL"
+      ],
+      "kinds": {
+        "C": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q4"
+        },
+        "F": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q7"
+        },
+        "H": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q1"
+        },
+        "N": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q5"
+        },
+        "O": {
+          "basis": "TZV2P-MOLOPT-GTH",
+          "potential": "GTH-PBE-q6"
+        }
+      },
+      "n_coord_atoms": 46
+    }
+  ],
+  "consistency_checks": [
+    {
+      "scope": "t1",
+      "setting": "xc_block",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "upa",
+      "setting": "xc_block",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "complex",
+      "setting": "xc_block",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "t1",
+      "setting": "vdw_type",
+      "consistent": true,
+      "values": "DFTD3(BJ)"
+    },
+    {
+      "scope": "upa",
+      "setting": "vdw_type",
+      "consistent": true,
+      "values": "DFTD3(BJ)"
+    },
+    {
+      "scope": "complex",
+      "setting": "vdw_type",
+      "consistent": true,
+      "values": "DFTD3(BJ)"
+    },
+    {
+      "scope": "t1",
+      "setting": "reference_functional",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "upa",
+      "setting": "reference_functional",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "complex",
+      "setting": "reference_functional",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "t1",
+      "setting": "cutoff_Ry",
+      "consistent": true,
+      "values": "250.0"
+    },
+    {
+      "scope": "upa",
+      "setting": "cutoff_Ry",
+      "consistent": true,
+      "values": "250.0"
+    },
+    {
+      "scope": "complex",
+      "setting": "cutoff_Ry",
+      "consistent": true,
+      "values": "250.0"
+    },
+    {
+      "scope": "t1",
+      "setting": "rel_cutoff_Ry",
+      "consistent": true,
+      "values": "80.0"
+    },
+    {
+      "scope": "upa",
+      "setting": "rel_cutoff_Ry",
+      "consistent": true,
+      "values": "80.0"
+    },
+    {
+      "scope": "complex",
+      "setting": "rel_cutoff_Ry",
+      "consistent": true,
+      "values": "80.0"
+    },
+    {
+      "scope": "t1",
+      "setting": "eps_scf",
+      "consistent": true,
+      "values": "1.0E-6"
+    },
+    {
+      "scope": "upa",
+      "setting": "eps_scf",
+      "consistent": true,
+      "values": "1.0E-6"
+    },
+    {
+      "scope": "complex",
+      "setting": "eps_scf",
+      "consistent": true,
+      "values": "1.0E-6"
+    },
+    {
+      "scope": "t1",
+      "setting": "max_scf",
+      "consistent": true,
+      "values": "100"
+    },
+    {
+      "scope": "upa",
+      "setting": "max_scf",
+      "consistent": true,
+      "values": "100"
+    },
+    {
+      "scope": "complex",
+      "setting": "max_scf",
+      "consistent": true,
+      "values": "100"
+    },
+    {
+      "scope": "t1",
+      "setting": "smear",
+      "consistent": true,
+      "values": "True"
+    },
+    {
+      "scope": "upa",
+      "setting": "smear",
+      "consistent": true,
+      "values": "True"
+    },
+    {
+      "scope": "complex",
+      "setting": "smear",
+      "consistent": true,
+      "values": "True"
+    },
+    {
+      "scope": "t1",
+      "setting": "smear_method",
+      "consistent": true,
+      "values": "FERMI_DIRAC"
+    },
+    {
+      "scope": "upa",
+      "setting": "smear_method",
+      "consistent": true,
+      "values": "FERMI_DIRAC"
+    },
+    {
+      "scope": "complex",
+      "setting": "smear_method",
+      "consistent": true,
+      "values": "FERMI_DIRAC"
+    },
+    {
+      "scope": "t1",
+      "setting": "electronic_temperature_K",
+      "consistent": true,
+      "values": "300"
+    },
+    {
+      "scope": "upa",
+      "setting": "electronic_temperature_K",
+      "consistent": true,
+      "values": "300"
+    },
+    {
+      "scope": "complex",
+      "setting": "electronic_temperature_K",
+      "consistent": true,
+      "values": "300"
+    },
+    {
+      "scope": "t1",
+      "setting": "periodic",
+      "consistent": true,
+      "values": "NONE"
+    },
+    {
+      "scope": "upa",
+      "setting": "periodic",
+      "consistent": true,
+      "values": "NONE"
+    },
+    {
+      "scope": "complex",
+      "setting": "periodic",
+      "consistent": true,
+      "values": "NONE"
+    },
+    {
+      "scope": "t1",
+      "setting": "psolver",
+      "consistent": true,
+      "values": "ANALYTIC"
+    },
+    {
+      "scope": "upa",
+      "setting": "psolver",
+      "consistent": true,
+      "values": "ANALYTIC"
+    },
+    {
+      "scope": "complex",
+      "setting": "psolver",
+      "consistent": true,
+      "values": "ANALYTIC"
+    },
+    {
+      "scope": "t1",
+      "setting": "ngrids",
+      "consistent": true,
+      "values": "4"
+    },
+    {
+      "scope": "upa",
+      "setting": "ngrids",
+      "consistent": true,
+      "values": "4"
+    },
+    {
+      "scope": "complex",
+      "setting": "ngrids",
+      "consistent": true,
+      "values": "4"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "xc_block",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "vdw_type",
+      "consistent": true,
+      "values": "DFTD3(BJ)"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "reference_functional",
+      "consistent": true,
+      "values": "PBEsol"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "cutoff_Ry",
+      "consistent": true,
+      "values": "250.0"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "rel_cutoff_Ry",
+      "consistent": true,
+      "values": "80.0"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "eps_scf",
+      "consistent": true,
+      "values": "1.0E-6"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "max_scf",
+      "consistent": true,
+      "values": "100"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "smear",
+      "consistent": true,
+      "values": "True"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "smear_method",
+      "consistent": true,
+      "values": "FERMI_DIRAC"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "electronic_temperature_K",
+      "consistent": true,
+      "values": "300"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "periodic",
+      "consistent": true,
+      "values": "NONE"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "psolver",
+      "consistent": true,
+      "values": "ANALYTIC"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "box_A",
+      "consistent": false,
+      "values": "(\"('30.0', '30.0', '30.0')\",) | (\"('40.0', '40.0', '40.0')\",) | (\"('45.0', '45.0', '45.0')\",)"
+    },
+    {
+      "scope": "interaction_set",
+      "setting": "basis_files",
+      "consistent": true,
+      "values": "('BASIS_MOLOPT', 'BASIS_MOLOPT_UCL')"
+    }
+  ],
+  "charge_bookkeeping": [
+    {
+      "complex": "complex_neutral_single_point.inp",
+      "host": "t1_single_point.inp",
+      "guest": "upa_neutral_energy.inp",
+      "complex_charge": 0,
+      "host_charge": 0,
+      "guest_charge": 0,
+      "expected_complex_charge": 0,
+      "sum_ok": true,
+      "multiplicities": "1/1/1"
+    },
+    {
+      "complex": "complex_n9plus_single_point.inp",
+      "host": "t1_single_point.inp",
+      "guest": "upa_n9plus_energy.inp",
+      "complex_charge": 1,
+      "host_charge": 0,
+      "guest_charge": 1,
+      "expected_complex_charge": 1,
+      "sum_ok": true,
+      "multiplicities": "1/1/1"
+    }
+  ],
+  "unverified": [
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/complex_n9plus_single_point.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/complex_neutral_single_point.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_frequency.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_geo_opt_stage1_h_only.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/t1_single_point.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_n9plus_energy.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_neutral_energy.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    },
+    {
+      "file": "04_MOF_MCOF/Phase16_DFT/upa_neutral_geo_opt.inp",
+      "basis_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "potential_file_contents": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "dftd3_dat_pbesol_parameters": "NOT_VERIFIABLE_WITHOUT_CP2K_DATA",
+      "runtime_execution": "NOT_EXECUTED"
+    }
+  ],
+  "findings": [
+    {
+      "item": "XC",
+      "status": "PBEsol_EXPLICIT",
+      "note": "PBE + PARAMETRIZATION PBEsol in all production templates; Phase 16 reproduced PBEsol bit-for-bit on water."
+    },
+    {
+      "item": "D3",
+      "status": "DFTD3(BJ)_REQUESTED",
+      "note": "Templates request DFTD3(BJ). Phase 15 actually ran DFTD3 (zero damping); the dftd3.dat entry for PBEsol cannot be inspected here."
+    },
+    {
+      "item": "smearing",
+      "status": "REVIEW_REQUIRED",
+      "note": "Templates use SMEAR ON + FERMI_DIRAC 300 K + ADDED_MOS 20. For a closed-shell d0 Zr(IV) cluster and a closed-shell UPA this may give fractional occupations. Run OFF first; if ON, report occupations and electronic entropy, and keep host/guest/complex identical."
+    },
+    {
+      "item": "cutoff",
+      "status": "NOT_CONVERGED",
+      "note": "250 Ry is a template start, not a converged value. E_int convergence must be tested, not just total energy."
+    },
+    {
+      "item": "BSSE",
+      "status": "NOT_IMPLEMENTED",
+      "note": "CP2K 2026.2 counterpoise feasibility untested; TZVP/TZV2P sensitivity required if ghost-basis counterpoise is unavailable."
+    },
+    {
+      "item": "charge",
+      "status": "BOOKKEEPING_CONSISTENT",
+      "note": "Neutral complex 0 = 0 + 0; N9+ complex +1 = 0 + (+1). No counter-ion is added to the finite cluster."
+    }
+  ],
+  "boundary": "Static audit only. No SCF, no optimisation, no frequency, no BSSE, no E_int."
+}

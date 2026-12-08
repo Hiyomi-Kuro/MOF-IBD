@@ -1,0 +1,60 @@
+{
+  "status": "QM_REFERENCE_PENDING",
+  "cross_forcefield_gate": "NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD",
+  "evidence_type": "MM_PAIR_SUM_ON_PRELIMINARY_POSE",
+  "n_poses": 53,
+  "n_pairs_detail": 4378,
+  "mof_charge_model": {
+    "type": "per-type charges transcribed from Pan 2025 Table S1",
+    "host_net_charge_raw_T1": 0.088104,
+    "host_net_charge_raw_BTC": 0.793474,
+    "neutralised_variant": "uniform subtraction of net/n (sensitivity only)",
+    "boundary": "NOT a per-atom CM5 set; net charge is not zero as-is."
+  },
+  "guest_charge_models": {
+    "original": "Phase 15 AM1-BCC (mol2)",
+    "normalized": "original + residual_per_atom (post-processing, not raw AM1-BCC)"
+  },
+  "mixing_rules": {
+    "LB": "sigma arithmetic mean, epsilon geometric mean",
+    "alternative": "sigma geometric mean, epsilon arithmetic mean"
+  },
+  "rank_correlations": {
+    "E_total_LB_raw_vs_E_total_alt_norm": {
+      "spearman_rho": 0.9956,
+      "p_value": 0.0
+    },
+    "E_Coul_raw_vs_E_Coul_norm": {
+      "spearman_rho": 0.9995,
+      "p_value": 0.0
+    },
+    "E_LJ_LB_vs_E_LJ_alt": {
+      "spearman_rho": 0.9931,
+      "p_value": 0.0
+    }
+  },
+  "by_state": {
+    "neutral": {
+      "n_poses": 16,
+      "E_LJ_LB_mean": 42.0599,
+      "E_Coul_raw_mean": 45.5398,
+      "E_total_LB_raw_mean": 87.5997,
+      "electrostatic_fraction_mean": 0.7684
+    },
+    "N9_plus": {
+      "n_poses": 37,
+      "E_LJ_LB_mean": 330.4282,
+      "E_Coul_raw_mean": 11.2596,
+      "E_total_LB_raw_mean": 341.6877,
+      "electrostatic_fraction_mean": 0.5394
+    }
+  },
+  "key_contact_note": "Carbonyl O and amide N-H contacts are dominated by electrostatics; the H-bond donor H cross epsilon is highly mixing-rule sensitive (Phase 16: 2.4x).",
+  "not_claimed": [
+    "validated cross force field",
+    "adsorption/binding free energy",
+    "production Zr-N or Zr-O parameters",
+    "water-phase behaviour"
+  ],
+  "boundary": "Preliminary poses only; no QM reference; no geometry optimisation; no periodicity, water, ions or entropy. The numbers are a sensitivity table, not a physical binding energy."
+}

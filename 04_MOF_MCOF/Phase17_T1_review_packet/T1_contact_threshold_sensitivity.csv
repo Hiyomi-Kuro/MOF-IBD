@@ -1,0 +1,449 @@
+﻿model,scheme,atom_i,elem_i,atom_j,elem_j,distance_A,vdw_sum_A,ratio,severe,moderate,zr_contact_absolute_only,radius_source
+v3,phase16_alvarez_1p75,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,48,H,3.6759,2.4,1.5316,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,60,H,3.6954,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,48,H,60,H,3.9803,2.4,1.6584,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,67,H,75,H,3.692,2.4,1.5383,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,67,H,83,H,3.6671,2.4,1.5279,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,phase16_alvarez_1p75,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+v3,zr_2p00_pyykko_style,6,O,21,H,3.9242,2.72,1.4427,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,6,O,41,H,3.9141,2.72,1.439,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,19,C,2.6849,2.9,0.9258,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,21,H,3.5473,2.4,1.4781,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,39,C,2.6732,2.9,0.9218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,41,H,3.5313,2.4,1.4714,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,64,C,2.7127,2.9,0.9354,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,7,H,66,C,4.0185,2.9,1.3857,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,8,O,21,H,4.1711,2.72,1.5335,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,8,O,37,H,4.1653,2.72,1.5314,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,9,O,25,H,4.1727,2.72,1.5341,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,9,O,41,H,4.1773,2.72,1.5358,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,10,O,45,C,4.1098,3.22,1.2763,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,10,O,52,C,4.1204,3.22,1.2796,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,10,O,59,C,4.1073,3.22,1.2756,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,43,C,2.5459,2.9,0.8779,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,45,C,3.5638,2.9,1.2289,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,47,H,3.7187,2.4,1.5495,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,48,H,3.6759,2.4,1.5316,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,50,C,2.5599,2.9,0.8827,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,52,C,3.5835,2.9,1.2357,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,53,H,3.7397,2.4,1.5582,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,55,H,3.6967,2.4,1.5403,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,57,C,2.5465,2.9,0.8781,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,59,C,3.5613,2.9,1.228,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,60,H,3.6954,2.4,1.5398,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,11,H,61,H,3.6916,2.4,1.5382,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,12,O,25,H,3.92,2.72,1.4412,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,12,O,33,H,3.9225,2.72,1.4421,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,23,C,2.6807,2.9,0.9244,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,25,H,3.5419,2.4,1.4758,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,31,C,2.6875,2.9,0.9267,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,33,H,3.5488,2.4,1.4787,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,78,C,2.7083,2.9,0.9339,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,13,H,80,C,4.0145,2.9,1.3843,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,14,O,29,H,4.1675,2.72,1.5322,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,14,O,33,H,4.1731,2.72,1.5342,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,15,O,29,H,3.9251,2.72,1.443,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,15,O,37,H,3.9279,2.72,1.4441,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,27,C,2.6863,2.9,0.9263,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,29,H,3.5489,2.4,1.4787,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,35,C,2.6877,2.9,0.9268,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,37,H,3.5516,2.4,1.4798,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,71,C,2.6962,2.9,0.9297,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,16,H,73,C,3.9986,2.9,1.3788,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,44,O,60,H,4.183,2.72,1.5379,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,47,H,53,H,4.1025,2.4,1.7094,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,48,H,56,O,4.182,2.72,1.5375,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,48,H,60,H,3.9803,2.4,1.6584,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,55,H,61,H,4.0427,2.4,1.6845,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,64,C,71,C,4.15,3.4,1.2206,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,64,C,78,C,4.1404,3.4,1.2178,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,67,H,75,H,3.692,2.4,1.5383,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,67,H,83,H,3.6671,2.4,1.5279,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,71,C,78,C,4.154,3.4,1.2218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p00_pyykko_style,75,H,83,H,3.6522,2.4,1.5218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+v3,zr_2p10_upper_bound,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,48,H,3.6759,2.4,1.5316,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,60,H,3.6954,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,48,H,60,H,3.9803,2.4,1.6584,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,67,H,75,H,3.692,2.4,1.5383,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,67,H,83,H,3.6671,2.4,1.5279,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,zr_2p10_upper_bound,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+v3,no_zr_vdw,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,48,H,3.6759,2.4,1.5316,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,60,H,3.6954,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,48,H,60,H,3.9803,2.4,1.6584,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,67,H,75,H,3.692,2.4,1.5383,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,67,H,83,H,3.6671,2.4,1.5279,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+v3,no_zr_vdw,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,phase16_alvarez_1p75,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,48,H,3.676,2.4,1.5317,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,60,H,3.6955,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,48,H,60,H,3.9803,2.4,1.6585,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,67,H,75,H,3.6921,2.4,1.5384,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,67,H,83,H,3.6671,2.4,1.528,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,phase16_alvarez_1p75,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.
+phase17_joint,zr_2p00_pyykko_style,6,O,21,H,3.9242,2.72,1.4427,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,6,O,41,H,3.9141,2.72,1.439,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,19,C,2.6849,2.9,0.9258,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,21,H,3.5473,2.4,1.4781,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,39,C,2.6732,2.9,0.9218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,41,H,3.5313,2.4,1.4714,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,64,C,2.7127,2.9,0.9354,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,7,H,66,C,4.0185,2.9,1.3857,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,8,O,21,H,4.1711,2.72,1.5335,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,8,O,37,H,4.1653,2.72,1.5314,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,9,O,25,H,4.1727,2.72,1.5341,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,9,O,41,H,4.1773,2.72,1.5358,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,10,O,45,C,4.1098,3.22,1.2763,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,10,O,52,C,4.1204,3.22,1.2796,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,10,O,59,C,4.1073,3.22,1.2756,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,43,C,2.5459,2.9,0.8779,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,45,C,3.5638,2.9,1.2289,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,47,H,3.7187,2.4,1.5495,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,48,H,3.676,2.4,1.5317,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,50,C,2.5599,2.9,0.8827,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,52,C,3.5835,2.9,1.2357,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,53,H,3.7397,2.4,1.5582,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,55,H,3.6967,2.4,1.5403,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,57,C,2.5465,2.9,0.8781,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,59,C,3.5613,2.9,1.228,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,60,H,3.6955,2.4,1.5398,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,11,H,61,H,3.6916,2.4,1.5382,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,12,O,25,H,3.92,2.72,1.4412,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,12,O,33,H,3.9225,2.72,1.4421,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,23,C,2.6807,2.9,0.9244,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,25,H,3.5419,2.4,1.4758,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,31,C,2.6875,2.9,0.9267,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,33,H,3.5488,2.4,1.4787,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,78,C,2.7083,2.9,0.9339,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,13,H,80,C,4.0145,2.9,1.3843,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,14,O,29,H,4.1675,2.72,1.5322,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,14,O,33,H,4.1731,2.72,1.5342,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,15,O,29,H,3.9251,2.72,1.443,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,15,O,37,H,3.9279,2.72,1.4441,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,27,C,2.6863,2.9,0.9263,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,29,H,3.5489,2.4,1.4787,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,35,C,2.6877,2.9,0.9268,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,37,H,3.5516,2.4,1.4798,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,71,C,2.6962,2.9,0.9297,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,16,H,73,C,3.9986,2.9,1.3788,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,44,O,60,H,4.183,2.72,1.5379,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,47,H,53,H,4.1025,2.4,1.7094,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,48,H,56,O,4.182,2.72,1.5375,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,48,H,60,H,3.9803,2.4,1.6585,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,55,H,61,H,4.0427,2.4,1.6845,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,64,C,71,C,4.15,3.4,1.2206,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,64,C,78,C,4.1404,3.4,1.2178,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,67,H,75,H,3.6921,2.4,1.5384,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,67,H,83,H,3.6671,2.4,1.528,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,71,C,78,C,4.154,3.4,1.2218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p00_pyykko_style,75,H,83,H,3.6522,2.4,1.5218,False,False,False,"Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+phase17_joint,zr_2p10_upper_bound,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,48,H,3.676,2.4,1.5317,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,60,H,3.6955,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,48,H,60,H,3.9803,2.4,1.6585,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,67,H,75,H,3.6921,2.4,1.5384,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,67,H,83,H,3.6671,2.4,1.528,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,zr_2p10_upper_bound,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.
+phase17_joint,no_zr_vdw,6,O,21,H,3.9242,2.72,1.4427,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,6,O,41,H,3.9141,2.72,1.439,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,19,C,2.6849,2.9,0.9258,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,21,H,3.5473,2.4,1.4781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,39,C,2.6732,2.9,0.9218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,41,H,3.5313,2.4,1.4714,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,64,C,2.7127,2.9,0.9354,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,7,H,66,C,4.0185,2.9,1.3857,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,8,O,21,H,4.1711,2.72,1.5335,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,8,O,37,H,4.1653,2.72,1.5314,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,9,O,25,H,4.1727,2.72,1.5341,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,9,O,41,H,4.1773,2.72,1.5358,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,10,O,45,C,4.1098,3.22,1.2763,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,10,O,52,C,4.1204,3.22,1.2796,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,10,O,59,C,4.1073,3.22,1.2756,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,43,C,2.5459,2.9,0.8779,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,45,C,3.5638,2.9,1.2289,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,47,H,3.7187,2.4,1.5495,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,48,H,3.676,2.4,1.5317,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,50,C,2.5599,2.9,0.8827,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,52,C,3.5835,2.9,1.2357,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,53,H,3.7397,2.4,1.5582,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,55,H,3.6967,2.4,1.5403,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,57,C,2.5465,2.9,0.8781,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,59,C,3.5613,2.9,1.228,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,60,H,3.6955,2.4,1.5398,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,11,H,61,H,3.6916,2.4,1.5382,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,12,O,25,H,3.92,2.72,1.4412,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,12,O,33,H,3.9225,2.72,1.4421,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,23,C,2.6807,2.9,0.9244,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,25,H,3.5419,2.4,1.4758,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,31,C,2.6875,2.9,0.9267,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,33,H,3.5488,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,78,C,2.7083,2.9,0.9339,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,13,H,80,C,4.0145,2.9,1.3843,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,14,O,29,H,4.1675,2.72,1.5322,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,14,O,33,H,4.1731,2.72,1.5342,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,15,O,29,H,3.9251,2.72,1.443,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,15,O,37,H,3.9279,2.72,1.4441,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,27,C,2.6863,2.9,0.9263,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,29,H,3.5489,2.4,1.4787,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,35,C,2.6877,2.9,0.9268,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,37,H,3.5516,2.4,1.4798,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,71,C,2.6962,2.9,0.9297,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,16,H,73,C,3.9986,2.9,1.3788,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,44,O,60,H,4.183,2.72,1.5379,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,47,H,53,H,4.1025,2.4,1.7094,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,48,H,56,O,4.182,2.72,1.5375,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,48,H,60,H,3.9803,2.4,1.6585,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,55,H,61,H,4.0427,2.4,1.6845,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,64,C,71,C,4.15,3.4,1.2206,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,64,C,78,C,4.1404,3.4,1.2178,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,67,H,75,H,3.6921,2.4,1.5384,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,67,H,83,H,3.6671,2.4,1.528,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,71,C,78,C,4.154,3.4,1.2218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.
+phase17_joint,no_zr_vdw,75,H,83,H,3.6522,2.4,1.5218,False,False,False,Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry.

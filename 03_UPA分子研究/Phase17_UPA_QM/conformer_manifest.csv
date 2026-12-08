@@ -1,0 +1,11 @@
+﻿state,conformer,title,mmff94s_energy_kcal_per_mol,n_atoms,charge,multiplicity,coord_sha256,sp_input,opt_input
+neutral,1,UPA_neutral_cluster1_E9.0505,9.0505,46,0,1,3658d786de5ec00518f608bbb68da003113aa631d0e73f558d789aec4ed02d84,inputs/upa_neutral_c1_sp.inp,inputs/upa_neutral_c1_opt.inp
+neutral,2,UPA_neutral_cluster11_E9.0505,9.0505,46,0,1,b81f870a7fa0d3f99de3b390c0a5e0b71c9fb2375456be106e3f86e95fb07d6d,inputs/upa_neutral_c2_sp.inp,inputs/upa_neutral_c2_opt.inp
+neutral,3,UPA_neutral_cluster13_E9.0505,9.0505,46,0,1,279d130802cc5ef5563f3aa005841fcacb64feb06d518be7331b42db458e3a79,inputs/upa_neutral_c3_sp.inp,inputs/upa_neutral_c3_opt.inp
+neutral,4,UPA_neutral_cluster24_E9.0505,9.0505,46,0,1,d62ece3211f56e829573d9d6f84669820a614d708fa69a34092423dee6bc4eb5,inputs/upa_neutral_c4_sp.inp,inputs/upa_neutral_c4_opt.inp
+neutral,5,UPA_neutral_cluster25_E9.0505,9.0505,46,0,1,f23a7db75ad21a0fe5506fb390b1b2ed0f0cda6d215b2378194fdf3d7e266016,inputs/upa_neutral_c5_sp.inp,inputs/upa_neutral_c5_opt.inp
+N9_plus,1,UPA_N9_plus_cluster5_E64.3581,64.3581,47,1,1,8d2d64ad9198a5e22276bfe20ee56b59d3f8c6aee0ae8507b9ed92399780eb26,inputs/upa_n9_plus_c1_sp.inp,inputs/upa_n9_plus_c1_opt.inp
+N9_plus,2,UPA_N9_plus_cluster9_E64.3581,64.3581,47,1,1,6224cc4d7413da2e9c25109caacbf1934d7ef1cede05f6161984f0ee04f9f4ce,inputs/upa_n9_plus_c2_sp.inp,inputs/upa_n9_plus_c2_opt.inp
+N9_plus,3,UPA_N9_plus_cluster16_E64.3581,64.3581,47,1,1,e6b52d2379f7c5527aab9401c7ff09045c370bcec3e43380fc3f93a8f7b0bfc3,inputs/upa_n9_plus_c3_sp.inp,inputs/upa_n9_plus_c3_opt.inp
+N9_plus,4,UPA_N9_plus_cluster17_E64.3581,64.3581,47,1,1,844d0c0c1716b9c405b397a15aa9ff191ed9c21c36d3cf361b37f36e2c741b23,inputs/upa_n9_plus_c4_sp.inp,inputs/upa_n9_plus_c4_opt.inp
+N9_plus,5,UPA_N9_plus_cluster3_E64.3581,64.3581,47,1,1,c087f590f1f08caa0f9909e878526411ced55836ffd27256f42ef97d2af6d1be,inputs/upa_n9_plus_c5_sp.inp,inputs/upa_n9_plus_c5_opt.inp

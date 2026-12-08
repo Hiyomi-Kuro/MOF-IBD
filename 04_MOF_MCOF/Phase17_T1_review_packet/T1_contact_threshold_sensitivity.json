@@ -1,0 +1,200 @@
+{
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "thresholds": {
+    "severe": 0.75,
+    "moderate": 0.85,
+    "interpretation": "Practical screening ratios for short non-bonded contacts. They are NOT a universal chemical law and do not by themselves prove a steric clash."
+  },
+  "radius_sources": {
+    "phase16_alvarez_1p75": "Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value.",
+    "zr_2p00_pyykko_style": "Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value.",
+    "zr_2p10_upper_bound": "Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity.",
+    "no_zr_vdw": "Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry."
+  },
+  "zr_radius_boundary": "Zr has no Bondi vdW radius. Values ~1.75-2.10 A are screening choices, not a measured Zr vdW radius. The 48 Zr-O contacts are coordination bonds and are judged chemically, not by vdW overlap.",
+  "schemes": {
+    "v3": {
+      "phase16_alvarez_1p75": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "v3",
+          "scheme": "phase16_alvarez_1p75",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value."
+        }
+      },
+      "zr_2p00_pyykko_style": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "v3",
+          "scheme": "zr_2p00_pyykko_style",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+        }
+      },
+      "zr_2p10_upper_bound": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "v3",
+          "scheme": "zr_2p10_upper_bound",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity."
+        }
+      },
+      "no_zr_vdw": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "v3",
+          "scheme": "no_zr_vdw",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry."
+        }
+      }
+    },
+    "phase17_joint": {
+      "phase16_alvarez_1p75": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "phase17_joint",
+          "scheme": "phase16_alvarez_1p75",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 1.75 A is the Phase 16 working transition-metal value. Not a Bondi value."
+        }
+      },
+      "zr_2p00_pyykko_style": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "phase17_joint",
+          "scheme": "zr_2p00_pyykko_style",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 2.00 A, a common Pyykko-style transition-metal tabulation. Approximate screening value."
+        }
+      },
+      "zr_2p10_upper_bound": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "phase17_joint",
+          "scheme": "zr_2p10_upper_bound",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr 2.10 A upper-bound screening value to test Zr-radius sensitivity."
+        }
+      },
+      "no_zr_vdw": {
+        "n_contacts_le_4p2A": 56,
+        "n_severe_lt_0p75": 0,
+        "n_moderate_lt_0p85": 0,
+        "n_zr_contacts_absolute_only": 0,
+        "worst_ratio": 0.8779,
+        "worst": {
+          "atom_i": 11,
+          "elem_i": "H",
+          "atom_j": 43,
+          "elem_j": "C",
+          "distance_A": 2.5459,
+          "vdw_sum_A": 2.9,
+          "ratio": 0.8779,
+          "severe": false,
+          "moderate": false,
+          "zr_contact_absolute_only": false,
+          "model": "phase17_joint",
+          "scheme": "no_zr_vdw",
+          "radius_source": "Bondi 1964 for H/C/N/O/F; Zr excluded from the vdW ratio. Zr contacts are judged by absolute distance and coordination chemistry."
+        }
+      }
+    }
+  },
+  "n_contacts_with_scheme_dependent_classification": 0,
+  "scheme_dependent_contacts": [],
+  "boundary": "Only the T1_acetate node cluster is tested. This does not audit the periodic MOF-808 pore or any host-guest contact."
+}

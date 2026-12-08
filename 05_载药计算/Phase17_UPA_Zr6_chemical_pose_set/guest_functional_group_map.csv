@@ -1,0 +1,3 @@
+﻿state,carbonyl_O,amide_N,amide_H,N9,N9_H,N17,N17_H,pyrrole_N,aromatic_6ring,protonation_state
+neutral,O1,N2,H9,N3,,N4,,N5,C12;C13;N4;C14;C17;N6,neutral
+N9_plus,O1,N2,H9,N3,H16,N4,,N5,C12;C13;N4;C14;C17;N6,N9_plus

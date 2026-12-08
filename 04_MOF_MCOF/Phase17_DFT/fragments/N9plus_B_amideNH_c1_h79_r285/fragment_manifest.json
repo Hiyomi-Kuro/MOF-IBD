@@ -1,0 +1,33 @@
+{
+  "name": "N9plus_B_amideNH_c1_h79_r285",
+  "source_pose": "05_载药计算/Phase17_UPA_Zr6_chemical_pose_set/poses/N9_plus_B_amideNH_to_carboxylateO_c1_h79_r285.xyz",
+  "box_A": 45.0,
+  "host_atoms": 84,
+  "guest_atoms": 47,
+  "complex_charge": 1,
+  "host_charge": 0,
+  "guest_charge": 1,
+  "charge_bookkeeping_ok": true,
+  "files": {
+    "complex": {
+      "path": "04_MOF_MCOF/Phase17_DFT/fragments/N9plus_B_amideNH_c1_h79_r285/complex.inp",
+      "n_atoms": 131,
+      "charge": 1,
+      "sha256": "f3c6fd90a28a7e31ee1741667b377d1b1d8f7388b22fe3b1fa3551a1ce6f3764"
+    },
+    "host": {
+      "path": "04_MOF_MCOF/Phase17_DFT/fragments/N9plus_B_amideNH_c1_h79_r285/host.inp",
+      "n_atoms": 84,
+      "charge": 0,
+      "sha256": "fc1034ac48c4deb6c057372025ee2d50563dae28ab840cd82fd21a6d9af688e1"
+    },
+    "guest": {
+      "path": "04_MOF_MCOF/Phase17_DFT/fragments/N9plus_B_amideNH_c1_h79_r285/guest.inp",
+      "n_atoms": 47,
+      "charge": 1,
+      "sha256": "6ad935fa9ecdd868d2180f37f9d20a6322d662e4d9e6166b0f8d4d79175b4520"
+    }
+  },
+  "status": "NOT_EXECUTED",
+  "boundary": "Inputs only; no CP2K run, no E_int."
+}

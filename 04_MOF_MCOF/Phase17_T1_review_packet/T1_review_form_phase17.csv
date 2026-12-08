@@ -1,0 +1,11 @@
+﻿item,question,options,reviewer_decision,reviewer_comment,reviewer_name,reviewer_date,reviewer_signature,review_scope,conditions
+methyl_h_geometry,"Are the 18 acetate methyl H geometries (109.47 deg, C-H 1.09 A) acceptable?",ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+joint_scan_final_structure,Is the Phase 17 joint-audited candidate (identical to v3) acceptable as the static T1 geometry?,ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+zr_coordination_and_composition,"Are 6 x 8-coordinate Zr(IV), 4 mu3-O, 4 mu3-OH, 6 formate and 6 acetate caps acceptable?",ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+carboxylate_connectivity,Are the 12 bridging carboxylates (mu-eta1:eta1) and the explicit bond graph acceptable?,ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+zr4_oxidation_state,Is the Zr(IV) formal oxidation-state assignment acceptable?,ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+closed_shell_singlet,"Is the closed-shell singlet (charge 0, multiplicity 1) assumption acceptable?",ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+acetate_cap_reasonableness,Is the acetate cap a reasonable local stand-in for the truncated BTC arm?,ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+btc_edge_cap_assumption,Are the two COOH caps of the BTC-edge model acceptable for the intended local question?,ACCEPT / REJECT / NEEDS_CHANGE,PENDING,,,,,,
+applicable_questions,For which questions may this model be used (local node only / aromatic contacts / neither)?,LOCAL_NODE_ONLY / LOCAL_NODE_AND_BTC_CONTACT / NEITHER,PENDING,,,,,,
+permission_for_local_qm,"Is local QM host-guest interaction calculation on this model authorised, and within what scope?",AUTHORISE / AUTHORISE_WITH_CONDITIONS / DO_NOT_AUTHORISE,PENDING,,,,,,
