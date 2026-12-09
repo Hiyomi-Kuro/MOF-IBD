@@ -1,0 +1,30 @@
+
+ Possible matches for unknown keyword 
+
+ ATOMS
+
+   keyword TARGET in section %__ROOT__%MOTION%CONSTRAINT%COLLECTIVE score:  105
+   keyword COLVAR in section %__ROOT__%MOTION%CONSTRAINT%COLLECTIVE score:  104
+   keyword MOLNAME in section %__ROOT__%MOTION%CONSTRAINT%COLLECTIVE score:  104
+   keyword SEGNAME in section %__ROOT__%MOTION%CONSTRAINT%COLLECTIVE score:  104
+   keyword MOLECULE in section %__ROOT__%MOTION%CONSTRAINT%COLLECTIVE score:  102
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/          found an unknown keyword ATOMS in section COLLECTIVE        *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                               input/input_parsing.F:253 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            5 section_vals_parse
+            4 section_vals_parse
+            3 section_vals_parse
+            2 section_vals_parse
+            1 read_input

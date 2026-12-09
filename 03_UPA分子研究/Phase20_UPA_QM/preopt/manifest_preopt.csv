@@ -1,0 +1,2 @@
+case,state,charge,multiplicity,run_type,cutoff_Ry,box_A,psolver,basis,functional,max_iter,max_force,input,input_sha256,source_trajectory,source_trajectory_sha256,n_atoms,translation_A
+preopt_250,neutral,0,1,GEO_OPT,250.0,30.0,ANALYTIC,TZV2P-MOLOPT-GTH,PBEsol-D3(BJ),8,0.00045,03_UPA分子研究/Phase20_UPA_QM/preopt/upa_neutral_c1_preopt250.inp,c8f294bd859cd440a6963a4dc61d5a5d20f2d0d2bf6f1c9a9f078ffa6591f5cc,03_UPA分子研究/Phase19_UPA_QM/geo_opt/phase19_upa_neutral_c1_geo_opt-pos-1.xyz,5c621612bd54e228f46153fa76f6b9c1de51145db5a0ceb60877e343094fd0f8,46,0.000000 0.000000 0.000000

@@ -1,0 +1,29 @@
+
+ Possible matches for unknown subsection 
+
+ COLLECTIVE_VARIABLES
+
+   subsection COLLECTIVE in section %__ROOT__%MOTION%CONSTRAINT score:  100
+   keyword ROLL_TOLERANCE in section %__ROOT__%MOTION%CONSTRAINT score:  98
+   keyword SHAKE_TOLERANCE in section %__ROOT__%MOTION%CONSTRAINT score:  96
+   subsection COLVAR_RESTART in section %__ROOT__%MOTION%CONSTRAINT score:  96
+   keyword ROLL_TOL in section %__ROOT__%MOTION%CONSTRAINT score:  95
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/      unknown subsection COLLECTIVE_VARIABLES of section CONSTRAINT   *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                               input/input_parsing.F:192 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            4 section_vals_parse
+            3 section_vals_parse
+            2 section_vals_parse
+            1 read_input

@@ -1,0 +1,2 @@
+case,state,charge,multiplicity,run_type,cutoff_Ry,box_A,psolver,basis,functional,input,input_sha256,source_trajectory,source_trajectory_sha256,n_atoms,translation_A
+feasibility_ef250,neutral,0,1,ENERGY_FORCE,250.0,30.0,ANALYTIC,TZV2P-MOLOPT-GTH,PBEsol-D3(BJ),03_UPA分子研究/Phase20_UPA_QM/feasibility/upa_neutral_c1_ef250.inp,5c20e7492970745f58f09aa8813334f933685fc876c77390bcf3f8993884af5d,03_UPA分子研究/Phase19_UPA_QM/geo_opt/phase19_upa_neutral_c1_geo_opt-pos-1.xyz,5c621612bd54e228f46153fa76f6b9c1de51145db5a0ceb60877e343094fd0f8,46,0.000000 0.000000 0.000000

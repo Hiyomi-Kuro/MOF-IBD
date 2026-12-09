@@ -12,7 +12,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "07_绉戠爺浠ｇ爜" / "scripts"))
+sys.path.insert(0, str(ROOT / "07_科研代码" / "scripts"))
 
 import phase19_collect_cp2k as collector  # noqa: E402
 

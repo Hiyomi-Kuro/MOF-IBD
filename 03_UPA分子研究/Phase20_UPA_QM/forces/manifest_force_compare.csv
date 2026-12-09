@@ -1,0 +1,3 @@
+case,state,run_type,cutoff_Ry,box_A,psolver,basis,functional,charge,multiplicity,n_atoms,input,input_sha256,source_trajectory_sha256,translation_A
+force_compare,neutral,ENERGY_FORCE,250.0,30.0,ANALYTIC,TZV2P-MOLOPT-GTH,PBEsol-D3(BJ),0,1,46,03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force250.inp,61832f9148328e881f46ca302245deca8e6e7a318381b83861b1e47a27209e0a,5c621612bd54e228f46153fa76f6b9c1de51145db5a0ceb60877e343094fd0f8,0.000000 0.000000 0.000000
+force_compare,neutral,ENERGY_FORCE,300.0,30.0,ANALYTIC,TZV2P-MOLOPT-GTH,PBEsol-D3(BJ),0,1,46,03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force300.inp,df33fd4b4f02c7b107b572e3c0f1d662b028009f489e4f446b94c81d170aff04,5c621612bd54e228f46153fa76f6b9c1de51145db5a0ceb60877e343094fd0f8,0.000000 0.000000 0.000000

@@ -40,7 +40,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 19**（`Phase19_执行报告.md`）；Phase 18 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 20**（`Phase20_执行报告.md`）；Phase 19 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -69,11 +69,24 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **206 项测试（205 通过、1 跳过；Phase 19 新增 54 项解析器/输入/improper 测试）**；Phase 14/15/16/17/18 的 92/109/116/131/152 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8（本机就是这样），必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **265 项测试（264 通过、1 跳过；Phase 20 新增 59 项采集器/输入/登记表/门控测试）**；Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8（本机就是这样），必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 19，2026-12-09）
-- **当前主报告**：`99_执行报告/Phase19_执行报告.md`；门控见 `00_项目管理/Phase19_计算推进与门控矩阵.md`；基线见 `00_项目管理/Phase19_基线与历史证据审计.md`；运行时见 `00_项目管理/Phase19_QM运行时与资源报告.md`；BSSE 解析见 `04_MOF_MCOF/Phase19_CP2K结果解析与BSSE审计.md`；Zr SCF 见 `04_MOF_MCOF/Phase19_Zr体系SCF收敛策略报告.md`；T1 审核包见 `04_MOF_MCOF/Phase19_T1结构化学审核资料包/`；UPA QM 见 `03_UPA分子研究/Phase19_UPA_QM几何优化与构象能报告.md`；improper 见 `03_UPA分子研究/Phase19_UPA_improper_QM扫描与GAFF2比较报告.md`。
+## 7. 当前阶段状态（Phase 20，2026-12-09）
+- **当前主报告**：`99_执行报告/Phase20_执行报告.md`；基线见 `00_项目管理/Phase20_基线与历史证据审计.md`；运行器与资源见 `00_项目管理/Phase20_CP2K运行器与资源基准报告.md`；门控见 `00_项目管理/Phase20_计算推进与门控矩阵.md`；采集器见 `04_MOF_MCOF/Phase20_CP2K采集器与状态分类审计.md`；主登记表见 `04_MOF_MCOF/Phase20_QM_master_run_summary.csv/json`；UPA QM 见 `03_UPA分子研究/Phase20_UPA_QM几何优化与电子结构报告.md`；improper 见 `03_UPA分子研究/Phase20_UPA局部improper_QM_MM验证报告.md`；T1 只读复核见 `04_MOF_MCOF/Phase20_T1审核复核_只读.json`。
+- **P0 基线**：HEAD `812ed5a`（= `origin/main`；Phase 19 报告的 `8fd7b66` 是其后的交付物提交，不是冲突）；Phase 14–18 历史清单 missing 0 / changed 0；Phase 19 清单 193 行，任务要求修复 `test_phase19_collector.py` 乱码路径后**恰有 1 条 changed**（该文件，旧 `06f0dce1…` → 新 `48ca1b2b…`），清单文件本身未改写。测试基线 **265 项（264 通过、1 跳过）**。
+- **P1 采集器**：Phase 19 把**中断的 Neutral c1 `GEO_OPT` 标成 `OK_ENERGY`**（SCF 收敛、`geo_opt_completed=false`、无 `exit_code`）。`phase20_collect_cp2k.py` 把 `GEO_OPT` 分支前置并强制“无完成标记即非 OK”，新增 `GEO_OPT_NOT_CONVERGED`、`VIBRATIONAL_INCOMPLETE`；几何步数改用 CP2K 2026.2 真实的 `OPT| Step number` / `OPTIMIZATION STEP:`，最后完成步能量与最后 SCF 能量分开保存。31 项测试。
+- **P2 运行器**：Phase 19 未切换工作目录，`*-pos-1.xyz`/`*-1.restart`/`*-BFGS.Hessian` 曾写到项目根。`phase20_run_cp2k.sh` 先解析绝对路径再 `cd` 到输入目录，拒绝覆盖，启动前检查 `pgrep`/内存/磁盘，RSS 不可测时写 `RSS_UNAVAILABLE`（不写 0）。真实水二聚体 smoke 与 46 原子 GEO_OPT 均验证落盘位置。
+- **P3 登记**：`Phase20_QM_master_run_summary.csv/json` 覆盖 Phase 18 对照 + Phase 19 全部 27 个输入 + Phase 20 新输入（约 50 个），逐项含输入/输出 SHA、状态、退出码、SCF、GEO_OPT、资源。
+- **P4 UPA Neutral c1**：250 Ry `ENERGY_FORCE` 555 s / 8 674 MB；8 步有界优化后 `MAX_ITER` 停止，**`GEO_OPT_NOT_CONVERGED`**，最大力 8.40×10⁻³ Ha/bohr（阈值 4.5×10⁻⁴ 的 18.7 倍）；同几何 250 vs 300 Ry 能量差 **1.718 kcal/mol**、受力差 max 6.3% / RMS 11.6%；**无频率、N9⁺ 未执行**。250 Ry 不是生产精度。
+- **P5 improper**：UPA 本体酰胺 `n-ns-c-o` 的 −30…+30° 刚性 QM 曲线 + 同几何 GAFF2；稠合芳环与 N9⁺ 咪唑未扫描；C16/C17 仍 `ATOMTYPE_UNVERIFIED`；原始 Phase 15 frcmod 字节未变。
+- **P6 T1**：11 行审核仍全部 `PENDING`，reviewer/date/signature 全空；**未代签**；12 个 fragment 输入 0 个 `.out`；**仍无 E_int、无 BSSE、无吸附自由能**。
+- **资源口径**：Phase 19 的 `peak_rss_mb=0` 是 WSL1 读不到 `VmHWM` 的采样失败；10.1 GB 有 `.resources` 证据（`scan_neutral_dev05`），5.6 GB 无文件证据；CP2K 自报 `Estimated peak process memory`（9 687 MiB @300 Ry、7 791 MiB @250 Ry）是估计值，不是 RSS。
+- **总门控**：A T1=`BLOCKED`、B UPA QM=`PARTIAL`、C UPA 力场=`PARTIAL`、D DFT=`PARTIAL`、E 计算基础设施=`PASS`、F 局部 QM=`BLOCKED`、G 交叉力场=`NO_GO`、H 生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`。
+- **禁止（Phase 20 追加）**：把 `PREOPT_ONLY` 写成已优化结构、把 250 Ry 写成生产精度、由总能量接近推断受力收敛、把刚性扫描写成弛豫势能面、把酰胺一个 improper 写成 UPA 全部 improper 已验证。
+
+### Phase 19（历史阶段，保留）
+- **Phase 19 主报告**：`99_执行报告/Phase19_执行报告.md`；门控见 `00_项目管理/Phase19_计算推进与门控矩阵.md`；基线见 `00_项目管理/Phase19_基线与历史证据审计.md`；运行时见 `00_项目管理/Phase19_QM运行时与资源报告.md`；BSSE 解析见 `04_MOF_MCOF/Phase19_CP2K结果解析与BSSE审计.md`；Zr SCF 见 `04_MOF_MCOF/Phase19_Zr体系SCF收敛策略报告.md`；T1 审核包见 `04_MOF_MCOF/Phase19_T1结构化学审核资料包/`；UPA QM 见 `03_UPA分子研究/Phase19_UPA_QM几何优化与构象能报告.md`；improper 见 `03_UPA分子研究/Phase19_UPA_improper_QM扫描与GAFF2比较报告.md`。
 - **P0 基线**：HEAD `8fd7b66`（= `origin/main`）；Phase 15 **214/214**、Phase 16 **157 行（3 条 doc 快照）**、Phase 17 **167 行（3 条 doc 快照）**、Phase 18 **145 行** 全部 missing 0 / changed 0。Phase 15/16/17 的 SHA 脚本**没有 `--verify` 模式**，传 `--verify` 会重写清单；本阶段改用只读的 `phase19_verify_manifests.py`。
 - **P1 解析器**：Phase 18 采集器把 `[ABORT]` 一律当崩溃、且**完全不支持 `RUN_TYPE BSSE`**（BSSE 输出没有 `ENERGY|` 行，汇总表里的 `CP-corrected Total energy:` 会被误当总能量）。Phase 19 `phase19_collect_cp2k.py` 区分 12 种状态（含 `INPUT_ERROR`/`SCF_NOT_CONVERGED`/`SEGFAULT`/`OK_BSSE`/`OPERATOR_STOP`/`INCOMPLETE`），并从 5 个 `BSSE CALCULATION FRAGMENT CONF/SUBCONF` 子作业反算未修正 E_int、BSSE 校正与 CP 校正 E_int，再与打印表交叉校验（水二聚体：未修正 3.643、校正 +0.107、CP 后 3.750 kcal/mol，与 Phase 18 一致）。
 - **P2 Zr SCF**：ZrO₂ 三原子模型上，**默认 Broyden(ALPHA 0.4) 100 步不收敛**，能量等幅振荡 0.11399 Ha（71.5 kcal/mol）；**`ALPHA 0.2` 54 步收敛**（E=−78.891520435529 Ha），`ALPHA 0.1` 67 步收敛（相差 0.008 kcal/mol），证明是同一个解。**84/130 原子片段仍未做 SCF 收敛测试**。`IGNORE_CONVERGENCE_FAILURE` 未使用。

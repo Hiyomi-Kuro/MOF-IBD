@@ -1,0 +1,51 @@
+{
+  "csv": "03_UPA分子研究\\Phase20_improper_QM\\scan250\\improper_scan_neutral_amide250.csv",
+  "n_points": 13,
+  "n_qm_points": 13,
+  "n_qm_scf_ok": 13,
+  "scan_mode": "RIGID_SCAN_NO_RELAXATION",
+  "cutoff_Ry": "250.0",
+  "qm_harmonic_k_kcal_mol_rad2": 50.84,
+  "qm_fit_points": 5,
+  "mm_harmonic_k_kcal_mol_rad2": 43.29,
+  "mm_fit_points": 5,
+  "mm_over_qm_k": 0.851,
+  "symmetry": [
+    {
+      "abs_deviation_deg": 5,
+      "qm_plus_minus_kcal": 0.6732,
+      "mm_plus_minus_kcal": 0.6785
+    },
+    {
+      "abs_deviation_deg": 10,
+      "qm_plus_minus_kcal": 1.2072,
+      "mm_plus_minus_kcal": 1.3523
+    },
+    {
+      "abs_deviation_deg": 15,
+      "qm_plus_minus_kcal": 2.1596,
+      "mm_plus_minus_kcal": 2.0137
+    },
+    {
+      "abs_deviation_deg": 20,
+      "qm_plus_minus_kcal": 2.5545,
+      "mm_plus_minus_kcal": 2.6485
+    },
+    {
+      "abs_deviation_deg": 25,
+      "qm_plus_minus_kcal": 3.3197,
+      "mm_plus_minus_kcal": 3.2358
+    },
+    {
+      "abs_deviation_deg": 30,
+      "qm_plus_minus_kcal": 3.9889,
+      "mm_plus_minus_kcal": 3.7461
+    }
+  ],
+  "max_abs_symmetry_kcal": 3.9889,
+  "minimum_point_deg": -5.0,
+  "geometry_unchanged_all": true,
+  "anchor_300Ry_Ha": -255.63173704613183,
+  "anchor_delta_Ha": -0.0019541578891448808,
+  "anchor_delta_kcal": -1.2263
+}

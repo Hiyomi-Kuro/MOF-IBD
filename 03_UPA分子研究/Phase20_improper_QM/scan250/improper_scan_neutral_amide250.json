@@ -1,0 +1,62 @@
+{
+  "state": "neutral",
+  "scan_mode": "RIGID_SCAN_NO_RELAXATION",
+  "cutoff_Ry": 250.0,
+  "box_A": 30.0,
+  "improper_types": [
+    "n",
+    "ns",
+    "c",
+    "o"
+  ],
+  "frcmod": "03_UPA分子研究\\Phase15_UPA_ForceField\\neutral\\UPA_neutral_gaff2.frcmod",
+  "frcmod_sha256": "f16622af0e449f4647fa65e5a5dda05ab8e88ca8f59c1d563422f2aadd77a71e",
+  "frcmod_parameter": {
+    "types": [
+      "n",
+      "ns",
+      "c",
+      "o"
+    ],
+    "PK": 10.5,
+    "PHASE": 180.0,
+    "PN": 2.0,
+    "comment": "Using general improper torsional angle X- X- c- o, penalty score= 6.0)"
+  },
+  "n_points": 13,
+  "n_qm_ok": 13,
+  "geometry_unchanged_all": true,
+  "symmetry": [
+    {
+      "abs_deviation_deg": 5.0,
+      "qm_plus_minus_kcal": 0.6732,
+      "mm_plus_minus_kcal": 0.6785
+    },
+    {
+      "abs_deviation_deg": 10.0,
+      "qm_plus_minus_kcal": 1.2072,
+      "mm_plus_minus_kcal": 1.3523
+    },
+    {
+      "abs_deviation_deg": 15.0,
+      "qm_plus_minus_kcal": 2.1596,
+      "mm_plus_minus_kcal": 2.0137
+    },
+    {
+      "abs_deviation_deg": 20.0,
+      "qm_plus_minus_kcal": 2.5545,
+      "mm_plus_minus_kcal": 2.6485
+    },
+    {
+      "abs_deviation_deg": 25.0,
+      "qm_plus_minus_kcal": 3.3197,
+      "mm_plus_minus_kcal": 3.2358
+    },
+    {
+      "abs_deviation_deg": 30.0,
+      "qm_plus_minus_kcal": 3.9889,
+      "mm_plus_minus_kcal": 3.7461
+    }
+  ],
+  "csv": "03_UPA分子研究/Phase20_improper_QM/scan250/improper_scan_neutral_amide250.csv"
+}

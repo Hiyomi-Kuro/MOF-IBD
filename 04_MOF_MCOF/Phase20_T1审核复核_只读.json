@@ -1,0 +1,25 @@
+{
+  "phase": 20,
+  "review": "READ_ONLY_RECHECK",
+  "form": {
+    "path": "04_MOF_MCOF/Phase19_T1结构化学审核资料包/T1_review_form_phase19.csv",
+    "sha256": "2dc5ff533c9fc204ec55ecc5e73d683354b4b26ff373e4a9768ae9fac019692d",
+    "n_items": 11,
+    "decisions": [
+      "PENDING"
+    ],
+    "reviewer_date_signature_all_blank": true
+  },
+  "geometry_audit": {
+    "path": "04_MOF_MCOF/Phase19_T1结构化学审核资料包/T1_geometry_audit_phase19.json",
+    "exists": true,
+    "sha256": "f6aec2d9116a64663f8d02bec82e7e94a2c2cd23965f66bd5af5817fa5a18411"
+  },
+  "fragment_inputs": 12,
+  "fragment_outputs": [],
+  "interaction_reports": [],
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "gate_A": "BLOCKED",
+  "gate_F": "BLOCKED",
+  "signed_off_by_phase20": false
+}

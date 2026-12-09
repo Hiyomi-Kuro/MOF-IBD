@@ -1,0 +1,67 @@
+batch start 2026-12-09T09:59:16Z n=13
+run scan_neutral_devm05.inp 2026-12-09T09:59:16Z
+[1796810358.831397] [HiyomiKuro-XiaoXinAir2021:60   :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796810358.831557] [HiyomiKuro-XiaoXinAir2021:60   :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm05.inp exit=0 wall=497s peak_rss=8698MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm05.inp exit=0 2026-12-09T10:07:35Z
+run scan_neutral_devm10.inp 2026-12-09T10:07:36Z
+[1796810858.553977] [HiyomiKuro-XiaoXinAir2021:1553 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796810858.554106] [HiyomiKuro-XiaoXinAir2021:1553 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm10.inp exit=0 wall=500s peak_rss=8698MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm10.inp exit=0 2026-12-09T10:15:57Z
+run scan_neutral_devm15.inp 2026-12-09T10:15:57Z
+[1796811360.174969] [HiyomiKuro-XiaoXinAir2021:3052 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796811360.175079] [HiyomiKuro-XiaoXinAir2021:3052 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm15.inp exit=0 wall=477s peak_rss=8699MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm15.inp exit=0 2026-12-09T10:23:56Z
+run scan_neutral_devm20.inp 2026-12-09T10:23:56Z
+[1796811839.036621] [HiyomiKuro-XiaoXinAir2021:4491 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796811839.036731] [HiyomiKuro-XiaoXinAir2021:4491 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm20.inp exit=0 wall=479s peak_rss=8695MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm20.inp exit=0 2026-12-09T10:31:57Z
+run scan_neutral_devm25.inp 2026-12-09T10:31:57Z
+[1796812320.580645] [HiyomiKuro-XiaoXinAir2021:5936 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796812320.580760] [HiyomiKuro-XiaoXinAir2021:5936 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm25.inp exit=0 wall=486s peak_rss=8699MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm25.inp exit=0 2026-12-09T10:40:05Z
+run scan_neutral_devm30.inp 2026-12-09T10:40:05Z
+[1796812808.171653] [HiyomiKuro-XiaoXinAir2021:7399 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796812808.171818] [HiyomiKuro-XiaoXinAir2021:7399 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devm30.inp exit=0 wall=481s peak_rss=8695MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devm30.inp exit=0 2026-12-09T10:48:08Z
+run scan_neutral_devp00.inp 2026-12-09T10:48:08Z
+[1796813291.099081] [HiyomiKuro-XiaoXinAir2021:8850 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796813291.099206] [HiyomiKuro-XiaoXinAir2021:8850 :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp00.inp exit=0 wall=476s peak_rss=8698MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp00.inp exit=0 2026-12-09T10:56:06Z
+run scan_neutral_devp05.inp 2026-12-09T10:56:06Z
+[1796813769.427531] [HiyomiKuro-XiaoXinAir2021:10289:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796813769.427644] [HiyomiKuro-XiaoXinAir2021:10289:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp05.inp exit=0 wall=481s peak_rss=8695MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp05.inp exit=0 2026-12-09T11:04:09Z
+run scan_neutral_devp10.inp 2026-12-09T11:04:10Z
+[1796814252.737688] [HiyomiKuro-XiaoXinAir2021:11740:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796814252.737819] [HiyomiKuro-XiaoXinAir2021:11740:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp10.inp exit=0 wall=484s peak_rss=8699MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp10.inp exit=0 2026-12-09T11:12:15Z
+run scan_neutral_devp15.inp 2026-12-09T11:12:15Z
+[1796814738.688333] [HiyomiKuro-XiaoXinAir2021:13197:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796814738.688492] [HiyomiKuro-XiaoXinAir2021:13197:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp15.inp exit=0 wall=483s peak_rss=8696MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp15.inp exit=0 2026-12-09T11:20:20Z
+run scan_neutral_devp20.inp 2026-12-09T11:20:21Z
+[1796815223.782815] [HiyomiKuro-XiaoXinAir2021:14648:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796815223.782937] [HiyomiKuro-XiaoXinAir2021:14648:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp20.inp exit=0 wall=488s peak_rss=8699MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp20.inp exit=0 2026-12-09T11:28:30Z
+run scan_neutral_devp25.inp 2026-12-09T11:28:30Z
+[1796815713.526143] [HiyomiKuro-XiaoXinAir2021:16117:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796815713.526261] [HiyomiKuro-XiaoXinAir2021:16117:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp25.inp exit=0 wall=461s peak_rss=8699MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp25.inp exit=0 2026-12-09T11:36:13Z
+run scan_neutral_devp30.inp 2026-12-09T11:36:13Z
+[1796816175.957121] [HiyomiKuro-XiaoXinAir2021:17508:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[1796816175.957300] [HiyomiKuro-XiaoXinAir2021:17508:0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=30: Input/output error
+[phase20] scan_neutral_devp30.inp exit=0 wall=467s peak_rss=8698MB workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_improper_QM/scan250 artefacts=none
+done scan_neutral_devp30.inp exit=0 2026-12-09T11:44:02Z
+batch end 2026-12-09T11:44:02Z

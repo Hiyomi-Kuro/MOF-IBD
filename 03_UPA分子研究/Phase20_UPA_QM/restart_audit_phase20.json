@@ -1,0 +1,19 @@
+{
+  "path": "03_UPA分子研究/Phase19_UPA_QM/geo_opt/phase19_upa_neutral_c1_geo_opt-1.restart",
+  "sha256": "f473d1f0d6d7cfa1952cda00291cd228f05e309ecba0d540a6c5b7636d5e6c4c",
+  "bytes": 8714,
+  "n_atoms": 46,
+  "has_wavefunction": false,
+  "restart_print_enabled": false,
+  "charge": "0",
+  "multiplicity": "1",
+  "run_type": "GEO_OPT",
+  "step_start_val": "1",
+  "matches_trajectory_last_frame": true,
+  "trajectory_last_frame_energy": "i =        1, E =      -255.6394388496",
+  "hessian": {
+    "path": "03_UPA分子研究\\Phase19_UPA_QM\\geo_opt\\phase19_upa_neutral_c1_geo_opt-BFGS.Hessian",
+    "bytes": 153456
+  },
+  "usable_for_restart": false
+}

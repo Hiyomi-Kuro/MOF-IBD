@@ -1,0 +1,100 @@
+# CIF file created by CP2K particle_methods:write_final_structure
+data_phase20_upa_neutral_c1_preopt250
+_audit_creation_date                  2026-12-09
+_audit_creation_method
+;
+CP2K version 2026.2 (revision 7bdc449)
+Project name phase20_upa_neutral_c1_preopt250
+submitted by root@HiyomiKuro-XiaoXinAir2021
+processed in /mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase20_UPA_QM/preopt
+generated at 2026-12-09 17:36:59.118
+  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
+ WARNING| the lines enclosed in between -*WARNING*- contain metadata
+ WARNING| provided in a tentative format for the newly implemented
+ WARNING| CIF output from CP2K version 2026.2, which may be unstable
+ WARNING| and subject to overhaul in a future release. Contact the
+ WARNING| developers in case a stabilized format is needed for some
+ WARNING| downstream CIF parser with text pattern matchers (regexp).
+ - Optimization type: GEO_OPT
+ - Optimization converged: FALSE
+ - Requested initial cell symmetry: NONE
+ - Cell is numerically orthorhombic: TRUE
+ - Periodicity of cell: F F F
+ - Cell is subject to optimization: FALSE
+ - Final cell vectors A, B, C by rows [angstrom]:
+         30.0000000000        0.0000000000        0.0000000000
+          0.0000000000       30.0000000000        0.0000000000
+          0.0000000000        0.0000000000       30.0000000000
+ -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- 
+;
+
+_symmetry_space_group_name_H-M             'P 1'
+_cell_length_a                       30.00000000
+_cell_length_b                       30.00000000
+_cell_length_c                       30.00000000
+_cell_angle_alpha                    90.00000000
+_cell_angle_beta                     90.00000000
+_cell_angle_gamma                    90.00000000
+_symmetry_Int_Tables_number                    1
+_chemical_formula_structural       'C17 N6 O1 F3 H19'
+_chemical_formula_sum              'C17 N6 O1 F3 H19'
+_cell_volume                      27000.00000000
+_cell_formula_units_Z                          1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C    C1        1    0.47533864    0.42432809    0.44462692    1.00
+  C    C2        1    0.45734208    0.46776296    0.46417432    1.00
+  C    C3        1    0.49205094    0.50471425    0.46512625    1.00
+  C    C4        1    0.53195413    0.49476588    0.49565733    1.00
+  N    N5        1    0.54894539    0.53871386    0.50705677    1.00
+  C    C6        1    0.58839601    0.54861587    0.52791667    1.00
+  O    O7        1    0.60070387    0.58719216    0.53502312    1.00
+  N    N8        1    0.61355767    0.51191057    0.54064939    1.00
+  C    C9        1    0.65613543    0.51844703    0.56160534    1.00
+  C    C10       1    0.69469267    0.52336140    0.52900906    1.00
+  F    F11       1    0.69700600    0.48759373    0.50139953    1.00
+  F    F12       1    0.73430573    0.52603102    0.55091456    1.00
+  F    F13       1    0.69200340    0.55881493    0.50175109    1.00
+  C    C14       1    0.52028180    0.57479740    0.49134056    1.00
+  C    C15       1    0.47585507    0.55130724    0.48151541    1.00
+  C    C16       1    0.44604813    0.54911852    0.52129258    1.00
+  C    C17       1    0.45567108    0.54525507    0.56674553    1.00
+  N    N18       1    0.41849633    0.54467262    0.59245465    1.00
+  C    C19       1    0.38450660    0.54848660    0.56379764    1.00
+  C    C20       1    0.33816290    0.55049652    0.57266965    1.00
+  N    N21       1    0.30754671    0.55489369    0.54114012    1.00
+  C    C22       1    0.32437527    0.55736643    0.49953304    1.00
+  N    N23       1    0.29902316    0.56208469    0.46175601    1.00
+  C    C24       1    0.32578329    0.56248176    0.42478438    1.00
+  C    C25       1    0.37001913    0.55879980    0.43822656    1.00
+  C    C26       1    0.36916267    0.55557335    0.48556472    1.00
+  N    N27       1    0.40019666    0.55121570    0.51942127    1.00
+  H    H28       1    0.48824705    0.42947941    0.41054779    1.00
+  H    H29       1    0.44928747    0.39848623    0.44285715    1.00
+  H    H30       1    0.50285436    0.41074498    0.46490804    1.00
+  H    H31       1    0.44493874    0.46221969    0.49848025    1.00
+  H    H32       1    0.42830390    0.47911136    0.44448384    1.00
+  H    H33       1    0.50526603    0.50961273    0.43097226    1.00
+  H    H34       1    0.55736060    0.47452833    0.47805835    1.00
+  H    H35       1    0.52109153    0.47619699    0.52584975    1.00
+  H    H36       1    0.60328052    0.48055856    0.53287899    1.00
+  H    H37       1    0.66398639    0.48966678    0.58315934    1.00
+  H    H38       1    0.65578665    0.54917648    0.58170874    1.00
+  H    H39       1    0.53380608    0.58999355    0.46051095    1.00
+  H    H40       1    0.51778137    0.60132907    0.51659423    1.00
+  H    H41       1    0.45832385    0.56860449    0.45422629    1.00
+  H    H42       1    0.48890905    0.54327658    0.58144274    1.00
+  H    H43       1    0.32729642    0.54844497    0.60749341    1.00
+  H    H44       1    0.26566678    0.56181527    0.46323836    1.00
+  H    H45       1    0.31143786    0.56518688    0.39147628    1.00
+  H    H46       1    0.39857149    0.55879028    0.41590101    1.00
