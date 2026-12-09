@@ -1,0 +1,6 @@
+
+ NSTEP =        0   TIME(PS) =       0.000  TEMP(K) =     0.00  PRESS =     0.0
+ Etot   =       -22.7925  EKtot   =         0.0000  EPtot      =       -22.7925
+ BOND   =         0.1856  ANGLE   =         1.7066  DIHED      =        34.8176
+ 1-4 NB =         0.6397  1-4 EEL =       -72.3085  VDWAALS    =        -0.0179
+ EELEC  =        12.1843  EHBOND  =         0.0000  RESTRAINT  =         0.0000

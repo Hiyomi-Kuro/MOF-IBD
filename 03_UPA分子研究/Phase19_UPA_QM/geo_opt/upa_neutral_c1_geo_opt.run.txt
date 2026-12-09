@@ -1,0 +1,5 @@
+CP2K_BIN=/opt/micromamba/envs/cp2k/bin/cp2k.psmp
+CP2K_DATA_DIR=/opt/micromamba/envs/cp2k/share/cp2k/data
+OMP_NUM_THREADS=4
+input_sha256=6b613bc465365c922fda03736046e1edffe699b2b90e257f8811459e27dc8c0e
+started_utc=2026-12-09T06:22:08Z

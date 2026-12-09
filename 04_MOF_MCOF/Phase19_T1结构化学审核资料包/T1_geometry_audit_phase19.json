@@ -1,0 +1,64 @@
+{
+  "phase": 19,
+  "recomputed_from": "XYZ coordinates only (no Phase 16/17 table was copied)",
+  "T1_v3": {
+    "n_atoms": 84,
+    "formula": "Zr6C18H28O32",
+    "n_zr": 6,
+    "zr_coordination_numbers": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "Zr_O_distance_A": {
+      "n": 48,
+      "min": 2.054,
+      "max": 2.2591,
+      "mean": 2.1863
+    },
+    "mu3_O_count": 8,
+    "mu3_OH_count_by_OH_distance": 4,
+    "mu3_O_2minus_count_by_elimination": 4,
+    "mu2_O_count": 0,
+    "terminal_O_count": 24,
+    "mu3_O_indices_1based": [
+      7,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18
+    ],
+    "mu3_OH_indices_1based": [
+      7,
+      11,
+      13,
+      16
+    ]
+  },
+  "T1_phase17_joint_vs_v3_max_displacement_A": 2.4e-05,
+  "T1_phase17_joint_numerically_identical_to_v3": true,
+  "T1_phase17_identity_tolerance_A": 0.001,
+  "T1_BTC_edge": {
+    "n_atoms": 97,
+    "formula": "Zr6C25H30O36",
+    "extra_atoms_vs_T1_v3": 13
+  },
+  "formal_charge_bookkeeping": {
+    "Zr(IV)_6": 24,
+    "mu3_O_2minus_4": -8,
+    "mu3_OH_minus_4": -4,
+    "formate_minus_6": -6,
+    "acetate_cap_minus_6": -6,
+    "total": 0,
+    "source": "04_MOF_MCOF/Phase16_T1_review_packet/T1_charge_accounting.csv"
+  },
+  "status": "STRUCTURE_CHEMISTRY_REVIEW_PENDING",
+  "approval": "NOT_APPROVED_BY_HUMAN_STRUCTURAL_CHEMIST",
+  "reviewer_fields_present": false
+}

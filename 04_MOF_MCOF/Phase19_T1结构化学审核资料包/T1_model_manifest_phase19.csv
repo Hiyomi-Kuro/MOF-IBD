@@ -1,0 +1,6 @@
+model,path,sha256,n_atoms,formula,review_status,note
+T1_v1,04_MOF_MCOF/Phase14_Zr6_DFT/T1_cluster.xyz,c1f70787fb2affe864abc2aac7a01ecf024ddf4f86dd4e992a337894f891afa6,84,Zr6C18H28O32,HISTORICAL_ONLY,Phase 14 cut; methyl H template defect (H-C-C 54.7 deg). Not a candidate.
+T1_v2,04_MOF_MCOF/T1_chemistry_review_packet/T1_v2_candidate.xyz,b9e54ee74182482877f9181f7c40ca0e6d6be0377572cbec05ebb234e0309f03,84,Zr6C18H28O32,HISTORICAL_ONLY,Phase 15 methyl-H fix; torsion objective was inverted.
+T1_v3,04_MOF_MCOF/Phase16_T1_review_packet/T1_v3_candidate.xyz,cb3670034616565c7323851b930ca90a6c32f408e048feb07c90ed89b2c0ef74,84,Zr6C18H28O32,CANDIDATE,Phase 16 corrected objective; heavy atoms unchanged relative to v1.
+T1_phase17_joint,04_MOF_MCOF/Phase17_T1_review_packet/T1_phase17_joint_candidate.xyz,5941e9be2cb88df398990fb3fdce638293b2a9c17b686d1650cd017a60fd9149,84,Zr6C18H28O32,CANDIDATE,Phase 17 joint coordinate-descent audit; numerically identical to v3.
+T1_BTC_edge,04_MOF_MCOF/Phase16_T1_review_packet/BTC_edge/T1_BTC_edge_candidate.xyz,9af645e76360665b1b64bfad8bff8ef1f7bea31298ef3a61588505cacb1f234d,97,Zr6C25H30O36,CANDIDATE_WITH_CAP_ASSUMPTION,97-atom BTC-edge model; two remote COOH caps are a geometric assumption.

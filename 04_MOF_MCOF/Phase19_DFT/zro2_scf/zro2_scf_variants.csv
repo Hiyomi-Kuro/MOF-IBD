@@ -1,0 +1,8 @@
+variant,description,input,input_sha256,alpha,mixing,ot,smear
+A_default_broyden,"CP2K default mixing (Broyden, default ALPHA), diagonalisation",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_A_default_broyden.inp,e4b7d7ec94e71b258ab22c5dac1c7c05eea642e28c7128c9a2c915f807b7cadf,,default,False,off
+B_broyden_alpha_0.2,"Broyden, ALPHA 0.2",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_B_broyden_alpha_0.2.inp,27a548d2c44b56a3a7c1030a6d42de53e3b126c94ac8ea814e06f8c01be110d9,0.2,BROYDEN_MIXING,False,off
+C_broyden_alpha_0.1,"Broyden, ALPHA 0.1",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_C_broyden_alpha_0.1.inp,93e3d0b0f1d437edff800d9cc1270c65568c6703cdb8a6a20c61ea21f86a961b,0.1,BROYDEN_MIXING,False,off
+D_broyden_alpha_0.05,"Broyden, ALPHA 0.05",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_D_broyden_alpha_0.05.inp,b175940662015a004fd89d78c692cc783fb28ec20a435361a89d009119927c76,0.05,BROYDEN_MIXING,False,off
+E_pulay_alpha_0.2,"Pulay mixing, ALPHA 0.2",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_E_pulay_alpha_0.2.inp,806643ecd5cf12b3ae55cf8e6537cfc1d6e180d14db58616e170261d1d6b24db,0.2,PULAY_MIXING,False,off
+F_ot_diis,"Orbital transformation, DIIS minimiser",04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_F_ot_diis.inp,6ec2589a564c79e46cf2a617a1d03834291da10b5361dcb8c44f759c5367e2b8,,default,True,off
+G_broyden_alpha_0.05_nsmear,Broyden ALPHA 0.05 + Fermi-Dirac smear 300 K (diagnostic only),04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_G_broyden_alpha_0.05_nsmear.inp,f5aa90d5cc18af0a4e46820b4a79fca198136515cb8a2644f4d92d40907ac358,0.05,BROYDEN_MIXING,False,on

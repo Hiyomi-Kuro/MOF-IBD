@@ -1,0 +1,22 @@
+{
+  "phase": 19,
+  "tag": "geo_opt_N9_plus_c1",
+  "n_inputs": 1,
+  "inputs": [
+    {
+      "variant": "geo_opt_N9_plus_c1",
+      "state": "N9_plus",
+      "conformer": "c1",
+      "cutoff_Ry": 300.0,
+      "box_A": 30.0,
+      "psolver": "ANALYTIC",
+      "basis": "TZV2P",
+      "max_iter": 200,
+      "max_force": 0.00045,
+      "source_xyz": "03_UPA分子研究/Phase17_UPA_QM/coordinates/UPA_N9_plus_c1.xyz",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/geo_opt/upa_N9_plus_c1_geo_opt.inp",
+      "input_sha256": "43e7b6b270ca56d8fbf5c8e06cfc4144f3f5cccac01f938e9ff9094b1d3c6643"
+    }
+  ],
+  "note": "Inputs only; execution status is recorded in the run summary."
+}

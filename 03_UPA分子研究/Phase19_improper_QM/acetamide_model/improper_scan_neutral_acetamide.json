@@ -1,0 +1,26 @@
+{
+  "state": "neutral",
+  "scan_mode": "RIGID_SCAN_NO_RELAXATION",
+  "improper_types": [
+    "c3",
+    "nt",
+    "c",
+    "o"
+  ],
+  "frcmod": "03_UPA分子研究/Phase15_UPA_ForceField/small_molecule_validation/acetamide/mol.frcmod",
+  "frcmod_sha256": "7952f6ae06bada8faf76752f16478495eb59813c8fb7e45c0c8edd96166177f4",
+  "frcmod_parameter": {
+    "types": [
+      "c3",
+      "nt",
+      "c",
+      "o"
+    ],
+    "PK": 10.5,
+    "PHASE": 180.0,
+    "PN": 2.0,
+    "comment": "Using general improper torsional angle X- X- c- o, penalty score= 6.0)"
+  },
+  "n_points": 7,
+  "csv": "03_UPA分子研究/Phase19_improper_QM/acetamide_model/improper_scan_neutral_acetamide.csv"
+}

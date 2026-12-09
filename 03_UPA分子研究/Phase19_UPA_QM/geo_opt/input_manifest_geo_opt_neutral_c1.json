@@ -1,0 +1,22 @@
+{
+  "phase": 19,
+  "tag": "geo_opt_neutral_c1",
+  "n_inputs": 1,
+  "inputs": [
+    {
+      "variant": "geo_opt_neutral_c1",
+      "state": "neutral",
+      "conformer": "c1",
+      "cutoff_Ry": 300.0,
+      "box_A": 30.0,
+      "psolver": "ANALYTIC",
+      "basis": "TZV2P",
+      "max_iter": 200,
+      "max_force": 0.00045,
+      "source_xyz": "03_UPA分子研究/Phase17_UPA_QM/coordinates/UPA_neutral_c1.xyz",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/geo_opt/upa_neutral_c1_geo_opt.inp",
+      "input_sha256": "6b613bc465365c922fda03736046e1edffe699b2b90e257f8811459e27dc8c0e"
+    }
+  ],
+  "note": "Inputs only; execution status is recorded in the run summary."
+}

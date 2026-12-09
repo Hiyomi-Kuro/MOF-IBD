@@ -1,0 +1,82 @@
+{
+  "phase": 19,
+  "model": "ZrO2 triad",
+  "box_A": 20.0,
+  "cutoff_Ry": 250.0,
+  "rel_cutoff_Ry": 80.0,
+  "eps_scf": 1e-06,
+  "max_scf": 100,
+  "variants": [
+    {
+      "variant": "A_default_broyden",
+      "description": "CP2K default mixing (Broyden, default ALPHA), diagonalisation",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_A_default_broyden.inp",
+      "input_sha256": "e4b7d7ec94e71b258ab22c5dac1c7c05eea642e28c7128c9a2c915f807b7cadf",
+      "alpha": null,
+      "mixing": "default",
+      "ot": false,
+      "smear": "off"
+    },
+    {
+      "variant": "B_broyden_alpha_0.2",
+      "description": "Broyden, ALPHA 0.2",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_B_broyden_alpha_0.2.inp",
+      "input_sha256": "27a548d2c44b56a3a7c1030a6d42de53e3b126c94ac8ea814e06f8c01be110d9",
+      "alpha": 0.2,
+      "mixing": "BROYDEN_MIXING",
+      "ot": false,
+      "smear": "off"
+    },
+    {
+      "variant": "C_broyden_alpha_0.1",
+      "description": "Broyden, ALPHA 0.1",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_C_broyden_alpha_0.1.inp",
+      "input_sha256": "93e3d0b0f1d437edff800d9cc1270c65568c6703cdb8a6a20c61ea21f86a961b",
+      "alpha": 0.1,
+      "mixing": "BROYDEN_MIXING",
+      "ot": false,
+      "smear": "off"
+    },
+    {
+      "variant": "D_broyden_alpha_0.05",
+      "description": "Broyden, ALPHA 0.05",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_D_broyden_alpha_0.05.inp",
+      "input_sha256": "b175940662015a004fd89d78c692cc783fb28ec20a435361a89d009119927c76",
+      "alpha": 0.05,
+      "mixing": "BROYDEN_MIXING",
+      "ot": false,
+      "smear": "off"
+    },
+    {
+      "variant": "E_pulay_alpha_0.2",
+      "description": "Pulay mixing, ALPHA 0.2",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_E_pulay_alpha_0.2.inp",
+      "input_sha256": "806643ecd5cf12b3ae55cf8e6537cfc1d6e180d14db58616e170261d1d6b24db",
+      "alpha": 0.2,
+      "mixing": "PULAY_MIXING",
+      "ot": false,
+      "smear": "off"
+    },
+    {
+      "variant": "F_ot_diis",
+      "description": "Orbital transformation, DIIS minimiser",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_F_ot_diis.inp",
+      "input_sha256": "6ec2589a564c79e46cf2a617a1d03834291da10b5361dcb8c44f759c5367e2b8",
+      "alpha": null,
+      "mixing": "default",
+      "ot": true,
+      "smear": "off"
+    },
+    {
+      "variant": "G_broyden_alpha_0.05_nsmear",
+      "description": "Broyden ALPHA 0.05 + Fermi-Dirac smear 300 K (diagnostic only)",
+      "input": "04_MOF_MCOF/Phase19_DFT/zro2_scf/zro2_G_broyden_alpha_0.05_nsmear.inp",
+      "input_sha256": "f5aa90d5cc18af0a4e46820b4a79fca198136515cb8a2644f4d92d40907ac358",
+      "alpha": 0.05,
+      "mixing": "BROYDEN_MIXING",
+      "ot": false,
+      "smear": "on"
+    }
+  ],
+  "note": "Inputs only; execution status lives in the run summary."
+}

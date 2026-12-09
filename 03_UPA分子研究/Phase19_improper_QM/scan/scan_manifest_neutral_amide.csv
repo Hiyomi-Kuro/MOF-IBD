@@ -1,0 +1,6 @@
+state,deviation_deg,target_deg,achieved_deg,tag,xyz,input,input_sha256
+neutral,0.0,180.0,180.0,dev00,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev00.xyz,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev00.inp,d5a366f48578d28d460000d4ab48cc23a80c3d3f7b1adbb0af6ce04105857888
+neutral,5.0,175.0,175.0,dev05,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev05.xyz,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev05.inp,024ab9d1d19eaeedbe51a7a864f6154887e54286547fe0a4e6a6d4cea185975b
+neutral,10.0,170.0,170.0,dev10,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev10.xyz,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev10.inp,bd446c8464a5867febebbab11a74967a8ab66fb0253a4c0086452a7dd08b3345
+neutral,20.0,160.0,160.0,dev20,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev20.xyz,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev20.inp,43ff0a97ff8af6aff9924cccae74bd50e5bee330720f5ba670439bb1d0c205ea
+neutral,30.0,150.0,150.0,dev30,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev30.xyz,03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev30.inp,6c90481ad856f7f1c61837569041c9d1d34074ff278bf929cec2904f896628eb

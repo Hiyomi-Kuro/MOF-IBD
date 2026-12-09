@@ -1,0 +1,2 @@
+variant,state,conformer,cutoff_Ry,box_A,psolver,basis,max_iter,max_force,source_xyz,input,input_sha256
+geo_opt_N9_plus_c1,N9_plus,c1,300.0,30.0,ANALYTIC,TZV2P,200,0.00045,03_UPA分子研究/Phase17_UPA_QM/coordinates/UPA_N9_plus_c1.xyz,03_UPA分子研究/Phase19_UPA_QM/geo_opt/upa_N9_plus_c1_geo_opt.inp,43e7b6b270ca56d8fbf5c8e06cfc4144f3f5cccac01f938e9ff9094b1d3c6643

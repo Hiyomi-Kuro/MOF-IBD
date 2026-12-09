@@ -1,0 +1,68 @@
+{
+  "phase": 19,
+  "tag": "method_sensitivity",
+  "n_inputs": 6,
+  "inputs": [
+    {
+      "variant": "m1_250_30_analytic",
+      "state": "neutral",
+      "cutoff_Ry": 250.0,
+      "box_A": 30.0,
+      "psolver": "ANALYTIC",
+      "note": "Phase 18 baseline: 250 Ry / 30 A / ANALYTIC",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m1_250_30_analytic.inp",
+      "input_sha256": "85d82cdddc9ca4fe876351830bec570ea84cc22f746c822455d82c53ffd615f4"
+    },
+    {
+      "variant": "m2_300_30_analytic",
+      "state": "neutral",
+      "cutoff_Ry": 300.0,
+      "box_A": 30.0,
+      "psolver": "ANALYTIC",
+      "note": "CUTOFF 300 Ry at the Phase 18 box",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m2_300_30_analytic.inp",
+      "input_sha256": "74d29e391e4ec66b9c57431c12a5517d9ec0f2768735f882b73339d6d08aef44"
+    },
+    {
+      "variant": "m3_300_35_analytic",
+      "state": "neutral",
+      "cutoff_Ry": 300.0,
+      "box_A": 35.0,
+      "psolver": "ANALYTIC",
+      "note": "box 35 A, ANALYTIC solver",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m3_300_35_analytic.inp",
+      "input_sha256": "3d56506f2024a3f7f442b48ead153f701c9a6b6a10d4b6a6616983c56b28fe25"
+    },
+    {
+      "variant": "m4_300_40_analytic",
+      "state": "neutral",
+      "cutoff_Ry": 300.0,
+      "box_A": 40.0,
+      "psolver": "ANALYTIC",
+      "note": "box 40 A, ANALYTIC solver",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m4_300_40_analytic.inp",
+      "input_sha256": "d71027046307aa80cef7ebde838d7b38ec4b99605532e97a57d9b8162f54b6a2"
+    },
+    {
+      "variant": "m5_300_30_wavelet",
+      "state": "neutral",
+      "cutoff_Ry": 300.0,
+      "box_A": 30.0,
+      "psolver": "WAVELET",
+      "note": "same box, WAVELET Poisson solver",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m5_300_30_wavelet.inp",
+      "input_sha256": "1d1cce61c16f1437d9e921ae6ec63ec81a10d70b3f69acbf6755eab45fe5d745"
+    },
+    {
+      "variant": "m6_300_40_wavelet",
+      "state": "neutral",
+      "cutoff_Ry": 300.0,
+      "box_A": 40.0,
+      "psolver": "WAVELET",
+      "note": "box 40 A, WAVELET Poisson solver",
+      "input": "03_UPA分子研究/Phase19_UPA_QM/method/upa_neutral_m6_300_40_wavelet.inp",
+      "input_sha256": "d13103fac67e2b18e2e7b0daa0f5817c7031dbf7427162ed2a80a48f19a0da0f"
+    }
+  ],
+  "note": "Inputs only; execution status is recorded in the run summary."
+}
