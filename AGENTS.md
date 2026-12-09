@@ -3,7 +3,7 @@
 > 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-08。
 
 ## 0. 永久约束
-1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 16（2026-12-08），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（V10 时亦无；“V10”是历史阶段，不是当前基线）。
+1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 18（2026-12-08），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（V10 时亦无；“V10”是历史阶段，不是当前基线）。
 2. **不得静默删改**：论文 PDF、CIF/CCDC 原件、原始实验数据、SDF/CSV/JSON、完整计算运行原始文件、科研源代码、配置、测试、许可证及 V6—V10 历史 SHA-256 清单应保留来源与字节。旧哈希清单是历史快照，不能因移动文件而重写。
 3. **需要清理的文件或目录一律移动到项目内 `.tmp/`，禁止直接永久删除。** `.tmp` 是可恢复归档，不代表可随意清空；不得覆盖既有同名档案。不得将用户提供的未知独立证据视作缓存。
 4. **移动前后查引用并校验**：检查 `src/`、`scripts/`、`tests/`、配置、README、Markdown 相对链接和历史哈希清单。若仍存在不可维护的运行依赖，暂不移动，报告原因；归档时保留旧相对路径、逐文件 SHA-256、迁移映射与恢复方法。
@@ -40,7 +40,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 17**（`Phase17_T1结构确证与UPA局部QM相互作用执行报告.md`）；V10 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 18**（`Phase18_执行报告.md`）；V10 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -59,8 +59,8 @@
 
 ## 5. 科研边界与交付检查
 - 分清原始实验、文献、来源 CIF、理论周期模型、几何硬球筛选、质量平衡合成单测与预注册计划；不得把任一种冒充另一种。
-- **当前阶段（Phase 17，2026-12-08）**：Phase 16 的联合甲基氢扫描缺陷已修复；T1_v3 通过联合几何审计（5/5 起点收敛到 30/30/30/90/90/90，与 v3 数值等价），连接图从 CIF 重建、Zr–Zr 仅空间邻近，Phase 16 的“0 严重非键冲突”在修正图下仍成立；但 T1 仍 `STRUCTURE_CHEMISTRY_REVIEW_PENDING`（10 项全 PENDING，无签字）。UPA 身份/N9/N17 映射已核对，10 个构象的 CP2K 输入（每构象 sp+opt）与 improper 协议已建，但无 QM 运行时，`QM_REFERENCE_PENDING`。DFT 仍 `METHOD_DIAGNOSTIC_ONLY`，且 host/guest/complex 模板盒子 30/40/45 Å 不一致；本机 WSL 无法启动，`BLOCKED_BY_MISSING_SOFTWARE`。UPA–Zr6 只有 53 个 `PRELIMINARY_GEOMETRY_ONLY` 化学靶向姿态（3600 尝试），**仍无 E_int**。交叉项仍 `NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD`。门控：A T1=`BLOCKED`，B UPA QM=`BLOCKED/PARTIAL`，C UPA 力场=`PARTIAL`，D DFT=`BLOCKED`，E 局部 QM=`BLOCKED`，F 交叉力场=`NO_GO`，G 生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`。仍无湿实验。
-- **Phase 16 状态（上一阶段，保留）**：T1_v3 候选仍 `STRUCTURE_CHEMISTRY_REVIEW_PENDING`；UPA GAFF2/AM1-BCC `PARTIAL`（电荷和 0.996/0.997 根因为 sqm 3 位小数；C16/C17 `ATOMTYPE_UNVERIFIED`；12/13 improper 通用回退）；Phase 15 T1 DFT 实际为 **PBEsol-D3(0)**，50/60 Ry 差 5.909 Ha；UPA–Zr6 无 E_int；交叉项 `NO_GO`；A 局部 QM=`BLOCKED`，B 交叉力场=`NO_GO`，C 生产 MD=`NO_GO`。
+- **当前阶段（Phase 18，2026-12-08）**：Phase 17 片段输入的 `P0_CRITICAL_CP2K_MISSING_ZR_KIND` 已复现（真实 CP2K 报 `No &KIND section ... <ZR>`）并修复；新生成器按坐标自动建立全部元素 KIND，2 套片段 + 20 个 UPA 输入通过 10/10 套静态完整性验证。CP2K 2026.2 已在 WSL1 恢复运行（初因 Windows 提交内存被 `igfxextN` 占 33 GB），PBEsol-D3(BJ) 参数与色散能经实际输出确认，SMEAR OFF 可收敛；UPA Neutral/N9⁺ c1 单点与 cutoff/REL_CUTOFF/盒子/基组敏感性已执行，但无几何优化、频率或 improper QM 曲线。T1 仍 10/10 PENDING，**未执行任何 complex/host/guest QM，仍无 E_int**。门控 A=`BLOCKED`、B=`PARTIAL`、C=`PARTIAL`、D=`PARTIAL`、E=`PASS`、F=`BLOCKED`、G=`NO_GO`、生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`。仍无湿实验。
+- **Phase 16/17 状态（历史阶段，保留）**：T1_v3/Phase 17 联合候选通过几何审计但无人工签字；UPA GAFF2/AM1-BCC `PARTIAL`（电荷和 0.996/0.997 根因为 sqm 3 位小数；C16/C17 `ATOMTYPE_UNVERIFIED`；12/13 improper 通用回退）；Phase 15 T1 DFT 实际为 **PBEsol-D3(0)**，50/60 Ry 差 5.909 Ha；Phase 17 有 53 个初步姿态、10 个 UPA CP2K 输入，但无 QM 运行时；UPA–Zr6 无 E_int；交叉项 `NO_GO`。
 - **V10 历史结论（保留，不是当前状态）**：V10 的 15/18 个 MOF-808 pristine 理论模型通过 Zeo++ 模型层孔道计算，另外 3 个结构门控阻断；7 个代表模型的 UPA 几何不是载药/扩散/动物证据。
 - 每轮收工确保根 README “从这里开始阅读”仍可打开；当前主报告能够追溯数据、脚本、原件。任何清理若影响复现必须先修复，不能用“已归并”作为丢失原件的借口。
 - 每轮收工运行 `python 07_科研代码/scripts/check_portability.py` 与 `python 07_科研代码/scripts/validate_workspace_navigation.py`，两者应以退出码 0 结束（`.tmp` 中允许 warning）；涉及 Python/数据路径调整时再跑全量 unittest 并记录通过/失败/跳过数。
@@ -69,17 +69,16 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **131 项测试（130 通过、1 跳过；Phase 17 新增 15 项证据测试）**；Phase 14/15/16 的 92/109/116 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **152 项测试（151 通过、1 跳过；Phase 18 新增 21 项输入/证据测试）**；Phase 14/15/16/17 的 92/109/116/131 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 17，2026-12-08）
-- **当前主报告**：`99_执行报告/Phase17_T1结构确证与UPA局部QM相互作用执行报告.md`；门控见 `00_项目管理/Phase17_计算推进与门控矩阵.md`；基线见 `00_项目管理/Phase17_基线与差异审计.md`；HPC 见 `00_项目管理/Phase17_HPC执行与资源规划.md`。
-- **P0 几何/连接图**：Phase 16 联合甲基氢扫描“始终用 atoms_v1”缺陷已复现并修复；Phase 17 5 个起点全部收敛到 v3 角度 30/30/30/90/90/90，与 v3 最大差 2.4×10⁻⁵ Å；T1 连接图从 Model I CIF 重建，Zr–Zr（3.5069–3.5200 Å）仅空间邻近不是共价键，123 对重新分类（3 对真正非键），修正图下 0 严重非键冲突；4 套 vdW 半径方案结论不变。
-- **T1**：v1/v2/v3 永久保留；Phase 17 联合候选 `04_MOF_MCOF/Phase17_T1_review_packet/T1_phase17_joint_candidate.xyz` 与 v3 数值等价；仍 `STRUCTURE_CHEMISTRY_REVIEW_PENDING`（10 项审核全 PENDING，无姓名/日期/签字）；BTC-edge 仍带两个 COOH 封端假设，不是完整孔壁。
-- **UPA**：GAFF2/AM1-BCC `PARTIAL`；原始电荷和 0.996/0.997，根因 sqm 3 位小数；原始与归一化两套保留；C16/C17 `ATOMTYPE_UNVERIFIED`；improper 12 通用 + 1 specific；Neutral/N9⁺ 各 5 个 CP2K 构象输入已建，但 `QM_REFERENCE_PENDING` / `NOT_EXECUTED`。
-- **DFT**：Phase 15 实际 **PBEsol-D3(0)**；50/60 Ry 差 5.909 Ha；Phase 16/17 模板请求 D3(BJ) 但未核实 `dftd3.dat`；9 个模板除盒子外一致，host/guest/complex 盒子 30/40/45 Å **不一致**；250 Ry 仅模板；smearing 未验证；BSSE 未做；本机 WSL 无法启动，`BLOCKED_BY_MISSING_SOFTWARE`。
-- **P4/P5**：53 个 `PRELIMINARY_GEOMETRY_ONLY` 化学靶向姿态（3600 尝试；4 μ3-OH、4 μ3-O、12 羧酸根 O；Zr 全 8 配位、无开放位点）；**无 E_int**，`BLOCKED_BY_T1_CHEMISTRY_REVIEW` + `BLOCKED_BY_DFT_CONVERGENCE` + `BLOCKED_BY_MISSING_SOFTWARE`。
-- **交叉项**：53 姿态 MM 对和敏感性；LB/替代与原始/归一化排序几乎一致（ρ 0.993–0.9995），但含未弛豫立体排斥；仍 `NO_GO_FOR_PRODUCTION_CROSS_FORCEFIELD`。
-- **测试基线**：131 项（130 通过、1 跳过）；portability PASS 10/FAIL 1（`__pycache__`，不重写旧哈希）；navigation 333 链接/0 issues/6 个 `.tmp` archive warnings。
-- **总门控**：A T1=`BLOCKED`、B UPA QM=`BLOCKED/PARTIAL`、C UPA 力场=`PARTIAL`、D DFT=`BLOCKED`、E 局部 QM=`BLOCKED`、F 交叉力场=`NO_GO`、G 生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`（仅方法学推进）。
-- **禁止**：生产级 UPA@MOF-808 MD/PMF/GCMC、把真空 E_int 写成水相吸附自由能、把 MM 对和写成结合能、把文献/模型值写成本项目实测、伪造结构化学签字、Git commit/push。
+## 7. 当前阶段状态（Phase 18，2026-12-08）
+- **当前主报告**：`99_执行报告/Phase18_执行报告.md`；门控见 `00_项目管理/Phase18_计算推进与门控矩阵.md`；基线见 `00_项目管理/Phase18_基线与遗留问题审计.md`；运行时见 `00_项目管理/Phase18_QM运行时与资源验证报告.md`；输入审计见 `04_MOF_MCOF/Phase18_CP2K输入完整性审计.md`；DFT 见 `04_MOF_MCOF/Phase18_DFT方法学与收敛性报告.md`；UPA QM 见 `03_UPA分子研究/Phase18_UPA独立QM与improper验证报告.md`。
+- **P0/P1 输入修复**：Phase 17 的 `complex.inp` / `host.inp` 含 6 个 Zr 却无 `&KIND Zr`；真实 CP2K 运行报 `No &KIND section was possible to associate to the atomic kind <ZR>`（host/complex 均 exit 1）。Phase 18 `phase18_build_fragment_inputs.py` 按坐标自动建立 C/F/H/N/O/Zr KIND（Zr: `TZV2P-MOLOPT-SR-GTH` + `GTH-PBE-q12`），host/guest 是 complex 的精确切片，三件套统一 45 Å、电荷 0/0/0 与 0/+1/+1。2 套片段 + 20 个 UPA + 7 组变体 + 2 个补充输入通过 11/11 套静态验证（元素、基组、赝势、坐标映射、电荷、盒子、XC/D3/SCF、SHA、数据文件条目）。
+- **P2 运行时/方法**：WSL2 `Ubuntu-24.04` 仍 `ERROR_COMMITMENT_LIMIT`；WSL1 `phase13-ubuntu` 可用，CP2K 2026.2（binary SHA `a0be1089…d8e4`）实际启动。PBEsol-D3(BJ) 由水二聚体运行确认（a1=0.4466、s8=2.9491、a2=6.1742；Edisp=−0.0004728505 Ha）；SMEAR OFF 收敛（11 步）。ZrO₂ 极小体系 100 步 SCF 未收敛，含 Zr 体系需更稳健混合。WSL1 写 `-RESTART.wfn` 会中止，单点输入已加 `&RESTART OFF`；失败输出保存在 `.tmp/runs/2026-12-08/phase18/restart_abort/`。
+- **P3 UPA**：Neutral/N9⁺ c1 单点、HOMO/LUMO、cutoff/REL_CUTOFF/盒子/基组敏感性已执行；**REL_CUTOFF 收敛，CUTOFF/盒子未达 1 kcal/mol，TZVP 差 8.89 kcal/mol**；没有几何优化、频率或 improper QM 曲线；C16/C17 仍 `ATOMTYPE_UNVERIFIED`；AM1-BCC 仍 `PARTIAL`。`QM_REFERENCE_PENDING`。
+- **P4/P5**：T1 审核 10/10 `PENDING`，无姓名/日期/签字/模型选择；**未执行任何 complex/host/guest QM，仍无 E_int、无 ΔE_def、无生产 BSSE**；84/130 原子片段只做静态验证。
+- **DFT 收敛判据**：UPA 单点总能在测试档位内稳定（见 DFT 报告），但 **E_int 的 0.5–1.0 kcal/mol 判据无法评估**，因为没有获批的片段运行；状态 `NOT_EVALUATED_FOR_E_INT`。
+- **测试基线**：152 项（151 通过、1 跳过）；portability PASS 10/FAIL 1（`__pycache__`，不重写旧哈希）；navigation 351 链接/0 issues/6 个 `.tmp` archive warnings；Phase 18 SHA 145 行、verify 0 missing/0 changed。
+- **总门控**：A T1=`BLOCKED`、B UPA QM=`PARTIAL`、C UPA 力场=`PARTIAL`、D DFT=`PARTIAL`、E CP2K 输入=`PASS`、F 局部 QM=`BLOCKED`、G 交叉力场=`NO_GO`、H 生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`（仅方法学推进）。
+- **禁止**：生产级 UPA@MOF-808 MD/PMF/GCMC、把真空 E_int 写成水相吸附自由能、把 MM 对和写成结合能、把 UPA 单点写成几何优化/频率验证、把静态输入验证写成 CP2K 已解析、把文献/模型值写成本项目实测、伪造结构化学签字、Git commit/push。

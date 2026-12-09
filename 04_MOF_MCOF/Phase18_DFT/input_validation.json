@@ -1,0 +1,159 @@
+{
+  "phase": 18,
+  "ok": true,
+  "n_sets": 11,
+  "probe_used": true,
+  "results": [
+    {
+      "kind": "fragment_set",
+      "path": "04_MOF_MCOF/Phase18_DFT/fragments/N9_plus_B_amideNH_c1_h79_r285",
+      "name": "N9_plus_B_amideNH_c1_h79_r285",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "complex_atoms": 131,
+      "host_atoms": 84,
+      "guest_atoms": 47,
+      "charges": {
+        "complex": 1,
+        "host": 0,
+        "guest": 1
+      },
+      "settings": {
+        "charge": "1",
+        "multiplicity": "1",
+        "cutoff": "250",
+        "rel_cutoff": "80",
+        "basis_family": "TZV2P",
+        "xc": "PBEsol",
+        "vdw": "DFTD3(BJ)",
+        "reference_functional": "PBEsol",
+        "scf_eps": "1.0E-6",
+        "max_scf": "100",
+        "smear": "off",
+        "box": "45 45 45",
+        "periodic": "NONE",
+        "poisson": "NONE",
+        "poisson_solver": "ANALYTIC",
+        "run_type": "ENERGY"
+      },
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "fragment_set",
+      "path": "04_MOF_MCOF/Phase18_DFT/fragments/neutral_A_carbonyl_c1_h6_r210",
+      "name": "neutral_A_carbonyl_c1_h6_r210",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "complex_atoms": 130,
+      "host_atoms": 84,
+      "guest_atoms": 46,
+      "charges": {
+        "complex": 0,
+        "host": 0,
+        "guest": 0
+      },
+      "settings": {
+        "charge": "0",
+        "multiplicity": "1",
+        "cutoff": "250",
+        "rel_cutoff": "80",
+        "basis_family": "TZV2P",
+        "xc": "PBEsol",
+        "vdw": "DFTD3(BJ)",
+        "reference_functional": "PBEsol",
+        "scf_eps": "1.0E-6",
+        "max_scf": "100",
+        "smear": "off",
+        "box": "45 45 45",
+        "periodic": "NONE",
+        "poisson": "NONE",
+        "poisson_solver": "ANALYTIC",
+        "run_type": "ENERGY"
+      },
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/basis_tzvp",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/box_35",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/box_40",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_200",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_300",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/rel_100",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/convergence/rel_60",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 2,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/inputs",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 20,
+      "execution": "NOT_EXECUTED"
+    },
+    {
+      "kind": "upa_inputs",
+      "path": "03_UPA分子研究/Phase18_UPA_QM/supplementary",
+      "ok": true,
+      "fails": [],
+      "notes": [],
+      "n_inputs": 4,
+      "execution": "NOT_EXECUTED"
+    }
+  ]
+}

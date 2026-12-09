@@ -1,0 +1,72 @@
+{
+  "phase": 18,
+  "name": "neutral_A_carbonyl_c1_h6_r210",
+  "source_pose": "05_载药计算/Phase17_UPA_Zr6_chemical_pose_set/poses/neutral_A_carbonyl_to_mu3OH_c1_h6_r210.xyz",
+  "source_xyz_sha256": "a009d3b5aa65aaf37f1f52eb248d53a396fd5588b8ba44a1e22b355e25e2eb6b",
+  "source_comment": "PRELIMINARY_GEOMETRY_ONLY neutral_A_carbonyl_to_mu3OH_c1_h6_r210; T1 not approved; no energy",
+  "host_atoms": 84,
+  "guest_atoms": 46,
+  "complex_atoms": 130,
+  "complex_formula": "H47C35N6O33F3Zr6",
+  "host_formula": "H28C18O32Zr6",
+  "guest_formula": "H19C17N6O1F3",
+  "translation_A": [
+    21.081156,
+    25.994871,
+    22.634888
+  ],
+  "box_margin_A": 14.099858,
+  "charge_complex": 0,
+  "charge_host": 0,
+  "charge_guest": 0,
+  "charge_bookkeeping_ok": true,
+  "multiplicity": 1,
+  "settings": {
+    "xc": "PBEsol",
+    "vdw": "DFTD3(BJ)",
+    "reference_functional": "PBEsol",
+    "basis_family": "TZV2P",
+    "cutoff_Ry": 250.0,
+    "rel_cutoff_Ry": 80.0,
+    "scf_eps": 1e-06,
+    "max_scf": 100,
+    "smear": "off",
+    "box_A": 45.0,
+    "periodic": "NONE",
+    "poisson": "ANALYTIC",
+    "run_type": "ENERGY"
+  },
+  "settings_sha256": "882f3a6021aef525175b88b08a60a352cf70ca299dd872655671a28b3cb2cea6",
+  "files": {
+    "complex": {
+      "path": "complex.inp",
+      "n_atoms": 130,
+      "formula": "H47C35N6O33F3Zr6",
+      "charge": 0,
+      "multiplicity": 1,
+      "sha256": "9f80eb7265c4a4f3b36b68289da2c44423415daedd44e73d0304f87c791a7a48"
+    },
+    "host": {
+      "path": "host.inp",
+      "n_atoms": 84,
+      "formula": "H28C18O32Zr6",
+      "charge": 0,
+      "multiplicity": 1,
+      "sha256": "8f30e5053f500ce1dde3bdf82fab935834166041580b72f7bafd044d087d78e1"
+    },
+    "guest": {
+      "path": "guest.inp",
+      "n_atoms": 46,
+      "formula": "H19C17N6O1F3",
+      "charge": 0,
+      "multiplicity": 1,
+      "sha256": "5fb8c433dfca82c10da6930e3b8ffadc0186711744a33125d110b3c5884d753f"
+    }
+  },
+  "atom_map": {
+    "path": "atom_map.csv",
+    "sha256": "058badfac6f7cefd23fbe2eb736a9f77d946d7406a68b4db348fcdb946b4043c"
+  },
+  "execution": "NOT_EXECUTED",
+  "boundary": "Inputs only; no CP2K run, no E_int, no deformation energy."
+}

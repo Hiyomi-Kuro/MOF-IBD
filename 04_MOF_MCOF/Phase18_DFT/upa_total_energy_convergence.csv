@@ -1,0 +1,9 @@
+﻿label,parameter,input,status,scf_steps,energy_Ha,delta_vs_baseline_Ha,delta_vs_baseline_kcal_mol
+baseline,"CUTOFF=250, REL=80, box=30, TZV2P",03_UPA分子研究/Phase18_UPA_QM/inputs/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.63464463364707,0.0,0.0
+cutoff_200,CUTOFF=200,03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_200/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.64441435707042,-0.009769723423346477,-6.1305940071260965
+cutoff_300,CUTOFF=300,03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_300/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.63290005126933,0.0017445823777393343,1.0947419703149621
+rel_60,REL_CUTOFF=60,03_UPA分子研究/Phase18_UPA_QM/convergence/rel_60/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.634644658096,-2.4448922886222135e-08,-1.5341930741742542e-05
+rel_100,REL_CUTOFF=100,03_UPA分子研究/Phase18_UPA_QM/convergence/rel_100/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.63464463362655,2.0520474208751693e-11,1.2876791978259184e-08
+box_35,box=35 A,03_UPA分子研究/Phase18_UPA_QM/convergence/box_35/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.63036623486883,0.004278398778239989,2.684735767165585
+box_40,box=40 A,03_UPA分子研究/Phase18_UPA_QM/convergence/box_40/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.63200632481724,0.0026383088298302937,1.6555637862228405
+basis_tzvp,TZVP,03_UPA分子研究/Phase18_UPA_QM/convergence/basis_tzvp/upa_neutral_c1_energy.inp,OK_ENERGY,21,-255.62048371675453,0.014160916892535624,8.886109511486298

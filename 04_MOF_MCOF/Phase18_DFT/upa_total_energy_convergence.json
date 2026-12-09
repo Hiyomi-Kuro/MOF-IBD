@@ -1,0 +1,90 @@
+{
+  "phase": 18,
+  "object": "UPA neutral c1 single point (frozen MMFF94s geometry)",
+  "ha_to_kcal": 627.5094740631,
+  "baseline_energy_Ha": -255.63464463364707,
+  "rows": [
+    {
+      "label": "baseline",
+      "parameter": "CUTOFF=250, REL=80, box=30, TZV2P",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/inputs/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.63464463364707,
+      "delta_vs_baseline_Ha": 0.0,
+      "delta_vs_baseline_kcal_mol": 0.0
+    },
+    {
+      "label": "cutoff_200",
+      "parameter": "CUTOFF=200",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_200/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.64441435707042,
+      "delta_vs_baseline_Ha": -0.009769723423346477,
+      "delta_vs_baseline_kcal_mol": -6.1305940071260965
+    },
+    {
+      "label": "cutoff_300",
+      "parameter": "CUTOFF=300",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/cutoff_300/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.63290005126933,
+      "delta_vs_baseline_Ha": 0.0017445823777393343,
+      "delta_vs_baseline_kcal_mol": 1.0947419703149621
+    },
+    {
+      "label": "rel_60",
+      "parameter": "REL_CUTOFF=60",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/rel_60/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.634644658096,
+      "delta_vs_baseline_Ha": -2.4448922886222135e-08,
+      "delta_vs_baseline_kcal_mol": -1.5341930741742542e-05
+    },
+    {
+      "label": "rel_100",
+      "parameter": "REL_CUTOFF=100",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/rel_100/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.63464463362655,
+      "delta_vs_baseline_Ha": 2.0520474208751693e-11,
+      "delta_vs_baseline_kcal_mol": 1.2876791978259184e-08
+    },
+    {
+      "label": "box_35",
+      "parameter": "box=35 A",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/box_35/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.63036623486883,
+      "delta_vs_baseline_Ha": 0.004278398778239989,
+      "delta_vs_baseline_kcal_mol": 2.684735767165585
+    },
+    {
+      "label": "box_40",
+      "parameter": "box=40 A",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/box_40/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.63200632481724,
+      "delta_vs_baseline_Ha": 0.0026383088298302937,
+      "delta_vs_baseline_kcal_mol": 1.6555637862228405
+    },
+    {
+      "label": "basis_tzvp",
+      "parameter": "TZVP",
+      "input": "03_UPA分子研究/Phase18_UPA_QM/convergence/basis_tzvp/upa_neutral_c1_energy.inp",
+      "status": "OK_ENERGY",
+      "scf_steps": 21,
+      "energy_Ha": -255.62048371675453,
+      "delta_vs_baseline_Ha": 0.014160916892535624,
+      "delta_vs_baseline_kcal_mol": 8.886109511486298
+    }
+  ],
+  "e_int_evaluated": false,
+  "e_int_note": "E_int convergence (0.5-1.0 kcal/mol) requires approved complex/host/guest runs; T1 review is PENDING, so it is NOT_EVALUATED."
+}

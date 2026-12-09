@@ -1,0 +1,66 @@
+# Phase 18 method-validation input - water dimer, PBEsol (no D3)
+# Purpose: prove CP2K 2026.2, GTH/TZV2P data files, PBEsol and DFTD3(BJ)
+#          parameters are actually read and an SCF converges with SMEAR OFF.
+# Status: METHOD_VALIDATION (not a production energy for UPA or the MOF).
+# Geometry: Phase 16 dimer (O-O 2.900 A), translated to the box centre.
+&GLOBAL
+  PROJECT phase18_water_dimer_nod3
+  RUN_TYPE ENERGY
+  PRINT_LEVEL MEDIUM
+&END GLOBAL
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT
+    POTENTIAL_FILE_NAME GTH_POTENTIALS
+    CHARGE 0
+    MULTIPLICITY 1
+    &MGRID
+      CUTOFF 250
+      REL_CUTOFF 80
+      NGRIDS 4
+    &END MGRID
+    &SCF
+      SCF_GUESS ATOMIC
+      EPS_SCF 1.0E-6
+      MAX_SCF 100
+      &OUTER_SCF
+        EPS_SCF 1.0E-6
+        MAX_SCF 10
+      &END OUTER_SCF
+    &END SCF
+    &XC
+      &XC_FUNCTIONAL
+        &PBE
+          PARAMETRIZATION PBEsol
+        &END PBE
+      &END XC_FUNCTIONAL
+    &END XC
+    &POISSON
+      PERIODIC NONE
+      PSOLVER ANALYTIC
+    &END POISSON
+  &END DFT
+  &SUBSYS
+    &CELL
+      ABC 20.0 20.0 20.0
+      PERIODIC NONE
+    &END CELL
+    &COORD
+      O   10.000000   10.000000   10.000000
+      H   10.757000   10.586000   10.000000
+      H    9.243000   10.586000   10.000000
+      O   10.000000   10.000000   12.900000
+      H   10.757000   10.586000   12.900000
+      H    9.243000   10.586000   12.900000
+    &END COORD
+    &KIND O
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q6
+    &END KIND
+    &KIND H
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q1
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

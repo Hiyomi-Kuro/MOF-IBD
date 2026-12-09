@@ -1,0 +1,72 @@
+{
+  "phase": 18,
+  "name": "N9_plus_B_amideNH_c1_h79_r285",
+  "source_pose": "05_载药计算/Phase17_UPA_Zr6_chemical_pose_set/poses/N9_plus_B_amideNH_to_carboxylateO_c1_h79_r285.xyz",
+  "source_xyz_sha256": "99c49747ecd8181872255df077684d2e43bc8aa9113ee93e3c3300fc8507a5eb",
+  "source_comment": "PRELIMINARY_GEOMETRY_ONLY N9_plus_B_amideNH_to_carboxylateO_c1_h79_r285; T1 not approved; no energy",
+  "host_atoms": 84,
+  "guest_atoms": 47,
+  "complex_atoms": 131,
+  "complex_formula": "H48C35N6O33F3Zr6",
+  "host_formula": "H28C18O32Zr6",
+  "guest_formula": "H20C17N6O1F3",
+  "translation_A": [
+    22.498385,
+    20.114026,
+    24.043326
+  ],
+  "box_margin_A": 15.354259,
+  "charge_complex": 1,
+  "charge_host": 0,
+  "charge_guest": 1,
+  "charge_bookkeeping_ok": true,
+  "multiplicity": 1,
+  "settings": {
+    "xc": "PBEsol",
+    "vdw": "DFTD3(BJ)",
+    "reference_functional": "PBEsol",
+    "basis_family": "TZV2P",
+    "cutoff_Ry": 250.0,
+    "rel_cutoff_Ry": 80.0,
+    "scf_eps": 1e-06,
+    "max_scf": 100,
+    "smear": "off",
+    "box_A": 45.0,
+    "periodic": "NONE",
+    "poisson": "ANALYTIC",
+    "run_type": "ENERGY"
+  },
+  "settings_sha256": "882f3a6021aef525175b88b08a60a352cf70ca299dd872655671a28b3cb2cea6",
+  "files": {
+    "complex": {
+      "path": "complex.inp",
+      "n_atoms": 131,
+      "formula": "H48C35N6O33F3Zr6",
+      "charge": 1,
+      "multiplicity": 1,
+      "sha256": "400ecf6097c5d48ef273017559f28d246fbf281ca95b740dd1126826e93e10f5"
+    },
+    "host": {
+      "path": "host.inp",
+      "n_atoms": 84,
+      "formula": "H28C18O32Zr6",
+      "charge": 0,
+      "multiplicity": 1,
+      "sha256": "58f93103e597a6e3b2f174605a22ea1beb0be5bfc0af05534d28afb4225f3656"
+    },
+    "guest": {
+      "path": "guest.inp",
+      "n_atoms": 47,
+      "formula": "H20C17N6O1F3",
+      "charge": 1,
+      "multiplicity": 1,
+      "sha256": "53c75b7b87e664f0b79b5f2930cd1a35ecb844893363dc60b8e130cf3156fd6e"
+    }
+  },
+  "atom_map": {
+    "path": "atom_map.csv",
+    "sha256": "a6c092f79d174e236767a07a80910337a1d5b919e33b9f2ceb63ea2c45f942a7"
+  },
+  "execution": "NOT_EXECUTED",
+  "boundary": "Inputs only; no CP2K run, no E_int, no deformation energy."
+}

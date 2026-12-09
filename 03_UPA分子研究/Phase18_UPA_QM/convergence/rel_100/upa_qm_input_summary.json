@@ -1,0 +1,24 @@
+{
+  "phase": 18,
+  "states": {
+    "neutral": {
+      "charge": 0,
+      "n_atoms": 46,
+      "formula": "C17H19F3N6O",
+      "n_conformers": 1
+    }
+  },
+  "n_inputs": 2,
+  "settings": {
+    "xc": "PBEsol",
+    "vdw": "DFTD3(BJ)",
+    "basis": "TZV2P",
+    "cutoff_Ry": 250.0,
+    "rel_cutoff_Ry": 100.0,
+    "box_A": 30.0,
+    "smear": "OFF",
+    "scf_eps": 1e-06
+  },
+  "execution": "NOT_EXECUTED",
+  "boundary": "Inputs only; MMFF94s conformers are not QM minima. No energy is reported here."
+}

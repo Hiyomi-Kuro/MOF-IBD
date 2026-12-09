@@ -1,0 +1,224 @@
+{
+  "phase": 18,
+  "probed_utc": "2026-12-08T13:44:03Z",
+  "host": {
+    "platform": "Windows-11-10.0.22631-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count": 8,
+    "memory": {
+      "total_phys_gb": 15.8,
+      "avail_phys_gb": 5.01,
+      "total_pagefile_gb": 36.14,
+      "avail_commit_gb": 17.37,
+      "memory_load_pct": 68
+    },
+    "disk_free_gb": {
+      "D:\\": 66.98
+    }
+  },
+  "wsl": {
+    "distro": "phase13-ubuntu",
+    "reachable": true,
+    "probe": "Linux HiyomiKuro-XiaoXinAir2021 4.4.0-22621-Microsoft #3672-Microsoft Fri Jan 01 08:00:00 PST 2016 x86_64 x86_64 x86_64 GNU/Linux\n8\n               total        used        free      shared  buff/cache   available\nMem:              15          10           5           0           0           5\nSwap:             34           1          33"
+  },
+  "cp2k": {
+    "binary": "/opt/micromamba/envs/cp2k/bin/cp2k.psmp",
+    "launches": true,
+    "version_string": "CP2K version 2026.2",
+    "version_output": "[1796737445.467955] [HiyomiKuro-XiaoXinAir2021:137  :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=29: Input/output error\n[1796737445.468000] [HiyomiKuro-XiaoXinAir2021:137  :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=29: Input/output error\n CP2K version 2026.2\n Source code revision 7bdc449\n cp2kflags: omp libint fftw3 libxc elpa parallel scalapack mpi_f08 cosma libxs libxsmm plumed2 spglib sirius libtorch hdf5 trexio\n compiler: GCC version 15.3.0\n compiler options:\n   -fdiagnostics-color=always -isystem /opt/micromamba/envs/cp2k/includ",
+    "binary_sha256": "a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4",
+    "data_dir": "/opt/micromamba/envs/cp2k/share/cp2k/data",
+    "data_sha256": {
+      "BASIS_MOLOPT": "686dd72e7601ee41d4a173e4c7c3946f1e750f03095090f44d3821c180a81a61",
+      "BASIS_MOLOPT_UCL": "71789c403362b4072f47e7ebb8cbc89e215a3eda5d54059ead597cebf965e413",
+      "GTH_POTENTIALS": "5a9bfbc3b37a55917ade4fb704b80546d210d843759b94e3915e74acfc3fafb2",
+      "dftd3.dat": "4aa1e246a1661bb875590a67229cbc0747e9ad5e11ec1b8e47bce30db866dd1d"
+    }
+  },
+  "data_entries": {
+    "basis": {
+      "H SZV-MOLOPT-GTH": "SZV-MOLOPT-GTH-q1",
+      "H DZVP-MOLOPT-GTH": "DZVP-MOLOPT-GTH-q1",
+      "H TZVP-MOLOPT-GTH": "TZVP-MOLOPT-GTH-q1",
+      "H TZV2P-MOLOPT-GTH": "TZV2P-MOLOPT-GTH-q1",
+      "H TZV2PX-MOLOPT-GTH": "TZV2PX-MOLOPT-GTH-q1",
+      "C SZV-MOLOPT-GTH": "SZV-MOLOPT-GTH-q4",
+      "C DZVP-MOLOPT-GTH": "DZVP-MOLOPT-GTH-q4",
+      "C TZVP-MOLOPT-GTH": "TZVP-MOLOPT-GTH-q4",
+      "C TZV2P-MOLOPT-GTH": "TZV2P-MOLOPT-GTH-q4",
+      "C TZV2PX-MOLOPT-GTH": "TZV2PX-MOLOPT-GTH-q4",
+      "N SZV-MOLOPT-GTH": "SZV-MOLOPT-GTH-q5",
+      "N DZVP-MOLOPT-GTH": "DZVP-MOLOPT-GTH-q5",
+      "N TZVP-MOLOPT-GTH": "TZVP-MOLOPT-GTH-q5",
+      "N TZV2P-MOLOPT-GTH": "TZV2P-MOLOPT-GTH-q5",
+      "N TZV2PX-MOLOPT-GTH": "TZV2PX-MOLOPT-GTH-q5",
+      "O SZV-MOLOPT-GTH": "SZV-MOLOPT-GTH-q6",
+      "O DZVP-MOLOPT-GTH": "DZVP-MOLOPT-GTH-q6",
+      "O TZVP-MOLOPT-GTH": "TZVP-MOLOPT-GTH-q6",
+      "O TZV2P-MOLOPT-GTH": "TZV2P-MOLOPT-GTH-q6",
+      "O TZV2PX-MOLOPT-GTH": "TZV2PX-MOLOPT-GTH-q6",
+      "F SZV-MOLOPT-GTH": "SZV-MOLOPT-GTH-q7",
+      "F DZVP-MOLOPT-GTH": "DZVP-MOLOPT-GTH-q7",
+      "F TZVP-MOLOPT-GTH": "TZVP-MOLOPT-GTH-q7",
+      "F TZV2P-MOLOPT-GTH": "TZV2P-MOLOPT-GTH-q7",
+      "F TZV2PX-MOLOPT-GTH": "TZV2PX-MOLOPT-GTH-q7",
+      "H SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q1",
+      "H DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q1",
+      "C SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q4",
+      "C DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q4",
+      "N SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q5",
+      "N DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q5",
+      "O SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q6",
+      "O DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q6",
+      "F SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q7",
+      "F DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q7",
+      "Zr SZV-MOLOPT-SR-GTH": "SZV-MOLOPT-SR-GTH-q12",
+      "Zr DZVP-MOLOPT-SR-GTH": "DZVP-MOLOPT-SR-GTH-q12",
+      "Zr TZVP-MOLOPT-SR-GTH": "TZVP-MOLOPT-SR-GTH-q12",
+      "Zr TZV2P-MOLOPT-SR-GTH": "TZV2P-MOLOPT-SR-GTH-q12"
+    },
+    "potential": {
+      "H GTH-PBE-q1": "GTH-PBE",
+      "C GTH-PBE-q4": "GTH-PBE",
+      "N GTH-PBE-q5": "GTH-PBE",
+      "O GTH-PBE-q6": "GTH-PBE",
+      "F GTH-PBE-q7": "GTH-PBE",
+      "Zr GTH-PBE-q12": "GTH-PBE"
+    },
+    "required_missing": []
+  },
+  "d3": {
+    "dftd3_dat_functional_name_lines": 0,
+    "note": "CP2K 2026.2 reads the D3 dispersion parameters at runtime; the authoritative check is an executed run, recorded below.",
+    "executed_validation": {
+      "output": "04_MOF_MCOF/Phase18_DFT/method_validation/water_dimer_d3bj.out",
+      "output_sha256": "3721fe77ae871499de464a6daa29f1de79538bdff9fafc14df8bdfe8aedc831f",
+      "s6": 1.0,
+      "a1": 0.4466,
+      "s8": 2.9491,
+      "a2": 6.1742,
+      "dispersion_energy_Ha": -0.00047285050476,
+      "scf_converged_steps": 11
+    },
+    "pbesol_bj_parameters_verified": true
+  },
+  "commands": [
+    {
+      "cmd": [
+        "wsl",
+        "-l",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.1,
+      "stdout": "\u0000 \u0000N\u0000A\u0000M\u0000E\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000S\u0000T\u0000A\u0000T\u0000E\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000V\u0000E\u0000R\u0000S\u0000I\u0000O\u0000N\u0000\n\u0000\n\u0000*\u0000 \u0000U\u0000b\u0000u\u0000n\u0000t\u0000u\u0000-\u00002\u00004\u0000.\u00000\u00004\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000S\u0000t\u0000o\u0000p\u0000p\u0000e\u0000d\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u00002\u0000\n\u0000\n\u0000 \u0000 \u0000p\u0000h\u0000a\u0000s\u0000e\u00001\u00003\u0000-\u0000a\u0000l\u0000p\u0000i\u0000n\u0000e\u0000 \u0000 \u0000 \u0000 \u0000S\u0000t\u0000o\u0000p\u0000p\u0000e\u0000d\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u00001\u0000\n\u0000\n\u0000 \u0000 \u0000p\u0000h\u0000a\u0000s\u0000e\u00001\u00003\u0000-\u0000u\u0000b\u0000u\u0000n\u0000t\u0000u\u0000 \u0000 \u0000 \u0000 \u0000R\u0000u\u0000n\u0000n\u0000i\u0000n\u0000g\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u00001\u0000\n\u0000\n\u0000",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "uname -a && nproc && free -g"
+      ],
+      "returncode": 0,
+      "seconds": 0.3,
+      "stdout": "Linux HiyomiKuro-XiaoXinAir2021 4.4.0-22621-Microsoft #3672-Microsoft Fri Jan 01 08:00:00 PST 2016 x86_64 x86_64 x86_64 GNU/Linux\n8\n               total        used        free      shared  buff/cache   available\nMem:              15          10           5           0           0           5\nSwap:             34           1          33",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "'/opt/micromamba/envs/cp2k/bin/cp2k.psmp' --version 2>&1 | head -8"
+      ],
+      "returncode": 0,
+      "seconds": 1.6,
+      "stdout": "[1796737445.467955] [HiyomiKuro-XiaoXinAir2021:137  :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=29: Input/output error\n[1796737445.468000] [HiyomiKuro-XiaoXinAir2021:137  :0]         netlink.c:135  UCX  ERROR   failed to send netlink message on fd=29: Input/output error\n CP2K version 2026.2\n Source code revision 7bdc449\n cp2kflags: omp libint fftw3 libxc elpa parallel scalapack mpi_f08 cosma libxs libxsmm plumed2 spglib sirius libtorch hdf5 trexio\n compiler: GCC version 15.3.0\n compiler options:\n   -fdiagnostics-color=always -isystem /opt/micromamba/envs/cp2k/includ",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "sha256sum '/opt/micromamba/envs/cp2k/bin/cp2k.psmp'"
+      ],
+      "returncode": 0,
+      "seconds": 0.5,
+      "stdout": "a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4  /opt/micromamba/envs/cp2k/bin/cp2k.psmp",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "cd '/opt/micromamba/envs/cp2k/share/cp2k/data' && sha256sum BASIS_MOLOPT BASIS_MOLOPT_UCL GTH_POTENTIALS dftd3.dat"
+      ],
+      "returncode": 0,
+      "seconds": 0.3,
+      "stdout": "686dd72e7601ee41d4a173e4c7c3946f1e750f03095090f44d3821c180a81a61  BASIS_MOLOPT\n71789c403362b4072f47e7ebb8cbc89e215a3eda5d54059ead597cebf965e413  BASIS_MOLOPT_UCL\n5a9bfbc3b37a55917ade4fb704b80546d210d843759b94e3915e74acfc3fafb2  GTH_POTENTIALS\n4aa1e246a1661bb875590a67229cbc0747e9ad5e11ec1b8e47bce30db866dd1d  dftd3.dat",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "cd '/opt/micromamba/envs/cp2k/share/cp2k/data' && grep -HnE '^[[:space:]]*(H|C|N|O|F|Zr)[[:space:]]+' BASIS_MOLOPT BASIS_MOLOPT_UCL"
+      ],
+      "returncode": 0,
+      "seconds": 0.3,
+      "stdout": "BASIS_MOLOPT:61: H  SZV-MOLOPT-GTH SZV-MOLOPT-GTH-q1\nBASIS_MOLOPT:71: H  DZVP-MOLOPT-GTH DZVP-MOLOPT-GTH-q1\nBASIS_MOLOPT:81: H  TZVP-MOLOPT-GTH TZVP-MOLOPT-GTH-q1\nBASIS_MOLOPT:91: H  TZV2P-MOLOPT-GTH TZV2P-MOLOPT-GTH-q1\nBASIS_MOLOPT:101: H  TZV2PX-MOLOPT-GTH TZV2PX-MOLOPT-GTH-q1\nBASIS_MOLOPT:111: C  SZV-MOLOPT-GTH SZV-MOLOPT-GTH-q4\nBASIS_MOLOPT:121: C  DZVP-MOLOPT-GTH DZVP-MOLOPT-GTH-q4\nBASIS_MOLOPT:131: C  TZVP-MOLOPT-GTH TZVP-MOLOPT-GTH-q4\nBASIS_MOLOPT:141: C  TZV2P-MOLOPT-GTH TZV2P-MOLOPT-GTH-q4\nBASIS_MOLOPT:151: C  TZV2PX-MOLOPT-GTH TZV2PX-MOLOPT-GTH-q4\nBASIS_MOLOPT:161: N  SZV-MOLOPT-GTH SZV-MOLOPT-GTH-q5\nBASIS_MOLOPT:171: N  DZVP-MOLOPT-GTH DZVP-MOLOPT-GTH-q5\nBASIS_MOLOPT:181: N  TZVP-MOLOPT-GTH TZVP-MOLOPT-GTH-q5\nBASIS_MOLOPT:191: N  TZV2P-MOLOPT-GTH TZV2P-MOLOPT-GTH-q5\nBASIS_MOLOPT:201: N  TZV2PX-MOLOPT-GTH TZV2PX-MOLOPT-GTH-q5\nBASIS_MOLOPT:211: O  SZV-MOLOPT-GTH SZV-MOLOPT-GTH-q6\nBASIS_MOLOPT:221: O  DZVP-MOLOPT-GTH DZVP-MOLOPT-GTH-q6\nBASIS_MOLOPT:231: O  TZVP-MOLOPT-GTH TZVP-MOLOPT-GTH-q6\nBASIS_MOLOPT:241: O  TZV2P-MOLOPT-GTH TZV2P-MOLOPT-GTH-q6\nBASIS_MOLOPT:251: O  TZV2PX-MOLOPT-GTH TZV2PX-MOLOPT-GTH-q6\nBASIS_MOLOPT:261: F  SZV-MOLOPT-GTH SZV-MOLOPT-GTH-q7\nBASIS_MOLOPT:271: F  DZVP-MOLOPT-GTH DZVP-MOLOPT-GTH-q7\nBASIS_MOLOPT:281: F  TZVP-MOLOPT-GTH TZVP-MOLOPT-GTH-q7\nBASIS_MOLOPT:291: F  TZV2P-MOLOPT-GTH TZV2P-MOLOPT-GTH-q7\nBASIS_MOLOPT:301: F  TZV2PX-MOLOPT-GTH TZV2PX-MOLOPT-GTH-q7\nBASIS_MOLOPT:496: H  SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q1\nBASIS_MOLOPT:504: H  DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q1\nBASIS_MOLOPT:574: C  SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q4\nBASIS_MOLOPT:582: C  DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q4\nBASIS_MOLOPT:590: N  SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q5\nBASIS_MOLOPT:598: N  DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q5\nBASIS_MOLOPT:606: O  SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q6\nBASIS_MOLOPT:614: O  DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q6\nBASIS_MOLOPT:622: F  SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q7\nBASIS_MOLOPT:630: F  DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q7\nBASIS_MOLOPT:1144: Zr SZV-MOLOPT-SR-GTH SZV-MOLOPT-SR-GTH-q12\nBASIS_MOLOPT:1154: Zr DZVP-MOLOPT-SR-GTH DZVP-MOLOPT-SR-GTH-q12\nBASIS_MOLOPT_UCL:658:Zr TZVP-MOLOPT-SR-GTH TZVP-MOLOPT-SR-GTH-q12\nBASIS_MOLOPT_UCL:669:Zr TZV2P-MOLOPT-SR-GTH TZV2P-MOLOPT-SR-GTH-q12",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "cd '/opt/micromamba/envs/cp2k/share/cp2k/data' && grep -HnE '^[[:space:]]*(H|C|N|O|F|Zr)[[:space:]]+GTH-PBE-q' GTH_POTENTIALS"
+      ],
+      "returncode": 0,
+      "seconds": 0.3,
+      "stdout": "GTH_POTENTIALS:3000:H GTH-PBE-q1 GTH-PBE\nGTH_POTENTIALS:3027:C GTH-PBE-q4 GTH-PBE\nGTH_POTENTIALS:3034:N GTH-PBE-q5 GTH-PBE\nGTH_POTENTIALS:3041:O GTH-PBE-q6 GTH-PBE\nGTH_POTENTIALS:3048:F GTH-PBE-q7 GTH-PBE\nGTH_POTENTIALS:3397:Zr GTH-PBE-q12 GTH-PBE",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    },
+    {
+      "cmd": [
+        "wsl",
+        "-d",
+        "phase13-ubuntu",
+        "--",
+        "bash",
+        "-lc",
+        "grep -icE '^[[:space:]]*[A-Za-z]' '/opt/micromamba/envs/cp2k/share/cp2k/data/dftd3.dat'"
+      ],
+      "returncode": 1,
+      "seconds": 0.6,
+      "stdout": "0",
+      "stderr": "wsl: Failed to translate 'E:\\Program\\Ollama'"
+    }
+  ]
+}
