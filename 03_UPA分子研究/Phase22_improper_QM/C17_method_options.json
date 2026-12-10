@@ -1,0 +1,47 @@
+{
+  "phase": 22,
+  "c17": {
+    "parameter_order": "22/25/26/27",
+    "names": "C14/C16/C17/N6",
+    "frcmod_pattern": "cd-cd-cc-na",
+    "scan_feasibility": "RING_CLOSURE_REQUIRES_COLLECTIVE",
+    "reason": "k-l bond C17-N6 is a ring bond; rotating N6 alone breaks the fused ring",
+    "status": "QM_REFERENCE_PENDING_METHOD",
+    "candidate_methods": [
+      "correct ring-fusion collective coordinate (two coupled torsions)",
+      "CP2K restrained GEO_OPT on the full molecule (validated K, not K=200)",
+      "QM Hessian of the converged Neutral UPA and out-of-plane eigenvector projection",
+      "local QM model that preserves atom types and connectivity"
+    ],
+    "not_allowed": [
+      "rigid rotation of N6 or C14 alone",
+      "13 fabricated QM points from a broken geometry",
+      "mixing rigid-scan and relaxed-scan energies"
+    ]
+  },
+  "c12_fused": {
+    "parameter_order": "20/27/19/18",
+    "scan_feasibility": "RING_CLOSURE_REQUIRES_COLLECTIVE",
+    "status": "INVALID_GEOMETRY_PENDING_REBUILD"
+  },
+  "c16": {
+    "parameter_order": "24/26/25/46",
+    "geometry_status": "NOT_CONVERGED_PRECURSOR",
+    "status": "WAIT_GEOMETRY"
+  },
+  "geometry": {
+    "path": "03_UPA分子研究/Phase20_UPA_QM/preopt/phase20_upa_neutral_c1_preopt250-FINAL-1_8.xyz",
+    "sha256": "8d2865671f7e042e5491964c1a25c2e2e72f681ec1910942906b51841fb1c492",
+    "status": "NOT_CONVERGED_PRECURSOR"
+  },
+  "n_points": 13,
+  "primary_points": [
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15
+  ]
+}

@@ -1,0 +1,3 @@
+﻿k_kcal_mol_rad2,target_deg,input,input_sha256,status
+10,-168.0,04_MOF_MCOF/Phase22_restraint/restraint_acetamide_k010.inp,dc7703a98cfd3d05641b54e6bf3a92a5b6a611f80780e3d2434cadcd1a0efcbd,NOT_RUN
+20,-168.0,04_MOF_MCOF/Phase22_restraint/restraint_acetamide_k020.inp,df0ebc8d66a63dd05f5209d35ec6cc6f8e96d7b302cb4be98893f79bbfaf52c5,NOT_RUN

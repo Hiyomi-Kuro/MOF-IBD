@@ -1,0 +1,4 @@
+﻿k_kcal_mol_rad2,status,restraint_active,colvar_recognised,n_frames,final_torsion_deg,final_deviation_deg,final_restraint_energy_kcal,min_abs_deviation_deg,max_bond_relative_change,wall_seconds,peak_rss_mb,peak_rss_source,exit_code,input_sha256,output_sha256
+10,OK_GEO_OPT,True,True,19,-175.965021,-7.965021,0.193254,2.986009,0.008,1463,2680,ps_sampling,0,dc7703a98cfd3d05641b54e6bf3a92a5b6a611f80780e3d2434cadcd1a0efcbd,d3569d2531f191d8eefb884b8019ea8962e10ab114294b279ae759117e706607
+20,OK_GEO_OPT,True,True,20,-174.273572,-6.273572,0.239781,5.419374,0.008,1529,2680,ps_sampling,0,df0ebc8d66a63dd05f5209d35ec6cc6f8e96d7b302cb4be98893f79bbfaf52c5,a693373392473427c6f2edf08d25e0a440989027a061fb29df69aaab4a3ea8da
+50,GEO_OPT_NOT_CONVERGED,True,True,30,-171.774412,-3.774412,0.216982,2.473965,0.0087,2281,2680,ps_sampling,0,9e164ddeccb03cd9ffc49cc96fda99f0f4615e12aa5c09d1754e49caae65f6b7,e0dad44e6a6c624d5844c402cfc22f6bb748fca74d3051ac7c0cecf871778e65

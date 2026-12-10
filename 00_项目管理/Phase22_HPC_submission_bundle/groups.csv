@@ -1,0 +1,7 @@
+job_group,initial_status,prerequisite,description,n_jobs
+smoke_test,READY,NONE,CP2K 2026.2/data-directory/force-table smoke test (water dimer).,1
+force_convergence,READY,NONE,300 Ry ENERGY_FORCE on the Phase 20 force250 geometry.,1
+optimizer_screen,WAIT_FORCE_QC,force_convergence,Four 20-step Neutral UPA optimizer candidates A-D.,4
+optimizer_continuation,WAIT_SCREEN,optimizer_screen,Production continuation from the chosen screen job (generated after screening).,0
+improper_C16,WAIT_GEOMETRY,optimizer_continuation,"Corrected C16 improper scan (24-26-25-46), rebuilt on the converged geometry.",13
+improper_C17,WAIT_METHOD_VALIDATION,restraint_validation,C17 ring-coupled method; no inputs are generated until a method is validated.,0

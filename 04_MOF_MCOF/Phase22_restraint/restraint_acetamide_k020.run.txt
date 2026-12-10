@@ -1,0 +1,31 @@
+runner=phase21_run_cp2k.sh
+CP2K_BIN=/opt/micromamba/envs/cp2k/bin/cp2k.psmp
+CP2K_DATA_DIR=/opt/micromamba/envs/cp2k/share/cp2k/data
+cp2k_version=2026.2
+binary_sha256=a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4
+OMP_NUM_THREADS=2
+PROJECT=phase22_restraint_k020
+workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/04_MOF_MCOF/Phase22_restraint
+input_file=restraint_acetamide_k020.inp
+input_sha256=df0ebc8d66a63dd05f5209d35ec6cc6f8e96d7b302cb4be98893f79bbfaf52c5
+est_rss_mb=3500
+historical_peak_mb=3000
+min_free_mb=1500
+mem_basis=MemFree_CONSERVATIVE
+mem_available_start_mb=UNKNOWN
+mem_free_start_mb=6428
+swap_free_start_mb=34254
+started_utc=2026-12-10T13:08:12Z
+disk_available_start_mb=65928
+exit_code=0
+finished_utc=2026-12-10T13:33:41Z
+wall_seconds=1529
+peak_rss_kb=2744936
+peak_rss_mb=2680
+peak_rss_source=ps_sampling
+mem_available_end_mb=UNKNOWN
+mem_free_end_mb=6332
+swap_free_end_mb=34254
+artefact phase22_restraint_k020-1.restart bytes=5660 sha256=5d91ad8352242f17ecee68c4a6b6ec2384b14c8ad72deb043bd456a1811df725
+artefact phase22_restraint_k020-pos-1.xyz bytes=12680 sha256=2172246706d2e741ae74574e3edefd4251c4bb4c7744bd880b378db216a9040d
+artefact phase22_restraint_k020-BFGS.Hessian bytes=6048 sha256=be2ce367afea1cb2fbc7b9032102650b2eabb97a5d7cc8a51aef5f302d796bee

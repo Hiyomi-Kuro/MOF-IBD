@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+source ./setup_env.sh
+bash "$PHASE22_RUNNER" "${PBS_JOBID:-pbs}" "$PHASE22_INPUT" "$PHASE22_SHA"

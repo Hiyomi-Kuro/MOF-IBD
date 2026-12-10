@@ -1,0 +1,35 @@
+{
+  "phase": 22,
+  "frozen_utc": "2026-12-10T12:36:24Z",
+  "reference": {
+    "input": "03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force250.inp",
+    "input_sha256": "61832f9148328e881f46ca302245deca8e6e7a318381b83861b1e47a27209e0a",
+    "output_sha256": "ab932fc87954dd5d7d32a699453b8ed6289e1b51ff3b902c86c1f09ec6201548",
+    "n_atoms": 46,
+    "max_abs_component_Ha_bohr": 0.0166272196,
+    "rms_component_Ha_bohr": 0.005022020562053945,
+    "near_zero_components_lt_1e-3": 41,
+    "near_zero_components_lt_1e-2": 129
+  },
+  "criteria": {
+    "rms_component_error_relative_nonzero": {
+      "operator": "<=",
+      "value": 0.05
+    },
+    "max_component_error_Ha_bohr": {
+      "operator": "<=",
+      "value": 0.0001
+    },
+    "force_component_correlation": {
+      "operator": ">=",
+      "value": 0.999
+    }
+  },
+  "definitions": {
+    "rms_component_error_relative_nonzero": "RMS(F300-F250) / RMS(F250) over Cartesian components with |F250| >= 1e-3 Ha/bohr; components below that are judged by absolute error only",
+    "max_component_error_Ha_bohr": "max |F300_c - F250_c| over all 3N components",
+    "force_component_correlation": "Pearson r over all 3N components"
+  },
+  "applicability_note": "250 Ry is a reference geometry/level, not a production cutoff. Passing these criteria validates cutoff force convergence only; it is not a basis-set convergence claim.",
+  "immutable_after": "no edit after a 300 Ry comparison exists"
+}

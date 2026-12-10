@@ -1,0 +1,681 @@
+{
+  "phase": 22,
+  "model": "9-atom acetamide (NOT UPA)",
+  "sign_convention": "CP2K_TORSION = -IUPAC_dihedral (empirical, Phase 21)",
+  "target_deg": -168.0,
+  "ks": [
+    10,
+    20,
+    50
+  ],
+  "runs": [
+    {
+      "k_kcal_mol_rad2": 10,
+      "input": "04_MOF_MCOF/Phase22_restraint/restraint_acetamide_k010.inp",
+      "input_sha256": "dc7703a98cfd3d05641b54e6bf3a92a5b6a611f80780e3d2434cadcd1a0efcbd",
+      "output_exists": true,
+      "output_sha256": "d3569d2531f191d8eefb884b8019ea8962e10ab114294b279ae759117e706607",
+      "exit_code": 0,
+      "status": "OK_GEO_OPT",
+      "restraint_active": true,
+      "colvar_recognised": true,
+      "n_frames": 19,
+      "target_deg": -168.0,
+      "final_iupac_torsion_deg": 175.965021,
+      "final_torsion_deg": -175.965021,
+      "final_deviation_deg": -7.965021,
+      "final_restraint_energy_kcal": 0.193254,
+      "min_abs_deviation_deg": 2.986009,
+      "torsions": [
+        {
+          "iupac_torsion_deg": 170.98600852087927,
+          "cp2k_torsion_deg": -170.98600852087927,
+          "deviation_from_target_deg": -2.986008520879267,
+          "restraint_energy_kcal": 0.02716044120827197
+        },
+        {
+          "iupac_torsion_deg": 177.12970954293306,
+          "cp2k_torsion_deg": -177.12970954293306,
+          "deviation_from_target_deg": -9.129709542933057,
+          "restraint_energy_kcal": 0.253903482116832
+        },
+        {
+          "iupac_torsion_deg": 176.97682786107725,
+          "cp2k_torsion_deg": -176.97682786107725,
+          "deviation_from_target_deg": -8.976827861077254,
+          "restraint_energy_kcal": 0.2454711909739195
+        },
+        {
+          "iupac_torsion_deg": 176.43039119452772,
+          "cp2k_torsion_deg": -176.43039119452772,
+          "deviation_from_target_deg": -8.430391194527715,
+          "restraint_energy_kcal": 0.21649615638313902
+        },
+        {
+          "iupac_torsion_deg": 176.39712774341365,
+          "cp2k_torsion_deg": -176.39712774341365,
+          "deviation_from_target_deg": -8.397127743413648,
+          "restraint_energy_kcal": 0.21479108671443548
+        },
+        {
+          "iupac_torsion_deg": 176.31782259329748,
+          "cp2k_torsion_deg": -176.31782259329748,
+          "deviation_from_target_deg": -8.317822593297478,
+          "restraint_energy_kcal": 0.21075313410832924
+        },
+        {
+          "iupac_torsion_deg": 176.2141495602625,
+          "cp2k_torsion_deg": -176.2141495602625,
+          "deviation_from_target_deg": -8.214149560262513,
+          "restraint_energy_kcal": 0.20553223615556693
+        },
+        {
+          "iupac_torsion_deg": 176.23194996272878,
+          "cp2k_torsion_deg": -176.23194996272878,
+          "deviation_from_target_deg": -8.231949962728777,
+          "restraint_energy_kcal": 0.20642399509379494
+        },
+        {
+          "iupac_torsion_deg": 176.23938508165824,
+          "cp2k_torsion_deg": -176.23938508165824,
+          "deviation_from_target_deg": -8.239385081658241,
+          "restraint_energy_kcal": 0.20679704888352465
+        },
+        {
+          "iupac_torsion_deg": 176.23267807541606,
+          "cp2k_torsion_deg": -176.23267807541606,
+          "deviation_from_target_deg": -8.232678075416061,
+          "restraint_energy_kcal": 0.20646051294860512
+        },
+        {
+          "iupac_torsion_deg": 176.19428931451174,
+          "cp2k_torsion_deg": -176.19428931451174,
+          "deviation_from_target_deg": -8.194289314511735,
+          "restraint_energy_kcal": 0.20453956222450037
+        },
+        {
+          "iupac_torsion_deg": 176.1169090119554,
+          "cp2k_torsion_deg": -176.1169090119554,
+          "deviation_from_target_deg": -8.116909011955414,
+          "restraint_energy_kcal": 0.2006947863620628
+        },
+        {
+          "iupac_torsion_deg": 176.07517130462583,
+          "cp2k_torsion_deg": -176.07517130462583,
+          "deviation_from_target_deg": -8.075171304625826,
+          "restraint_energy_kcal": 0.19863611997344616
+        },
+        {
+          "iupac_torsion_deg": 176.01481941172477,
+          "cp2k_torsion_deg": -176.01481941172477,
+          "deviation_from_target_deg": -8.014819411724773,
+          "restraint_energy_kcal": 0.19567809780290707
+        },
+        {
+          "iupac_torsion_deg": 176.00865816217708,
+          "cp2k_torsion_deg": -176.00865816217708,
+          "deviation_from_target_deg": -8.008658162177085,
+          "restraint_energy_kcal": 0.1953773653397989
+        },
+        {
+          "iupac_torsion_deg": 175.96395363168193,
+          "cp2k_torsion_deg": -175.96395363168193,
+          "deviation_from_target_deg": -7.963953631681932,
+          "restraint_energy_kcal": 0.19320225040795638
+        },
+        {
+          "iupac_torsion_deg": 175.9738706332753,
+          "cp2k_torsion_deg": -175.9738706332753,
+          "deviation_from_target_deg": -7.973870633275311,
+          "restraint_energy_kcal": 0.19368371477648375
+        },
+        {
+          "iupac_torsion_deg": 175.96502133865116,
+          "cp2k_torsion_deg": -175.96502133865116,
+          "deviation_from_target_deg": -7.965021338651155,
+          "restraint_energy_kcal": 0.19325405814735702
+        },
+        {
+          "iupac_torsion_deg": 175.96502133865116,
+          "cp2k_torsion_deg": -175.96502133865116,
+          "deviation_from_target_deg": -7.965021338651155,
+          "restraint_energy_kcal": 0.19325405814735702
+        }
+      ],
+      "geo_opt_criteria": {
+        "geo_opt_max_dr": 0.002371379,
+        "geo_opt_rms_dr": 0.0011088649,
+        "geo_opt_max_force": 0.0001635817,
+        "geo_opt_rms_force": 6.71408e-05,
+        "geo_opt_criteria_pass": true,
+        "geo_opt_completed": true,
+        "geo_opt_converged": true
+      },
+      "bond_checks": [
+        {
+          "bond": "1-2",
+          "start_A": 1.5024,
+          "final_A": 1.5118,
+          "relative_change": 0.0062
+        },
+        {
+          "bond": "2-3",
+          "start_A": 1.225,
+          "final_A": 1.2293,
+          "relative_change": 0.0035
+        },
+        {
+          "bond": "2-4",
+          "start_A": 1.3617,
+          "final_A": 1.3718,
+          "relative_change": 0.0074
+        },
+        {
+          "bond": "1-5",
+          "start_A": 1.0928,
+          "final_A": 1.1016,
+          "relative_change": 0.008
+        },
+        {
+          "bond": "1-6",
+          "start_A": 1.0929,
+          "final_A": 1.1015,
+          "relative_change": 0.0079
+        },
+        {
+          "bond": "1-7",
+          "start_A": 1.0939,
+          "final_A": 1.1015,
+          "relative_change": 0.007
+        },
+        {
+          "bond": "4-8",
+          "start_A": 1.0095,
+          "final_A": 1.0153,
+          "relative_change": 0.0057
+        },
+        {
+          "bond": "4-9",
+          "start_A": 1.0117,
+          "final_A": 1.0181,
+          "relative_change": 0.0064
+        }
+      ],
+      "max_bond_relative_change": 0.008,
+      "wall_seconds": "1463",
+      "peak_rss_mb": "2680",
+      "peak_rss_source": "ps_sampling",
+      "note": "total energy includes the artificial restraint; the unconstrained QM energy is not reconstructed"
+    },
+    {
+      "k_kcal_mol_rad2": 20,
+      "input": "04_MOF_MCOF/Phase22_restraint/restraint_acetamide_k020.inp",
+      "input_sha256": "df0ebc8d66a63dd05f5209d35ec6cc6f8e96d7b302cb4be98893f79bbfaf52c5",
+      "output_exists": true,
+      "output_sha256": "a693373392473427c6f2edf08d25e0a440989027a061fb29df69aaab4a3ea8da",
+      "exit_code": 0,
+      "status": "OK_GEO_OPT",
+      "restraint_active": true,
+      "colvar_recognised": true,
+      "n_frames": 20,
+      "target_deg": -168.0,
+      "final_iupac_torsion_deg": 174.273572,
+      "final_torsion_deg": -174.273572,
+      "final_deviation_deg": -6.273572,
+      "final_restraint_energy_kcal": 0.239781,
+      "min_abs_deviation_deg": 5.419374,
+      "torsions": [
+        {
+          "iupac_torsion_deg": 162.58062613638936,
+          "cp2k_torsion_deg": -162.58062613638936,
+          "deviation_from_target_deg": 5.4193738636106445,
+          "restraint_energy_kcal": 0.17892991509219605
+        },
+        {
+          "iupac_torsion_deg": 175.0721254230494,
+          "cp2k_torsion_deg": -175.0721254230494,
+          "deviation_from_target_deg": -7.072125423049414,
+          "restraint_energy_kcal": 0.3047085491300023
+        },
+        {
+          "iupac_torsion_deg": 175.03596339567525,
+          "cp2k_torsion_deg": -175.03596339567525,
+          "deviation_from_target_deg": -7.035963395675253,
+          "restraint_energy_kcal": 0.3016003725294667
+        },
+        {
+          "iupac_torsion_deg": 174.67263533487034,
+          "cp2k_torsion_deg": -174.67263533487034,
+          "deviation_from_target_deg": -6.6726353348703356,
+          "restraint_energy_kcal": 0.2712560995990572
+        },
+        {
+          "iupac_torsion_deg": 174.69624936608676,
+          "cp2k_torsion_deg": -174.69624936608676,
+          "deviation_from_target_deg": -6.696249366086761,
+          "restraint_energy_kcal": 0.27317941292916614
+        },
+        {
+          "iupac_torsion_deg": 175.04234884541128,
+          "cp2k_torsion_deg": -175.04234884541128,
+          "deviation_from_target_deg": -7.042348845411283,
+          "restraint_energy_kcal": 0.3021480524447518
+        },
+        {
+          "iupac_torsion_deg": 174.75768276696203,
+          "cp2k_torsion_deg": -174.75768276696203,
+          "deviation_from_target_deg": -6.757682766962034,
+          "restraint_energy_kcal": 0.27821486563611825
+        },
+        {
+          "iupac_torsion_deg": 174.5899286814505,
+          "cp2k_torsion_deg": -174.5899286814505,
+          "deviation_from_target_deg": -6.589928681450488,
+          "restraint_energy_kcal": 0.26457338871937064
+        },
+        {
+          "iupac_torsion_deg": 174.41253325749636,
+          "cp2k_torsion_deg": -174.41253325749636,
+          "deviation_from_target_deg": -6.412533257496364,
+          "restraint_energy_kcal": 0.2505209165222299
+        },
+        {
+          "iupac_torsion_deg": 174.3401986092465,
+          "cp2k_torsion_deg": -174.3401986092465,
+          "deviation_from_target_deg": -6.3401986092464995,
+          "restraint_energy_kcal": 0.244900942174353
+        },
+        {
+          "iupac_torsion_deg": 174.36113910591106,
+          "cp2k_torsion_deg": -174.36113910591106,
+          "deviation_from_target_deg": -6.3611391059110645,
+          "restraint_energy_kcal": 0.24652133821177882
+        },
+        {
+          "iupac_torsion_deg": 174.38981657265361,
+          "cp2k_torsion_deg": -174.38981657265361,
+          "deviation_from_target_deg": -6.389816572653615,
+          "restraint_energy_kcal": 0.24874909744227053
+        },
+        {
+          "iupac_torsion_deg": 174.43889010890874,
+          "cp2k_torsion_deg": -174.43889010890874,
+          "deviation_from_target_deg": -6.438890108908737,
+          "restraint_energy_kcal": 0.2525845353896945
+        },
+        {
+          "iupac_torsion_deg": 174.4236275739421,
+          "cp2k_torsion_deg": -174.4236275739421,
+          "deviation_from_target_deg": -6.423627573942099,
+          "restraint_energy_kcal": 0.2513885182935731
+        },
+        {
+          "iupac_torsion_deg": 174.38617899061845,
+          "cp2k_torsion_deg": -174.38617899061845,
+          "deviation_from_target_deg": -6.386178990618447,
+          "restraint_energy_kcal": 0.2484659632760278
+        },
+        {
+          "iupac_torsion_deg": 174.33020854607813,
+          "cp2k_torsion_deg": -174.33020854607813,
+          "deviation_from_target_deg": -6.330208546078126,
+          "restraint_energy_kcal": 0.24412978387651277
+        },
+        {
+          "iupac_torsion_deg": 174.28695628351696,
+          "cp2k_torsion_deg": -174.28695628351696,
+          "deviation_from_target_deg": -6.2869562835169575,
+          "restraint_energy_kcal": 0.24080506186855616
+        },
+        {
+          "iupac_torsion_deg": 174.26924790848355,
+          "cp2k_torsion_deg": -174.26924790848355,
+          "deviation_from_target_deg": -6.26924790848355,
+          "restraint_energy_kcal": 0.23945042836830602
+        },
+        {
+          "iupac_torsion_deg": 174.27357248412366,
+          "cp2k_torsion_deg": -174.27357248412366,
+          "deviation_from_target_deg": -6.273572484123662,
+          "restraint_energy_kcal": 0.23978089181783593
+        },
+        {
+          "iupac_torsion_deg": 174.27357248412366,
+          "cp2k_torsion_deg": -174.27357248412366,
+          "deviation_from_target_deg": -6.273572484123662,
+          "restraint_energy_kcal": 0.23978089181783593
+        }
+      ],
+      "geo_opt_criteria": {
+        "geo_opt_max_dr": 0.002829092,
+        "geo_opt_rms_dr": 0.0010935261,
+        "geo_opt_max_force": 9.11119e-05,
+        "geo_opt_rms_force": 3.98212e-05,
+        "geo_opt_criteria_pass": true,
+        "geo_opt_completed": true,
+        "geo_opt_converged": true
+      },
+      "bond_checks": [
+        {
+          "bond": "1-2",
+          "start_A": 1.5024,
+          "final_A": 1.5121,
+          "relative_change": 0.0064
+        },
+        {
+          "bond": "2-3",
+          "start_A": 1.225,
+          "final_A": 1.2292,
+          "relative_change": 0.0035
+        },
+        {
+          "bond": "2-4",
+          "start_A": 1.3617,
+          "final_A": 1.3726,
+          "relative_change": 0.008
+        },
+        {
+          "bond": "1-5",
+          "start_A": 1.0928,
+          "final_A": 1.1014,
+          "relative_change": 0.0079
+        },
+        {
+          "bond": "1-6",
+          "start_A": 1.0929,
+          "final_A": 1.1015,
+          "relative_change": 0.0079
+        },
+        {
+          "bond": "1-7",
+          "start_A": 1.0939,
+          "final_A": 1.1015,
+          "relative_change": 0.007
+        },
+        {
+          "bond": "4-8",
+          "start_A": 1.0095,
+          "final_A": 1.0157,
+          "relative_change": 0.0061
+        },
+        {
+          "bond": "4-9",
+          "start_A": 1.0117,
+          "final_A": 1.0183,
+          "relative_change": 0.0066
+        }
+      ],
+      "max_bond_relative_change": 0.008,
+      "wall_seconds": "1529",
+      "peak_rss_mb": "2680",
+      "peak_rss_source": "ps_sampling",
+      "note": "total energy includes the artificial restraint; the unconstrained QM energy is not reconstructed"
+    },
+    {
+      "k_kcal_mol_rad2": 50,
+      "input": "04_MOF_MCOF/Phase21_restraint/restraint_acetamide_k050.inp",
+      "input_sha256": "9e164ddeccb03cd9ffc49cc96fda99f0f4615e12aa5c09d1754e49caae65f6b7",
+      "output_exists": true,
+      "output_sha256": "e0dad44e6a6c624d5844c402cfc22f6bb748fca74d3051ac7c0cecf871778e65",
+      "exit_code": 0,
+      "status": "GEO_OPT_NOT_CONVERGED",
+      "restraint_active": true,
+      "colvar_recognised": true,
+      "n_frames": 30,
+      "target_deg": -168.0,
+      "final_iupac_torsion_deg": 171.774412,
+      "final_torsion_deg": -171.774412,
+      "final_deviation_deg": -3.774412,
+      "final_restraint_energy_kcal": 0.216982,
+      "min_abs_deviation_deg": 2.473965,
+      "torsions": [
+        {
+          "iupac_torsion_deg": 139.60640684878103,
+          "cp2k_torsion_deg": -139.60640684878103,
+          "deviation_from_target_deg": 28.393593151218965,
+          "restraint_energy_kcal": 12.279069279155994
+        },
+        {
+          "iupac_torsion_deg": 171.7760111556863,
+          "cp2k_torsion_deg": -171.7760111556863,
+          "deviation_from_target_deg": -3.776011155686291,
+          "restraint_energy_kcal": 0.21716572236763695
+        },
+        {
+          "iupac_torsion_deg": 172.6992840199493,
+          "cp2k_torsion_deg": -172.6992840199493,
+          "deviation_from_target_deg": -4.699284019949289,
+          "restraint_energy_kcal": 0.33634744096421876
+        },
+        {
+          "iupac_torsion_deg": 172.41813186857794,
+          "cp2k_torsion_deg": -172.41813186857794,
+          "deviation_from_target_deg": -4.4181318685779445,
+          "restraint_energy_kcal": 0.29730491425536276
+        },
+        {
+          "iupac_torsion_deg": 172.2698635575218,
+          "cp2k_torsion_deg": -172.2698635575218,
+          "deviation_from_target_deg": -4.269863557521802,
+          "restraint_energy_kcal": 0.27768520064833424
+        },
+        {
+          "iupac_torsion_deg": 170.47396508844633,
+          "cp2k_torsion_deg": -170.47396508844633,
+          "deviation_from_target_deg": -2.4739650884463344,
+          "restraint_energy_kcal": 0.09322059552537092
+        },
+        {
+          "iupac_torsion_deg": 171.73871752565432,
+          "cp2k_torsion_deg": -171.73871752565432,
+          "deviation_from_target_deg": -3.738717525654323,
+          "restraint_energy_kcal": 0.21289724775548788
+        },
+        {
+          "iupac_torsion_deg": 171.99499123498993,
+          "cp2k_torsion_deg": -171.99499123498993,
+          "deviation_from_target_deg": -3.994991234989925,
+          "restraint_energy_kcal": 0.24308401510782424
+        },
+        {
+          "iupac_torsion_deg": 172.28760820856587,
+          "cp2k_torsion_deg": -172.28760820856587,
+          "deviation_from_target_deg": -4.287608208565871,
+          "restraint_energy_kcal": 0.27999799851270046
+        },
+        {
+          "iupac_torsion_deg": 172.02503837485,
+          "cp2k_torsion_deg": -172.02503837485,
+          "deviation_from_target_deg": -4.0250383748499985,
+          "restraint_energy_kcal": 0.2467543344272677
+        },
+        {
+          "iupac_torsion_deg": 172.01944733080666,
+          "cp2k_torsion_deg": -172.01944733080666,
+          "deviation_from_target_deg": -4.019447330806656,
+          "restraint_energy_kcal": 0.24606929441742675
+        },
+        {
+          "iupac_torsion_deg": 172.08328061361917,
+          "cp2k_torsion_deg": -172.08328061361917,
+          "deviation_from_target_deg": -4.083280613619166,
+          "restraint_energy_kcal": 0.25394706223683383
+        },
+        {
+          "iupac_torsion_deg": 171.98586539801877,
+          "cp2k_torsion_deg": -171.98586539801877,
+          "deviation_from_target_deg": -3.985865398018774,
+          "restraint_energy_kcal": 0.24197472036488732
+        },
+        {
+          "iupac_torsion_deg": 171.98251442911962,
+          "cp2k_torsion_deg": -171.98251442911962,
+          "deviation_from_target_deg": -3.982514429119618,
+          "restraint_energy_kcal": 0.2415680288008645
+        },
+        {
+          "iupac_torsion_deg": 171.81710582416093,
+          "cp2k_torsion_deg": -171.81710582416093,
+          "deviation_from_target_deg": -3.817105824160933,
+          "restraint_energy_kcal": 0.22191831194659398
+        },
+        {
+          "iupac_torsion_deg": 171.92499944350996,
+          "cp2k_torsion_deg": -171.92499944350996,
+          "deviation_from_target_deg": -3.924999443509961,
+          "restraint_energy_kcal": 0.23464102034983564
+        },
+        {
+          "iupac_torsion_deg": 171.88350336453794,
+          "cp2k_torsion_deg": -171.88350336453794,
+          "deviation_from_target_deg": -3.883503364537944,
+          "restraint_energy_kcal": 0.22970587927496205
+        },
+        {
+          "iupac_torsion_deg": 171.85283741328632,
+          "cp2k_torsion_deg": -171.85283741328632,
+          "deviation_from_target_deg": -3.8528374132863235,
+          "restraint_energy_kcal": 0.22609247318480635
+        },
+        {
+          "iupac_torsion_deg": 171.85459646656315,
+          "cp2k_torsion_deg": -171.85459646656315,
+          "deviation_from_target_deg": -3.8545964665631516,
+          "restraint_energy_kcal": 0.22629897008679753
+        },
+        {
+          "iupac_torsion_deg": 171.8510678852126,
+          "cp2k_torsion_deg": -171.8510678852126,
+          "deviation_from_target_deg": -3.8510678852125864,
+          "restraint_energy_kcal": 0.22588484173705045
+        },
+        {
+          "iupac_torsion_deg": 171.83660061059393,
+          "cp2k_torsion_deg": -171.83660061059393,
+          "deviation_from_target_deg": -3.8366006105939334,
+          "restraint_energy_kcal": 0.22419087018576475
+        },
+        {
+          "iupac_torsion_deg": 171.83353908432633,
+          "cp2k_torsion_deg": -171.83353908432633,
+          "deviation_from_target_deg": -3.8335390843263326,
+          "restraint_energy_kcal": 0.2238332137837646
+        },
+        {
+          "iupac_torsion_deg": 171.8359689107246,
+          "cp2k_torsion_deg": -171.8359689107246,
+          "deviation_from_target_deg": -3.8359689107246027,
+          "restraint_energy_kcal": 0.22411704979175898
+        },
+        {
+          "iupac_torsion_deg": 171.8436444115148,
+          "cp2k_torsion_deg": -171.8436444115148,
+          "deviation_from_target_deg": -3.843644411514788,
+          "restraint_energy_kcal": 0.2250148316259351
+        },
+        {
+          "iupac_torsion_deg": 171.8461632124693,
+          "cp2k_torsion_deg": -171.8461632124693,
+          "deviation_from_target_deg": -3.8461632124692926,
+          "restraint_energy_kcal": 0.2253098398097589
+        },
+        {
+          "iupac_torsion_deg": 171.83610012741548,
+          "cp2k_torsion_deg": -171.83610012741548,
+          "deviation_from_target_deg": -3.8361001274154773,
+          "restraint_energy_kcal": 0.22413238276306488
+        },
+        {
+          "iupac_torsion_deg": 171.8128276487165,
+          "cp2k_torsion_deg": -171.8128276487165,
+          "deviation_from_target_deg": -3.8128276487165067,
+          "restraint_energy_kcal": 0.22142114290057097
+        },
+        {
+          "iupac_torsion_deg": 171.78657106936083,
+          "cp2k_torsion_deg": -171.78657106936083,
+          "deviation_from_target_deg": -3.786571069360832,
+          "restraint_energy_kcal": 0.21838206300638388
+        },
+        {
+          "iupac_torsion_deg": 171.7759955532692,
+          "cp2k_torsion_deg": -171.7759955532692,
+          "deviation_from_target_deg": -3.7759955532692118,
+          "restraint_energy_kcal": 0.21716392772083332
+        },
+        {
+          "iupac_torsion_deg": 171.7744119678948,
+          "cp2k_torsion_deg": -171.7744119678948,
+          "deviation_from_target_deg": -3.7744119678947925,
+          "restraint_energy_kcal": 0.21698181653840887
+        }
+      ],
+      "geo_opt_criteria": {
+        "geo_opt_max_dr": 0.0039925082,
+        "geo_opt_rms_dr": 0.001654146,
+        "geo_opt_max_force": 7.71412e-05,
+        "geo_opt_rms_force": 3.68099e-05,
+        "geo_opt_criteria_pass": false,
+        "geo_opt_completed": false,
+        "geo_opt_converged": false
+      },
+      "bond_checks": [
+        {
+          "bond": "1-2",
+          "start_A": 1.5024,
+          "final_A": 1.5132,
+          "relative_change": 0.0071
+        },
+        {
+          "bond": "2-3",
+          "start_A": 1.225,
+          "final_A": 1.2285,
+          "relative_change": 0.0029
+        },
+        {
+          "bond": "2-4",
+          "start_A": 1.3617,
+          "final_A": 1.3735,
+          "relative_change": 0.0087
+        },
+        {
+          "bond": "1-5",
+          "start_A": 1.0928,
+          "final_A": 1.1011,
+          "relative_change": 0.0076
+        },
+        {
+          "bond": "1-6",
+          "start_A": 1.0929,
+          "final_A": 1.101,
+          "relative_change": 0.0075
+        },
+        {
+          "bond": "1-7",
+          "start_A": 1.0939,
+          "final_A": 1.1013,
+          "relative_change": 0.0068
+        },
+        {
+          "bond": "4-8",
+          "start_A": 1.0095,
+          "final_A": 1.0162,
+          "relative_change": 0.0066
+        },
+        {
+          "bond": "4-9",
+          "start_A": 1.0117,
+          "final_A": 1.0188,
+          "relative_change": 0.0071
+        }
+      ],
+      "max_bond_relative_change": 0.0087,
+      "wall_seconds": "2281",
+      "peak_rss_mb": "2680",
+      "peak_rss_source": "ps_sampling",
+      "note": "total energy includes the artificial restraint; the unconstrained QM energy is not reconstructed"
+    }
+  ],
+  "status": "PARTIAL",
+  "conclusion": "K=10 and K=20 must be judged from their own outputs; K=50 is the frozen Phase 21 reference. A validated K does not by itself justify a UPA restrained scan."
+}
