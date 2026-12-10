@@ -1,0 +1,20 @@
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/                   invalid value for enumeration:FIRE2                *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                     input/input_enumeration_types.F:215 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            5 val_create_parsing
+            4 section_vals_parse
+            3 section_vals_parse
+            2 section_vals_parse
+            1 read_input

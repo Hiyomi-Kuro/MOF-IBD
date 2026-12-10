@@ -1,0 +1,18 @@
+{
+  "input_audit": {
+    "force250_input": "03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force250.inp",
+    "force250_input_sha256": "61832f9148328e881f46ca302245deca8e6e7a318381b83861b1e47a27209e0a",
+    "force300_input": "03_UPA分子研究/Phase21_UPA_QM/forces/upa_neutral_c1_force300.inp",
+    "force300_input_sha256": "f4eeb763ad5ed967ca89338b8589e5d68d496c4c8a0e3c4aef93724b1260a952",
+    "n_atoms_250": 46,
+    "n_atoms_300": 46,
+    "element_sequence_identical": true,
+    "max_coordinate_diff_A": 0.0,
+    "same_geometry": true,
+    "force250_output_exists": true,
+    "force300_output_exists": false
+  },
+  "status": "NOT_RUN",
+  "comparison": null,
+  "reason": "300 Ry output absent; local resource gate refuses the job. The input is kept for the HPC bundle and is NOT a completed precision check."
+}

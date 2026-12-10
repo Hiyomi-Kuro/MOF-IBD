@@ -1,0 +1,131 @@
+# Phase 21 fused-ring improper rigid scan (input only; NOT_RUN locally)
+# Quartet 19-18-20-27 (C12-N3-C13-N6), central C13 type cc, 5/6-fused ring
+# Requested signed deviation -20 deg; target -20.0000 deg; achieved -20.0000 deg; signed -20.0000 deg
+# Geometry: 03_UPA分子研究/Phase19_improper_QM/scan/scan_neutral_dev00.xyz (MMFF start, not QM optimised)
+# Method: PBEsol-D3(BJ), TZV2P-MOLOPT-GTH, CUTOFF 300 Ry, REL_CUTOFF 80 Ry, 30 A box, ANALYTIC, SMEAR OFF
+&GLOBAL
+  PROJECT phase21_fused_devm20
+  RUN_TYPE ENERGY
+  PRINT_LEVEL MEDIUM
+&END GLOBAL
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT
+    BASIS_SET_FILE_NAME BASIS_MOLOPT_UCL
+    POTENTIAL_FILE_NAME GTH_POTENTIALS
+    CHARGE 0
+    MULTIPLICITY 1
+    &MGRID
+      CUTOFF 300
+      REL_CUTOFF 80
+      NGRIDS 4
+    &END MGRID
+    &SCF
+      SCF_GUESS ATOMIC
+      EPS_SCF 1e-06
+      MAX_SCF 100
+      &OUTER_SCF
+        EPS_SCF 1e-06
+        MAX_SCF 10
+      &END OUTER_SCF
+      &PRINT
+        &RESTART OFF
+        &END RESTART
+      &END PRINT
+    &END SCF
+    &XC
+      &XC_FUNCTIONAL
+        &PBE
+          PARAMETRIZATION PBEsol
+        &END PBE
+      &END XC_FUNCTIONAL
+      &VDW_POTENTIAL
+        POTENTIAL_TYPE PAIR_POTENTIAL
+        &PAIR_POTENTIAL
+          TYPE DFTD3(BJ)
+          PARAMETER_FILE_NAME dftd3.dat
+          REFERENCE_FUNCTIONAL PBEsol
+        &END PAIR_POTENTIAL
+      &END VDW_POTENTIAL
+    &END XC
+    &POISSON
+      PERIODIC NONE
+      PSOLVER ANALYTIC
+    &END POISSON
+  &END DFT
+  &SUBSYS
+    &CELL
+      ABC 30 30 30
+      PERIODIC NONE
+    &END CELL
+    &COORD
+      C       14.263550      12.733750      13.333050
+      C       13.715650      14.026050      13.923850
+      C       14.758450      15.146350      13.949850
+      C       15.967250      14.852450      14.845050
+      N       16.508350      16.159850      15.182550
+      C       17.688450      16.455650      15.809050
+      O       18.073344      17.605907      15.993099
+      N       18.418250      15.378450      16.220750
+      C       19.729550      15.551450      16.841050
+      C       20.893450      15.681650      15.856550
+      F       20.969550      14.582950      15.065150
+      F       22.068650      15.771750      16.523550
+      F       20.793750      16.759350      15.054650
+      C       15.616250      17.226150      14.748650
+      C       14.277050      16.532650      14.440150
+      C       13.367550      16.481050      15.635550
+      C       13.650650      16.365350      16.990950
+      N       12.514250      16.351350      17.760150
+      C       11.534850      16.472750      16.893050
+      C       10.114050      16.520850      17.180150
+      N        9.198950      16.635850      16.247150
+      C        9.710650      16.706150      14.986850
+      N        8.940950      16.825550      13.864050
+      C        9.758950      16.862650      12.756450
+      C       11.074450      16.769250      13.174850
+      C       11.028950      16.674550      14.574050
+      N       11.929164      15.872424      15.653807
+      H       14.643050      12.895250      12.319150
+      H       13.472450      11.978750      13.281950
+      H       15.074350      12.327250      13.945150
+      H       13.343950      13.813950      14.932550
+      H       12.857250      14.342850      13.321750
+      H       15.133650      15.285650      12.924550
+      H       16.724750      14.253150      14.330050
+      H       15.690050      14.347050      15.776650
+      H       18.087950      14.446250      16.032050
+      H       19.890150      14.673450      17.475250
+      H       19.702850      16.431350      17.492850
+      H       16.050250      17.651050      13.835250
+      H       15.552850      18.021250      15.499250
+      H       13.789250      17.086350      13.634250
+      H       14.628250      16.291650      17.454250
+      H        9.796950      16.456550      18.233450
+      H        7.931350      16.874750      13.867150
+      H        9.331050      16.952050      11.766550
+      H       11.931250      16.768450      12.516450
+    &END COORD
+    &KIND H
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q1
+    &END KIND
+    &KIND C
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q4
+    &END KIND
+    &KIND N
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q5
+    &END KIND
+    &KIND O
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q6
+    &END KIND
+    &KIND F
+      BASIS_SET TZV2P-MOLOPT-GTH
+      POTENTIAL GTH-PBE-q7
+    &END KIND
+  &END SUBSYS
+&END FORCE_EVAL

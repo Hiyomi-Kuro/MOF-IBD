@@ -1,0 +1,295 @@
+{
+  "phase": 21,
+  "collector": "phase21_collect_cp2k.py",
+  "status": "GEO_OPT_NOT_CONVERGED",
+  "status_note": "MAX_ITER reached after 8 completed steps",
+  "four_criteria_last_step": {
+    "max_dr": {
+      "value": 0.0408319003,
+      "limit": 0.003,
+      "converged_flag": false,
+      "pass": false
+    },
+    "rms_dr": {
+      "value": 0.0109544091,
+      "limit": 0.0015,
+      "converged_flag": false,
+      "pass": false
+    },
+    "max_force": {
+      "value": 0.0084017381,
+      "limit": 0.00045,
+      "converged_flag": false,
+      "pass": false
+    },
+    "rms_force": {
+      "value": 0.0015668328,
+      "limit": 0.0003,
+      "converged_flag": false,
+      "pass": false
+    }
+  },
+  "criteria_pass": false,
+  "steps": [
+    {
+      "step": 0,
+      "energy_Ha": -255.6421761781,
+      "max_dr": null,
+      "rms_dr": null,
+      "max_force": null,
+      "rms_force": null,
+      "trust_radius_A": null,
+      "step_size_A": null,
+      "decrease_in_energy": null,
+      "effective_energy_change_Ha": null,
+      "predicted_energy_change_Ha": null,
+      "time_s": 546.001,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 1,
+      "energy_Ha": -255.6411521513,
+      "max_dr": 0.145628349,
+      "rms_dr": 0.0286575844,
+      "max_force": 0.0228363249,
+      "rms_force": 0.0050106197,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.145628349,
+      "decrease_in_energy": false,
+      "effective_energy_change_Ha": 0.0010240268,
+      "predicted_energy_change_Ha": -0.0065053612,
+      "time_s": 427.446,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 2,
+      "energy_Ha": -255.6452669818,
+      "max_dr": 0.0797618377,
+      "rms_dr": 0.0158524547,
+      "max_force": 0.0197859967,
+      "rms_force": 0.0029591254,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.0797618377,
+      "decrease_in_energy": true,
+      "effective_energy_change_Ha": -0.0041148305,
+      "predicted_energy_change_Ha": -0.0045745246,
+      "time_s": 452.536,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 3,
+      "energy_Ha": -255.642791617,
+      "max_dr": 0.1025835069,
+      "rms_dr": 0.0207166297,
+      "max_force": 0.0228154704,
+      "rms_force": 0.0043388735,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.1025835069,
+      "decrease_in_energy": false,
+      "effective_energy_change_Ha": 0.0024753648,
+      "predicted_energy_change_Ha": -0.0030557515,
+      "time_s": 444.648,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 4,
+      "energy_Ha": -255.6463769083,
+      "max_dr": 0.0692231887,
+      "rms_dr": 0.0129519136,
+      "max_force": 0.0126234041,
+      "rms_force": 0.0021172772,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.0692231887,
+      "decrease_in_energy": true,
+      "effective_energy_change_Ha": -0.0035852913,
+      "predicted_energy_change_Ha": -0.0035293416,
+      "time_s": 392.323,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 5,
+      "energy_Ha": -255.6435480416,
+      "max_dr": 0.1159557314,
+      "rms_dr": 0.0202568008,
+      "max_force": 0.0253997865,
+      "rms_force": 0.0038083539,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.1159557314,
+      "decrease_in_energy": false,
+      "effective_energy_change_Ha": 0.0028288667,
+      "predicted_energy_change_Ha": -0.0024149972,
+      "time_s": 418.488,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 6,
+      "energy_Ha": -255.6468374111,
+      "max_dr": 0.0736175061,
+      "rms_dr": 0.0129665929,
+      "max_force": 0.0164130868,
+      "rms_force": 0.00218252,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.0736175061,
+      "decrease_in_energy": true,
+      "effective_energy_change_Ha": -0.0032893695,
+      "predicted_energy_change_Ha": -0.0032051142,
+      "time_s": 382.43,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 7,
+      "energy_Ha": -255.6442505276,
+      "max_dr": 0.1730453001,
+      "rms_dr": 0.0228812879,
+      "max_force": 0.018141242,
+      "rms_force": 0.0030764674,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.1730453001,
+      "decrease_in_energy": false,
+      "effective_energy_change_Ha": 0.0025868834,
+      "predicted_energy_change_Ha": -0.0026902203,
+      "time_s": 423.389,
+      "peak_memory_MiB": 7791.0
+    },
+    {
+      "step": 8,
+      "energy_Ha": -255.6460657889,
+      "max_dr": 0.0408319003,
+      "rms_dr": 0.0109544091,
+      "max_force": 0.0084017381,
+      "rms_force": 0.0015668328,
+      "trust_radius_A": 0.4724315332,
+      "step_size_A": 0.0408319003,
+      "decrease_in_energy": false,
+      "effective_energy_change_Ha": -0.0018152613,
+      "predicted_energy_change_Ha": -0.0016000187,
+      "time_s": 393.732,
+      "peak_memory_MiB": 7791.0
+    }
+  ],
+  "oscillation": {
+    "available": true,
+    "n_steps": 9,
+    "energies_Ha": [
+      -255.6421761781,
+      -255.6411521513,
+      -255.6452669818,
+      -255.642791617,
+      -255.6463769083,
+      -255.6435480416,
+      -255.6468374111,
+      -255.6442505276,
+      -255.6460657889
+    ],
+    "consecutive_delta_Ha": [
+      0.0010240268,
+      -0.0041148305,
+      0.0024753648,
+      -0.0035852913,
+      0.0028288667,
+      -0.0032893695,
+      0.0025868835,
+      -0.0018152613
+    ],
+    "n_energy_increases": 4,
+    "even_step_energies_Ha": [
+      -255.6421761781,
+      -255.6452669818,
+      -255.6463769083,
+      -255.6468374111,
+      -255.6460657889
+    ],
+    "odd_step_energies_Ha": [
+      -255.6411521513,
+      -255.642791617,
+      -255.6435480416,
+      -255.6442505276
+    ],
+    "even_minus_odd_mean_Ha": -0.0024090692649849643,
+    "best_step": 6,
+    "best_energy_Ha": -255.6468374111,
+    "last_step": 8,
+    "last_energy_Ha": -255.6460657889,
+    "last_minus_best_Ha": 0.000771622200005595,
+    "last_minus_best_kcal": 0.4842002409009231,
+    "max_consecutive_abs_delta_kcal": 2.582095122923173
+  },
+  "restart_audit": {
+    "output": "03_UPA分子研究/Phase20_UPA_QM/preopt/upa_neutral_c1_preopt250.out",
+    "output_sha256": "a26a3a36a12cdd61bb9cc6c3350a121527eaac0ee92a9ec08bc1a589a02cd07a",
+    "run_type": "GEO_OPT",
+    "completion_marker": false,
+    "max_iter_marker": true,
+    "completed_steps": 8,
+    "started_step": 8,
+    "scf_blocks": 9,
+    "trajectory": {
+      "path": "03_UPA分子研究/Phase20_UPA_QM/preopt/phase20_upa_neutral_c1_preopt250-pos-1.xyz",
+      "bytes": 24312,
+      "sha256": "4ef809fc7b0467700278e114f0e936a1f80af4e47bceccd0916a1544b95a17ce",
+      "n_frames": 8,
+      "frames": [
+        {
+          "line": 0,
+          "n_atoms": 46,
+          "comment": " i =        1, E =      -255.6411521513"
+        },
+        {
+          "line": 48,
+          "n_atoms": 46,
+          "comment": " i =        2, E =      -255.6452669818"
+        },
+        {
+          "line": 96,
+          "n_atoms": 46,
+          "comment": " i =        3, E =      -255.6427916170"
+        },
+        {
+          "line": 144,
+          "n_atoms": 46,
+          "comment": " i =        4, E =      -255.6463769083"
+        },
+        {
+          "line": 192,
+          "n_atoms": 46,
+          "comment": " i =        5, E =      -255.6435480416"
+        },
+        {
+          "line": 240,
+          "n_atoms": 46,
+          "comment": " i =        6, E =      -255.6468374111"
+        },
+        {
+          "line": 288,
+          "n_atoms": 46,
+          "comment": " i =        7, E =      -255.6442505276"
+        },
+        {
+          "line": 336,
+          "n_atoms": 46,
+          "comment": " i =        8, E =      -255.6460657889"
+        }
+      ],
+      "last_frame_vs_final_max_coord_diff_A": 0.0
+    },
+    "restart": {
+      "path": "03_UPA分子研究/Phase20_UPA_QM/preopt/phase20_upa_neutral_c1_preopt250-1.restart",
+      "bytes": 8755,
+      "sha256": "110ce3d4fc37e8f0ca4896ec3187ee3d1542132cfd77c2128e18120990d5e5a3",
+      "n_atoms": 46,
+      "step_start_val": "8",
+      "has_wavefunction": false
+    },
+    "hessian": {
+      "path": "03_UPA分子研究/Phase20_UPA_QM/preopt/phase20_upa_neutral_c1_preopt250-BFGS.Hessian",
+      "bytes": 153456,
+      "sha256": "4df0fcce2e8f15c2453cf023a74ff1880bffd5744fe523120af874c8b53b7d18",
+      "all_zero": false,
+      "fortran_unformatted": true
+    },
+    "wfn_files_present": [],
+    "usable_for_electronic_restart": false,
+    "usable_for_geometry_restart": true,
+    "note": "A geometry/Hessian restart is not an electronic restart. No WFN means the next SCF must start from ATOMIC."
+  }
+}

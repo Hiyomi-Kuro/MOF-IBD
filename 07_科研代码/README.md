@@ -1,4 +1,4 @@
-# 科研程序与复现入口（当前研究基线 V10）
+﻿# 科研程序与复现入口（当前研究基线 V10）
 
 > 本页保留 V4—V7 的历史说明与参数；V10 的实际研究状态、完整命令和哈希，请优先核对 [V10 研究执行报告](../99_执行报告/第十阶段MOF808多配位模型孔道与UPA几何计算报告.md) 与 [V10 执行命令与结果 SHA-256 清单](logs/V10_执行命令与结果SHA256清单.md)。V10 测试历史记录为 92 项（91 通过、1 跳过）；本页后文出现“Current V7”相关表述为当时版本历史，不是当前研究结论。
 
@@ -19,6 +19,38 @@ python '.\07_科研代码\scripts\ingest_experiment_bundle.py' --bundle '<real-d
 The structure command scans `04_MOF_MCOF/结构文件/用户补充原始结构/`. Its default action is intake plus gating; `--run-zeopp` only executes models whose source identity, CIF screen, and separately documented chemistry review all pass. A model-level pore result never establishes a material-batch match. The experiment command accepts only `REAL_EXPERIMENTAL_DATA`; all test fixtures remain explicitly `SYNTHETIC_TEST_ONLY` and the CLI refuses them.
 
 Current result boundaries: the 65-test V7 suite passes (full output in `logs/V7_full_tests_2026-10-23.log`). V7 scan found no new user CIF/SI files; there is no qualified γ-CD-K or MOF-808 candidate CIF, so candidate pore metrics and UPA paths are blank/blocked. The rigid-body configuration-space routine is verified only on synthetic open and sealed reference cells. The lab interface status is `PASS_PIPELINE_ONLY`; no analytical-method validation or UPA loading result exists. Full status, exact hashes and manual handoff are in [`第七阶段真实候选结构推进与实验交接报告`](../99_执行报告/第七阶段真实候选结构推进与实验交接报告.md).
+
+## Phase 21 QM tooling (2026-12-09)
+
+Phase 21 adds the following maintained scripts and tests. They are read-only with respect to
+Phase 20 inputs/outputs; the Phase 21 registry/report files are new.
+
+- `scripts/phase21_collect_cp2k.py` - four-criterion GEO_OPT parser (`MAX_DR`, `RMS_DR`,
+  `MAX_FORCE`, `RMS_FORCE`) with `GEO_OPT_COMPLETION_UNVERIFIED` /
+  `GEO_OPT_OUTPUT_INCONSISTENT`.
+- `scripts/phase21_build_master_summary.py` - coverage-aware registry with required/optional
+  roots, duplicate/omission/out-of-scope checks.
+- `scripts/phase21_improper_scan.py` / `phase21_improper_analysis.py` - signed-deviation
+  improper scan and `E=c+b*theta+a*theta^2` fit; only `RIGID_SCAN_NO_RELAXATION` is enabled.
+- `scripts/phase21_resource_gate.py` / `phase21_run_cp2k.sh` - task-specific RSS budget,
+  conservative WSL1 `MemFree` gate, serial CP2K, no zero-RSS fallback.
+- `scripts/phase21_build_inputs.py` / `phase21_hpc_bundle.py` - formal inputs and the
+  self-contained HPC bundle.
+- `scripts/phase21_optimizer_diagnose.py` / `phase21_summarize_small_validation.py` -
+  Phase 20 history and 9-atom optimizer checks.
+- `scripts/phase21_torsion_restraint.py` - COLVAR/TORSION + RESTRAINT analysis.
+- `scripts/phase21_force_compare.py` - per-atom 250/300 Ry force comparison (currently
+  `NOT_RUN` because the 300 Ry output does not exist).
+- `tests/test_phase21_collector.py`, `test_phase21_registry.py`, `test_phase21_improper.py`,
+  `test_phase21_guards.py` - 77 Phase 21 tests.
+
+Run the Phase 21 suite with the project Python environment:
+
+```powershell
+$env:PYTHONPATH="$PWD\07_科研代码\environments\python-3.12.10-site-packages;$PWD\07_科研代码\src;$PWD\07_科研代码\scripts"
+py -3.12 -m unittest discover -s .\07_科研代码\tests -p 'test_phase21_*.py' -v
+```
+
 
 The remaining sections preserve earlier phase notes as historical scope records. Their statements about what was available at a dated phase are not current environment instructions.
 

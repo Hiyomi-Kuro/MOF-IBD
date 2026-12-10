@@ -1,0 +1,43 @@
+{
+  "source_phase20_csv": "03_UPA分子研究/Phase20_improper_QM/scan250/improper_scan_neutral_amide250.csv",
+  "source_phase20_csv_sha256": "65b3db2a6b6c4939f4c1ba996732eebc6bea5ee4932b79d3c50c71f253ed85ca",
+  "definition": "signed_deviation = wrap(achieved_torsion - 180)",
+  "scan_mode": "RIGID_SCAN_NO_RELAXATION",
+  "n_points": 13,
+  "n_qm_valid": 13,
+  "n_mm_valid": 13,
+  "minimum_signed_deviation_deg": 5.0,
+  "symmetry": [
+    {
+      "abs_signed_deviation_deg": 5.0,
+      "qm_E_plus_minus_kcal": -0.673232,
+      "mm_E_plus_minus_kcal": -0.6785
+    },
+    {
+      "abs_signed_deviation_deg": 10.0,
+      "qm_E_plus_minus_kcal": -1.207202,
+      "mm_E_plus_minus_kcal": -1.3523
+    },
+    {
+      "abs_signed_deviation_deg": 15.0,
+      "qm_E_plus_minus_kcal": -2.159601,
+      "mm_E_plus_minus_kcal": -2.0137
+    },
+    {
+      "abs_signed_deviation_deg": 20.0,
+      "qm_E_plus_minus_kcal": -2.554518,
+      "mm_E_plus_minus_kcal": -2.6485
+    },
+    {
+      "abs_signed_deviation_deg": 25.0,
+      "qm_E_plus_minus_kcal": -3.31974,
+      "mm_E_plus_minus_kcal": -3.2358
+    },
+    {
+      "abs_signed_deviation_deg": 30.0,
+      "qm_E_plus_minus_kcal": -3.988875,
+      "mm_E_plus_minus_kcal": -3.7461
+    }
+  ],
+  "csv": "03_UPA分子研究/Phase21_improper_QM/amide_reanalysis/improper_scan_neutral_amide250_signed.csv"
+}

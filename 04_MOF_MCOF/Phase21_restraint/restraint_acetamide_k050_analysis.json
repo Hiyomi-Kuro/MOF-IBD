@@ -1,0 +1,400 @@
+{
+  "status": "GEO_OPT_NOT_CONVERGED",
+  "status_note": "MAX_ITER reached after 30 completed steps",
+  "run_type": "GEO_OPT",
+  "input": "04_MOF_MCOF/Phase21_restraint/restraint_acetamide_k050.inp",
+  "input_sha256": "9e164ddeccb03cd9ffc49cc96fda99f0f4615e12aa5c09d1754e49caae65f6b7",
+  "output": "04_MOF_MCOF/Phase21_restraint/restraint_acetamide_k050.out",
+  "output_sha256": "e0dad44e6a6c624d5844c402cfc22f6bb748fca74d3051ac7c0cecf871778e65",
+  "trajectory": "04_MOF_MCOF/Phase21_restraint/phase21_restraint_k050-pos-1.xyz",
+  "trajectory_sha256": "8f093efe19477466a038bd09647531bdb20e9ce06331ed909de5c2dfe84b9592",
+  "colvar_recognised": true,
+  "restraint_active": true,
+  "k_au": 0.07968,
+  "k_kcal_mol_rad2": 49.99995489334781,
+  "target_deg": -168.0,
+  "quartet_1based": [
+    1,
+    4,
+    2,
+    3
+  ],
+  "planar_deg": 180.0,
+  "sign_convention": "CP2K_TORSION = -IUPAC_dihedral (empirical, acetamide 1-4-2-3)",
+  "n_frames": 30,
+  "torsions": [
+    {
+      "comment": " i =        1, E =       -40.1401069916",
+      "iupac_torsion_deg": 139.60640684878103,
+      "cp2k_torsion_deg": -139.60640684878103
+    },
+    {
+      "comment": " i =        2, E =       -40.1911020329",
+      "iupac_torsion_deg": 171.7760111556863,
+      "cp2k_torsion_deg": -171.7760111556863
+    },
+    {
+      "comment": " i =        3, E =       -40.1913295888",
+      "iupac_torsion_deg": 172.6992840199493,
+      "cp2k_torsion_deg": -172.6992840199493
+    },
+    {
+      "comment": " i =        4, E =       -40.1914563385",
+      "iupac_torsion_deg": 172.41813186857794,
+      "cp2k_torsion_deg": -172.41813186857794
+    },
+    {
+      "comment": " i =        5, E =       -40.1915389515",
+      "iupac_torsion_deg": 172.2698635575218,
+      "cp2k_torsion_deg": -172.2698635575218
+    },
+    {
+      "comment": " i =        6, E =       -40.1876624496",
+      "iupac_torsion_deg": 170.47396508844633,
+      "cp2k_torsion_deg": -170.47396508844633
+    },
+    {
+      "comment": " i =        7, E =       -40.1915007656",
+      "iupac_torsion_deg": 171.73871752565432,
+      "cp2k_torsion_deg": -171.73871752565432
+    },
+    {
+      "comment": " i =        8, E =       -40.1915556371",
+      "iupac_torsion_deg": 171.99499123498993,
+      "cp2k_torsion_deg": -171.99499123498993
+    },
+    {
+      "comment": " i =        9, E =       -40.1915678294",
+      "iupac_torsion_deg": 172.28760820856587,
+      "cp2k_torsion_deg": -172.28760820856587
+    },
+    {
+      "comment": " i =       10, E =       -40.1916026526",
+      "iupac_torsion_deg": 172.02503837485,
+      "cp2k_torsion_deg": -172.02503837485
+    },
+    {
+      "comment": " i =       11, E =       -40.1916362589",
+      "iupac_torsion_deg": 172.01944733080666,
+      "cp2k_torsion_deg": -172.01944733080666
+    },
+    {
+      "comment": " i =       12, E =       -40.1910561864",
+      "iupac_torsion_deg": 172.08328061361917,
+      "cp2k_torsion_deg": -172.08328061361917
+    },
+    {
+      "comment": " i =       13, E =       -40.1915913868",
+      "iupac_torsion_deg": 171.98586539801877,
+      "cp2k_torsion_deg": -171.98586539801877
+    },
+    {
+      "comment": " i =       14, E =       -40.1912036666",
+      "iupac_torsion_deg": 171.98251442911962,
+      "cp2k_torsion_deg": -171.98251442911962
+    },
+    {
+      "comment": " i =       15, E =       -40.1916308935",
+      "iupac_torsion_deg": 171.81710582416093,
+      "cp2k_torsion_deg": -171.81710582416093
+    },
+    {
+      "comment": " i =       16, E =       -40.1916199762",
+      "iupac_torsion_deg": 171.92499944350996,
+      "cp2k_torsion_deg": -171.92499944350996
+    },
+    {
+      "comment": " i =       17, E =       -40.1916588815",
+      "iupac_torsion_deg": 171.88350336453794,
+      "cp2k_torsion_deg": -171.88350336453794
+    },
+    {
+      "comment": " i =       18, E =       -40.1916663104",
+      "iupac_torsion_deg": 171.85283741328632,
+      "cp2k_torsion_deg": -171.85283741328632
+    },
+    {
+      "comment": " i =       19, E =       -40.1916803963",
+      "iupac_torsion_deg": 171.85459646656315,
+      "cp2k_torsion_deg": -171.85459646656315
+    },
+    {
+      "comment": " i =       20, E =       -40.1917029529",
+      "iupac_torsion_deg": 171.8510678852126,
+      "cp2k_torsion_deg": -171.8510678852126
+    },
+    {
+      "comment": " i =       21, E =       -40.1917081377",
+      "iupac_torsion_deg": 171.83660061059393,
+      "cp2k_torsion_deg": -171.83660061059393
+    },
+    {
+      "comment": " i =       22, E =       -40.1917135902",
+      "iupac_torsion_deg": 171.83353908432633,
+      "cp2k_torsion_deg": -171.83353908432633
+    },
+    {
+      "comment": " i =       23, E =       -40.1917183517",
+      "iupac_torsion_deg": 171.8359689107246,
+      "cp2k_torsion_deg": -171.8359689107246
+    },
+    {
+      "comment": " i =       24, E =       -40.1917213763",
+      "iupac_torsion_deg": 171.8436444115148,
+      "cp2k_torsion_deg": -171.8436444115148
+    },
+    {
+      "comment": " i =       25, E =       -40.1917248739",
+      "iupac_torsion_deg": 171.8461632124693,
+      "cp2k_torsion_deg": -171.8461632124693
+    },
+    {
+      "comment": " i =       26, E =       -40.1917286245",
+      "iupac_torsion_deg": 171.83610012741548,
+      "cp2k_torsion_deg": -171.83610012741548
+    },
+    {
+      "comment": " i =       27, E =       -40.1917313094",
+      "iupac_torsion_deg": 171.8128276487165,
+      "cp2k_torsion_deg": -171.8128276487165
+    },
+    {
+      "comment": " i =       28, E =       -40.1917330188",
+      "iupac_torsion_deg": 171.78657106936083,
+      "cp2k_torsion_deg": -171.78657106936083
+    },
+    {
+      "comment": " i =       29, E =       -40.1917337597",
+      "iupac_torsion_deg": 171.7759955532692,
+      "cp2k_torsion_deg": -171.7759955532692
+    },
+    {
+      "comment": " i =       30, E =       -40.1917344179",
+      "iupac_torsion_deg": 171.7744119678948,
+      "cp2k_torsion_deg": -171.7744119678948
+    }
+  ],
+  "energies_Ha": [
+    -40.1883449437,
+    -40.1401069916,
+    -40.1911020329,
+    -40.1913295888,
+    -40.1914563385,
+    -40.1915389515,
+    -40.1876624496,
+    -40.1915007656,
+    -40.1915556371,
+    -40.1915678294,
+    -40.1916026526,
+    -40.1916362589,
+    -40.1910561864,
+    -40.1915913868,
+    -40.1912036666,
+    -40.1916308935,
+    -40.1916199762,
+    -40.1916588815,
+    -40.1916663104,
+    -40.1916803963,
+    -40.1917029529,
+    -40.1917081377,
+    -40.1917135902,
+    -40.1917183517,
+    -40.1917213763,
+    -40.1917248739,
+    -40.1917286245,
+    -40.1917313094,
+    -40.1917330188,
+    -40.1917337597,
+    -40.1917344179
+  ],
+  "restraint_energy": [
+    {
+      "cp2k_torsion_deg": -139.60640684878103,
+      "deviation_deg": 28.393593151218965,
+      "restraint_energy_Ha": 0.019567924803262995,
+      "restraint_energy_kcal": 12.27905820180185
+    },
+    {
+      "cp2k_torsion_deg": -171.7760111556863,
+      "deviation_deg": -3.776011155686291,
+      "restraint_energy_Ha": 0.0003460752951650662,
+      "restraint_energy_kcal": 0.2171655264552628
+    },
+    {
+      "cp2k_torsion_deg": -172.6992840199493,
+      "deviation_deg": -4.699284019949289,
+      "restraint_energy_Ha": 0.000536003281920579,
+      "restraint_energy_kcal": 0.336347137534078
+    },
+    {
+      "cp2k_torsion_deg": -172.41813186857794,
+      "deviation_deg": -4.4181318685779445,
+      "restraint_energy_Ha": 0.00047378511135734615,
+      "restraint_energy_kcal": 0.29730464604677553
+    },
+    {
+      "cp2k_torsion_deg": -172.2698635575218,
+      "deviation_deg": -4.269863557521802,
+      "restraint_energy_Ha": 0.00044251913575318544,
+      "restraint_energy_kcal": 0.27768495013933897
+    },
+    {
+      "cp2k_torsion_deg": -170.47396508844633,
+      "deviation_deg": -2.4739650884463344,
+      "restraint_energy_Ha": 0.00014855634102923108,
+      "restraint_energy_kcal": 0.09322051142799131
+    },
+    {
+      "cp2k_torsion_deg": -171.73871752565432,
+      "deviation_deg": -3.738717525654323,
+      "restraint_energy_Ha": 0.0003392730540231455,
+      "restraint_energy_kcal": 0.21289705569384576
+    },
+    {
+      "cp2k_torsion_deg": -171.99499123498993,
+      "deviation_deg": -3.994991234989925,
+      "restraint_energy_Ha": 0.0003873786864758287,
+      "restraint_energy_kcal": 0.2430837958137018
+    },
+    {
+      "cp2k_torsion_deg": -172.28760820856587,
+      "deviation_deg": -4.287608208565871,
+      "restraint_energy_Ha": 0.0004462048104298394,
+      "restraint_energy_kcal": 0.2799977459172538
+    },
+    {
+      "cp2k_torsion_deg": -172.02503837485,
+      "deviation_deg": -4.0250383748499985,
+      "restraint_energy_Ha": 0.0003932277073432938,
+      "restraint_energy_kcal": 0.24675411182202892
+    },
+    {
+      "cp2k_torsion_deg": -172.01944733080666,
+      "deviation_deg": -4.019447330806656,
+      "restraint_energy_Ha": 0.00039213602758361125,
+      "restraint_energy_kcal": 0.24606907243018517
+    },
+    {
+      "cp2k_torsion_deg": -172.08328061361917,
+      "deviation_deg": -4.083280613619166,
+      "restraint_energy_Ha": 0.00040469003838061843,
+      "restraint_energy_kcal": 0.25394683314279765
+    },
+    {
+      "cp2k_torsion_deg": -171.98586539801877,
+      "deviation_deg": -3.985865398018774,
+      "restraint_energy_Ha": 0.0003856109143734844,
+      "restraint_energy_kcal": 0.2419745020714963
+    },
+    {
+      "cp2k_torsion_deg": -171.98251442911962,
+      "deviation_deg": -3.982514429119618,
+      "restraint_energy_Ha": 0.00038496281069705764,
+      "restraint_energy_kcal": 0.24156781087436338
+    },
+    {
+      "cp2k_torsion_deg": -171.81710582416093,
+      "deviation_deg": -3.817105824160933,
+      "restraint_energy_Ha": 0.00035364902191809217,
+      "restraint_energy_kcal": 0.22191811174675175
+    },
+    {
+      "cp2k_torsion_deg": -171.92499944350996,
+      "deviation_deg": -3.924999443509961,
+      "restraint_energy_Ha": 0.00037392393002949804,
+      "restraint_energy_kcal": 0.2346408086724177
+    },
+    {
+      "cp2k_torsion_deg": -171.88350336453794,
+      "deviation_deg": -3.883503364537944,
+      "restraint_energy_Ha": 0.00036605928921257946,
+      "restraint_energy_kcal": 0.22970567204969797
+    },
+    {
+      "cp2k_torsion_deg": -171.85283741328632,
+      "deviation_deg": -3.8528374132863235,
+      "restraint_energy_Ha": 0.00036030096526730747,
+      "restraint_energy_kcal": 0.22609226921931538
+    },
+    {
+      "cp2k_torsion_deg": -171.85459646656315,
+      "deviation_deg": -3.8545964665631516,
+      "restraint_energy_Ha": 0.0003606300387303205,
+      "restraint_energy_kcal": 0.22629876593501883
+    },
+    {
+      "cp2k_torsion_deg": -171.8510678852126,
+      "deviation_deg": -3.8510678852125864,
+      "restraint_energy_Ha": 0.00035997008379216357,
+      "restraint_energy_kcal": 0.2258846379588706
+    },
+    {
+      "cp2k_torsion_deg": -171.83660061059393,
+      "deviation_deg": -3.8366006105939334,
+      "restraint_energy_Ha": 0.0003572705707280347,
+      "restraint_energy_kcal": 0.2241906679357726
+    },
+    {
+      "cp2k_torsion_deg": -171.83353908432633,
+      "deviation_deg": -3.8335390843263326,
+      "restraint_energy_Ha": 0.0003567006094858073,
+      "restraint_energy_kcal": 0.22383301185642618
+    },
+    {
+      "cp2k_torsion_deg": -171.8359689107246,
+      "deviation_deg": -3.8359689107246027,
+      "restraint_energy_Ha": 0.0003571529305481472,
+      "restraint_energy_kcal": 0.22411684760836273
+    },
+    {
+      "cp2k_torsion_deg": -171.8436444115148,
+      "deviation_deg": -3.843644411514788,
+      "restraint_energy_Ha": 0.00035858363567909014,
+      "restraint_energy_kcal": 0.22501462863262012
+    },
+    {
+      "cp2k_torsion_deg": -171.8461632124693,
+      "deviation_deg": -3.8461632124692926,
+      "restraint_energy_Ha": 0.0003590537607208318,
+      "restraint_energy_kcal": 0.2253096365503073
+    },
+    {
+      "cp2k_torsion_deg": -171.83610012741548,
+      "deviation_deg": -3.8361001274154773,
+      "restraint_energy_Ha": 0.00035717736517122017,
+      "restraint_energy_kcal": 0.22413218056583617
+    },
+    {
+      "cp2k_torsion_deg": -171.8128276487165,
+      "deviation_deg": -3.8128276487165067,
+      "restraint_energy_Ha": 0.00035285673332634986,
+      "restraint_energy_kcal": 0.22142094314924135
+    },
+    {
+      "cp2k_torsion_deg": -171.78657106936083,
+      "deviation_deg": -3.786571069360832,
+      "restraint_energy_Ha": 0.0003480136556069733,
+      "restraint_energy_kcal": 0.21838186599670864
+    },
+    {
+      "cp2k_torsion_deg": -171.7759955532692,
+      "deviation_deg": -3.7759955532692118,
+      "restraint_energy_Ha": 0.00034607243521591995,
+      "restraint_energy_kcal": 0.21716373181007817
+    },
+    {
+      "cp2k_torsion_deg": -171.7744119678948,
+      "deviation_deg": -3.7744119678947925,
+      "restraint_energy_Ha": 0.0003457822228356084,
+      "restraint_energy_kcal": 0.21698162079194228
+    }
+  ],
+  "restraint_energy_source": "DERIVED_FROM_COLVAR (K and actual torsion)",
+  "final_iupac_torsion_deg": 171.7744119678948,
+  "final_torsion_deg": -171.7744119678948,
+  "final_deviation_deg": -3.7744119678947925,
+  "final_restraint_energy_kcal": 0.21698162079194228,
+  "final_total_energy_Ha": -40.1917344179,
+  "unconstrained_qm_energy_available": false,
+  "note": "The total energy includes the artificial restraint. The unconstrained QM energy is not printed by this run and is not reconstructed here."
+}

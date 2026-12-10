@@ -1,0 +1,221 @@
+{
+  "csv": "03_UPA分子研究/Phase21_improper_QM/amide_reanalysis/improper_scan_neutral_amide250_signed.csv",
+  "definition": "signed_deviation = wrap(achieved_torsion - planar)",
+  "fit_model": "E = c + b*theta + a*theta^2; theta in radians; k=2a",
+  "fit_window_abs_deg": 10.0,
+  "n_points": 13,
+  "n_qm_valid": 13,
+  "n_mm_valid": 13,
+  "qm_fit": {
+    "usable": true,
+    "model": "E(theta) = c + b*theta + a*theta^2 (theta in radians)",
+    "n_points": 5,
+    "fit_window_abs_deg": 10.0,
+    "fit_range_deg": [
+      -10.0,
+      10.0
+    ],
+    "c": 0.012061994798194763,
+    "b": -3.538171350079763,
+    "a": 50.37411164934284,
+    "k_equiv_kcal_mol_rad2": 100.74822329868567,
+    "vertex_theta_deg": 2.0121673506109317,
+    "vertex_energy": -0.050066428377127714,
+    "r2": 0.9943239987425955,
+    "rmse": 0.05865693100303289,
+    "ss_res": 0.017203177773472803,
+    "residuals": [
+      {
+        "theta_deg": -10.0,
+        "observed": 2.1649129793332698,
+        "predicted": 2.164072581851482,
+        "residual": 0.000840397481787658
+      },
+      {
+        "theta_deg": -5.0,
+        "observed": 0.6732323988827021,
+        "predicted": 0.7044464904580786,
+        "residual": -0.031214091575376468
+      },
+      {
+        "theta_deg": 0.0,
+        "observed": 0.10066188463360011,
+        "predicted": 0.012061994798194763,
+        "residual": 0.08859988983540534
+      },
+      {
+        "theta_deg": 5.0,
+        "observed": 0.0,
+        "predicted": 0.08691909487183058,
+        "residual": -0.08691909487183058
+      },
+      {
+        "theta_deg": 10.0,
+        "observed": 0.9577106898090004,
+        "predicted": 0.9290177906789862,
+        "residual": 0.02869289913001427
+      }
+    ]
+  },
+  "mm_fit": {
+    "usable": true,
+    "model": "E(theta) = c + b*theta + a*theta^2 (theta in radians)",
+    "n_points": 5,
+    "fit_window_abs_deg": 10.0,
+    "fit_range_deg": [
+      -10.0,
+      10.0
+    ],
+    "c": 0.013445714285714417,
+    "b": -3.876747033414175,
+    "a": 42.76933907262443,
+    "k_equiv_kcal_mol_rad2": 85.53867814524887,
+    "vertex_theta_deg": 2.5967345775126636,
+    "vertex_energy": -0.07440441320611649,
+    "r2": 0.9999991442904711,
+    "rmse": 0.0006708629836688246,
+    "ss_res": 2.250285714285188e-06,
+    "residuals": [
+      {
+        "theta_deg": -10.0,
+        "observed": 1.9924,
+        "predicted": 1.9928942857142857,
+        "residual": -0.0004942857142857804
+      },
+      {
+        "theta_deg": -5.0,
+        "observed": 0.6784999999999997,
+        "predicted": 0.6774628571428571,
+        "residual": 0.0010371428571425145
+      },
+      {
+        "theta_deg": 0.0,
+        "observed": 0.013300000000000978,
+        "predicted": 0.013445714285714417,
+        "residual": -0.00014571428571343893
+      },
+      {
+        "theta_deg": 5.0,
+        "observed": 0.0,
+        "predicted": 0.0008428571428573672,
+        "residual": -0.0008428571428573672
+      },
+      {
+        "theta_deg": 10.0,
+        "observed": 0.6401000000000003,
+        "predicted": 0.6396542857142861,
+        "residual": 0.0004457142857142715
+      }
+    ]
+  },
+  "qm_fit_symmetric_only": {
+    "usable": true,
+    "n_points": 5,
+    "c": 0.012061994798194607,
+    "a": 50.37411164934284,
+    "k_equiv_kcal_mol_rad2": 100.74822329868567,
+    "r2": 0.6797764734998286,
+    "rmse": 0.4405799333883261
+  },
+  "mm_fit_symmetric_only": {
+    "usable": true,
+    "n_points": 5,
+    "c": 0.013445714285714224,
+    "a": 42.76933907262443,
+    "k_equiv_kcal_mol_rad2": 85.53867814524887,
+    "r2": 0.5647695931222506,
+    "rmse": 0.47844306062178676
+  },
+  "qm_mm_k_ratio_quadratic": 0.8490341104245038,
+  "symmetry_signed": [
+    {
+      "abs_signed_deviation_deg": 5.0,
+      "qm_E_plus_minus_kcal": -0.6732323988827021,
+      "mm_E_plus_minus_kcal": -0.6784999999999997
+    },
+    {
+      "abs_signed_deviation_deg": 10.0,
+      "qm_E_plus_minus_kcal": -1.2072022895242693,
+      "mm_E_plus_minus_kcal": -1.3522999999999996
+    },
+    {
+      "abs_signed_deviation_deg": 15.0,
+      "qm_E_plus_minus_kcal": -2.159600630106298,
+      "mm_E_plus_minus_kcal": -2.0137
+    },
+    {
+      "abs_signed_deviation_deg": 20.0,
+      "qm_E_plus_minus_kcal": -2.554518318288662,
+      "mm_E_plus_minus_kcal": -2.6484999999999985
+    },
+    {
+      "abs_signed_deviation_deg": 25.0,
+      "qm_E_plus_minus_kcal": -3.319740166944994,
+      "mm_E_plus_minus_kcal": -3.2357999999999976
+    },
+    {
+      "abs_signed_deviation_deg": 30.0,
+      "qm_E_plus_minus_kcal": -3.9888753595808932,
+      "mm_E_plus_minus_kcal": -3.7460999999999984
+    }
+  ],
+  "max_abs_qm_symmetry_kcal": 3.9888753595808932,
+  "minimum_signed_deviation_deg": 5.0,
+  "minimum_qm_relative_kcal": 0.0,
+  "qm_minus_mm": [
+    {
+      "signed_deviation_deg": 30.0,
+      "qm_minus_mm_kcal": 2.0332745306540634
+    },
+    {
+      "signed_deviation_deg": 25.0,
+      "qm_minus_mm_kcal": 1.2661283365092917
+    },
+    {
+      "signed_deviation_deg": 20.0,
+      "qm_minus_mm_kcal": 0.8484504798274344
+    },
+    {
+      "signed_deviation_deg": 15.0,
+      "qm_minus_mm_kcal": 0.34149771577826815
+    },
+    {
+      "signed_deviation_deg": 10.0,
+      "qm_minus_mm_kcal": 0.3176106898090001
+    },
+    {
+      "signed_deviation_deg": 5.0,
+      "qm_minus_mm_kcal": 0.0
+    },
+    {
+      "signed_deviation_deg": 0.0,
+      "qm_minus_mm_kcal": 0.08736188463359913
+    },
+    {
+      "signed_deviation_deg": -5.0,
+      "qm_minus_mm_kcal": -0.005267601117297516
+    },
+    {
+      "signed_deviation_deg": -10.0,
+      "qm_minus_mm_kcal": 0.1725129793332698
+    },
+    {
+      "signed_deviation_deg": -15.0,
+      "qm_minus_mm_kcal": 0.4873983458845661
+    },
+    {
+      "signed_deviation_deg": -20.0,
+      "qm_minus_mm_kcal": 0.7544687981160978
+    },
+    {
+      "signed_deviation_deg": -25.0,
+      "qm_minus_mm_kcal": 1.3500685034542883
+    },
+    {
+      "signed_deviation_deg": -30.0,
+      "qm_minus_mm_kcal": 2.276049890234958
+    }
+  ],
+  "rms_qm_minus_mm_kcal": 1.0569164399948032,
+  "failed_or_excluded": []
+}

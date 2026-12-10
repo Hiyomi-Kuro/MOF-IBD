@@ -1,0 +1,38 @@
+{
+  "status": "SCF_NOT_CONVERGED",
+  "status_note": "geometry optimisation stopped by a non-converged SCF",
+  "run_type": "GEO_OPT",
+  "input": "04_MOF_MCOF/Phase21_restraint/restraint_acetamide_k200.inp",
+  "input_sha256": "1dbb359814357f6244ee0212b504468239fea0a085d410b32309be6686f73982",
+  "output": "04_MOF_MCOF/Phase21_restraint/restraint_acetamide_k200.out",
+  "output_sha256": "3881734487f916a5af5dbc9afc90c83dd2c04fe94e01ce59af43f51c5a2f4bc5",
+  "trajectory": null,
+  "trajectory_sha256": null,
+  "colvar_recognised": true,
+  "restraint_active": true,
+  "k_au": 0.31872,
+  "k_kcal_mol_rad2": 199.99981957339125,
+  "target_deg": -168.0,
+  "quartet_1based": [
+    1,
+    4,
+    2,
+    3
+  ],
+  "planar_deg": 180.0,
+  "sign_convention": "CP2K_TORSION = -IUPAC_dihedral (empirical, acetamide 1-4-2-3)",
+  "n_frames": 0,
+  "torsions": [],
+  "energies_Ha": [
+    -40.1778723871
+  ],
+  "restraint_energy": [],
+  "restraint_energy_source": "DERIVED_FROM_COLVAR (K and actual torsion)",
+  "final_iupac_torsion_deg": null,
+  "final_torsion_deg": null,
+  "final_deviation_deg": null,
+  "final_restraint_energy_kcal": null,
+  "final_total_energy_Ha": -40.1778723871,
+  "unconstrained_qm_energy_available": false,
+  "note": "The total energy includes the artificial restraint. The unconstrained QM energy is not printed by this run and is not reconstructed here."
+}

@@ -1,0 +1,32 @@
+runner=phase21_run_cp2k.sh
+CP2K_BIN=/opt/micromamba/envs/cp2k/bin/cp2k.psmp
+CP2K_DATA_DIR=/opt/micromamba/envs/cp2k/share/cp2k/data
+cp2k_version=2026.2
+binary_sha256=a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4
+OMP_NUM_THREADS=2
+PROJECT=phase21_wfn_geoopt
+workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase21_UPA_QM/restart_validation/run2_geoopt
+input_file=water_dimer_wfn_geoopt.inp
+input_sha256=67e0e60234f9b7371a268ed73f084b5957e003417d2c381da8cabd89b4580164
+est_rss_mb=3500
+historical_peak_mb=3000
+min_free_mb=1800
+mem_basis=MemFree_CONSERVATIVE
+mem_available_start_mb=UNKNOWN
+mem_free_start_mb=7415
+swap_free_start_mb=33763
+started_utc=2026-12-09T14:39:14Z
+disk_available_start_mb=66846
+exit_code=0
+finished_utc=2026-12-09T14:42:08Z
+wall_seconds=174
+peak_rss_kb=2743604
+peak_rss_mb=2679
+peak_rss_source=ps_sampling
+mem_available_end_mb=UNKNOWN
+mem_free_end_mb=7492
+swap_free_end_mb=33765
+artefact phase21_wfn_geoopt-1.restart bytes=4174 sha256=a7dfc54194bd6cbda2c5d4d07d3f7502c100fac4958eb5b4231a6eaac5fff1c4
+artefact phase21_wfn_geoopt-pos-1.xyz bytes=878 sha256=d81302ce563fd19dee94fe3ce9f290f5a0c6279f5931346f051cc17ab3dc1911
+artefact phase21_wfn_geoopt-BFGS.Hessian bytes=2736 sha256=06fb28b37012cf6089d560ae29c033fd7d321b6857fcd399a51628924a95f315
+artefact phase21_wfn_geoopt-RESTART.wfn bytes=5636 sha256=2d7881472601aa7303805e0898b329b02618cd00d198d74c351ffde202c89ad4

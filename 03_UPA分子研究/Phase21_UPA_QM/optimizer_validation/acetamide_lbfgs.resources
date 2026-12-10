@@ -1,0 +1,31 @@
+runner=phase21_run_cp2k.sh
+CP2K_BIN=/opt/micromamba/envs/cp2k/bin/cp2k.psmp
+CP2K_DATA_DIR=/opt/micromamba/envs/cp2k/share/cp2k/data
+cp2k_version=2026.2
+binary_sha256=a0be1089244617f24325ebd152444aca6e82d87d90ad9240da4f2e2f4307d8e4
+OMP_NUM_THREADS=2
+PROJECT=phase21_optval_lbfgs
+workdir=/mnt/d/BaiduSyncdisk/MOF_IBD/03_UPA分子研究/Phase21_UPA_QM/optimizer_validation
+input_file=acetamide_lbfgs.inp
+input_sha256=5d651a87b67a8faa988d08d39eb8b56961a88cbf7d278dddbe50f6955f66b8cd
+est_rss_mb=3500
+historical_peak_mb=3000
+min_free_mb=1800
+mem_basis=MemFree_CONSERVATIVE
+mem_available_start_mb=UNKNOWN
+mem_free_start_mb=7891
+swap_free_start_mb=33584
+started_utc=2026-12-09T14:08:03Z
+disk_available_start_mb=67100
+exit_code=0
+finished_utc=2026-12-09T14:16:39Z
+wall_seconds=516
+peak_rss_kb=2744784
+peak_rss_mb=2680
+peak_rss_source=ps_sampling
+mem_available_end_mb=UNKNOWN
+mem_free_end_mb=7832
+swap_free_end_mb=33593
+artefact phase21_optval_lbfgs-1.restart bytes=5370 sha256=e7f98a1fbd8ba407deb862531fddf7c1181a33ff32b52cf0083aec86101b3646
+artefact phase21_optval_lbfgs-pos-1.xyz bytes=1902 sha256=3c66f2a83469d00bf0462310b9b9ca176b204d342c98850dd3e5e5c962f66dc7
+artefact phase21_optval_lbfgs-RESTART.wfn bytes=13500 sha256=7f74d76e8cbd849a8ceada4fc7516d3d126db1da0ffa295e550389ff1c7999ee

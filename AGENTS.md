@@ -1,9 +1,9 @@
-# AGENTS.md｜MOF_IBD 工作区规范
+﻿# AGENTS.md｜MOF_IBD 工作区规范
 
-> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-08。
+> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-09。
 
 ## 0. 永久约束
-1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 18（2026-12-08），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（V10 时亦无；“V10”是历史阶段，不是当前基线）。
+1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 21（2026-12-09），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（V10 时亦无；“V10”是历史阶段，不是当前基线）。
 2. **不得静默删改**：论文 PDF、CIF/CCDC 原件、原始实验数据、SDF/CSV/JSON、完整计算运行原始文件、科研源代码、配置、测试、许可证及 V6—V10 历史 SHA-256 清单应保留来源与字节。旧哈希清单是历史快照，不能因移动文件而重写。
 3. **需要清理的文件或目录一律移动到项目内 `.tmp/`，禁止直接永久删除。** `.tmp` 是可恢复归档，不代表可随意清空；不得覆盖既有同名档案。不得将用户提供的未知独立证据视作缓存。
 4. **移动前后查引用并校验**：检查 `src/`、`scripts/`、`tests/`、配置、README、Markdown 相对链接和历史哈希清单。若仍存在不可维护的运行依赖，暂不移动，报告原因；归档时保留旧相对路径、逐文件 SHA-256、迁移映射与恢复方法。
@@ -40,7 +40,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 20**（`Phase20_执行报告.md`）；Phase 19 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 21**（`Phase21_执行报告.md`）；Phase 20 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -69,10 +69,22 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **265 项测试（264 通过、1 跳过；Phase 20 新增 59 项采集器/输入/登记表/门控测试）**；Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8（本机就是这样），必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **342 项测试（341 通过、1 跳过；Phase 21 新增 77 项采集器/输入/登记表/门控测试）**；Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8（本机就是这样），必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 20，2026-12-09）
+## 7. 当前阶段状态（Phase 21，2026-12-09）
+- **Phase 21 主报告**：`99_执行报告/Phase21_执行报告.md`；基线见 `00_项目管理/Phase21_基线与Phase20审计.md`；门控见 `00_项目管理/Phase21_计算推进与门控矩阵.md`；300 Ry/HPC 见 `00_项目管理/Phase21_300Ry精度与HPC资源可行性报告.md`；GEO_OPT 四项审计见 `04_MOF_MCOF/Phase21_CP2K完整几何优化收敛审计.md`；restraint 见 `04_MOF_MCOF/Phase21_CP2K_torsion_restraint验证报告.md`；主登记表见 `04_MOF_MCOF/Phase21_QM_master_run_summary.csv/json`；UPA QM 见 `03_UPA分子研究/Phase21_UPA_QM优化器稳定性与几何优化报告.md`；improper 见 `03_UPA分子研究/Phase21_UPA_improper数据定义与拟合审计.md`；T1 见 `04_MOF_MCOF/Phase21_T1专家审核决策摘要.md`。
+- **P0 基线**：HEAD `9fc8b17`（= `origin/main`；Phase 20 的 `812ed5a` 是其执行基线，`9fc8b17` 只是其后的交付物提交，不是冲突）；Phase 14–20 历史清单 missing 0；Phase 19 任务要求修复 `test_phase19_collector.py` 后**恰有 1 条 changed**（旧 `06f0dce1…` → 新 `48ca1b2b…`），清单文件本身未改写；Phase 20 changed 0。Phase 20 主登记表 **51 个输入 / 41 已执行**；门控矩阵写的 47=5+27+15，漏 4 个 Phase 20 UPA 输入，已正式勘误。测试基线 **342 项（341 通过、1 跳过）**。
+- **P1 GEO_OPT**：`phase21_collect_cp2k.py` 解析 **MAX_DR/RMS_DR/MAX_FORCE/RMS_FORCE** 四项 + 各自 limit + `is converged YES/NO`；新增 `GEO_OPT_COMPLETION_UNVERIFIED`、`GEO_OPT_OUTPUT_INCONSISTENT`；真实 Phase 20 250 Ry 8 步仍 `GEO_OPT_NOT_CONVERGED`，step 8 四项全部超限。
+- **P2 improper**：只允许 `RIGID_SCAN_NO_RELAXATION`；符号统一为 `signed = wrap(achieved − planar)`；Phase 20 原始 CSV 不改；最低点 **signed +5°**，`E(+30)−E(−30)=−3.9889 kcal/mol`（能量值未变）；拟合 `E=c+bθ+aθ²`，`k=2a`；失败 QM/MM 能量不进入 qmin；C16/C17 仍无独立 QM 验证。
+- **P3 UPA 优化器**：Phase 20 BFGS 8 步奇偶振荡（trust radius 0.472 Å，step 8 比 step 6 高 0.484 kcal/mol）；生成 5 个 300 Ry 候选 + 1 个生产候选；小体系验证 BFGS/LBFGS/CG；FIRE/FIRE2 被本机二进制拒绝；**UPA 300 Ry 未运行**，无收敛 UPA 几何。
+- **P4 300 Ry**：`force300` 与 `force250` 几何逐坐标差 0.0 Å；4 个 improper 锚点输入已生成；但因 300 Ry 历史峰值 10.1 GB + 1.8 GB 安全余量 > 当前 MemFree ≈8.6 GB，**全部 `NOT_RUN`**；**无 250/300 Ry 逐原子力对照**；HPC 包在 `00_项目管理/Phase21_HPC_submission_bundle/`。
+- **P5 restraint**：正确 `SUBSYS/COLVAR/TORSION` + `CONSTRAINT/COLLECTIVE/RESTRAINT` 在 9 原子乙酰胺 K=50 上实际生效（30 步，CP2K CV −171.77° vs 目标 −168°，derived restraint 0.217 kcal/mol）；K=200 首步 SCF 不收敛；UPA 弛豫扫描仍 `PENDING`。
+- **P6 T1**：11 行仍全部 `PENDING`，reviewer/date/signature 全空；Phase 21 只新增决策摘要，**未代签**；A/F 仍 `BLOCKED`；未执行任何 host/guest/complex QM。
+- **总门控**：A T1=`BLOCKED`、B UPA QM=`PARTIAL`、C UPA 力场=`PARTIAL`、D DFT=`PARTIAL`、E 计算基础设施=`PASS`、F 局部 QM=`BLOCKED`、G 交叉力场=`NO_GO`、H 生产 MD=`NO_GO`；总体 `CONDITIONAL_GO`。
+- **禁止（Phase 21 追加）**：把 250 Ry 写成生产精度；把 Phase 20 八步预优化写成收敛；仅凭最低能量挑选结构；忽略 RMS force/displacement；把错误扫描 mode 写成弛豫扫描；把请求角冒充实际有符号偏转；把单一 improper 曲率差全部归因于 K；修改 Phase 15 原始 frcmod；把乙酰胺结果冒充 UPA 本体；把未优化 MMFF 起始结构上的扫描写成平衡 QM 势能面；伪造 T1 签字；在 T1 未批准时执行 UPA–Zr₆ QM；生成没有三件套和 BSSE 证据的 E_int；启动生产级 MD/PMF/GCMC；把 `NOT_RUN`/HPC 包写成已执行或已获得结果。
+
+### Phase 20（历史阶段，保留）
 - **当前主报告**：`99_执行报告/Phase20_执行报告.md`；基线见 `00_项目管理/Phase20_基线与历史证据审计.md`；运行器与资源见 `00_项目管理/Phase20_CP2K运行器与资源基准报告.md`；门控见 `00_项目管理/Phase20_计算推进与门控矩阵.md`；采集器见 `04_MOF_MCOF/Phase20_CP2K采集器与状态分类审计.md`；主登记表见 `04_MOF_MCOF/Phase20_QM_master_run_summary.csv/json`；UPA QM 见 `03_UPA分子研究/Phase20_UPA_QM几何优化与电子结构报告.md`；improper 见 `03_UPA分子研究/Phase20_UPA局部improper_QM_MM验证报告.md`；T1 只读复核见 `04_MOF_MCOF/Phase20_T1审核复核_只读.json`。
 - **P0 基线**：HEAD `812ed5a`（= `origin/main`；Phase 19 报告的 `8fd7b66` 是其后的交付物提交，不是冲突）；Phase 14–18 历史清单 missing 0 / changed 0；Phase 19 清单 193 行，任务要求修复 `test_phase19_collector.py` 乱码路径后**恰有 1 条 changed**（该文件，旧 `06f0dce1…` → 新 `48ca1b2b…`），清单文件本身未改写。测试基线 **265 项（264 通过、1 跳过）**。
 - **P1 采集器**：Phase 19 把**中断的 Neutral c1 `GEO_OPT` 标成 `OK_ENERGY`**（SCF 收敛、`geo_opt_completed=false`、无 `exit_code`）。`phase20_collect_cp2k.py` 把 `GEO_OPT` 分支前置并强制“无完成标记即非 OK”，新增 `GEO_OPT_NOT_CONVERGED`、`VIBRATIONAL_INCOMPLETE`；几何步数改用 CP2K 2026.2 真实的 `OPT| Step number` / `OPTIMIZATION STEP:`，最后完成步能量与最后 SCF 能量分开保存。31 项测试。
