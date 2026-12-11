@@ -1,0 +1,15 @@
+﻿phase,kind,job_id,job_group,project,cutoff_Ry,n_atoms,status,scientific_state,evidence,evidence_sha256,input_sha256,output_sha256,resources_sha256,exit_code,evidence_level,cannot_conclude
+25,hpc_job,smoke_water_dimer,smoke_test,phase25_smoke_water_dimer,300,6,READY,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/job_manifest.csv,b8a306efa8cad65290441426d5ad9c459df64e165aa43f4833ddc55a706681a2,1dbcdbe05ff8a5862a10142bf67b23e17a0ff692975731600cd00267d5788d9b,,,,PREPARED_JOB_NOT_RUN,"Nothing scientific: the job is prepared, not executed."
+25,hpc_job,force250_reference,force_reference,phase25_upa_neutral_c1_force250,250,46,WAIT_SMOKE_QC,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/job_manifest.csv,b8a306efa8cad65290441426d5ad9c459df64e165aa43f4833ddc55a706681a2,c82fb2fa0fdb7239dba37c3f1a836dda74e924104e8781b0ad161d5760c5bc00,,,,PREPARED_JOB_NOT_RUN,"Nothing scientific: the job is prepared, not executed."
+25,hpc_job,force300,force_convergence,phase25_upa_neutral_c1_force300,300,46,WAIT_FORCE_QC,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/job_manifest.csv,b8a306efa8cad65290441426d5ad9c459df64e165aa43f4833ddc55a706681a2,cfedf069fca019cd7b414981f6c6530ae2e41f0f4146a4c270c46b3d53460204,,,,PREPARED_JOB_NOT_RUN,"Nothing scientific: the job is prepared, not executed."
+25,force_comparison,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_UPA_QM/forces/force_cutoff_comparison.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,force_detail,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_UPA_QM/forces/force_cutoff_per_atom.csv,,,,,,ABSENT,No file exists; no value may be quoted.
+25,cutoff_force_qc,,,,,,NOT_RUN,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/qc/cutoff_force_qc.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,smoke_qc,,,,,,NOT_RUN,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/qc/smoke_qc.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,screen_analysis,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_UPA_QM/optimizer_screen_analysis.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,screen_qc,,,,,,NOT_RUN,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/qc/screen_qc.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,geometry_evidence,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_UPA_QM/geometry/geometry_evidence.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,geometry_qc,,,,,,NOT_RUN,NOT_RUN,00_项目管理/Phase25_HPC_submission_bundle/qc/geometry_qc.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,wfn_qc,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_UPA_QM/wfn_qc/s1_wfn_qc.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,c16_manifest,,,,,,NOT_RUN,NOT_RUN,03_UPA分子研究/Phase25_improper_QM/C16_scan/c16_scan_manifest.json,,,,,,ABSENT,No file exists; no value may be quoted.
+25,fingerprint,,,,,,PENDING_TARGET_BUILD,EVIDENCE_PRESENT,00_项目管理/Phase25_target_build_fingerprint.json,30893990cd48e4407ee8124bf88259c20f962b0fad86c8d2aacbced3e39219c7,,,,,VALIDATED_EVIDENCE,

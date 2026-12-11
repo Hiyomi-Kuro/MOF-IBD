@@ -1,0 +1,7 @@
+﻿job_group,initial_status,prerequisite,evidence_kind,description,n_jobs
+smoke_test,READY,NONE,,6-atom water-dimer ENERGY_FORCE on the target build.,1
+force_reference,WAIT_SMOKE_QC,smoke_test,smoke_qc,46-atom 250 Ry reference re-run on the same build.,1
+force_convergence,WAIT_FORCE_QC,force_reference,cutoff_force_qc,46-atom 300 Ry candidate; only the cutoff changes.,1
+optimizer_screen,WAIT_FORCE_QC,force_reference,cutoff_force_qc,Four 20-step Neutral UPA optimizer candidates.,0
+optimizer_continuation,WAIT_SCREEN_QC,optimizer_screen,screen_qc,Staged s1..s4 continuation from the selected job.,0
+improper_C16,WAIT_GEOMETRY,converged_upa_geometry,geometry_evidence,C16 scan on a converged single-frame geometry.,0

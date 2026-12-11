@@ -1,0 +1,17 @@
+{
+  "kind": "phase25_target_build_fingerprint",
+  "phase": 25,
+  "schema_version": "phase25-fingerprint-v1",
+  "generated_utc": "2026-12-11T11:56:14Z",
+  "status": "PENDING_TARGET_BUILD",
+  "problems": [
+    "NO_TARGET_CLUSTER_HPC_AVAILABLE"
+  ],
+  "target": {},
+  "smoke_qc_sha256": "",
+  "local_reference": {
+    "note": "The local machine has no CP2K binary on PATH and no target allocation. The target fingerprint must be frozen from a real on-node smoke job; the local build is never required to match.",
+    "cp2k_binary_found": false
+  },
+  "note": "Hostnames are excluded. Freeze this file only from phase25_hpc_gate.py freeze-fingerprint on a PASS smoke run."
+}
