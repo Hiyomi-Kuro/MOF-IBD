@@ -1,0 +1,13 @@
+{
+  "phase": 23,
+  "criteria": "00_\u9879\u76ee\u7ba1\u7406/Phase22_force_criteria.json",
+  "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "expected_sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "note": "frozen in Phase 22; Phase 23 verifies the SHA and never edits it",
+  "reference_cutoff_Ry": 250.0,
+  "allowed_candidates_Ry": [
+    300.0,
+    350.0,
+    400.0
+  ]
+}

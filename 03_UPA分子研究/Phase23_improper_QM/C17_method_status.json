@@ -1,0 +1,83 @@
+{
+  "kind": "c17_method_validation",
+  "phase": 23,
+  "status": "QM_REFERENCE_PENDING_METHOD",
+  "method_validated": false,
+  "c17_parameter_order": "22/25/26/27",
+  "c17_scan_feasibility": "RING_CLOSURE_REQUIRES_COLLECTIVE",
+  "ring_structure_ok": false,
+  "ring_structure_note": "the 9-atom acetamide has no fused ring; the UPA ring-closure check has not been performed",
+  "tolerance_deg": 1.0,
+  "tolerance_policy": "pre-declared <=1 deg for method screening; a wider physics-based tolerance must be argued, not tuned",
+  "sign_convention": "CP2K_TORSION = -IUPAC_dihedral (empirical, Phase 21)",
+  "sign_calibration": "DECLARED_FROM_PHASE21_EMPIRICAL",
+  "sign_note": "CP2K TORSION is reported with the opposite sign to the IUPAC dihedral; an independent IUPAC re-check on UPA is still required",
+  "source": {
+    "restraint_validation": "04_MOF_MCOF\\Phase22_restraint\\restraint_validation.json",
+    "sha256": "55f1ea7af81fa59abbf944b0b7aa293dcced4fa5416a86a056c1ea80f11fc6c7"
+  },
+  "acetamide_is_not_upa": true,
+  "evaluation": {
+    "tolerance_deg": 1.0,
+    "runs": [
+      {
+        "k_kcal_mol_rad2": 10,
+        "status": "OK_GEO_OPT",
+        "exit_code": 0,
+        "restraint_active": true,
+        "colvar_recognised": true,
+        "geo_opt_criteria_pass": true,
+        "final_deviation_deg": -7.965021,
+        "abs_deviation_deg": 7.965021,
+        "within_tolerance": false,
+        "restraint_energy_kcal": 0.193254,
+        "passes_all": false
+      },
+      {
+        "k_kcal_mol_rad2": 20,
+        "status": "OK_GEO_OPT",
+        "exit_code": 0,
+        "restraint_active": true,
+        "colvar_recognised": true,
+        "geo_opt_criteria_pass": true,
+        "final_deviation_deg": -6.273572,
+        "abs_deviation_deg": 6.273572,
+        "within_tolerance": false,
+        "restraint_energy_kcal": 0.239781,
+        "passes_all": false
+      },
+      {
+        "k_kcal_mol_rad2": 50,
+        "status": "GEO_OPT_NOT_CONVERGED",
+        "exit_code": 0,
+        "restraint_active": true,
+        "colvar_recognised": true,
+        "geo_opt_criteria_pass": false,
+        "final_deviation_deg": -3.774412,
+        "abs_deviation_deg": 3.774412,
+        "within_tolerance": false,
+        "restraint_energy_kcal": 0.216982,
+        "passes_all": false
+      }
+    ],
+    "n_pass": 0
+  },
+  "staged_plan": {
+    "k_ladder_kcal_mol_rad2": [
+      10,
+      20,
+      30,
+      50
+    ],
+    "stop_on": [
+      "SCF failure",
+      "four-criteria failure",
+      "ring distortion"
+    ],
+    "target_deviation_deg": 1.0,
+    "check_ring_bonds": true,
+    "report_restraint_and_qm_energy_separately": true
+  },
+  "c17_can_submit": false,
+  "note": "K=10/K=20 passed the four geometry criteria but missed the target by 7.965/6.274 deg. Four-criterion convergence is not coordinate control."
+}

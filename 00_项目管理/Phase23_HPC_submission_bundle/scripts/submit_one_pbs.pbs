@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+export PHASE23_JOB_GROUP="${PHASE23_JOB_GROUP:-}"
+bash "$PHASE23_RUNNER" "$PHASE23_JOB_ID" "$PHASE23_INPUT" "$PHASE23_SHA" "$PHASE23_OMP"

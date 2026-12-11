@@ -1,0 +1,31 @@
+{
+  "phase": 23,
+  "checked_utc": "2026-12-10T15:35:00Z",
+  "path": "00_项目管理/Phase22_force_criteria.json",
+  "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "expected_sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "sha_matches_phase23_audit_constant": true,
+  "thresholds_unchanged": true,
+  "criteria": {
+    "rms_component_error_relative_nonzero": {
+      "operator": "<=",
+      "value": 0.05
+    },
+    "max_component_error_Ha_bohr": {
+      "operator": "<=",
+      "value": 0.0001
+    },
+    "force_component_correlation": {
+      "operator": ">=",
+      "value": 0.999
+    }
+  },
+  "frozen_utc": "2026-12-10T12:36:24Z",
+  "problems": [],
+  "reference_output_sha256": "ab932fc87954dd5d7d32a699453b8ed6289e1b51ff3b902c86c1f09ec6201548",
+  "reference_output_sha256_in_criteria": "ab932fc87954dd5d7d32a699453b8ed6289e1b51ff3b902c86c1f09ec6201548",
+  "reference_input_sha256_in_criteria": "61832f9148328e881f46ca302245deca8e6e7a318381b83861b1e47a27209e0a",
+  "candidate_input": "00_项目管理/Phase23_HPC_submission_bundle/inputs/force_convergence/upa_neutral_c1_force300.inp",
+  "candidate_cutoff_Ry": 300.0,
+  "candidate_output_exists": false
+}

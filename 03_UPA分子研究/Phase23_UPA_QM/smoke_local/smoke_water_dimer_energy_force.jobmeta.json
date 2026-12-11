@@ -1,0 +1,5 @@
+{"phase": 23, "job_id": "smoke_water_dimer",
+ "phase23_job_id": "smoke_water_dimer", "job_group": "smoke_test",
+ "input_sha256": "8b71dda029da74203992c810780b3b74c139399e6119b68d7ce976ecad872d63", "output_sha256": "968cbb90409b38fbee5e8b1701a41c2787277bdb33840063c3c749b5627febf3", "exit_code": 0,
+ "scf_converged": true,
+ "scheduler_state": "PROCESS_COMPLETED", "scientific_state": "GEO_OPT_NOT_APPLICABLE"}

@@ -1,0 +1,7 @@
+job_group,initial_status,prerequisite,evidence_kind,description,n_jobs
+smoke_test,READY,NONE,,6-atom water dimer ENERGY_FORCE at the candidate cutoff.,1
+force_convergence,WAIT_SMOKE_QC,smoke_test,smoke_qc,46-atom ENERGY_FORCE on the Phase 20 force250 geometry.,1
+optimizer_screen,WAIT_FORCE_QC,force_convergence,cutoff_force_qc,Four 20-step Neutral UPA optimizer candidates at the validated cutoff.,0
+optimizer_continuation,WAIT_SCREEN_QC,optimizer_screen,screen_qc,Staged continuation from the selected screen job.,0
+improper_C16,WAIT_GEOMETRY,converged_upa_geometry,geometry_evidence,Corrected C16 scan (24-26-25-46) on a converged geometry.,0
+improper_C17,WAIT_METHOD_VALIDATION,c17_method_validation,c17_method_validation,C17 ring-coupled method; no input until the method is validated.,0
