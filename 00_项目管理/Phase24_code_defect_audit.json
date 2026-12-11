@@ -1,0 +1,294 @@
+{
+  "kind": "phase24_code_defect_audit",
+  "phase": 24,
+  "baseline_commit": "622c550088ae2b38b3297a7a9a390c3899cb6753",
+  "n_defects": 15,
+  "severity_counts": {
+    "critical": 10,
+    "high": 5
+  },
+  "defects": [
+    {
+      "id": "D01",
+      "title": "TARGET_CLUSTER was a free CLI argument",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_gate.py",
+      "phase23_function": "build_smoke_qc / main(--scope)",
+      "phase23_behaviour": "`smoke-qc` accepted `--scope TARGET_CLUSTER` and copied it into the QC record. A local run with a hand-typed flag produced a TARGET_CLUSTER QC.",
+      "reproduction": "python phase23_hpc_gate.py smoke-qc --scope TARGET_CLUSTER ... on the local 6-atom output -> status PASS, scope TARGET_CLUSTER, no preflight needed.",
+      "fix": "phase24_hpc_gate has no scope argument. resolve_scope() derives the scope from preflight.json (host/binary/data fingerprint) plus the scheduler run record; TARGET_CLUSTER requires basis PREFLIGHT_PLUS_RUN_RECORD with a non-empty scheduler job id.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_gate.py",
+      "phase24_function": "resolve_scope / build_smoke_qc",
+      "regression_tests": [
+        "test_phase24_hpc_gate.PreflightTests.test_target_scope_needs_a_scheduler_run_record",
+        "test_phase24_hpc_gate.PreflightTests.test_preflight_scope_cannot_override_a_schedulerless_run",
+        "test_phase24_hpc_gate.PreflightTests.test_binary_mismatch_between_preflight_and_run_is_rejected"
+      ],
+      "phase23_file_sha256": "76c33f44da0d55eb85477921b79dbd0316663ccf21ce753fe64fef69a92fe811",
+      "phase24_file_sha256": "5a319f28167438ea1ff77c7b16b98437b8dcbb400d9961d45836e9f13a12d769"
+    },
+    {
+      "id": "D02",
+      "title": "version_matches_local was recorded but never enforced",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_gate.py",
+      "phase23_function": "build_smoke_qc / validate_smoke_qc",
+      "phase23_behaviour": "`version_matches_local` was written into the QC record and never read by the validator, so a different CP2K build could promote a 46-atom job.",
+      "reproduction": "Set resources cp2k_version=2026.3 -> QC PASS (version_matches_local=false) -> validate_smoke_qc returned ok=True.",
+      "fix": "build_matches_local() compares version, source revision, binary SHA and all four data SHAs against the documented local reference. validate_smoke_qc requires build_matches_local.matches for promotion; otherwise it needs a phase24_reference_build_equivalence protocol.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_gate.py",
+      "phase24_function": "build_matches_local / validate_smoke_qc / validate_rebuild_protocol",
+      "regression_tests": [
+        "test_phase24_hpc_gate.PreflightTests.test_version_mismatch_blocks_promotion",
+        "test_phase24_hpc_gate.PreflightTests.test_dataclass_gap_cannot_be_faked"
+      ],
+      "phase23_file_sha256": "76c33f44da0d55eb85477921b79dbd0316663ccf21ce753fe64fef69a92fe811",
+      "phase24_file_sha256": "5a319f28167438ea1ff77c7b16b98437b8dcbb400d9961d45836e9f13a12d769"
+    },
+    {
+      "id": "D03",
+      "title": "TARGET_BUILD_UNVERIFIED could be used for 46-atom submission",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_submit.py",
+      "phase23_function": "main(--submit preflight check)",
+      "phase23_behaviour": "Preflight status was accepted when it was `PASS` **or** `TARGET_BUILD_UNVERIFIED`, so the submitter ran 46-atom jobs on an unverified build.",
+      "reproduction": "preflight.json status=TARGET_BUILD_UNVERIFIED -> phase23_submit --submit proceeded to render scheduler commands.",
+      "fix": "phase24_hpc_submit requires preflight status == PASS exactly, and the 46-atom group additionally requires build_matches_local in the QC. ALLOW_46_ATOM_WITH_UNVERIFIED_BUILD is hard-coded False.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_submit.py",
+      "phase24_function": "main",
+      "regression_tests": [
+        "test_phase24_hpc_gate.PreflightTests.test_version_mismatch_blocks_promotion",
+        "test_phase24_verify_bundle.BundleTests.test_fresh_bundle_verifies"
+      ],
+      "phase23_file_sha256": "f9b0ee21e59c4faa568213617fd938eea27e4803cf3fbd6624ac87d2b632a1f3",
+      "phase24_file_sha256": "28fb65a9fe28a1aa59acd5d7e5efe66b7a396e92b85290304a219afdbde1347c"
+    },
+    {
+      "id": "D04",
+      "title": "cutoff force QC never re-validated the comparison it cites",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_gate.py",
+      "phase23_function": "build_cutoff_force_qc",
+      "phase23_behaviour": "It read `evaluation.pass` and copied fields from the comparison JSON. A hand-edited comparison JSON (or a stale one) produced a PASS QC.",
+      "reproduction": "Edit comparison.comparison.rms_component_error_relative_nonzero to 0.0 and evaluation.pass to true -> build_cutoff_force_qc still wrote PASS.",
+      "fix": "phase24_force_compare.validate_cutoff_qc recomputes the per-atom comparison from the reference and candidate inputs/outputs/resources, re-evaluates the frozen criteria, compares the recomputed numbers with the stored ones (1e-12 / 1e-10 tolerances) and rejects any mismatch. The QC wrapper is only a pointer plus a SHA.",
+      "phase24_file": "07_科研代码/scripts/phase24_force_compare.py",
+      "phase24_function": "validate_cutoff_qc / recompute",
+      "regression_tests": [
+        "test_phase24_force_compare.RevalidationTests.test_tampered_aggregate_is_rejected",
+        "test_phase24_force_compare.RevalidationTests.test_qc_wrapper_must_match_its_comparison",
+        "test_phase24_hpc_gate.CutoffQcRevalidationTests.test_tampered_metric_is_rejected"
+      ],
+      "phase23_file_sha256": "76c33f44da0d55eb85477921b79dbd0316663ccf21ce753fe64fef69a92fe811",
+      "phase24_file_sha256": "0a42d1d51d84b871afdeb4c066f3518bb069e937ae9a9efa95894c2c0625203c"
+    },
+    {
+      "id": "D05",
+      "title": "screen QC trusted the analysis JSON",
+      "severity": "high",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_gate.py",
+      "phase23_function": "build_screen_qc / validate_screen_qc",
+      "phase23_behaviour": "The selected label, job id and WFN SHA were copied from the analysis file and never re-derived from the screen outputs.",
+      "reproduction": "Set analysis.selected='B' without a job B -> QC PASS with selected_job_id null.",
+      "fix": "phase24_upa_screen_analyze.validate_analysis re-runs the analyser over the raw outputs and compares selection/validity/SHAs; build_screen_qc derives the record from that re-analysis; validate_screen_qc also requires the selected job to exist in the manifest with a matching input SHA and READY.",
+      "phase24_file": "07_科研代码/scripts/phase24_upa_screen_analyze.py",
+      "phase24_function": "validate_analysis / analyze_candidate",
+      "regression_tests": [
+        "test_phase24_upa_screen.AnalysisRevalidationTests.test_selection_tamper_is_detected",
+        "test_phase24_upa_screen.AnalysisRevalidationTests.test_validity_tamper_is_detected",
+        "test_phase24_hpc_gate.ScreenQcTests.test_screen_qc_selected_job_outside_the_manifest_is_rejected"
+      ],
+      "phase23_file_sha256": "76c33f44da0d55eb85477921b79dbd0316663ccf21ce753fe64fef69a92fe811",
+      "phase24_file_sha256": "edcfddd85e16bed89f2f70abf7fcae3f1c97c0cea18a446a626a9f450a63a886"
+    },
+    {
+      "id": "D06",
+      "title": "geometry evidence did not reopen or re-hash the referenced files",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_upa_screen_analyze.py",
+      "phase23_function": "validate_geo_evidence",
+      "phase23_behaviour": "It checked the stored JSON fields only; a deleted or edited trajectory, restart or WFN still produced GEO_OPT_CONVERGED.",
+      "reproduction": "Remove the trajectory file referenced by the evidence -> status stayed GEO_OPT_CONVERGED.",
+      "fix": "phase24_upa_geometry.validate_evidence opens every referenced file, recomputes SHA-256, reparses the trajectory and the four criteria from the output, compares coordinate digests and the restart coordinates, and re-reads the method (cutoff/REL_CUTOFF/basis/XC/D3/box/PSOLVER).",
+      "phase24_file": "07_科研代码/scripts/phase24_upa_geometry.py",
+      "phase24_function": "validate_evidence / validate_evidence_dict",
+      "regression_tests": [
+        "test_phase24_upa_geometry.EvidenceValidationTests.test_missing_referenced_file_is_rejected",
+        "test_phase24_upa_geometry.EvidenceValidationTests.test_final_xyz_sha_tamper_is_rejected",
+        "test_phase24_upa_geometry.EvidenceValidationTests.test_trajectory_frame_count_tamper_is_rejected"
+      ],
+      "phase23_file_sha256": "8d61fec836b386c51be466b6d8353a2033ca9e74957fcdfd7a6e6c50bb828e25",
+      "phase24_file_sha256": "4c06a5778d2567bb7ebfb566088ffbb5b1c89ebdf451b7e3c9e9fa39cc2342c8"
+    },
+    {
+      "id": "D07",
+      "title": "final XYZ was the trajectory itself",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_upa_screen_analyze.py",
+      "phase23_function": "analyze_geo_opt / geo_evidence",
+      "phase23_behaviour": "`frames[-1]` was read for the checks but `final_xyz = last_frame.path`, and `last_frame.path` was the whole multi-frame `-pos-1.xyz`. Downstream code that read the first frame therefore used the pre-optimisation geometry.",
+      "reproduction": "geo_evidence(analyze_geo_opt(inp))['final_xyz'] == '<project>-pos-1.xyz' (3 frames); read_xyz_full(final_xyz) returns frame 0.",
+      "fix": "extract_final_xyz() writes the last frame to a separate single-frame file and proves the two coordinate sets agree to <= 1e-8 A. The evidence records both digests and the frame count, and validate_evidence rejects a final XYZ that is not the last frame.",
+      "phase24_file": "07_科研代码/scripts/phase24_upa_geometry.py",
+      "phase24_function": "extract_final_xyz / read_single_frame",
+      "regression_tests": [
+        "test_phase24_upa_geometry.FinalXyzSeparationTests.test_extract_matches_last_frame_not_first",
+        "test_phase24_upa_geometry.EvidenceValidationTests.test_first_frame_cannot_be_the_final_xyz",
+        "test_phase24_upa_screen.CandidateTests.test_valid_candidate_records_positive_scf_and_last_frame"
+      ],
+      "phase23_file_sha256": "8d61fec836b386c51be466b6d8353a2033ca9e74957fcdfd7a6e6c50bb828e25",
+      "phase24_file_sha256": "4c06a5778d2567bb7ebfb566088ffbb5b1c89ebdf451b7e3c9e9fa39cc2342c8"
+    },
+    {
+      "id": "D08",
+      "title": "C16 builder read the first frame of whatever it was given",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_build_c16_inputs.py",
+      "phase23_function": "read_xyz_full",
+      "phase23_behaviour": "It parsed `lines[2:2+n]`, i.e. frame 0, so a trajectory passed as `--geometry` silently produced a scan on the starting structure.",
+      "reproduction": "--geometry <project>-pos-1.xyz with 3 frames -> scan built from frame 0, no error.",
+      "fix": "read_single_frame() requires exactly one frame; the builder also requires the file SHA and coordinate digest to match the re-validated geometry evidence and the coordinates to equal the trajectory's last frame.",
+      "phase24_file": "07_科研代码/scripts/phase24_build_c16_inputs.py",
+      "phase24_function": "verify_geometry / main",
+      "regression_tests": [
+        "test_phase24_c16_inputs.RejectionTests.test_multiframe_trajectory_cannot_be_the_geometry",
+        "test_phase24_c16_inputs.RejectionTests.test_coordinates_must_equal_the_trajectory_last_frame"
+      ],
+      "phase23_file_sha256": "24219ccf6ee117524f20fdcd62af044d30e3df82e9b01c0f3c36b59c7b429c1a",
+      "phase24_file_sha256": "47af2bca35dd7af5de17b57742a4dd91ab8bca16d7983509595961b5c8f95b1b"
+    },
+    {
+      "id": "D09",
+      "title": "C16 builder accepted a missing geometry cutoff",
+      "severity": "high",
+      "phase23_file": "07_科研代码/scripts/phase23_build_c16_inputs.py",
+      "phase23_function": "verify_artifacts",
+      "phase23_behaviour": "`if ev.get('cutoff_Ry') not in (None, cutoff)` let a null cutoff pass, so a geometry of unknown precision could seed a QM scan.",
+      "reproduction": "evidence.method.cutoff_Ry = null -> C16 inputs written.",
+      "fix": "The cutoff must be present and equal to both the force-QC cutoff and `--cutoff`; validate_evidence emits GEOMETRY_CUTOFF_MISSING otherwise.",
+      "phase24_file": "07_科研代码/scripts/phase24_build_c16_inputs.py",
+      "phase24_function": "verify_geometry",
+      "regression_tests": [
+        "test_phase24_c16_inputs.RejectionTests.test_missing_cutoff_is_rejected",
+        "test_phase24_c16_inputs.RejectionTests.test_cutoff_must_match_the_force_qc"
+      ],
+      "phase23_file_sha256": "24219ccf6ee117524f20fdcd62af044d30e3df82e9b01c0f3c36b59c7b429c1a",
+      "phase24_file_sha256": "47af2bca35dd7af5de17b57742a4dd91ab8bca16d7983509595961b5c8f95b1b"
+    },
+    {
+      "id": "D10",
+      "title": "--max-concurrent did not limit anything",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_submit.py",
+      "phase23_function": "main (submission loop)",
+      "phase23_behaviour": "`while running >= maxc: print(...); break` printed a waiting message and then submitted anyway; `running` was only incremented, never decremented, and the queue was never queried.",
+      "reproduction": "max_concurrent=1 with two READY jobs -> both commands executed immediately.",
+      "fix": "submit_plan polls squeue/qstat, waits while active_count >= maxc with a bounded timeout, and fails closed when the queue cannot be read. 46-atom concurrency is forced to 1 unless an explicit node-memory proof is supplied.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_submit.py",
+      "phase24_function": "submit_plan / query_scheduler / concurrency_limit",
+      "regression_tests": [
+        "test_phase24_hpc_submit.ConcurrencyTests.test_submit_waits_until_the_queue_has_room",
+        "test_phase24_hpc_submit.ConcurrencyTests.test_unqueryable_scheduler_fails_closed",
+        "test_phase24_hpc_submit.ConcurrencyTests.test_46_atom_concurrency_is_forced_to_one"
+      ],
+      "phase23_file_sha256": "f9b0ee21e59c4faa568213617fd938eea27e4803cf3fbd6624ac87d2b632a1f3",
+      "phase24_file_sha256": "28fb65a9fe28a1aa59acd5d7e5efe66b7a396e92b85290304a219afdbde1347c"
+    },
+    {
+      "id": "D11",
+      "title": "subprocess.run(..., shell=True) on manifest-derived strings",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_submit.py",
+      "phase23_function": "run_command / render_command",
+      "phase23_behaviour": "The scheduler command was a shell string built from manifest values and run with shell=True; a crafted job id or path could execute arbitrary commands.",
+      "reproduction": "job_id='x; touch /tmp/pwned' -> the rendered command contains the metacharacter and shell=True executes it.",
+      "fix": "All scheduler calls are argv lists with shell=False; job ids are whitelisted; paths must be bundle-relative without '..'/absolute/symlinks; Slurm uses a generated job script (no --wrap); PBS uses validated -v fields.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_submit.py",
+      "phase24_function": "safe_relative / validate_row / prepare_plan",
+      "regression_tests": [
+        "test_phase24_hpc_submit.ManifestValidationTests.test_shell_injection_in_job_id_is_refused",
+        "test_phase24_hpc_submit.PlanTests.test_slurm_plan_uses_a_script_not_wrap",
+        "test_phase24_hpc_submit.PlanTests.test_argv_contains_no_shell_metacharacters",
+        "test_phase24_hpc_submit.PathSafetyTests.test_traversal_is_refused"
+      ],
+      "phase23_file_sha256": "f9b0ee21e59c4faa568213617fd938eea27e4803cf3fbd6624ac87d2b632a1f3",
+      "phase24_file_sha256": "28fb65a9fe28a1aa59acd5d7e5efe66b7a396e92b85290304a219afdbde1347c"
+    },
+    {
+      "id": "D12",
+      "title": "MPI launcher RSS was reported as the job peak memory",
+      "severity": "high",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_bundle.py",
+      "phase23_function": "RUN_ONE (/proc/$child/status sampler)",
+      "phase23_behaviour": "With mpirun the sampled PID is the launcher, so `peak_rss_mb` was the launcher's VmHWM, not the job's. It was also the only memory number recorded.",
+      "reproduction": "Run under mpirun -np 4 -> peak_rss_mb equals the launcher's RSS (tens of MB) while the ranks use gigabytes.",
+      "fix": "run_phase24_one.sh records a scope ladder: SLURM sacct MaxRSS > cgroup memory.peak > sum of VmHWM over the job's process group > launcher RSS. `peak_rss_mb` is only set for job-level scopes; launcher RSS is a separate field and is labelled LAUNCHER_ONLY_NOT_JOB_LEVEL.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_bundle.py",
+      "phase24_function": "RUN_ONE",
+      "regression_tests": [
+        "test_phase24_verify_bundle.BundleTests.test_runner_records_all_memory_scopes_and_stderr"
+      ],
+      "phase23_file_sha256": "8d6eb40a2fe59dbfe5b115bc854eb597bba39d60d46654b729d23a373924e0f0",
+      "phase24_file_sha256": "dbf6c127f8dbb078f2efc3cb5b176032962a30814cefdf117749dd1674cc0c84"
+    },
+    {
+      "id": "D13",
+      "title": "group-level promotion blocked a new cutoff after an earlier READY",
+      "severity": "high",
+      "phase23_file": "07_科研代码/scripts/phase23_hpc_gate.py",
+      "phase23_function": "promote_rows",
+      "phase23_behaviour": "Promotion updated every row in the group and raised when any row was already READY, so after 300 Ry was READY the new 350 Ry candidate could never be promoted in the same group.",
+      "reproduction": "force300 READY -> append force350 -> promote force_convergence -> GateError('force300 is already READY').",
+      "fix": "promote_job promotes exactly one job id, checks only its bound upstream row, refuses a second promotion of the same job, and writes the manifest atomically (temp + os.replace) with an append-only log.",
+      "phase24_file": "07_科研代码/scripts/phase24_hpc_gate.py",
+      "phase24_function": "promote_job / _binding_row / _upstream_ready",
+      "regression_tests": [
+        "test_phase24_hpc_gate.PromotionTests.test_350_ry_can_be_promoted_after_a_ready_300_ry",
+        "test_phase24_hpc_gate.PromotionTests.test_already_ready_job_cannot_be_promoted_again",
+        "test_phase24_verify_bundle.BundleTests.test_promotion_is_per_job_not_per_group"
+      ],
+      "phase23_file_sha256": "76c33f44da0d55eb85477921b79dbd0316663ccf21ce753fe64fef69a92fe811",
+      "phase24_file_sha256": "5a319f28167438ea1ff77c7b16b98437b8dcbb400d9961d45836e9f13a12d769"
+    },
+    {
+      "id": "D14",
+      "title": "WFN restart was never proven to be read",
+      "severity": "critical",
+      "phase23_file": "07_科研代码/scripts/phase23_build_upa_inputs.py",
+      "phase23_function": "continuation",
+      "phase23_behaviour": "It recorded the WFN SHA and told the operator to copy the file, but nothing distinguished a real read from an ATOMIC fallback. WFN_UPA_VERIFIED could never be justified.",
+      "reproduction": "Delete the WFN before the run -> CP2K continues with ATOMIC GUESS, exit 0, and the Phase 23 record still reports the same fields.",
+      "fix": "phase24_wfn_restart_qc was calibrated on six real CP2K 2026.2 runs. A confirmed read requires `Density guess: RESTART`, no `User requested to restart the` warning, no ATOMIC fallback, a converged SCF and exit 0. verify() additionally checks the SHA chain and the copied file name; only a 46-atom stage sets WFN_UPA_VERIFIED.",
+      "phase24_file": "07_科研代码/scripts/phase24_wfn_restart_qc.py",
+      "phase24_function": "classify / verify",
+      "regression_tests": [
+        "test_phase24_wfn_restart.ClassifierTests.test_real_probe_self_test",
+        "test_phase24_wfn_restart.ClassifierTests.test_atomic_fallback_is_not_a_read",
+        "test_phase24_wfn_restart.VerifyTests.test_confirmed_read_with_upa_atoms_is_verified",
+        "test_phase24_wfn_restart.VerifyTests.test_six_atom_success_does_not_verify_upa"
+      ],
+      "phase23_file_sha256": "3ac41f24e13932c2e043d77017b7d4a16dd7babd2fa47727aa4dc9b0ed1be5cb",
+      "phase24_file_sha256": "f9eef9b631fad683c9e0266f7ff1bc017a3d7cff6c3e1dd12d2921e86caef924"
+    },
+    {
+      "id": "D15",
+      "title": "the analyser accepted the absence of an SCF failure as success",
+      "severity": "high",
+      "phase23_file": "07_科研代码/scripts/phase23_upa_screen_analyze.py",
+      "phase23_function": "output_flags / analyze_candidate",
+      "phase23_behaviour": "`scf_converged` was `record.scf_converged and not scf_not_converged`; an output with no SCF block at all could be treated as usable because no failure line was found.",
+      "reproduction": "Truncate the output before the SCF section -> output_valid stayed true.",
+      "fix": "scf_state() requires at least one `SCF run converged` line and zero failure lines; the analyser, the geometry evidence and the smoke QC all require positive evidence.",
+      "phase24_file": "07_科研代码/scripts/phase24_upa_geometry.py",
+      "phase24_function": "scf_state / phase24_upa_screen_analyze.analyze_candidate",
+      "regression_tests": [
+        "test_phase24_upa_screen.CandidateTests.test_missing_positive_scf_evidence_is_invalid",
+        "test_phase24_upa_screen.CandidateTests.test_scf_failure_is_invalid",
+        "test_phase24_upa_geometry.EvidenceValidationTests.test_evidence_becomes_pending_when_not_converged"
+      ],
+      "phase23_file_sha256": "8d61fec836b386c51be466b6d8353a2033ca9e74957fcdfd7a6e6c50bb828e25",
+      "phase24_file_sha256": "4c06a5778d2567bb7ebfb566088ffbb5b1c89ebdf451b7e3c9e9fa39cc2342c8"
+    }
+  ],
+  "note": "Phase 23 files are read-only; every fix lives in a new phase24_* module so the historical code and its SHA manifests stay intact. SHAs are of the files as delivered in Phase 24."
+}

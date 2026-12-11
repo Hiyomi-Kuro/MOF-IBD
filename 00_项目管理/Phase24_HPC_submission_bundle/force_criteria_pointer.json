@@ -1,0 +1,14 @@
+{
+  "phase": 24,
+  "criteria": "00_\u9879\u76ee\u7ba1\u7406/Phase22_force_criteria.json",
+  "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "expected_sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "frozen_in": "Phase 22 (never edited)",
+  "reference_cutoff_Ry": 250.0,
+  "allowed_candidates_Ry": [
+    300.0,
+    350.0,
+    400.0
+  ],
+  "environment_requirement": "The Phase 20 250 Ry record has no binary/data SHAs.  A Phase 24 comparison must add --reference-rerun with a 250 Ry run on the same build, or the verdict stays INVALID_REFERENCE_ENVIRONMENT_UNVERIFIED."
+}

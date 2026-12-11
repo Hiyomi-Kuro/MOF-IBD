@@ -1,0 +1,23 @@
+{
+  "kind": "phase24_force_comparison",
+  "phase": 24,
+  "generated_utc": "2026-12-11T08:00:22Z",
+  "reference_input": "03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force250.inp",
+  "reference_is_historical_phase20": true,
+  "reference_output": "03_UPA分子研究/Phase20_UPA_QM/forces/upa_neutral_c1_force250.out",
+  "criteria_file": "00_项目管理/Phase22_force_criteria.json",
+  "criteria_sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "criteria_audit": {
+    "sha_matches_phase23_audit_constant": true,
+    "thresholds_unchanged": true,
+    "frozen_utc": "2026-12-10T12:36:24Z"
+  },
+  "reference_cutoff_Ry": 250.0,
+  "candidate_cutoff_Ry": 300.0,
+  "reference_rerun": null,
+  "status": "NOT_RUN",
+  "reason": "candidate output absent; the input is a prepared job, not a precision check",
+  "comparison": null,
+  "evaluation": null,
+  "environment": null
+}

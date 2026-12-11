@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+export PHASE24_JOB_GROUP="${PHASE24_JOB_GROUP:-}"
+export PHASE24_SCHEDULER=pbs
+bash "$PHASE24_RUNNER" "$PHASE24_JOB_ID" "$PHASE24_INPUT" "$PHASE24_SHA" "$PHASE24_OMP"

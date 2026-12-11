@@ -1,0 +1,34 @@
+At line 866 of file /home/conda/feedstock_root/build_artifacts/bld/rattler-build_cp2k_h9d9d674_1796319041/work/src/qs_mo_io.F (unit = 1, file = 'phase24_wfn_probe_corruptb-RESTART.wfn')
+Fortran runtime error: Unformatted file structure has been corrupted
+
+Error termination. Backtrace:
+#0  0x7f7f72d52986 in read_block_direct
+	at ../../../libgfortran/io/transfer.c:765
+#1  0x7f7f72d52986 in unformatted_read
+	at ../../../libgfortran/io/transfer.c:1151
+#2  0x7f7f74ae53a7 in __qs_mo_io_MOD_read_mos_restart_low
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_mo_io.F:866
+#3  0x7f7f74ae8eca in __qs_mo_io_MOD_read_mo_set_from_restart
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_mo_io.F:572
+#4  0x7f7f748c9fc6 in __qs_initial_guess_MOD_calculate_first_density_matrix
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_initial_guess.F:393
+#5  0x7f7f74c9477a in scf_env_initial_rho_setup
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_scf_initialization.F:1281
+#6  0x7f7f74c9477a in init_scf_run
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_scf_initialization.F:1154
+#7  0x7f7f74c98219 in __qs_scf_initialization_MOD_qs_scf_env_initialize
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_scf_initialization.F:218
+#8  0x7f7f74c8eb35 in __qs_scf_MOD_scf
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_scf.F:239
+#9  0x7f7f747db418 in __qs_energy_MOD_qs_energies
+	at /usr/local/src/conda/cp2k-2026.2/src/qs_energy.F:126
+#10  0x7f7f73a0f745 in __force_env_methods_MOD_force_env_calc_energy_force
+	at /usr/local/src/conda/cp2k-2026.2/src/force_env_methods.F:284
+#11  0x7f7f762394dd in cp2k_run
+	at /usr/local/src/conda/cp2k-2026.2/src/start/cp2k_runs.F:332
+#12  0x7f7f7623c2a9 in __cp2k_runs_MOD_run_input
+	at /usr/local/src/conda/cp2k-2026.2/src/start/cp2k_runs.F:938
+#13  0x7f7f77af7c04 in cp2k
+	at /usr/local/src/conda/cp2k-2026.2/src/start/cp2k.F:386
+#14  0x7f7f77af6060 in main
+	at /usr/local/src/conda/cp2k-2026.2/src/start/cp2k.F:44

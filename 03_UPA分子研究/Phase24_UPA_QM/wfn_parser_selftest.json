@@ -1,0 +1,52 @@
+{
+  "kind": "wfn_parser_selftest",
+  "phase": 24,
+  "probe_dir": "03_UPA分子研究/Phase24_UPA_QM/wfn_restart_probe",
+  "results": {
+    "write": {
+      "expected": "RESTART_NOT_REQUESTED",
+      "actual": "RESTART_NOT_REQUESTED",
+      "scf_steps": 11,
+      "exit_code": 0,
+      "pass": true
+    },
+    "ok": {
+      "expected": "RESTART_READ_CONFIRMED",
+      "actual": "RESTART_READ_CONFIRMED",
+      "scf_steps": 1,
+      "exit_code": 0,
+      "pass": true
+    },
+    "missing": {
+      "expected": "RESTART_FELL_BACK_TO_ATOMIC",
+      "actual": "RESTART_FELL_BACK_TO_ATOMIC",
+      "scf_steps": 11,
+      "exit_code": 0,
+      "pass": true
+    },
+    "corrupt": {
+      "expected": "RESTART_READ_FAILED_INCOMPLETE",
+      "actual": "RESTART_READ_FAILED_INCOMPLETE",
+      "scf_steps": null,
+      "exit_code": 2,
+      "pass": true
+    },
+    "corruptb": {
+      "expected": "RESTART_FILE_CORRUPTED",
+      "actual": "RESTART_FILE_CORRUPTED",
+      "scf_steps": null,
+      "exit_code": 2,
+      "pass": true
+    },
+    "wrongname": {
+      "expected": "RESTART_FELL_BACK_TO_ATOMIC",
+      "actual": "RESTART_FELL_BACK_TO_ATOMIC",
+      "scf_steps": 11,
+      "exit_code": 0,
+      "pass": true
+    }
+  },
+  "problems": [],
+  "status": "PASS",
+  "note": "LOCAL_REFERENCE_BUILD only; this validates the parser, never a UPA wavefunction."
+}
