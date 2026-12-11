@@ -1,0 +1,16 @@
+{
+  "kind": "phase26_target_build_fingerprint",
+  "phase": 26,
+  "schema_version": "phase26-fingerprint-v2",
+  "generated_utc": "2026-12-11T14:24:53Z",
+  "status": "PENDING_TARGET_BUILD",
+  "problems": [
+    "NO_TARGET_CLUSTER_HPC_AVAILABLE"
+  ],
+  "target": {},
+  "smoke_qc_sha256": "",
+  "local_reference": {
+    "note": "No target allocation is available. Freeze this file only with phase26_fingerprint.py freeze on a PASS smoke QC."
+  },
+  "note": "Do not hand-edit. A hand-written FROZEN file is rejected."
+}
