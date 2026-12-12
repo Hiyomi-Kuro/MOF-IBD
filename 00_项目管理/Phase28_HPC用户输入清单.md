@@ -102,3 +102,20 @@
 - [ ] data 目录与四个 data 文件 SHA-256
 - [ ] 目标端 Python 版本
 - [ ] 按作业级别的远程计算授权
+
+## 8. Phase 29 复核（2026-12-12）
+
+本清单仍是唯一补件入口，Phase 29 不新建重复清单。Phase 29 以 `a897056`（Phase 28 发布提交）为基线重新实测：
+
+| 检查 | Phase 29 实测 |
+|---|---|
+| SSH Host `Hiyomi-Kuro-Ubuntu2404` | 仍不可解析（`Could not resolve hostname`） |
+| `~/.ssh` 私钥 / ssh-agent | 无 `id_*`；ssh-agent Stopped |
+| Slurm / PBS 客户端 | Windows 与 WSL1 均无 |
+| `PHASE26_*` / `PHASE28_*` / `SLURM*` / `PBS*` | 全部未设置 |
+| allocation / account / partition | 未提供 |
+| CP2K binary / 四个 data 文件 | 本机与目标端均无 |
+| 本机可用内存 | 5.50 GB（46 原子约需 11.9 GB） |
+| 作业级授权 | 无（smoke / 250 / 300 / 350 / 400 / screen / WFN / s1–s4 均未授权） |
+
+结论：§7 的 9 项阻断全部未解除，Phase 29 保持 `BLOCKED_EXTERNAL_PREREQUISITE`，0 远程作业。用户补齐本清单 §1–§5 并逐项授权后，才可从目标端 bundle 验证与 dry-run 重新开始。
