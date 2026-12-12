@@ -1,0 +1,15 @@
+requirement_id,evidence_id,evidence_type,source_path,source_date,material_batch_id,method_version,owner,approval_status,validation_status,sha256,blocker,next_action
+A1,A1-PENDING-UPA-COA,UPA_API_COA,,,,,项目/方法负责人,PENDING,NOT_AVAILABLE,,无原始CoA、无供应商/批号、无形态与含量基准,提供原始CoA与批号并登记SHA
+A2,A2-PENDING-METHOD-M01-M09,METHOD_VALIDATION_RECORD,,,,,方法负责人,PENDING,NOT_AVAILABLE,,无方法开发原始序列、无验证数据、无接受标准签字,完成方法开发与M01-M09验证并冻结接受标准
+A2,A2-LIT-KASHID-2025,LITERATURE_METHOD_SOURCE,01_科研文献/UPA文献索引/pdf/Kashid和Kaldate - 2025 - Development and validation of a green stability-indicating RP-HPLC method for upadacitinib a select.pdf,2025,,,文献,NOT_APPLICABLE,LITERATURE_ONLY_NOT_PROJECT_VALIDATION,4fcd90f048b310d2c397928f57152a6a03715ced40a0244006fc556e42f2fd5e,文献条件与验证结果不是本项目方法验证,仅作方法开发起点；不得引用其LOD/LOQ/回收率
+A3,A3-PENDING-COMMON-SOLVENT,COMMON_SOLVENT_STABILITY_DATA,,,,,方法/项目负责人,PENDING,NOT_AVAILABLE,,无溶解度、析出、稳定性、滤膜/器皿损失数据,开展共同溶剂与稳定性预试并冻结介质/时间窗
+A4,A4-PENDING-MATERIAL-BATCHES,MATERIAL_BATCH_RELEASE,,,,,材料负责人,PENDING,NOT_AVAILABLE,,三种材料均无实际批次与PXRD/BET/含水/残溶/ICP/配体放行记录,获取或合成批次并完成表征放行
+A4,A4-SRC-CCDC-1967053,SOURCE_STRUCTURE_ORIGINAL,04_MOF_MCOF/结构文件/用户补充原始结构/1967053.cif,2026-12-07,,,用户/研究者,PENDING,SOURCE_STRUCTURE_ONLY,20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50,仅为晶体结构原件；未绑定材料批次,保留原件；不得当作批次放行
+A4,A4-SRC-CCDC-1967054,SOURCE_STRUCTURE_ORIGINAL,04_MOF_MCOF/结构文件/用户补充原始结构/1967054.cif,2026-12-07,,,用户/研究者,PENDING,SOURCE_STRUCTURE_ONLY,06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba,仅为晶体结构原件；未绑定材料批次,保留原件；不得当作批次放行
+A4,A4-SRC-CCDC-1967055,SOURCE_STRUCTURE_ORIGINAL,04_MOF_MCOF/结构文件/用户补充原始结构/1967055.cif,2026-12-07,,,用户/研究者,PENDING,SOURCE_STRUCTURE_ONLY,a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02,仅为晶体结构原件；未绑定材料批次,保留原件；不得当作批次放行
+A4,A4-SRC-RSC-D1MA00330E2,SOURCE_STRUCTURE_ORIGINAL,04_MOF_MCOF/结构文件/用户补充原始结构/d1ma00330e2_suppl.zip,2026-12-07,,,用户/研究者,PENDING,SOURCE_STRUCTURE_ONLY,2b296dafcb71e58627b7f98b16c43bc1d820587053071b5783f3145dddfe1053,仅为文献补充材料原件；未绑定材料批次,保留ZIP原件；不得当作批次放行
+A5,A5-PENDING-RECOVERY-VALIDATION,FULL_PROCESS_RECOVERY_RECORD,,,,,方法/实验负责人,PENDING,NOT_AVAILABLE,,无滤膜/器皿/固相提取/全流程回收实测与批准记录,执行P0/P1回收验证并登记原始SHA
+A6,A6-PENDING-REAL-BUNDLE,REAL_BUNDLE_1_2,,,,,数据/统计负责人,PENDING,NOT_AVAILABLE,,无真实Bundle；仅合成夹具与空白模板,用真实先导数据导入Bundle 1.2并核对字段链
+A6,A6-SW-CONTRACT,SOFTWARE_CONTRACT,07_科研代码/src/mof_ibd/experiment_bundle.py,2026-12-13,,,数据/统计负责人,NOT_APPLICABLE,SOFTWARE_CONTRACT_ONLY,57eeeb63f87bd1afc9943f69ebeaee6cab32ea46e8da40682d6934fe0349bdac,软件契约可用但未经真实数据验证,真实Bundle导入后再评估A6
+A7,A7-SAP-DRAFT,SAP_DRAFT,08_实验研究设计/Phase33_Stage1统计分析计划_SAP_DRAFT_PENDING_APPROVAL.md,2026-12-13,,,统计/设计负责人,PENDING,DRAFT_NOT_APPROVED,26a0ed8a3e8a2cf1bcdfd431d2587c53db22a0e9aa5ae6ad2fd609d9ac4365cc,无真实CV/Δ；C-01/C-02/D30/S-01–S-07未签核,先导方差→决策→精确功效→SAP签字
+A8,A8-PENDING-AUTHORIZATION,LAB_AUTHORIZATION,,,,,项目负责人,PENDING,NOT_AVAILABLE,,无四人签字、无湿实验授权、无安全/废弃物/培训/伦理记录,完成正式签字与授权

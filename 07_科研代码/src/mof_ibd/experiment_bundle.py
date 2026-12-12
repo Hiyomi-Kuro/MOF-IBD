@@ -459,11 +459,24 @@ def _apply_recovery_correction(
 ) -> dict[str, Any] | None:
     """Verify one row-level correction; return the register row to persist."""
     correction = row.get("recovery_correction")
+    declared_id = str(row.get("recovery_correction_id") or "").strip()
     if not correction:
+        # A bare row-level correction id cannot be verified: silently ignoring it
+        # would emit a measurement that claims a correction which was never applied.
+        if declared_id:
+            raise ExperimentBundleError(
+                f"{context}: recovery_correction_id {declared_id!r} was declared without a structured "
+                "recovery_correction object; the correction cannot be verified"
+            )
         return None
     if not isinstance(correction, dict):
         raise ExperimentBundleError(f"{context}: recovery_correction must be an object")
     correction_id = _require(correction.get("correction_id"), context, "recovery_correction.correction_id")
+    if declared_id and declared_id != correction_id:
+        raise ExperimentBundleError(
+            f"{context}: recovery_correction_id {declared_id!r} does not match the structured "
+            f"recovery_correction.correction_id {correction_id!r}"
+        )
     entry = registry.get(correction_id)
     if entry is None:
         raise ExperimentBundleError(f"{context}: recovery_correction_id {correction_id!r} is not registered")
