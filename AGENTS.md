@@ -3,7 +3,7 @@
 > 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-12。
 
 ## 0. 永久约束
-1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 29（2026-12-12），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据，也仍无任何目标 HPC 真实 QM 计算（V10 时亦无；“V10”是历史阶段，不是当前基线）。
+1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 31（2026-12-12），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（实验数据 0 条），也仍无任何目标 HPC 真实 QM 计算（V10 时亦无；“V10”是历史阶段，不是当前基线）。
 2. **不得静默删改**：论文 PDF、CIF/CCDC 原件、原始实验数据、SDF/CSV/JSON、完整计算运行原始文件、科研源代码、配置、测试、许可证及 V6—V10 历史 SHA-256 清单应保留来源与字节。旧哈希清单是历史快照，不能因移动文件而重写。
 3. **需要清理的文件或目录一律移动到项目内 `.tmp/`，禁止直接永久删除。** `.tmp` 是可恢复归档，不代表可随意清空；不得覆盖既有同名档案。不得将用户提供的未知独立证据视作缓存。
 4. **移动前后查引用并校验**：检查 `src/`、`scripts/`、`tests/`、配置、README、Markdown 相对链接和历史哈希清单。若仍存在不可维护的运行依赖，暂不移动，报告原因；归档时保留旧相对路径、逐文件 SHA-256、迁移映射与恢复方法。
@@ -11,7 +11,7 @@
 6. **可移植性**：受维护代码、配置、模板与活动文档中的路径必须相对项目根解析（Python 用 `Path(__file__).resolve()`，PowerShell 用 `$PSScriptRoot`，Node 用 `import.meta.url`），不得新增盘符绝对路径、用户目录路径或 Codex 运行时缓存路径；外部工具改由命令行参数或 `MOF_IBD_*` 环境变量传入。历史日志、历史 CSV/JSON 与历史执行报告中的旧盘符路径属于来源记录，不因换机重写；新文件不得复制这种写法。
 
 ## 1. 每次任务的固定流程
-1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 29 基线（Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`，身份不可混用；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
+1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 31 基线（Phase 30 发布提交 `d42c2ff`；Phase 29 发布提交 `0996f35`、Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
 2. **分类**：标识文件为【原始来源】【可复现代码/环境】【正式计算原始证据】【当前主报告/正式交付】【历史阶段报告】【可再生成中间物/安装缓存】。不凭文件名、时间戳或“旧”字判断可以清理。
 3. **制定路径**：最终可阅读的 Markdown 只保留一个该主题主入口；新结果写到对应主题目录已有主文档或明确版本化结果，不能在根目录生成 `final2`/`新版本`/`最终最终` 等散文件。临时调试输出与下载缓存在 `.tmp/runs/YYYY-MM-DD/<任务名>/`；`90_临时文件/` 是历史兼容入口，只保留迁移说明，不再用作活动脚本输出目录。
 4. **合并**：对重复的叙述性 Markdown 可建立主题归并版，注明每个来源路径、版本日期、过时观点、证据等级和当前结论。历史原文可以归并阅读，但原始科研证据不能只因摘要覆盖就移动。禁止把原始 CSV、CIF、SDF、PDF、工作簿、运行 JSON 混合改写成“合并真值”。
@@ -40,7 +40,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 29**（`Phase29_执行报告.md`）；Phase 28 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 31**（`Phase31_执行报告.md`）；Phase 30 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -73,12 +73,25 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **915 项测试（913 通过、2 跳过；Phase 28 新增 53 项 BOM/dry-run/bundle/DFT 输入/screen 契约测试；Phase 29 未新增代码或测试，仍为 915 项）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **956 项测试（954 通过、2 跳过；Phase 31 新增 41 项数据契约/统计单位/回收校正/样本量测试；Phase 28 的 915 项 = 913 通过 + 2 跳过；Phase 29/30 未新增测试）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 30，2026-12-12）
+## 7. 当前阶段状态（Phase 31，2026-12-12）
 
-### Phase 30（当前阶段）
+### Phase 31（当前阶段）
+
+- **Phase 31 主报告**：`99_执行报告/Phase31_执行报告.md`；基线与 Phase 30 交付审计见 `00_项目管理/Phase31_基线与Phase30交付审计.md`；数据契约与统计单位审计见 `00_项目管理/Phase31_数据契约与统计单位审计.md`；D30 设计决策见 `08_实验研究设计/Phase31_D30设计决策与签核记录.md`；M10 分层放行见 `08_实验研究设计/Phase31_分析方法分层放行与M10时序.md`；Bundle 1.2 说明见 `08_实验研究设计/Phase31_Bundle1.2数据契约与使用说明.md`；预注册草案见 `08_实验研究设计/V9r1_Stage1预注册修订草案_DRAFT_PENDING_APPROVAL.md`；SHA 见 `00_项目管理/Phase31_新增文件SHA256.csv` 与 `00_项目管理/Phase31_修改文件SHA256.csv`。
+- **唯一基线**：HEAD=`origin/main`=`d42c2ffb14e65160a0c8ad01c0332401c73547d4`（Phase 30 发布提交）。Phase 30 九份交付 9/9 SHA 一致；工作区除受保护 Zeo++ 源码树外无未知改动；Phase 31 交付在工作区，未 commit/push。
+- **路线**：`SOFTWARE_DATA_CONTRACT_HARDENING_AND_EXPERIMENTAL_DESIGN_RECONCILIATION`；未启动湿实验、未提交远程 HPC 作业、未改变历史计算路线。
+- **已修复**：F31-SW-05 分组字段在临时 CSV 丢失 → 统计键改为 `(material, material_batch_id, batch_id, group_id, timepoint_id)`；F30-SW-03 伪重复 → `independent_unit_id` 成为统计 n 唯一来源，技术重复不计 n；F30-SW-02 干基 → 无 `carrier_mass_basis=dry` 时 DL 标 `UNVERIFIED_CARRIER_MASS_BASIS`；F30-SW-04 回收校正 → 结构化注册表 + 行级校正 + 原始值保留；F30-SW-01/F31-SW-06 → CSV CLI 拒绝 `REAL_EXPERIMENT_DATA` 并写 `NOT_RELEASED` 边界。
+- **版本兼容**：Bundle 1.0/1.1 仍可读；1.0/1.1 的统计标 `NOT_COMPUTABLE_MISSING_DESIGN_FIELDS`、DL 标未验证；1.2 为完整契约。旧版不得自动补齐独立单位或干基。
+- **设计决策**：D30-01 推荐 A（1 批 + 批内独立工艺重复，不能证明批间重现）；D30-02 推荐增加载量匹配物理混合或限缩结论；D30-03 洗涤/分离参数未冻结；D30-04 建立无默认值的样本量工具，n 仍 `PENDING_DESIGN_APPROVAL`；D30-05 软件层已关闭。所有决策待负责人签核。
+- **方法时序**：M10 拆为第二层（Stage 1 后真实样品桥接）与第三层（Stage 3 前介质确认），第一层 M01–M09 为 Stage 1 前置；三层均 `NOT_RUN`/`PENDING_METHOD_OWNER_APPROVAL`，方法仍 `METHOD_DEVELOPMENT_PENDING`。
+- **测试**：**956 项（954 通过、2 跳过）**，Phase 31 新增 41 项；portability 与导航结果见执行报告。
+- **总门控**：A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`（软件加固完成，真实数据未验证）、G=`STAGE1_NOT_RELEASED`、H=`NOT_RUN`、I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `PREPARATION_ONLY`；**实验数据 0 条**。
+- **禁止（Phase 31 追加）**：把软件测试通过写成实验放行或方法已验证；把合成夹具当真实数据；用 1.0/1.1 缺失字段推断独立 n 或干基；把技术重复当独立 n；用湿基质量计算 DL；未经验证/跨材料/重复回收校正；用载量匹配对照事后调节主实验；把 M10 循环依赖当作删除 M10 的理由；把 D30 决策草案当作已签核；把 956 项测试通过写成 Stage 1 放行。
+
+### Phase 30（历史阶段，保留）
 
 - **Phase 30 主报告**：`99_执行报告/Phase30_执行报告.md`；基线与 Phase 29 交付审计见 `00_项目管理/Phase30_基线与Phase29交付审计.md`；科研路线与放行矩阵见 `00_项目管理/Phase30_科研路线与实验放行矩阵.md`；分析方法验证与材料批次准备见 `08_实验研究设计/Phase30_UPA分析方法验证与材料批次准备报告.md`；受控记录表见 `08_实验研究设计/Phase30_方法验证与材料批次受控记录表.md`；SHA 见 `00_项目管理/Phase30_新增文件SHA256.csv` 与 `00_项目管理/Phase30_修改文件SHA256.csv`；HPC 补件入口仍为 `00_项目管理/Phase28_HPC用户输入清单.md`。
 - **唯一基线**：HEAD=`origin/main`=`a897056ce5aea6a4ad568dc45edde9e57e89be51`（Phase 28 发布提交）。Phase 29 交付 9/9 SHA 一致但**尚未提交**（HEAD 树内 0 条 Phase 29 条目，Phase 29 文件只在工作区）；工作区除 Phase 29 交付与受保护 Zeo++ 源码树外无未知改动。

@@ -1,6 +1,6 @@
 ﻿# MOF_IBD 科研项目工作区
 
-项目研究对象：UPA（Upadacitinib）与 MOF/MCOF、海藻酸盐水凝胶的 IBD 递送候选体系。**截至 Phase 30（2026-12-12）：已有计算材料模型、UPA 分子构象与 GAFF2/AM1-BCC 拓扑、MOF-808 水合基准和可独立验证的 HPC 提交 bundle；但没有本项目的载药、释放、稳定性、细胞或动物湿实验，也没有任何目标 HPC 真实 QM 结果。** 计算路线仍停在外部条件门控（`BLOCKED_EXTERNAL_PREREQUISITE`）：无目标 HPC、无 allocation、无远程授权，250/300 Ry 受力、FROZEN build fingerprint、UPA WFN 读取验证、s1–s4 生产续算、UPA 收敛几何、C16/C17 QM 能量与 E_int/BSSE 均未取得；T1 11 项仍 `PENDING`、无签字。Phase 30 已把工作重心转向不依赖 HPC 的 UPA 实验准备，但**实验数据仍为 0 条**：分析方法只有文献起点、三种材料均无实际批次、共同溶剂门无数据，Stage 1 为 `STAGE1_NOT_RELEASED`。
+项目研究对象：UPA（Upadacitinib）与 MOF/MCOF、海藻酸盐水凝胶的 IBD 递送候选体系。**截至 Phase 31（2026-12-12）：已有计算材料模型、UPA 分子构象与 GAFF2/AM1-BCC 拓扑、MOF-808 水合基准和可独立验证的 HPC 提交 bundle；但没有本项目的载药、释放、稳定性、细胞或动物湿实验，也没有任何目标 HPC 真实 QM 结果。** 计算路线仍停在外部条件门控（`BLOCKED_EXTERNAL_PREREQUISITE`）：无目标 HPC、无 allocation、无远程授权，250/300 Ry 受力、FROZEN build fingerprint、UPA WFN 读取验证、s1–s4 生产续算、UPA 收敛几何、C16/C17 QM 能量与 E_int/BSSE 均未取得；T1 11 项仍 `PENDING`、无签字。Phase 30 把工作重心转向不依赖 HPC 的 UPA 实验准备；Phase 31 完成质量平衡数据契约与统计单位加固（分组隔离、独立单位、干基 DL、回收校正、Bundle 1.2），但**实验数据仍为 0 条**：分析方法只有文献起点、三种材料均无实际批次、共同溶剂门无数据，Stage 1 为 `STAGE1_NOT_RELEASED`。
 
 **Phase 25（2026-12-11）：** 以 `e0f497f` 为唯一基线，对 Phase 24 HPC bundle 与证据门控做 22 项缺陷审计（P0 19 / P1 3），新建自包含的 Phase 25 bundle（bundle 内自带独立验证器、250 Ry `force250_reference` 作业、绝对路径 Slurm/PBS 渲染、project 前缀旧产物检查、PBS `C` 不计 active、输入/输出 WFN SHA 分离、独立 final XYZ 提取）；建立 job-bound preflight 与 `target_build_fingerprint`，不再比较 hostname 或依赖自由文本 `approved_by`；cutoff 比较器强制使用真实 250 Ry rerun，逐原子 CSV 同步使用该 rerun 并与 JSON 交叉校验。测试 **737 项（735 PASS、2 SKIP）**。**没有目标 HPC、没有 allocation、没有远程授权，因此未提交任何作业；仍无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 T1 签字、无 E_int/BSSE、无湿实验。** 状态 `READY_FOR_USER_HPC`，总体 `CONDITIONAL_GO`。
 
@@ -14,11 +14,15 @@
 
 **Phase 30（2026-12-12）：** 以 `a897056` 为唯一基线，**冻结 HPC 计算路线**（不重建 bundle、不改 submitter/runner/fingerprint/WFN QC、不重跑 915 项测试、不做本机替代 DFT），转入不依赖 HPC 的 **UPA 三材料最小判别实验准备**。P0 只读复核：HEAD=`origin/main`=`a897056`，Phase 29 交付 9/9 SHA 一致但**尚未提交**（HEAD 树内 0 条 Phase 29 条目）。P3 完成分析方法审计：项目只有「C18/乙腈-0.1%甲酸/290 nm」文献起点，14 项色谱要素均未在项目内定义，方法状态 `METHOD_DEVELOPMENT_PENDING`；建立 10 个基质专属性矩阵与 11 项验证矩阵，接受标准全部 `PENDING_METHOD_OWNER_APPROVAL`。P4 完成三材料批次审计：γ-CD-K / MOF-808 / SBA-15 均 `MATERIAL_BATCH_NOT_VERIFIED`。P5 建立共同溶剂门的七类损失判别与设计，仍 `DESIGN_ONLY`。P9 用 `SYNTHETIC_TEST_ONLY` 夹具只读审计质量平衡软件：算术与失败关闭 PASS，记录 4 项输入契约缺口（t0 feed 仅 Bundle 路径、DL 干基字段、`process_replicate` 独立性、回收校正字段），**不改代码**。P2 发现 5 项真实设计缺陷/冲突（D30-01…05）。门控 A=`PENDING_USER_INPUT`、B/E=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、F=`PARTIAL`、G=`STAGE1_NOT_RELEASED`、H/I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；**0 条实验数据、未购买试剂、未联系供应商、未启动湿实验**。
 
+**Phase 31（2026-12-12）：** 以 `d42c2ff`（= `origin/main`，Phase 30 发布提交）为唯一基线，执行 `SOFTWARE_DATA_CONTRACT_HARDENING_AND_EXPERIMENTAL_DESIGN_RECONCILIATION`。核心修复：质量平衡统计键由 `(material, batch_id)` 改为 `(material, material_batch_id, batch_id, group_id, timepoint_id)`，分组字段不再在 Bundle→临时 CSV 时丢失；新增 `independent_unit_id`（统计 n 唯一来源，技术重复不计 n，拆分 sample_id 不能虚增 n）；DL 仅在 `carrier_mass_basis=dry` 且 Bundle 1.2 结构化干基可复算时输出，否则 `UNVERIFIED_CARRIER_MASS_BASIS`；建立结构化提取回收校正（仅 VALIDATED、原始值保留、拒绝重复/跨材料/未验证校正）；CSV CLI 拒绝 `REAL_EXPERIMENT_DATA` 并写 `NOT_RELEASED` 边界。Bundle 1.0/1.1 保持可读但统计与干基降级。D30-01…04 形成待签核决策，M10 拆为 Stage 1 后桥接与 Stage 3 前介质确认，建立无默认值的样本量工具。全量 **956 项测试（954 通过、2 跳过）**。**0 条实验数据、0 远程作业、未购买试剂、未启动湿实验；Stage 1 `STAGE1_NOT_RELEASED`，总体 `PREPARATION_ONLY`。**
+
 ## 从这里开始阅读（2026-10-27整理，2026-12-12更新）
 
 **第一次查阅请先打开 [研究资料导航](00_项目管理/研究资料导航_2026-10-27.md)**，按“研究决策／实验执行／程序复现”进入各主题。后续执行任务统一遵守 [AGENTS.md](AGENTS.md)。
 
 - [跨电脑复制与环境重建](00_项目管理/跨电脑复制与环境重建说明.md)（2026-12-06）：复制到另一台 Windows 电脑的方法、目标机要求、自检与故障排查；维护代码已改为相对项目根解析，不再依赖当前盘符。
+
+- **[Phase 31 执行报告](99_执行报告/Phase31_执行报告.md)**（2026-12-12）：质量平衡数据契约与统计单位加固。修复 group/timepoint/material_batch 丢失、伪重复、DL 干基、回收校正与 CSV 真实数据边界；新增 Bundle 1.2、`independent_unit_id`、结构化 `carrier_mass` 与 `recovery_corrections`；D30-01…04 形成待签核决策，M10 拆为三层放行。**0 条实验数据；Stage 1 `STAGE1_NOT_RELEASED`；总体 `PREPARATION_ONLY`。** 配套：[基线与 Phase 30 交付审计](00_项目管理/Phase31_基线与Phase30交付审计.md)、[数据契约与统计单位审计](00_项目管理/Phase31_数据契约与统计单位审计.md)、[D30 设计决策](08_实验研究设计/Phase31_D30设计决策与签核记录.md)、[M10 分层放行](08_实验研究设计/Phase31_分析方法分层放行与M10时序.md)、[Bundle 1.2 说明](08_实验研究设计/Phase31_Bundle1.2数据契约与使用说明.md)。
 
 - **[Phase 30 执行报告](99_执行报告/Phase30_执行报告.md)**（2026-12-12）：冻结 HPC 路线，转入 UPA 实验准备。审计出方法只有文献起点（`METHOD_DEVELOPMENT_PENDING`）、三材料批次全部 `MATERIAL_BATCH_NOT_VERIFIED`、共同溶剂门 `DESIGN_ONLY`；建立 10 个专属性矩阵、11 项验证矩阵、材料批次放行表与受控记录表；只读软件审计发现 4 项输入契约缺口、5 项设计缺陷（D30-01…05）。**Stage 1 `STAGE1_NOT_RELEASED`；0 条实验数据；未购买试剂/未启动湿实验。** 配套：[基线与 Phase 29 交付审计](00_项目管理/Phase30_基线与Phase29交付审计.md)、[科研路线与实验放行矩阵](00_项目管理/Phase30_科研路线与实验放行矩阵.md)、[分析方法验证与材料批次准备报告](08_实验研究设计/Phase30_UPA分析方法验证与材料批次准备报告.md)、[受控记录表](08_实验研究设计/Phase30_方法验证与材料批次受控记录表.md)。
 

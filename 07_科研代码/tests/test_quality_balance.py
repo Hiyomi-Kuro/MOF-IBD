@@ -53,14 +53,15 @@ class SyntheticMassBalanceTests(unittest.TestCase):
             "assay_fraction": "1", "assay_basis": assay_basis,
             "initial_mass_sd_mg": "0.01", "assay_fraction_sd": "0.005",
             "carrier_mass_mg": "10", "carrier_mass_sd_mg": "0.02",
+            "carrier_mass_basis": "dry",
             "curve_id": "SYNTHETIC_CURVE", "expected_fraction_ids": ";".join(self.FRACTIONS),
             "expected_analytes": expected_analytes,
         }
         headers = (
             "sample_id", "batch_id", "material", "process_replicate", "initial_mass_mg",
             "drug_form", "assay_fraction", "assay_basis", "initial_mass_sd_mg",
-            "assay_fraction_sd", "carrier_mass_mg", "carrier_mass_sd_mg", "curve_id",
-            "expected_fraction_ids", "expected_analytes",
+            "assay_fraction_sd", "carrier_mass_mg", "carrier_mass_sd_mg", "carrier_mass_basis",
+            "curve_id", "expected_fraction_ids", "expected_analytes",
         )
         self.write_rows(self.samples, headers, [sample_row])
         observation_headers = (
@@ -111,14 +112,15 @@ class SyntheticMassBalanceTests(unittest.TestCase):
         sample_headers = (
             "sample_id", "batch_id", "material", "process_replicate", "initial_mass_mg",
             "drug_form", "assay_fraction", "assay_basis", "initial_mass_sd_mg",
-            "assay_fraction_sd", "carrier_mass_mg", "carrier_mass_sd_mg", "curve_id",
-            "expected_fraction_ids", "expected_analytes",
+            "assay_fraction_sd", "carrier_mass_mg", "carrier_mass_sd_mg", "carrier_mass_basis",
+            "curve_id", "expected_fraction_ids", "expected_analytes",
         )
         sample = {
             "sample_id": "SYNTHETIC_001", "batch_id": "SYNTHETIC_BATCH_A", "material": "SYNTHETIC_MOF",
             "process_replicate": "R1", "initial_mass_mg": "10", "drug_form": "free_base",
             "assay_fraction": "1", "assay_basis": "drug_form", "initial_mass_sd_mg": "",
             "assay_fraction_sd": "", "carrier_mass_mg": "10", "carrier_mass_sd_mg": "",
+            "carrier_mass_basis": "dry",
             "curve_id": "SYNTHETIC_CURVE", "expected_fraction_ids": "solid",
             "expected_analytes": "UPA;DP1",
         }

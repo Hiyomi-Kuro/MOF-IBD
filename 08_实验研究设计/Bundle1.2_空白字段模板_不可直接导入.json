@@ -1,0 +1,76 @@
+{
+  "_template_notice": "TEMPLATE_ONLY. This file is a field skeleton, not an experimental bundle. It has no measurements, no CoA and no hashes. The validator refuses data_class TEMPLATE_ONLY_NOT_A_BUNDLE by design. Do not rename it into a real bundle without entering real records and SHA-256 values.",
+  "schema_version": "1.2",
+  "data_class": "TEMPLATE_ONLY_NOT_A_BUNDLE",
+  "bundle_id": "",
+  "study_id": "",
+  "sample_collection_started_utc": "",
+  "upa_coa": {
+    "coa_id": "",
+    "upa_lot": "",
+    "drug_form": "",
+    "assay_fraction": null,
+    "assay_basis": "",
+    "free_base_equivalent_fraction": null,
+    "coa_record_id": ""
+  },
+  "method": {
+    "method_id": "",
+    "method_version": "",
+    "method_status": "",
+    "feed_aggregation": "ARITHMETIC_MEAN_OF_TECHNICAL_INJECTIONS",
+    "validation_record_id": "",
+    "serial_volume_tolerance_ml": null
+  },
+  "raw_artifacts": [],
+  "samples": [
+    {
+      "sample_id": "",
+      "batch_id": "",
+      "material": "",
+      "material_batch_id": "",
+      "process_replicate": "",
+      "independent_unit_id": "",
+      "group_id": "",
+      "timepoint_id": "",
+      "initial_mass_mg": null,
+      "initial_mass_unit": "mg",
+      "drug_form": "",
+      "assay_fraction": null,
+      "assay_basis": "",
+      "curve_id": "",
+      "expected_fraction_ids": "bound_solid;supernatant;wash_01;precipitate;filter_rinse;vessel_rinse",
+      "expected_fraction_classes": [
+        "bound_solid",
+        "supernatant",
+        "wash",
+        "precipitate",
+        "filter_rinse",
+        "vessel_rinse"
+      ],
+      "expected_analytes": "UPA",
+      "coa_id": "",
+      "source_record_id": "",
+      "carrier_mass": {
+        "as_weighed_value": null,
+        "as_weighed_unit": "mg",
+        "basis": "",
+        "water_content_fraction": null,
+        "water_content_method": "",
+        "water_content_record_id": "",
+        "dry_mass_mg": null,
+        "weighing_record_id": "",
+        "conversion_record_id": "",
+        "conversion_equation": "dry_mass_mg = as_weighed_mg * (1 - water_content_fraction)"
+      }
+    }
+  ],
+  "measurements": [],
+  "calibration": [],
+  "feed_measurements": [],
+  "qc_records": [],
+  "recovery_corrections": [],
+  "serial_sampling": [],
+  "elemental_leaching": [],
+  "analysis_events": []
+}

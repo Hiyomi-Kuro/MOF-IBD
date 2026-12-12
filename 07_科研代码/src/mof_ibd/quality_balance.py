@@ -27,6 +27,11 @@ TEMPLATE_HEADERS: dict[str, tuple[str, ...]] = {
         "initial_mass_sd_mg", "initial_mass_sd_unit", "assay_fraction_sd", "carrier_mass_mg",
         "carrier_mass_unit", "carrier_mass_sd_mg", "carrier_mass_sd_unit", "curve_id",
         "expected_fraction_ids", "expected_analytes",
+        # Phase 31 design-identity columns. They are optional on read so that
+        # historical CSVs remain readable; aggregate statistics stay disabled
+        # until every row declares a verifiable independent unit.
+        "material_batch_id", "group_id", "timepoint_id", "independent_unit_id",
+        "carrier_mass_basis",
     ),
     "calibration": (
         "curve_id", "analyte", "concentration_value", "concentration_unit",
@@ -40,18 +45,24 @@ TEMPLATE_HEADERS: dict[str, tuple[str, ...]] = {
         "fraction_volume_ml", "fraction_volume_unit", "fraction_volume_sd_ml",
         "fraction_volume_sd_unit", "lod_value", "lod_unit", "loq_value", "loq_unit",
         "upa_equivalent_factor", "quality_note",
+        "raw_measured_value", "recovery_correction_id",
     ),
 }
 
 REQUIRED_TEMPLATE_HEADERS: dict[str, tuple[str, ...]] = {
     "samples": tuple(header for header in TEMPLATE_HEADERS["samples"] if header not in {
         "initial_mass_unit", "initial_mass_sd_unit", "carrier_mass_unit", "carrier_mass_sd_unit",
+        "material_batch_id", "group_id", "timepoint_id", "independent_unit_id", "carrier_mass_basis",
     }),
     "calibration": TEMPLATE_HEADERS["calibration"],
     "measurements": tuple(header for header in TEMPLATE_HEADERS["measurements"] if header not in {
         "analyte_kind", "fraction_volume_unit", "fraction_volume_sd_unit", "lod_value", "lod_unit",
+        "raw_measured_value", "recovery_correction_id",
     }),
 }
+
+DESIGN_IDENTITY_FIELDS = ("material_batch_id", "batch_id", "group_id", "timepoint_id", "independent_unit_id")
+CARRIER_MASS_BASES = {"dry", "wet"}
 
 FRACTION_CLASSES = {
     "bound_solid", "supernatant", "wash", "precipitate", "filter_rinse",
@@ -292,6 +303,12 @@ def _read_samples(path: Path) -> list[dict[str, Any]]:
         carrier_sd = carrier_sd_raw * _mass_to_mg(carrier_sd_unit, context) if carrier_sd_raw is not None else None
         if carrier_sd is not None and carrier_mass is None:
             raise QualityBalanceError(f"{context}: carrier_mass_sd_mg requires carrier_mass_mg")
+        carrier_basis = (row.get("carrier_mass_basis", "") or "").strip().lower() or None
+        if carrier_basis is not None and carrier_basis not in CARRIER_MASS_BASES:
+            raise QualityBalanceError(
+                f"{context}: carrier_mass_basis must be dry or wet when supplied; "
+                "other bases cannot be assumed to equal dry carrier mass"
+            )
         fractions = _split_ids(row.get("expected_fraction_ids", ""), context, "expected_fraction_ids")
         analytes = _split_ids(row.get("expected_analytes", ""), context, "expected_analytes")
         result.append({
@@ -299,6 +316,10 @@ def _read_samples(path: Path) -> list[dict[str, Any]]:
             "batch_id": _text(row, "batch_id", context) or "",
             "material": _text(row, "material", context) or "",
             "process_replicate": _text(row, "process_replicate", context) or "",
+            "material_batch_id": (row.get("material_batch_id", "") or "").strip() or None,
+            "group_id": (row.get("group_id", "") or "").strip() or None,
+            "timepoint_id": (row.get("timepoint_id", "") or "").strip() or None,
+            "independent_unit_id": (row.get("independent_unit_id", "") or "").strip() or None,
             "initial_mass_mg": initial_mass,
             "initial_mass_input_value": initial_mass_raw,
             "initial_mass_input_unit": mass_unit,
@@ -310,6 +331,7 @@ def _read_samples(path: Path) -> list[dict[str, Any]]:
             "carrier_mass_mg": carrier_mass,
             "carrier_mass_input_unit": carrier_unit,
             "carrier_mass_sd_mg": carrier_sd,
+            "carrier_mass_basis": carrier_basis,
             "curve_id": _text(row, "curve_id", context, required=False),
             "expected_fraction_ids": fractions,
             "expected_analytes": analytes,
@@ -472,6 +494,12 @@ def _parse_measurement(row: dict[str, str], index: int, fits: dict[tuple[str, st
         "measured_analyte_sd_mg": amount_sd, "upa_equivalent_mg": upa_amount,
         "upa_equivalent_sd_mg": upa_sd, "upa_equivalent_lower_mg": upa_lower,
         "upa_equivalent_upper_mg": upa_upper,
+        "raw_measured_value": (row.get("raw_measured_value", "") or "").strip() or None,
+        "recovery_correction_id": (row.get("recovery_correction_id", "") or "").strip() or None,
+        "recovery_correction_status": (
+            "APPLIED_STRUCTURED_VALIDATED_CORRECTION"
+            if (row.get("recovery_correction_id", "") or "").strip() else "NOT_APPLIED"
+        ),
         "censored_upa_equivalent_upper_mg": upa_upper if status in {"below_lod", "below_loq", "zero_reported"} else None,
         "quality_note": row.get("quality_note", "").strip(),
     }
@@ -637,8 +665,14 @@ def _sample_result(
             )
             ee_status = "DIRECT_SOLID_EXTRACT"
         carrier = sample["carrier_mass_mg"]
+        carrier_basis = sample.get("carrier_mass_basis")
         if carrier is None:
             dl_status = "UNMEASURED_CARRIER_MASS_MISSING"
+            dl = dl_sd = dl_low = dl_high = None
+        elif carrier_basis != "dry":
+            # A wet/as-weighed mass is not a dry-carrier denominator. The value is
+            # retained for audit but no loading percentage is emitted.
+            dl_status = "UNVERIFIED_CARRIER_MASS_BASIS"
             dl = dl_sd = dl_low = dl_high = None
         elif bound_amount is None:
             dl = dl_sd = None
@@ -661,6 +695,10 @@ def _sample_result(
     return {
         "sample_id": sample["sample_id"], "batch_id": sample["batch_id"],
         "material": sample["material"], "process_replicate": sample["process_replicate"],
+        "material_batch_id": sample.get("material_batch_id"),
+        "group_id": sample.get("group_id"),
+        "timepoint_id": sample.get("timepoint_id"),
+        "independent_unit_id": sample.get("independent_unit_id"),
         "initial_mass_input_value": sample["initial_mass_input_value"],
         "initial_mass_input_unit": sample["initial_mass_input_unit"],
         "carrier_mass_input_unit": sample["carrier_mass_input_unit"],
@@ -695,42 +733,132 @@ def _sample_result(
         "dl_parent_percent": dl, "dl_parent_sd_percent": dl_sd,
         "dl_parent_lower_percent": dl_low, "dl_parent_upper_percent": dl_high,
         "dl_status": dl_status,
+        "carrier_mass_basis": sample.get("carrier_mass_basis"),
+        "carrier_mass_mg": sample.get("carrier_mass_mg"),
+        "dl_denominator_basis": (
+            "DRY_CARRIER_MASS" if sample.get("carrier_mass_basis") == "dry" and sample.get("carrier_mass_mg") is not None
+            else ("NOT_ESTABLISHED_DRY_BASIS" if sample.get("carrier_mass_mg") is not None else "NOT_APPLICABLE")
+        ),
         "calculation_scope": "UPA-equivalent totals over the user-declared complete fraction/analyte grid; all measured streams must be declared before analysis.",
     }
 
 
+def validate_independent_units(rows: list[dict[str, Any]]) -> tuple[bool, str]:
+    """Check that each row declares a verifiable independent experimental unit.
+
+    Returns ``(True, "VERIFIED")`` only when every row carries all design-identity
+    fields and no unit is reused across an incompatible material/batch/group or
+    duplicated at one timepoint. Old schemas that lack these fields return
+    ``(False, "MISSING_DESIGN_FIELDS")`` instead of silently pooling samples.
+    Conflicting declarations raise, because they cannot be resolved by code.
+    """
+    missing_fields = [
+        field for field in DESIGN_IDENTITY_FIELDS
+        if any(not str(row.get(field) or "").strip() for row in rows)
+    ]
+    if missing_fields:
+        return False, "MISSING_DESIGN_FIELDS:" + ",".join(missing_fields)
+    identity: dict[str, tuple[str, str, str, str, str]] = {}
+    seen_unit_timepoint: set[tuple[str, str]] = set()
+    for row in rows:
+        unit = str(row["independent_unit_id"]).strip()
+        target = (
+            str(row["material"]).strip(), str(row["material_batch_id"]).strip(),
+            str(row["batch_id"]).strip(), str(row["group_id"]).strip(),
+            str(row["process_replicate"]).strip(),
+        )
+        previous = identity.setdefault(unit, target)
+        if previous != target:
+            raise QualityBalanceError(
+                f"independent_unit_id {unit!r} is declared under conflicting material/batch/group/replicate "
+                f"identities {previous!r} vs {target!r}; independent-sample statistics refused"
+            )
+        key = (unit, str(row["timepoint_id"]).strip())
+        if key in seen_unit_timepoint:
+            raise QualityBalanceError(
+                f"independent_unit_id {unit!r} has more than one sample at timepoint "
+                f"{row['timepoint_id']!r}; split sample_ids cannot increase independent n"
+            )
+        seen_unit_timepoint.add(key)
+    return True, "VERIFIED"
+
+
+def _design_status(sample_results: list[dict[str, Any]]) -> tuple[bool, str]:
+    if not sample_results:
+        return False, "NO_SAMPLES"
+    return validate_independent_units(sample_results)
+
+
 def _statistics_rows(sample_results: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     metrics = ("mass_balance_percent", "ee_parent_percent", "dl_parent_percent")
-    grouped: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    verified, design_status_note = _design_status(sample_results)
+    grouped: dict[tuple[str, ...], list[dict[str, Any]]] = defaultdict(list)
     for row in sample_results:
-        grouped[(row["material"], row["batch_id"])].append(row)
+        grouped[(
+            str(row.get("material") or ""), str(row.get("material_batch_id") or ""),
+            str(row.get("batch_id") or ""), str(row.get("group_id") or ""),
+            str(row.get("timepoint_id") or ""),
+        )].append(row)
+
     batches: list[dict[str, Any]] = []
-    for (material, batch_id), rows in sorted(grouped.items()):
+    for (material, material_batch_id, batch_id, group_id, timepoint_id), rows in sorted(grouped.items()):
         for metric in metrics:
             values = [r[metric] for r in rows if r[metric] is not None]
-            mean = statistics.fmean(values) if values else None
-            sd = statistics.stdev(values) if len(values) > 1 else None
+            units: dict[str, list[float]] = defaultdict(list)
+            for row, value in ((r, r[metric]) for r in rows if r[metric] is not None):
+                units[str(row.get("independent_unit_id") or "")].append(value)
+            unit_means = [statistics.fmean(v) for v in units.values()] if verified else []
+            mean = statistics.fmean(unit_means) if unit_means else None
+            sd = statistics.stdev(unit_means) if len(unit_means) > 1 else None
+            if not verified:
+                status = "NOT_COMPUTABLE_" + design_status_note
+            elif not values:
+                status = "UNMEASURED"
+            elif len(unit_means) < 2:
+                status = "DESCRIPTIVE_SINGLE_INDEPENDENT_UNIT"
+            else:
+                status = "CALCULATED"
             batches.append({
-                "material": material, "batch_id": batch_id, "metric": metric,
-                "independent_sample_n": len(values), "mean": mean, "sd_between_samples": sd,
+                "material": material or None,
+                "material_batch_id": material_batch_id or None,
+                "batch_id": batch_id or None,
+                "group_id": group_id or None,
+                "timepoint_id": timepoint_id or None,
+                "metric": metric,
+                "independent_unit_n": len(unit_means) if verified else None,
+                "sample_n": len(values),
+                "mean": mean, "sd_between_independent_units": sd,
                 "cv_percent": 100 * sd / abs(mean) if sd is not None and mean not in (None, 0) else None,
-                "status": "CALCULATED" if values else "UNMEASURED",
+                "status": status,
             })
-    by_material_metric: dict[tuple[str, str], list[float]] = defaultdict(list)
+
+    by_design_metric: dict[tuple[str, ...], list[float]] = defaultdict(list)
     for row in batches:
         if row["mean"] is not None:
-            by_material_metric[(row["material"], row["metric"])].append(row["mean"])
+            by_design_metric[(
+                str(row["material"] or ""), str(row["material_batch_id"] or ""),
+                str(row["group_id"] or ""), str(row["timepoint_id"] or ""), row["metric"],
+            )].append(row["mean"])
     between: list[dict[str, Any]] = []
-    for (material, metric), values in sorted(by_material_metric.items()):
+    for (material, material_batch_id, group_id, timepoint_id, metric), values in sorted(by_design_metric.items()):
         n = len(values)
         sd = statistics.stdev(values) if n > 1 else None
         mean = statistics.fmean(values)
         between.append({
-            "material": material, "metric": metric, "batch_n": n,
+            "material": material or None, "material_batch_id": material_batch_id or None,
+            "group_id": group_id or None, "timepoint_id": timepoint_id or None,
+            "metric": metric, "batch_n": n,
             "mean_of_batch_means": mean, "sd_between_batches": sd,
             "cv_percent": 100 * sd / abs(mean) if sd is not None and mean != 0 else None,
-            "status": "CALCULATED" if n > 1 else "INSUFFICIENT_BATCHES",
+            "status": "CALCULATED" if n > 1 else ("INSUFFICIENT_BATCHES" if n == 1 else "UNMEASURED"),
         })
+    if not verified:
+        # Never emit pooled means/CVs when independence is unproven.
+        for row in between:
+            row["mean_of_batch_means"] = None
+            row["sd_between_batches"] = None
+            row["cv_percent"] = None
+            row["status"] = "NOT_COMPUTABLE_" + design_status_note
     return batches, between
 
 
@@ -867,6 +995,34 @@ def write_analysis(output: AnalysisOutput, outdir: Path, *, overwrite: bool = Fa
             for row in rows:
                 writer.writerow({key: _format_cell(row.get(key)) for key in headers})
     return paths
+
+
+def write_run_scope(outdir: Path, *, data_class: str, purpose: str, extra: dict[str, Any] | None = None) -> Path:
+    """Write an explicit boundary between arithmetic verification and real-data release."""
+    import json
+
+    scope = {
+        "data_class": data_class,
+        "purpose": purpose,
+        "calculation_core_status": "PASS_ARITHMETIC_ONLY",
+        "real_experiment_data_release": "NOT_RELEASED",
+        "stage1_release": "STAGE1_NOT_RELEASED",
+        "allowed_uses": (
+            ["synthetic software verification", "legacy CSV re-analysis"]
+            if data_class != "REAL_EXPERIMENT_DATA"
+            else []
+        ),
+        "required_real_data_path": "07_科研代码/scripts/ingest_experiment_bundle.py with Bundle schema 1.2",
+        "note": (
+            "CSV CLI results cannot establish CoA, t0 feed, method validation, raw-file SHA-256, "
+            "or independent experimental units; they are never a Stage 1 release."
+        ),
+    }
+    if extra:
+        scope.update(extra)
+    path = outdir / "quality_balance_run_scope.json"
+    path.write_text(json.dumps(scope, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return path
 
 
 def _format_cell(value: Any) -> Any:

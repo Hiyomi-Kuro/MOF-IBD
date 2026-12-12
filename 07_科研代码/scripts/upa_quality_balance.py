@@ -15,7 +15,10 @@ from mof_ibd.quality_balance import (  # noqa: E402
     analyze_quality_balance,
     write_analysis,
     write_blank_templates,
+    write_run_scope,
 )
+
+DATA_CLASSES = ("SYNTHETIC_TEST_ONLY", "LEGACY_CSV_ANALYSIS", "REAL_EXPERIMENT_DATA")
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -46,6 +49,13 @@ def build_parser() -> argparse.ArgumentParser:
         help="可选的项目预设标准曲线R²门槛；R²本身只作描述，不自动证明方法合格",
     )
     analyze.add_argument("--overwrite", action="store_true", help="明确替换已有分析输出")
+    analyze.add_argument(
+        "--data-class", choices=DATA_CLASSES, default="LEGACY_CSV_ANALYSIS",
+        help=(
+            "声明本次CSV计算的边界。SYNTHETIC_TEST_ONLY=合成夹具；LEGACY_CSV_ANALYSIS=历史CSV再分析；"
+            "REAL_EXPERIMENT_DATA=拒绝，真实Stage 1必须走Bundle 1.2导入器"
+        ),
+    )
     return parser
 
 
@@ -61,6 +71,14 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
         closure_min, closure_max = args.closure_window if args.closure_window else (None, None)
+        if args.data_class == "REAL_EXPERIMENT_DATA":
+            print(
+                "拒绝计算：真实 Stage 1 数据不能经 CSV CLI 进入。CSV 无法证明 CoA、t0 feed、"
+                "方法验证、原始文件 SHA-256 与独立实验单位；请使用 Bundle 1.2 与 "
+                "07_科研代码/scripts/ingest_experiment_bundle.py。",
+                file=sys.stderr,
+            )
+            return 2
         result = analyze_quality_balance(
             args.samples,
             args.measurements,
@@ -70,9 +88,15 @@ def main(argv: list[str] | None = None) -> int:
             min_r_squared=args.min_r_squared,
         )
         paths = write_analysis(result, args.outdir, overwrite=args.overwrite)
+        scope_path = write_run_scope(
+            args.outdir, data_class=args.data_class,
+            purpose="CSV arithmetic verification / legacy re-analysis only",
+            extra={"row_level_statistics_status": "SEE quality_balance_batch_statistics.csv"},
+        )
         print(f"已处理 {len(result.sample_results)} 个样本；所有样本均有清单声明的分相/分析物测量记录。")
         print("输出仅按用户声明的分相与分析物范围计算；未设置的质量平衡闭合窗口标记为 NOT_ASSESSED。")
-        for path in paths:
+        print(f"本次计算边界：{args.data_class}；计算核心通过不等于真实实验数据放行。")
+        for path in paths + [scope_path]:
             print(path.resolve())
         return 0
     except QualityBalanceError as exc:

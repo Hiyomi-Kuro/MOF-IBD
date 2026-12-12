@@ -21,8 +21,12 @@ from typing import Any
 from .quality_balance import (
     QualityBalanceError,
     TEMPLATE_HEADERS,
+    UPA_ANHYDROUS_MW_G_MOL,
+    UPA_HEMIHYDRATE_MW_G_MOL,
     _unit_to_mg_ml,
+    _mass_to_mg,
     analyze_quality_balance,
+    validate_independent_units,
     write_analysis,
 )
 from .serial_sampling import SerialSamplingError, correct_serial_sampling
@@ -32,10 +36,17 @@ REQUIRED_FRACTION_CLASSES = {
     "bound_solid", "supernatant", "wash", "precipitate", "filter_rinse", "vessel_rinse",
 }
 ROW_FIELDS = {
-    "samples": set(TEMPLATE_HEADERS["samples"]) | {"coa_id", "material_batch_id", "source_record_id", "group_id", "timepoint_id"},
-    "measurements": set(TEMPLATE_HEADERS["measurements"]) | {"batch_id", "instrument_run_id", "injection_id", "source_record_id"},
+    "samples": set(TEMPLATE_HEADERS["samples"]) | {
+        "coa_id", "material_batch_id", "source_record_id", "group_id", "timepoint_id",
+        "independent_unit_id", "carrier_mass",
+    },
+    "measurements": set(TEMPLATE_HEADERS["measurements"]) | {
+        "batch_id", "instrument_run_id", "injection_id", "source_record_id",
+        "recovery_correction", "raw_measured_value", "recovery_correction_id",
+    },
     "calibration": set(TEMPLATE_HEADERS["calibration"]) | {"source_record_id", "instrument_run_id"},
 }
+RECOVERY_EQUATION = "corrected_amount = raw_amount / recovery_fraction"
 ID_TOKEN_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 
@@ -64,8 +75,26 @@ def build_sample_id(
     study_id: str, material: str, upa_lot: str, material_batch_id: str,
     batch_id: str, process_replicate: str, group_id: str, timepoint_id: str,
 ) -> str:
-    """Create the canonical V8 physical-sample ID from its lineage fields."""
+    """Create the canonical V8/V1.1 physical-sample ID from its lineage fields."""
     parts = [study_id, material, upa_lot, material_batch_id, batch_id, process_replicate, group_id, timepoint_id]
+    for token in parts:
+        normalized = str(token).strip()
+        if not ID_TOKEN_RE.fullmatch(normalized) or "__" in normalized:
+            raise ExperimentBundleError(f"sample identity token is unsafe or contains the reserved '__' separator: {token!r}")
+    return "MOFIBD__" + "__".join(str(token).strip() for token in parts)
+
+
+def build_sample_id_v12(
+    study_id: str, material: str, upa_lot: str, material_batch_id: str,
+    batch_id: str, independent_unit_id: str, group_id: str, timepoint_id: str,
+) -> str:
+    """Canonical schema-1.2 sample ID keyed on the independent preparation unit.
+
+    Schema 1.2 replaces the free-text ``process_replicate`` tag in the identity
+    string with the audited ``independent_unit_id``. The legacy builder above is
+    unchanged so that schema 1.0/1.1 identifiers keep their exact meaning.
+    """
+    parts = [study_id, material, upa_lot, material_batch_id, batch_id, independent_unit_id, group_id, timepoint_id]
     for token in parts:
         normalized = str(token).strip()
         if not ID_TOKEN_RE.fullmatch(normalized) or "__" in normalized:
@@ -141,7 +170,7 @@ def _validate_artifacts(
     return index
 
 
-def _validate_coa(bundle: dict[str, Any], artifacts: dict[str, dict[str, Any]]) -> dict[str, Any]:
+def _validate_coa(bundle: dict[str, Any], artifacts: dict[str, dict[str, Any]], schema_version: str) -> dict[str, Any]:
     coa = bundle.get("upa_coa")
     if not isinstance(coa, dict):
         raise ExperimentBundleError("upa_coa is required; UPA form and CoA assay basis cannot be inferred")
@@ -156,6 +185,22 @@ def _validate_coa(bundle: dict[str, Any], artifacts: dict[str, dict[str, Any]]) 
         raise ExperimentBundleError("upa_coa.assay_fraction must be in (0, 1]")
     if coa["coa_record_id"] not in artifacts:
         raise ExperimentBundleError("upa_coa.coa_record_id does not link to a hashed raw CoA artifact")
+    if schema_version == "1.2":
+        free_base = _finite_number(coa.get("free_base_equivalent_fraction"), "upa_coa", "free_base_equivalent_fraction")
+        if not 0 < free_base <= 1:
+            raise ExperimentBundleError("upa_coa.free_base_equivalent_fraction must be in (0, 1]")
+        ratio = UPA_ANHYDROUS_MW_G_MOL / UPA_HEMIHYDRATE_MW_G_MOL
+        if coa["assay_basis"] == "free_base_equivalent":
+            expected = assay
+        elif coa["drug_form"] == "hemihydrate":
+            expected = assay * ratio
+        else:
+            expected = assay
+        if not math.isclose(free_base, expected, rel_tol=0, abs_tol=1e-9):
+            raise ExperimentBundleError(
+                "upa_coa.free_base_equivalent_fraction is inconsistent with assay_fraction, drug_form, "
+                f"and assay_basis (expected {expected:.12g})"
+            )
     return coa
 
 
@@ -209,6 +254,12 @@ def _validate_feed_measurements(
             raise ExperimentBundleError("feed_measurements requires schema_version '1.1'")
         return {}, []
     rows = _row_list(bundle, "feed_measurements")
+    if schema_version == "1.2":
+        aggregation = _require((bundle.get("method") or {}).get("feed_aggregation"), "method", "feed_aggregation")
+        if aggregation != "ARITHMETIC_MEAN_OF_TECHNICAL_INJECTIONS":
+            raise ExperimentBundleError(
+                "method.feed_aggregation must be pre-frozen as ARITHMETIC_MEAN_OF_TECHNICAL_INJECTIONS for schema 1.2"
+            )
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     seen: set[tuple[str, str, str]] = set()
     normalized_rows: list[dict[str, Any]] = []
@@ -295,9 +346,182 @@ def _validate_real_method_gate(
         raise ExperimentBundleError("method.validation_record_id does not link to a hashed method-validation artifact")
 
 
+def _validate_carrier_mass(
+    row: dict[str, Any], context: str, artifacts: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """Validate a schema-1.2 structured carrier mass and return dry-basis fields."""
+    record = row.get("carrier_mass")
+    if not isinstance(record, dict):
+        raise ExperimentBundleError(
+            f"{context}: carrier_mass must be an object in schema 1.2; a bare carrier_mass_mg cannot prove dry basis"
+        )
+    for field in (
+        "as_weighed_value", "as_weighed_unit", "basis", "water_content_fraction",
+        "water_content_method", "water_content_record_id", "dry_mass_mg",
+        "weighing_record_id", "conversion_record_id", "conversion_equation",
+    ):
+        _require(record.get(field), context + ".carrier_mass", field)
+    basis = str(record["basis"]).strip().lower()
+    if basis not in {"wet", "dry"}:
+        raise ExperimentBundleError(f"{context}: carrier_mass.basis must be wet or dry")
+    water = _finite_number(record.get("water_content_fraction"), context + ".carrier_mass", "water_content_fraction")
+    if not 0 <= water < 1:
+        raise ExperimentBundleError(f"{context}: carrier_mass.water_content_fraction must be in [0, 1)")
+    weighed_factor = _mass_to_mg(str(record["as_weighed_unit"]), context + ".carrier_mass")
+    weighed_mg = _finite_number(record.get("as_weighed_value"), context + ".carrier_mass", "as_weighed_value") * weighed_factor
+    if weighed_mg <= 0:
+        raise ExperimentBundleError(f"{context}: carrier_mass.as_weighed_value must be positive")
+    computed_dry = weighed_mg * (1.0 - water)
+    supplied_dry = _finite_number(record.get("dry_mass_mg"), context + ".carrier_mass", "dry_mass_mg")
+    if not math.isclose(computed_dry, supplied_dry, rel_tol=1e-9, abs_tol=1e-9):
+        raise ExperimentBundleError(
+            f"{context}: carrier_mass.dry_mass_mg does not equal as-weighed mass x (1 - water_content_fraction); "
+            "the conversion record is not reproducible"
+        )
+    equation = str(record["conversion_equation"]).strip()
+    allowed = {
+        "dry_mass_mg = as_weighed_mg * (1 - water_content_fraction)",
+        "dry_mass_mg = as_weighed_value_in_mg * (1 - water_content_fraction)",
+    }
+    if equation not in allowed:
+        raise ExperimentBundleError(f"{context}: carrier_mass.conversion_equation is not a supported dry-basis equation")
+    for field in ("water_content_record_id", "weighing_record_id", "conversion_record_id"):
+        if str(record[field]) not in artifacts:
+            raise ExperimentBundleError(f"{context}: carrier_mass.{field} is not linked to a hashed raw record")
+    return {
+        "carrier_mass_mg": computed_dry,
+        "carrier_mass_unit": "mg",
+        "carrier_mass_basis": "dry",
+        "carrier_mass_as_weighed_mg": weighed_mg,
+        "carrier_mass_as_weighed_basis": basis,
+        "carrier_water_content_fraction": water,
+        "carrier_mass_conversion_record_id": str(record["conversion_record_id"]),
+    }
+
+
+def _validate_recovery_registry(
+    bundle: dict[str, Any], artifacts: dict[str, dict[str, Any]], schema_version: str,
+) -> dict[str, dict[str, Any]]:
+    """Validate structured extraction-recovery corrections before any row uses them."""
+    rows = bundle.get("recovery_corrections", [])
+    if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+        raise ExperimentBundleError("recovery_corrections must be an array of objects")
+    if rows and schema_version != "1.2":
+        raise ExperimentBundleError("recovery_corrections requires schema_version '1.2'")
+    method = bundle.get("method") or {}
+    registry: dict[str, dict[str, Any]] = {}
+    for i, row in enumerate(rows, start=1):
+        context = f"recovery_corrections[{i}]"
+        correction_id = _require(row.get("correction_id"), context, "correction_id")
+        if correction_id in registry:
+            raise ExperimentBundleError(f"{context}: duplicate correction_id {correction_id!r}")
+        if _require(row.get("correction_type"), context, "correction_type").upper() != "EXTRACTION_RECOVERY":
+            raise ExperimentBundleError(f"{context}: correction_type must be EXTRACTION_RECOVERY")
+        if _require(row.get("factor_definition"), context, "factor_definition").strip() != RECOVERY_EQUATION:
+            raise ExperimentBundleError(f"{context}: factor_definition must be exactly {RECOVERY_EQUATION!r}")
+        recovery = _finite_number(row.get("recovery_fraction"), context, "recovery_fraction")
+        if not 0 < recovery <= 1.5:
+            raise ExperimentBundleError(f"{context}: recovery_fraction must be > 0 and <= 1.5")
+        status = _require(row.get("validation_status"), context, "validation_status").upper()
+        if status not in {"VALIDATED", "NOT_VALIDATED"}:
+            raise ExperimentBundleError(f"{context}: validation_status must be VALIDATED or NOT_VALIDATED")
+        for field in ("analyte", "material", "matrix", "method_id", "method_version"):
+            _require(row.get(field), context, field)
+        if str(row["method_id"]) != str(method.get("method_id")) or str(row["method_version"]) != str(method.get("method_version")):
+            raise ExperimentBundleError(f"{context}: recovery method_id/version must match the bundle method")
+        validation_record = _require(row.get("validation_record_id"), context, "validation_record_id")
+        approval_record = _require(row.get("approval_record_id"), context, "approval_record_id")
+        for field, value in (("validation_record_id", validation_record), ("approval_record_id", approval_record)):
+            if value not in artifacts:
+                raise ExperimentBundleError(f"{context}: {field} is not linked to a hashed raw validation/approval record")
+        approved_text = _require(row.get("approved_utc"), context, "approved_utc")
+        try:
+            approved = datetime.fromisoformat(approved_text.replace("Z", "+00:00"))
+        except ValueError as exc:
+            raise ExperimentBundleError(f"{context}: approved_utc must be ISO-8601 with a timezone") from exc
+        if approved.tzinfo is None:
+            raise ExperimentBundleError(f"{context}: approved_utc must include a timezone")
+        fraction_class = str(row.get("fraction_class") or "").strip() or None
+        if fraction_class is not None and fraction_class not in {
+            "bound_solid", "supernatant", "wash", "precipitate", "filter_rinse", "vessel_rinse", "other",
+        }:
+            raise ExperimentBundleError(f"{context}: fraction_class scope is not a recognised fraction class")
+        registry[correction_id] = {
+            **row, "correction_id": correction_id, "recovery_fraction": recovery,
+            "validation_status": status, "fraction_class": fraction_class,
+        }
+    return registry
+
+
+def _apply_recovery_correction(
+    row: dict[str, Any], context: str, sample: dict[str, Any],
+    registry: dict[str, dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Verify one row-level correction; return the register row to persist."""
+    correction = row.get("recovery_correction")
+    if not correction:
+        return None
+    if not isinstance(correction, dict):
+        raise ExperimentBundleError(f"{context}: recovery_correction must be an object")
+    correction_id = _require(correction.get("correction_id"), context, "recovery_correction.correction_id")
+    entry = registry.get(correction_id)
+    if entry is None:
+        raise ExperimentBundleError(f"{context}: recovery_correction_id {correction_id!r} is not registered")
+    if entry["validation_status"] != "VALIDATED":
+        raise ExperimentBundleError(f"{context}: unvalidated recovery correction cannot be applied")
+    if str(correction.get("input_already_corrected", "")).strip().lower() in {"true", "yes", "1"}:
+        raise ExperimentBundleError(f"{context}: recovery correction was already applied; double correction refused")
+    if entry["analyte"] != str(row.get("analyte")):
+        raise ExperimentBundleError(f"{context}: recovery correction analyte scope does not match")
+    if entry["material"] != str(sample.get("material")):
+        raise ExperimentBundleError(f"{context}: recovery correction material scope does not match; cross-material correction refused")
+    if entry.get("material_batch_id") and str(entry["material_batch_id"]) != str(sample.get("material_batch_id")):
+        raise ExperimentBundleError(f"{context}: recovery correction material_batch_id scope does not match")
+    if entry.get("fraction_class") and entry["fraction_class"] != str(row.get("fraction_class")):
+        raise ExperimentBundleError(f"{context}: recovery correction fraction_class scope does not match")
+    target = _require(correction.get("target_field"), context, "recovery_correction.target_field")
+    expected_target = "concentration_value" if row.get("quantitation_basis") == "concentration" else "peak_area"
+    if target != expected_target:
+        raise ExperimentBundleError(f"{context}: recovery_correction.target_field must match quantitation_basis")
+    raw = _finite_number(correction.get("raw_value"), context, "recovery_correction.raw_value")
+    corrected = _finite_number(correction.get("corrected_value"), context, "recovery_correction.corrected_value")
+    expected_corrected = raw / entry["recovery_fraction"]
+    if not math.isclose(corrected, expected_corrected, rel_tol=1e-12, abs_tol=1e-15):
+        raise ExperimentBundleError(f"{context}: corrected value does not equal raw value / validated recovery fraction")
+    used = _finite_number(row.get(target), context, target)
+    if not math.isclose(used, corrected, rel_tol=0, abs_tol=1e-12):
+        raise ExperimentBundleError(f"{context}: corrected response differs from the value sent to the calculation core")
+    blank = row.get("blank_correction")
+    if blank:
+        blank_corrected = _finite_number(blank.get("corrected_response"), context, "blank_correction.corrected_response")
+        if not math.isclose(blank_corrected, raw, rel_tol=0, abs_tol=1e-12):
+            raise ExperimentBundleError(
+                f"{context}: blank subtraction and recovery correction order is inconsistent; "
+                "raw_value must equal the blank-corrected response"
+            )
+    row["raw_measured_value"] = raw
+    row["recovery_correction_id"] = correction_id
+    return {
+        "recovery_correction_id": correction_id, "sample_id": row.get("sample_id"),
+        "fraction_id": row.get("fraction_id"), "analyte": row.get("analyte"),
+        "target_field": target, "raw_value": raw, "corrected_value": corrected,
+        "recovery_fraction": entry["recovery_fraction"],
+        "recovery_fraction_sd": entry.get("recovery_fraction_sd"),
+        "correction_type": entry["correction_type"], "material": entry["material"],
+        "material_batch_id": entry.get("material_batch_id"), "matrix": entry["matrix"],
+        "fraction_class_scope": entry.get("fraction_class"),
+        "method_id": entry["method_id"], "method_version": entry["method_version"],
+        "validation_record_id": entry["validation_record_id"],
+        "approval_record_id": entry["approval_record_id"], "approved_utc": entry["approved_utc"],
+        "blank_correction_applied_first": bool(blank),
+        "original_value_retained": True,
+    }
+
+
 def _validate_rows(
     bundle: dict[str, Any], artifacts: dict[str, dict[str, Any]], coa: dict[str, Any], schema_version: str,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    recovery_registry: dict[str, dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     samples = _row_list(bundle, "samples")
     measurements = _row_list(bundle, "measurements")
     calibration = bundle.get("calibration", [])
@@ -333,6 +557,22 @@ def _validate_rows(
             )
             if sample_id != expected_id:
                 raise ExperimentBundleError(f"{context}: sample_id does not match study/material/UPA lot/material batch/process batch/replicate/group/timepoint lineage; expected {expected_id!r}")
+        if schema_version == "1.2":
+            group_id = _require(row.get("group_id"), context, "group_id")
+            timepoint_id = _require(row.get("timepoint_id"), context, "timepoint_id")
+            unit_id = _require(row.get("independent_unit_id"), context, "independent_unit_id")
+            expected_id = build_sample_id_v12(
+                str(bundle["study_id"]), str(row["material"]), str(coa["upa_lot"]),
+                str(row["material_batch_id"]), batch_id, unit_id, group_id, timepoint_id,
+            )
+            if sample_id != expected_id:
+                raise ExperimentBundleError(
+                    f"{context}: sample_id does not match study/material/UPA lot/material batch/process batch/"
+                    f"independent unit/group/timepoint lineage; expected {expected_id!r}"
+                )
+            carrier = _validate_carrier_mass(row, context, artifacts)
+            row.update(carrier)
+            row["carrier_mass_object"] = row.get("carrier_mass")
         expected = row.get("expected_fraction_ids")
         if isinstance(expected, list):
             expected = ";".join(str(x) for x in expected)
@@ -347,7 +587,13 @@ def _validate_rows(
             raise ExperimentBundleError(f"{context}: required mass-balance fractions missing: {missing}")
         sample_map[sample_id] = {**row, "sample_id": sample_id, "batch_id": batch_id}
 
+    if schema_version == "1.2":
+        verified, note = validate_independent_units(list(sample_map.values()))
+        if not verified:
+            raise ExperimentBundleError(f"independent-unit declaration incomplete: {note}")
+
     measurement_keys: set[tuple[str, str, str, str]] = set()
+    recovery_register: list[dict[str, Any]] = []
     for i, row in enumerate(measurements, start=1):
         context = f"measurements[{i}]"
         sample_id = _require(row.get("sample_id"), context, "sample_id")
@@ -399,11 +645,24 @@ def _validate_rows(
             if target != expected_target:
                 raise ExperimentBundleError(f"{context}: blank_correction.target_field must match quantitation_basis")
             used_response = _finite_number(row.get(target), context, target)
-            if not math.isclose(corrected_response, used_response, rel_tol=0, abs_tol=1e-12):
+            recovery = row.get("recovery_correction")
+            if recovery:
+                next_stage_value = _finite_number(recovery.get("raw_value"), context, "recovery_correction.raw_value")
+                if not math.isclose(corrected_response, next_stage_value, rel_tol=0, abs_tol=1e-12):
+                    raise ExperimentBundleError(
+                        f"{context}: blank subtraction and recovery correction order is inconsistent; "
+                        "corrected_response must equal the recovery raw_value"
+                    )
+            elif not math.isclose(corrected_response, used_response, rel_tol=0, abs_tol=1e-12):
                 raise ExperimentBundleError(f"{context}: corrected response differs from the value sent to the calculation core")
             correction_unit = _require(correction.get("unit"), context, "blank_correction.unit")
             if target == "concentration_value" and correction_unit != row.get("concentration_unit"):
                 raise ExperimentBundleError(f"{context}: blank-correction unit differs from concentration_unit")
+        register_row = _apply_recovery_correction(
+            row, context, sample, recovery_registry or {},
+        )
+        if register_row is not None:
+            recovery_register.append(register_row)
     for i, row in enumerate(calibration, start=1):
         context = f"calibration[{i}]"
         source_record_id = _require(row.get("source_record_id"), context, "source_record_id")
@@ -420,7 +679,7 @@ def _validate_rows(
         if not expected_classes.issubset(observed_classes[sample_id]):
             missing = sorted(expected_classes - observed_classes[sample_id])
             raise ExperimentBundleError(f"sample {sample_id}: declared fraction class has no measurement row: {missing}")
-    return samples, measurements, calibration
+    return samples, measurements, calibration, recovery_register
 
 
 def _validate_events(bundle: dict[str, Any]) -> list[dict[str, Any]]:
@@ -540,8 +799,8 @@ def ingest_experiment_bundle(
         bundle = json.loads(raw.decode("utf-8-sig"))
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise ExperimentBundleError(f"invalid UTF-8 JSON: {exc}") from exc
-    if not isinstance(bundle, dict) or str(bundle.get("schema_version")) not in {"1.0", "1.1"}:
-        raise ExperimentBundleError("schema_version must be the string '1.0' or '1.1'")
+    if not isinstance(bundle, dict) or str(bundle.get("schema_version")) not in {"1.0", "1.1", "1.2"}:
+        raise ExperimentBundleError("schema_version must be the string '1.0', '1.1', or '1.2'")
     schema_version = str(bundle["schema_version"])
     data_class = _require(bundle.get("data_class"), "bundle", "data_class")
     if data_class == "SYNTHETIC_TEST_ONLY" and not allow_synthetic_test_only:
@@ -550,8 +809,8 @@ def ingest_experiment_bundle(
         raise ExperimentBundleError("data_class must be REAL_EXPERIMENTAL_DATA or SYNTHETIC_TEST_ONLY")
     if data_class == "REAL_EXPERIMENTAL_DATA" and b"SYNTHETIC_TEST_ONLY" in raw:
         raise ExperimentBundleError("SYNTHETIC_TEST_ONLY marker found in a bundle declared as real data")
-    if data_class == "REAL_EXPERIMENTAL_DATA" and schema_version != "1.1":
-        raise ExperimentBundleError("real experimental bundles require schema_version '1.1' with sample-lineage fields")
+    if data_class == "REAL_EXPERIMENTAL_DATA" and schema_version not in {"1.1", "1.2"}:
+        raise ExperimentBundleError("real experimental bundles require schema_version '1.1' or '1.2' with sample-lineage fields")
     _require(bundle.get("study_id"), "bundle", "study_id")
     _require(bundle.get("bundle_id"), "bundle", "bundle_id")
     start_text = _require(bundle.get("sample_collection_started_utc"), "bundle", "sample_collection_started_utc")
@@ -570,8 +829,11 @@ def ingest_experiment_bundle(
         raise ExperimentBundleError("method.method_status must be IN_DEVELOPMENT, LAB_VALIDATED, or NOT_ASSESSED")
     artifacts = _validate_artifacts(bundle, bundle_path.parent, allow_synthetic_test_only=allow_synthetic_test_only)
     _validate_real_method_gate(bundle, artifacts, data_class)
-    coa = _validate_coa(bundle, artifacts)
-    samples, measurements, calibration = _validate_rows(bundle, artifacts, coa, schema_version)
+    coa = _validate_coa(bundle, artifacts, schema_version)
+    recovery_registry = _validate_recovery_registry(bundle, artifacts, schema_version)
+    samples, measurements, calibration, recovery_register = _validate_rows(
+        bundle, artifacts, coa, schema_version, recovery_registry,
+    )
     event_rows = _validate_events(bundle)
     sample_map = {str(row["sample_id"]): row for row in samples}
     qc_rows = _validate_qc(bundle, artifacts, collection_start)
@@ -636,7 +898,9 @@ def ingest_experiment_bundle(
     _write_rows(outdir / "raw_artifact_register.csv", artifact_register)
     _write_rows(outdir / "qc_register.csv", qc_rows)
     _write_rows(outdir / "feed_assay_register.csv", feed_rows)
+    _write_rows(outdir / "recovery_correction_register.csv", recovery_register)
     _write_rows(outdir / "analysis_events.csv", event_rows)
+    units_verified, units_note = validate_independent_units(analysis.sample_results)
     report = {
         "schema_version": schema_version, "created_utc": datetime.now(timezone.utc).isoformat(),
         "bundle_id": bundle["bundle_id"], "study_id": bundle["study_id"], "bundle_sha256": bundle_sha,
@@ -645,8 +909,24 @@ def ingest_experiment_bundle(
         "measurement_row_count": len(measurements), "feed_measurement_row_count": len(feed_rows),
         "qc_record_count": len(qc_rows),
         "mass_balance_status": "COMPUTED_WITH_EXISTING_QUALITY_BALANCE_CORE",
-        "mass_balance_input_basis": "MEASURED_FEED_SOLUTION_PARENT_UPA_EQUIVALENT_FOR_SCHEMA_1_1; WEIGHED_CHARGE_COA_ADJUSTED_FOR_SCHEMA_1_0_SYNTHETIC_FIXTURES",
-        "ee_dl_basis": "direct solid extract; equations and denominator recorded in existing quality-balance outputs",
+        "mass_balance_input_basis": "MEASURED_FEED_SOLUTION_PARENT_UPA_EQUIVALENT_FOR_SCHEMA_1_1_AND_1_2; WEIGHED_CHARGE_COA_ADJUSTED_FOR_SCHEMA_1_0_SYNTHETIC_FIXTURES",
+        "feed_aggregation": "TECHNICAL_INJECTIONS_AVERAGED_FOR_THE_T0_DENOMINATOR; TECHNICAL_N_IS_NOT_INDEPENDENT_N",
+        "statistics_unit": "INDEPENDENT_PREPARATION_UNIT" if units_verified else "NOT_COMPUTABLE",
+        "statistics_status": units_note,
+        "ee_dl_basis": (
+            "direct solid extract; DL denominator is structured dry carrier mass"
+            if schema_version == "1.2" else
+            "direct solid extract; legacy schema does not carry a dry-basis carrier mass, so DL is reported as UNVERIFIED_CARRIER_MASS_BASIS"
+        ),
+        "carrier_mass_basis": "DRY_DECLARED_AND_RECONCILED" if schema_version == "1.2" else "NOT_DECLARED_LEGACY_SCHEMA",
+        "recovery_correction_count": len(recovery_register),
+        "recovery_validation_status": (
+            "STRUCTURED_VALIDATED_ONLY" if recovery_register else "NOT_APPLIED"
+        ),
+        "blank_vs_recovery_correction": "SEPARATE_REGISTERS; RECOVERY_APPLIED_AFTER_BLANK_WHEN_BOTH_PRESENT",
+        "real_data_contract_completeness": (
+            "V1_2_FULL" if schema_version == "1.2" else f"V{schema_version.replace('.', '_')}_PARTIAL_NO_UNIT_OR_DRY_BASIS"
+        ),
         "analytical_method_status": "NOT_VALIDATED_BY_THIS_PIPELINE",
         "declared_lab_method_status": method["method_status"],
         "method_id": method["method_id"], "method_version": method["method_version"],
