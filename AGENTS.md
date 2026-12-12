@@ -3,7 +3,7 @@
 > 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-12。
 
 ## 0. 永久约束
-1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 31（2026-12-12），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（实验数据 0 条），也仍无任何目标 HPC 真实 QM 计算（V10 时亦无；“V10”是历史阶段，不是当前基线）。
+1. **真实证据优先**：不能将文献结果、理论结构、计算几何、合成测试夹具、计划中的实验写成“本项目实测”。截至 Phase 33（2026-12-13），本项目仍无载药、释放、稳定性、细胞或动物湿实验数据（实验数据 0 条），也仍无任何目标 HPC 真实 QM 计算（V10 时亦无；“V10”是历史阶段，不是当前基线）。
 2. **不得静默删改**：论文 PDF、CIF/CCDC 原件、原始实验数据、SDF/CSV/JSON、完整计算运行原始文件、科研源代码、配置、测试、许可证及 V6—V10 历史 SHA-256 清单应保留来源与字节。旧哈希清单是历史快照，不能因移动文件而重写。
 3. **需要清理的文件或目录一律移动到项目内 `.tmp/`，禁止直接永久删除。** `.tmp` 是可恢复归档，不代表可随意清空；不得覆盖既有同名档案。不得将用户提供的未知独立证据视作缓存。
 4. **移动前后查引用并校验**：检查 `src/`、`scripts/`、`tests/`、配置、README、Markdown 相对链接和历史哈希清单。若仍存在不可维护的运行依赖，暂不移动，报告原因；归档时保留旧相对路径、逐文件 SHA-256、迁移映射与恢复方法。
@@ -11,7 +11,7 @@
 6. **可移植性**：受维护代码、配置、模板与活动文档中的路径必须相对项目根解析（Python 用 `Path(__file__).resolve()`，PowerShell 用 `$PSScriptRoot`，Node 用 `import.meta.url`），不得新增盘符绝对路径、用户目录路径或 Codex 运行时缓存路径；外部工具改由命令行参数或 `MOF_IBD_*` 环境变量传入。历史日志、历史 CSV/JSON 与历史执行报告中的旧盘符路径属于来源记录，不因换机重写；新文件不得复制这种写法。
 
 ## 1. 每次任务的固定流程
-1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 31 基线（Phase 30 发布提交 `d42c2ff`；Phase 29 发布提交 `0996f35`、Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
+1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 33 基线（Phase 31 发布提交 `7a63176`；Phase 32/33 均在该基线上工作、未 commit；Phase 31 执行基线/Phase 30 发布提交 `d42c2ff`；Phase 30 执行基线 `a897056`、Phase 29 发布提交 `0996f35`、Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
 2. **分类**：标识文件为【原始来源】【可复现代码/环境】【正式计算原始证据】【当前主报告/正式交付】【历史阶段报告】【可再生成中间物/安装缓存】。不凭文件名、时间戳或“旧”字判断可以清理。
 3. **制定路径**：最终可阅读的 Markdown 只保留一个该主题主入口；新结果写到对应主题目录已有主文档或明确版本化结果，不能在根目录生成 `final2`/`新版本`/`最终最终` 等散文件。临时调试输出与下载缓存在 `.tmp/runs/YYYY-MM-DD/<任务名>/`；`90_临时文件/` 是历史兼容入口，只保留迁移说明，不再用作活动脚本输出目录。
 4. **合并**：对重复的叙述性 Markdown 可建立主题归并版，注明每个来源路径、版本日期、过时观点、证据等级和当前结论。历史原文可以归并阅读，但原始科研证据不能只因摘要覆盖就移动。禁止把原始 CSV、CIF、SDF、PDF、工作簿、运行 JSON 混合改写成“合并真值”。
@@ -40,7 +40,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 31**（`Phase31_执行报告.md`）；Phase 30 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 33**（`Phase33_执行报告.md`）；Phase 32 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -59,6 +59,7 @@
 
 ## 5. 科研边界与交付检查
 - 分清原始实验、文献、来源 CIF、理论周期模型、几何硬球筛选、质量平衡合成单测与预注册计划；不得把任一种冒充另一种。
+- **Phase 32（当前阶段，2026-12-12）**：以 Phase 31 发布提交 `7a63176` 为唯一基线（Phase 31 执行基线是 `d42c2ff`，不可混用）。独立审计 V8/V9r1 的统计层级与 Phase 31 样本量模型：V8 在“每区组每组 1 瓶”解释下是 RCBD（B=3、U=1），但 V8 与 V9r1 在 U=1/U≥2（C-01）及三材料是否共享区组（C-02）上冲突，均 `PENDING_DESIGN_APPROVAL`。确认 Phase 31 `variance_of_mean` 对单组均值代数正确，但 `units_for_effect` 对 RCBD 不适用（忽略区组主效应抵消、忽略 t、无交互/多重比较）；B=3 df=2 时正态近似严重低估 n。新增 `units_for_blocked_effect`/`units_for_blocked_precision`、t 分位数、三个误差项（配对/合并批内/交互作误差）、Bonferroni、材料批次失败关闭与 CLI `--design`；旧 API 保留为 `INDEPENDENT_GROUPS` 专用。**真实 CV/Δ/交互 SD 仍为空；最终 n 仍 `PENDING_DESIGN_APPROVAL`；未启动湿实验、未提交远程作业、未改 HPC bundle。** 测试 978 项（976 通过、2 跳过）。门控 A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`、G=`STAGE1_NOT_RELEASED`、H/I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `PREPARATION_ONLY`。**禁止**：把正态近似/模拟写成正式把握度证明；把 3 个工艺区组写成 3 个材料批次；把 `sd_between_batches` 当纯区组方差分量；在 family/Δ/误差项未冻结时冻结 n；把测试通过写成统计批准或 Stage 1 放行。
 - **Phase 28（历史阶段，保留，2026-12-12）**：Phase 28 以 `4148272`（Phase 27 发布提交，= 执行时 `origin/main`）为唯一基线。修复 Phase 27 的 2 项缺陷：**F28-01** dry-run 无副作用（内存渲染；`--emit-plan` 只能写 bundle 外；`jobs/`/`runs/` 仅 `--submit` 创建；已有运行态拒绝提交）；**F28-02** 证据 JSON 兼容 UTF-8/UTF-8 BOM、SHA 按原始字节、失败返回稳定原因（`phase28_evidence.py` + 15 个仓库级读取点；历史清单未重写、Phase 26 bundle 未改动）。新建 `Phase28_HPC_submission_bundle/`：**3 个冻结输入（与 Phase 26 逐字节相同）/ 20 个静态文件**，自带严格验证器（默认拒绝 `runs/`、`jobs/`、`qc/`、`__pycache__/`）、独立 manifest、两次渲染一致的 Slurm/PBS 脚本、job-bound preflight、资源解析、单帧提取与调度器 accounting；独立验证 `ok=true`、`problems=[]`。测试 **915 项（913 通过、2 跳过）**，Phase 28 新增 53 项。**目标 HPC、allocation、CP2K binary/data 与用户作业级授权仍全部缺失；未提交任何作业、未冻结 fingerprint、未运行 250/300 Ry、未产生 cutoff QC 或 `PHASE28_UPA_OPTIMIZER_SCREEN_READY`。** 状态 `BLOCKED_EXTERNAL_PREREQUISITE`；门控 A=`BLOCKED`、B/C/D=`PARTIAL`、E1=`PASS`、E2=`NOT_VERIFIED`、F=`BLOCKED`、G/H=`NO_GO`；总体 `CONDITIONAL_GO`。**禁止**：把工程 PASS 写成科研 PASS；把本机 dry-run/合成测试当目标集群证据；手写或冻结 fingerprint；在 cutoff QC 未通过时宣布筛选准入；把 `--allow-runtime` 审计副本重新发布。
 - **Phase 26（历史阶段，保留，2026-12-11）**：Phase 26 以 `d9756c8` 为唯一基线（`e0f497f` 是 Phase 25 历史基线）。修复 Phase 25 的 **15 项跨模块缺陷**（P0 9 / P1 6）：runner 资源字段拼接、preflight 失败仍启动 CP2K、launcher RSS 丢失、PROJECT 与输入 basename 混用、合法输入 WFN 被旧产物规则拒绝、screen QC 无 `selected_candidate`、promotion 只信任 `PASS`、无独立 250 Ry run QC、fingerprint 可省略/路径分裂、无动态作业注册、PBS 状态解析、快速结束作业、指令路径空格、cutoff 比较信任存储结果、原子数来自命令行。新建 `Phase26_HPC_submission_bundle/`：**3 输入 / 19 个静态文件（含 SHA256SUMS.csv）**，bundle 内自带 `phase26_verify_bundle.py` 及命名/资源/preflight/runner/单帧/调度器/提交器模块，独立验证 `ok=true`；`phase26_promote.py` 按证据类型调用独立验证器并原子写 manifest；`phase26_register_jobs.py` 支持四种优化器、s1–s4 与 C16 动态注册。测试 **862 项（860 通过、2 跳过）**。**无目标 HPC、无 allocation、无远程授权，未提交任何作业；仍无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 E_int/BSSE、无 T1 签字、无湿实验。** 状态 `READY_FOR_USER_HPC`；门控 A=`BLOCKED`、B/C/D=`PARTIAL`、E1=`PASS`、E2=`NOT_VERIFIED`、F=`BLOCKED`、G/H=`NO_GO`；总体 `CONDITIONAL_GO`。
 - **Phase 25（历史阶段，保留）**：Phase 25 以 `e0f497f` 为唯一基线（`622c550` 是 Phase 24 历史基线）。审计并修复 Phase 24 HPC bundle 与证据门控的 **22 项缺陷**（P0 19 / P1 3）：bundle 内缺验证器导致 `--submit` 必然 `ModuleNotFoundError`、Slurm/PBS 相对路径、run_dir/输出目录未创建、登录节点 hostname 与计算节点比较、不同 build 无法晋级、无 250 Ry reference 作业、rerun 校验不足、逐原子 CSV 使用历史 reference、WFN 输入/输出 SHA 混淆、`--atoms` 当结构证据、WFN 来源未绑定 screen、旧产物前缀错误、`final_xyz_sha256` 语义错误、PBS `C` 当 active、参数未 quote、进程组 VmHWM 冒充峰值、preflight 无作业身份、`approved_by` 自由文本等价性。新建 `Phase25_HPC_submission_bundle/`：**3 输入 / 16 个 SHA 登记文件（另含 SHA256SUMS.csv），bundle 内自带 `phase25_verify_bundle.py`**，独立验证 PASS；新增 `force250_reference`；preflight 在作业内生成并绑定 `scheduler_job_id`；`target_build_fingerprint` 只比较 cluster identity/binary/version/revision/data SHA，不比较 hostname；提交器 argv + `shell=False`、绝对路径、`shlex.quote`、提交后轮询确认 job id、失败 fail closed；PBS `-v` 只传标量；46 原子默认并发 1。`phase25_force_compare.py` 强制真实 250 Ry rerun 且 CSV 同源；`phase25_wfn_restart_qc.py` 删除 `--atoms`，分离输入/输出 WFN SHA 并绑定 selected screen QC。测试 **737 项（735 通过、2 跳过）**。**无目标 HPC、无 allocation、无远程授权，未提交任何作业；仍无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 E_int/BSSE、无 T1 签字、无湿实验。** 状态 `READY_FOR_USER_HPC`；门控 A=`BLOCKED`、B/C/D=`PARTIAL`、E1=`PASS`、E2=`NOT_VERIFIED`、F=`BLOCKED`、G/H=`NO_GO`；总体 `CONDITIONAL_GO`。
@@ -73,15 +74,42 @@
 - **主入口**：`00_项目管理/跨电脑复制与环境重建说明.md`。复制、目标机要求、依赖范围、故障排查与历史绝对路径边界均以该说明为准。
 - **运行环境**：目标机只需 Windows x64 与 `PATH` 上的 64 位 Python 3.12.x；项目自带科学包快照与 Zeo++/Cygwin 运行时，不需要 pip、Conda、Cygwin 或管理员权限。旧版 Cygwin 编译器（`legacy-cygwin-runtime/`，约 825 MB）仅在重建 Zeo++ 时需要，可用复制脚本的 `-ExcludeLegacyToolchain` 排除。
 - **复制方式**：优先 `07_科研代码/scripts/copy_project.ps1`（内部执行 `robocopy /E /XJ` 并自检）；手动复制也必须带 `/XJ`。根目录与 `scripts/stage5_artifact_build/` 下的 `node_modules` 是 Codex 缓存 junction，不属于可移植内容，不得跟随复制。
-- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **956 项测试（954 通过、2 跳过；Phase 31 新增 41 项数据契约/统计单位/回收校正/样本量测试；Phase 28 的 915 项 = 913 通过 + 2 跳过；Phase 29/30 未新增测试）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
+- **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **993 项测试（991 通过、2 跳过；Phase 33 新增 15 项精确非中心 t 功效/认证测试；Phase 32 的 978 项 = 976 通过 + 2 跳过，含 22 项随机区组/样本量模型测试；Phase 31 的 956 项 = 954 通过 + 2 跳过，含 41 项数据契约/统计单位/回收校正/样本量测试；Phase 28 的 915 项 = 913 通过 + 2 跳过；Phase 29/30 未新增测试）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 31，2026-12-12）
+## 7. 当前阶段状态（Phase 33，2026-12-13）
 
-### Phase 31（当前阶段）
+### Phase 33（当前阶段）
+
+- **Phase 33 主报告**：`99_执行报告/Phase33_执行报告.md`；基线与 Phase 32 交付审计见 `00_项目管理/Phase33_基线与Phase32交付审计.md`；RCBD 独立验证与 SAP 审计见 `08_实验研究设计/Phase33_RCBD统计模型独立验证与SAP审计.md`；设计决策登记见 `08_实验研究设计/Phase33_Stage1设计决策登记表.md`；先导数据与 Stage 1 矩阵见 `08_实验研究设计/Phase33_先导数据采集与Stage1决策矩阵.md`；SAP 草案见 `08_实验研究设计/Phase33_Stage1统计分析计划_SAP_DRAFT_PENDING_APPROVAL.md`；V9r3 校正草案见 `08_实验研究设计/V9r3_Stage1统计设计修订草案_DRAFT_PENDING_APPROVAL.md`；先导字段清单见 `08_实验研究设计/Phase33_先导数据字段清单.csv`；SHA 见 `00_项目管理/Phase33_新增文件SHA256.csv` 与 `00_项目管理/Phase33_修改文件SHA256.csv`。
+- **唯一基线**：HEAD=`origin/main`=`7a63176308c0775e765c8177d5855926b33fb4c5`（Phase 31 发布提交）。Phase 32 与 Phase 33 交付均在工作区，未 commit/push；远程 SHA 未变化。Phase 31 历史快照 12/12 + 11/11 一致；Phase 32 交付在 Phase 33 修改前 6/6 + 6/6 一致。工作区除受保护 Zeo++ 源码树外无未知改动。
+- **路线**：`RCBD_STATISTICAL_VALIDATION_AND_STAGE1_READINESS`；未启动湿实验、未提交远程 HPC 作业、未购买试剂、未联系供应商、未改变历史计算路线。
+- **统计验证**：独立推导与模拟确认 RCBD 方差代数、区组主效应抵消、交互项、t 分位数（<3×10⁻¹¹）、三个误差项 df 均正确。独立非中心 t 积分发现 `(t_α+t_β)·SE` 近似在 B=3、U=5、df=2 时标 `POWER_TARGET_MET` 而精确功效仅 **0.7799**；已新增 `exact_power_at_target`、`power_target_certified`、`status_exact`，禁止据此冻结 n。合并批内误差在有交互时 Type I **0.102–0.110**（名义 0.05）；配对/交互作误差 0.041–0.052。三材料不校正 FWER **0.130**；Holm/Bonferroni 0.049。B=3、U=1 在 Δ=0.20、CV=0.10 合成情景下精确功效 0.291（配对）/0.615（交互作误差），不足以支持当前目标。
+- **软件修改**：`sample_size.py` 新增精确非中心 t 功效、认证字段、`variance_of_blocked_mean` 可选交互项、非整数输入失败关闭、合并误差+交互 `assumption_violation`、U=1 文档更正；CLI 输出认证与警告；新增 `test_phase33_rcbd_exact_power.py` 15 项。旧接口、旧数值路径与 Phase 32 历史报告不变。
+- **设计决策**：C-01（U）、C-02（共享区组）、D30-01–04、S-01–S-07 全部 `PENDING_DESIGN_APPROVAL`。统计推荐：优先增加 B；B=3 固定时配对 U≥6 才认证；U=1 不可行。C-02 能共享则共享；D30-01 首轮 A；D30-02 条件增加载量匹配；D30-03 三材料统一工艺并冻结；D30-04 当前 0/9 前提满足。**未代替任何负责人签字。**
+- **先导与 Stage 1**：先导仍为 0 条数据；建立 P0–P5 臂、52 字段数据契约、12 类失败处置、方差分量与样本量衔接。Stage 1 八项 A1–A8 **0/8 满足**，`STAGE1_NOT_RELEASED`；M10 三层未删、未完成。
+- **真实输入**：无新增 UPA CoA、材料批次、方法验证、稳定性/回收数据、负责人签字或湿实验授权。**真实 CV/Δ/交互 SD/最终 n 仍为空。**
+- **测试**：**993 项（991 通过、2 跳过）**；Phase 32 基线 **978 项（976 通过、2 跳过）** 已独立复现；Phase 33 新增 15 项。测试通过不等于统计模型批准或 Stage 1 放行。
+- **总门控**：A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`（软件模型加固；真实数据未验证）、G=`STAGE1_NOT_RELEASED`、H=`NOT_RUN`、I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `PREPARATION_ONLY`；**实验数据 0 条**。
+- **禁止（Phase 33 追加）**：把 `POWER_TARGET_MET` 当精确功效证明；在 `power_target_certified=False` 时冻结 n；先检验交互再决定误差项；在有交互时默认合并批内误差；对合取共同主要终点机械拆分 α；把 B=3、U=1 写成足以支持 Δ=0.20；把 Phase 33 的合成 CV/Δ/精确功效写成项目预试或最终 n；把 15 项或 993 项测试通过写成统计批准或 Stage 1 放行；把 SAP/V9r3 草案当已签核；修改 Phase 31/32 历史报告与历史 SHA 台账。
+
+### Phase 32（历史阶段，保留）
+
+- **Phase 32 主报告**：`99_执行报告/Phase32_执行报告.md`；基线与 Phase 31 交付审计见 `00_项目管理/Phase32_基线与Phase31交付审计.md`；区组设计与样本量方法学审计见 `08_实验研究设计/Phase32_区组设计与样本量方法学审计.md`；先导与 Stage 1 统计衔接见 `08_实验研究设计/Phase32_先导实验与正式Stage1统计衔接方案.md`；V9r2 统计设计草案见 `08_实验研究设计/V9r2_Stage1统计设计修订草案_DRAFT_PENDING_APPROVAL.md`；SHA 见 `00_项目管理/Phase32_新增文件SHA256.csv` 与 `00_项目管理/Phase32_修改文件SHA256.csv`。
+- **唯一基线**：HEAD=`origin/main`=`7a63176308c0775e765c8177d5855926b33fb4c5`（Phase 31 发布提交）。Phase 31 执行基线是 `d42c2ffb14e65160a0c8ad01c0332401c73547d4`（Phase 30 发布提交），二者身份不可混用。Phase 31 的 12/12 新增与 11/11 修改 SHA 全部一致；工作区除受保护 Zeo++ 源码树外无未知改动；Phase 32 交付在工作区，未 commit/push。
+- **路线**：`BLOCK_DESIGN_AND_SAMPLE_SIZE_MODEL_VALIDATION`；未启动湿实验、未提交远程 HPC 作业、未改变历史计算路线。
+- **设计判定**：V8 Stage 1 在“每区组每组 1 瓶”的解释下是 **RCBD**（B=3 区组，k=10 组；V9r1 加载量匹配后 k=13，U=1）。V8 与 V9r1 在 U=1 还是 U≥2 上存在冲突（C-01）；三材料是否共享区组未逐字冻结（C-02）。两项均 `PENDING_DESIGN_APPROVAL`，不得自行选择对软件方便的解释。
+- **统计审计**：Phase 31 的 `variance_of_mean` 对单组均值在随机区组模型下代数正确，但 `n_batches` 同时被当材料批次/工艺区组；`units_for_effect` 把两组当独立，忽略共享区组主效应抵消，且用正态近似；B=3 时 df=2，t 校正是主导误差。区组×组交互可从根本上限制分辨力：B=3、交互 CV=0.05 时 Δ=0.20 不可达；增加区组比增加批内单位更有效。三个误差项（配对/合并批内/交互作误差）必须在 SAP 中预声明；合并批内误差在有交互时会膨胀 Type I（模拟 0.109 vs 名义 0.05）。
+- **已实施软件修改**：`sample_size.py` 新增 `units_for_blocked_effect`、`units_for_blocked_precision`、t 分位数、三个误差项、Bonferroni、材料批次失败关闭；旧 `units_for_effect` 保留为 `INDEPENDENT_GROUPS` 专用并显式标注；CLI 新增 `--design`、`--n-blocks`、`--n-groups`、`--cv-interaction`、`--n-comparisons`、`--n-material-batches`、`--error-term`，alpha/power 来源标注。Bundle 1.2 数据契约与独立单位定义未改。
+- **真实输入**：无新增 UPA CoA、材料批次、方法验证、稳定性/回收数据、负责人签字或湿实验授权。**真实预试 CV、Δ、交互 SD 与最终 n 仍为空。**
+- **测试**：**978 项（976 通过、2 跳过）**，Phase 32 新增 22 项随机区组/样本量模型测试；全量见执行报告。测试通过不等于统计模型获得科学批准。
+- **总门控**：A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`（软件模型加固；真实数据未验证）、G=`STAGE1_NOT_RELEASED`、H=`NOT_RUN`、I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `PREPARATION_ONLY`；**实验数据 0 条**。
+- **禁止（Phase 32 追加）**：把正态近似/合成模拟写成正式把握度证明或预试 CV；把 3 个工艺区组写成 3 个材料批次；把 1 个材料批次的重复制备写成批间重现性；把 `sd_between_batches` 当纯区组方差分量；在主要对比 family、Δ、误差项未冻结时冻结 n；在有交互时默认合并批内误差；把 22 项测试通过写成统计模型批准或 Stage 1 放行；把 D30-01…04 草案当已签核；修改 Phase 31 历史报告/历史 SHA 清单。
+
+### Phase 31（历史阶段，保留）
 
 - **Phase 31 主报告**：`99_执行报告/Phase31_执行报告.md`；基线与 Phase 30 交付审计见 `00_项目管理/Phase31_基线与Phase30交付审计.md`；数据契约与统计单位审计见 `00_项目管理/Phase31_数据契约与统计单位审计.md`；D30 设计决策见 `08_实验研究设计/Phase31_D30设计决策与签核记录.md`；M10 分层放行见 `08_实验研究设计/Phase31_分析方法分层放行与M10时序.md`；Bundle 1.2 说明见 `08_实验研究设计/Phase31_Bundle1.2数据契约与使用说明.md`；预注册草案见 `08_实验研究设计/V9r1_Stage1预注册修订草案_DRAFT_PENDING_APPROVAL.md`；SHA 见 `00_项目管理/Phase31_新增文件SHA256.csv` 与 `00_项目管理/Phase31_修改文件SHA256.csv`。
-- **唯一基线**：HEAD=`origin/main`=`d42c2ffb14e65160a0c8ad01c0332401c73547d4`（Phase 30 发布提交）。Phase 30 九份交付 9/9 SHA 一致；工作区除受保护 Zeo++ 源码树外无未知改动；Phase 31 交付在工作区，未 commit/push。
+- **基线身份**：Phase 31 执行基线=`d42c2ffb14e65160a0c8ad01c0332401c73547d4`（Phase 30 发布提交）；Phase 31 发布提交=`7a63176308c0775e765c8177d5855926b33fb4c5`；Phase 32 实际执行基线= `7a63176`。Phase 31 执行报告中的“交付在工作区、未 commit/push”是该阶段执行时点的历史记录，不代表当前工作区；Phase 31 交付已由 `7a63176` 发布。Phase 30 九份交付 9/9 SHA 一致。
 - **路线**：`SOFTWARE_DATA_CONTRACT_HARDENING_AND_EXPERIMENTAL_DESIGN_RECONCILIATION`；未启动湿实验、未提交远程 HPC 作业、未改变历史计算路线。
 - **已修复**：F31-SW-05 分组字段在临时 CSV 丢失 → 统计键改为 `(material, material_batch_id, batch_id, group_id, timepoint_id)`；F30-SW-03 伪重复 → `independent_unit_id` 成为统计 n 唯一来源，技术重复不计 n；F30-SW-02 干基 → 无 `carrier_mass_basis=dry` 时 DL 标 `UNVERIFIED_CARRIER_MASS_BASIS`；F30-SW-04 回收校正 → 结构化注册表 + 行级校正 + 原始值保留；F30-SW-01/F31-SW-06 → CSV CLI 拒绝 `REAL_EXPERIMENT_DATA` 并写 `NOT_RELEASED` 边界。
 - **版本兼容**：Bundle 1.0/1.1 仍可读；1.0/1.1 的统计标 `NOT_COMPUTABLE_MISSING_DESIGN_FIELDS`、DL 标未验证；1.2 为完整契约。旧版不得自动补齐独立单位或干基。

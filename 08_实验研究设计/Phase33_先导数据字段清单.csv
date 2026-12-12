@@ -1,0 +1,53 @@
+﻿layer,field,required_in_pilot,definition,allowed_values_or_units,bundle_1_2_mapping,notes
+study,study_id,是,先导独立研究编号,字符串，例如 V9PILOT01,study_id,不得与 Stage 1 的 study_id 混用
+study,data_class,是,数据类型,REAL_EXPERIMENTAL_DATA,data_class,先导真实数据必须为该值；合成数据不进入正式目录
+study,schema_version,是,Bundle 版本,1.2,schema_version,1.0/1.1 会被降级，不自动补齐
+material,material,是,材料身份,GCDK | MOF808 | SBA15 | NONE,material,FREE-UPA 用 NONE
+material,material_batch_id,是,材料独立批次,字符串,material_batch_id,不等于 batch_id；FREE-UPA 用 NO_MATERIAL
+material,material_source_record_id,是,材料来源/制备记录,指向 raw_artifacts,source_record_id,CoA/合成记录/PXRD 原始文件
+design,batch_id,是,工艺区组,字符串，例如 PILOT_B01,batch_id,一次工艺运行/统计区组；不是材料批次
+design,group_id,是,实验组,FREE-UPA | BLANK | PHYSICAL-MIX | LOAD | LOAD-MATCHED,group_id,组不得合并统计
+design,independent_unit_id,是,独立制备单位,全局唯一字符串，例如 U01,independent_unit_id,统计 n 唯一来源；不得跨区组复用
+design,process_replicate,是,区组内工艺重复标签,字符串,process_replicate,仅标签，不是统计 n
+design,sample_id,是,物理样品 ID,build_sample_id_v12 规范值,sample_id,拆分不增加 n
+design,timepoint_id,是,时间点,字符串，例如 T4H,timepoint_id,Stage 1 主要终点固定单一时间点
+design,randomization_seed,是,区组内随机化种子,整数,—,保留随机化表与实际偏差
+fraction,fraction_id,是,分相 ID,字符串,fraction_id,每分相独立记录
+fraction,fraction_class,是,分相类别,supernatant | wash | precipitate | filter_rinse | vessel_rinse | bound_solid,expected_fraction_classes,分别进入质量平衡
+fraction,expected_fraction_ids,是,应有分相清单,分号分隔,expected_fraction_ids,缺失任一分相则质量平衡拒绝计算
+measurement,analyte_id,是,分析物,UPA | 降解物 ID | Zr | K | Si | BTC,expected_analytes / elemental_leaching,未确认降解物不并入母体；元素不与 UPA 相加
+measurement,measurement_status,是,测量状态,measured | below_lod | below_loq | zero_reported,measurement_status,缺失/未测不得填 0
+measurement,concentration_value,是,浓度,数值 + 单位,concentration_value,原始值另存
+measurement,concentration_unit,是,浓度单位,mg/mL | µg/mL | ng/mL,concentration_unit,换算记录保留
+measurement,dilution_factor,是,稀释倍数,正数,dilution_factor,与取样体积/补液一致
+measurement,technical_replicate_id,是,技术进样 ID,字符串,technical_replicate_id,不计入 n
+measurement,raw_measured_value,是,校正前原始值,数值,raw_measured_value,回收/空白校正前的值永久保留
+measurement,recovery_correction_id,条件,回收校正 ID,字符串,recovery_correction_id,仅 VALIDATED 且记录有 SHA
+feed,feed_concentration,是,t0 feed 母体浓度,数值 + 单位,feed_measurements,实测母体，不是名义投料
+feed,feed_volume,是,t0 feed 总体积,mL,feed_measurements,实际体积
+feed,feed_dilution_factor,是,feed 稀释倍数,正数,feed_measurements,与实测浓度配套
+feed,feed_lod,是,LOD,数值 + 单位,feed_measurements,方法验证值
+feed,feed_loq,是,LOQ,数值 + 单位,feed_measurements,方法验证值
+feed,feed_injection_count,是,技术进样次数,≥2,feed_measurements,技术 n 不作为独立 n
+feed,feed_raw_file_sha256,是,feed 原始文件 SHA-256,64 位十六进制,raw_artifacts,每个原始文件
+carrier,carrier_as_weighed_value,是,称量值,数值 + 单位,carrier_mass.as_weighed_value,湿基或干基需说明
+carrier,carrier_basis,是,称量基准,wet | dry,carrier_mass.basis,两者都按含水率换算干基
+carrier,water_content_fraction,是,含水率,"[0,1)",carrier_mass.water_content_fraction,KF/TGA 原始记录
+carrier,water_content_method,是,含水率方法,KARL_FISCHER | TGA | 其他,carrier_mass.water_content_method,方法版本
+carrier,dry_mass_mg,是,干基质量,mg,carrier_mass.dry_mass_mg,= as_weighed × (1 − water_fraction)
+carrier,weighing_record_id,是,称量原始记录,指向 raw_artifacts,carrier_mass.weighing_record_id,天平记录
+carrier,conversion_record_id,是,换算记录,指向 raw_artifacts,carrier_mass.conversion_record_id,换算公式与操作者
+recovery,correction_id,条件,校正 ID,字符串,recovery_corrections.correction_id,与行级校正一致
+recovery,correction_type,条件,校正类型,EXTRACTION_RECOVERY | FILTER_RECOVERY | VESSEL_RECOVERY,correction_type,跨材料/分相/方法版本拒绝
+recovery,recovery_fraction,条件,回收率,"(0,1]",recovery_fraction,实测，不得用文献值
+recovery,validation_status,条件,验证状态,VALIDATED,validation_status,非 VALIDATED 拒绝
+recovery,validation_record_id,条件,验证记录,指向 raw_artifacts,validation_record_id,原始文件 SHA
+recovery,approval_record_id,条件,批准记录,指向 raw_artifacts,approval_record_id,批准人/日期/SHA
+recovery,approved_utc,条件,批准时间,ISO-8601 UTC,approved_utc,采样前冻结
+qc,qc_record_id,是,QC 记录 ID,字符串,qc_records,每样本 UPA 方法 QC
+qc,acceptance_standard_frozen_utc,是,接受标准冻结时间,ISO-8601 UTC,qc_records,必须早于 sample_collection_started_utc
+qc,blank_result,是,空白,数值/状态,qc_records,不得负空白校正掩盖
+qc,spike_recovery,是,加标回收,数值/状态,qc_records,方法验证/批次 QC
+provenance,raw_record_id,是,原始文件 ID,字符串,raw_artifacts.record_id,每个原始文件
+provenance,raw_relative_path,是,相对路径,项目相对路径,raw_artifacts.path,不得写盘符绝对路径
+provenance,raw_sha256,是,原始文件 SHA-256,64 位十六进制,raw_artifacts.sha256,按原始字节计算
