@@ -1,0 +1,160 @@
+{
+  "kind": "phase27_bundle_verification",
+  "phase": 27,
+  "bundle": "00_\u9879\u76ee\u7ba1\u7406/Phase26_HPC_submission_bundle",
+  "ok": true,
+  "problems": [],
+  "n_files": 19,
+  "manifest_sha256": "7cc0cb35dc29befa48da85aa904f5e1e0aed99f7115b30fe3521edb6abd20891",
+  "n_jobs": 3,
+  "jobs": [
+    "smoke_water_dimer",
+    "force250_reference",
+    "force300"
+  ],
+  "groups": [
+    "force_convergence",
+    "force_reference",
+    "smoke_test"
+  ],
+  "declared_groups": [
+    "force_convergence",
+    "force_reference",
+    "improper_C16",
+    "optimizer_continuation",
+    "optimizer_screen",
+    "smoke_test"
+  ],
+  "imports": {
+    "submit_phase26.py": [
+      "__future__",
+      "argparse",
+      "csv",
+      "datetime",
+      "json",
+      "os",
+      "pathlib",
+      "phase26_scheduler",
+      "phase26_verify_bundle",
+      "shlex",
+      "subprocess",
+      "sys",
+      "time"
+    ],
+    "phase26_build_preflight.py": [
+      "__future__",
+      "argparse",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "re",
+      "shutil",
+      "socket",
+      "subprocess",
+      "sys"
+    ],
+    "phase26_verify_bundle.py": [
+      "__future__",
+      "argparse",
+      "ast",
+      "csv",
+      "hashlib",
+      "json",
+      "pathlib",
+      "phase26_job_manifest",
+      "phase26_project_artifacts",
+      "phase26_resources",
+      "phase26_scheduler",
+      "re",
+      "sys"
+    ],
+    "phase26_scheduler.py": [
+      "__future__",
+      "hashlib",
+      "pathlib",
+      "re",
+      "shlex"
+    ],
+    "phase26_project_artifacts.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re",
+      "sys"
+    ],
+    "phase26_resources.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re",
+      "sys"
+    ],
+    "phase26_job_manifest.py": [
+      "__future__",
+      "argparse",
+      "csv",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "sys"
+    ],
+    "phase26_final_frame.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "sys"
+    ]
+  },
+  "scripts": {
+    "smoke_water_dimer:slurm": {
+      "sha256": "f952d0deacfa63ae71440b4ceac240d72b3657e23e0bb7a436bbf070a40eedb5",
+      "bytes": 1281
+    },
+    "smoke_water_dimer:pbs": {
+      "sha256": "f46a267a48ffdd1d2bd76ca8d1a55b5a80c33b1ea114a746e6038b612439c74a",
+      "bytes": 1297
+    },
+    "force250_reference:slurm": {
+      "sha256": "643404df21f9e9e538f8ce625d786b04bc9ad729091e229a80d563542b7cdf96",
+      "bytes": 1291
+    },
+    "force250_reference:pbs": {
+      "sha256": "522de961b2c914d4fd94b404c449730597f35c73754a2a6a41c87fed9ccfe1ff",
+      "bytes": 1306
+    },
+    "force300:slurm": {
+      "sha256": "10b43a22ccdb57379123e4a8033c0cf352b8ca524a884da27174c9af0a204e4e",
+      "bytes": 1235
+    },
+    "force300:pbs": {
+      "sha256": "21fcb4a5b8636989cd50ae6ffd1410051ee0d922ec93753d88dcfd578c6eb568",
+      "bytes": 1260
+    }
+  },
+  "criteria": {
+    "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+    "matches_phase22": true
+  },
+  "generated_script_sha256": {
+    "smoke_water_dimer:slurm": "f952d0deacfa63ae71440b4ceac240d72b3657e23e0bb7a436bbf070a40eedb5",
+    "smoke_water_dimer:pbs": "f46a267a48ffdd1d2bd76ca8d1a55b5a80c33b1ea114a746e6038b612439c74a",
+    "force250_reference:slurm": "643404df21f9e9e538f8ce625d786b04bc9ad729091e229a80d563542b7cdf96",
+    "force250_reference:pbs": "522de961b2c914d4fd94b404c449730597f35c73754a2a6a41c87fed9ccfe1ff",
+    "force300:slurm": "10b43a22ccdb57379123e4a8033c0cf352b8ca524a884da27174c9af0a204e4e",
+    "force300:pbs": "21fcb4a5b8636989cd50ae6ffd1410051ee0d922ec93753d88dcfd578c6eb568"
+  },
+  "verified_utc": "2026-12-12T06:22:14Z",
+  "path_note": "Absolute bundle path normalised to a repository-relative path for portability (AGENTS.md section 0.6). Every other field is verbatim verifier output from the Phase 27 run, not a copy of the Phase 26 snapshot."
+}

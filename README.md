@@ -1,16 +1,20 @@
 ﻿# MOF_IBD 科研项目工作区
 
-项目研究对象：UPA（Upadacitinib）与 MOF/MCOF、海藻酸盐水凝胶的 IBD 递送候选体系。**截至 Phase 26（2026-12-11），已有计算材料模型、UPA 分子构象/GAFF2-AM1-BCC 拓扑与 MOF-808 水合基准，但没有开展本项目的载药、释放、稳定性、细胞或动物湿实验。Phase 24 修掉了 Phase 23 的 15 项计算链缺陷（critical 10 / high 5）：final XYZ 不再等于 trajectory（改为单帧提取 + ≤1e-8 Å 一致性）、C16 只接受单帧收敛几何与一致 cutoff、`TARGET_CLUSTER` 不能再由命令行自我声明（由 preflight + 调度器运行记录推导）、cutoff/screen 证据从原始文件重算、promotion 改为按作业（300 Ry READY 不再阻断 350 Ry）、提交器改为 argv + `shell=False` + 真实 `squeue/qstat` 轮询、MPI 内存按 sacct/cgroup/进程树/launcher 四级口径记录；并用 6 次真实 CP2K 2026.2 运行标定了 WFN restart 的读取判据（成功读取 SCF 1 步 vs 回退 11 步）。**300 Ry 受力仍未运行（本机空闲 5.8 GB < 11.9 GB、HPC 未授权），仍无收敛的 UPA DFT 几何、无 C16/C17 QM 能量、无 UPA WFN 读取验证（仅水二聚体解析器标定）、无 N9⁺ 收敛结构、无频率**；T1 仍 11 项 `PENDING`、无签字；仍无 UPA–Zr₆ E_int。**
+项目研究对象：UPA（Upadacitinib）与 MOF/MCOF、海藻酸盐水凝胶的 IBD 递送候选体系。**截至 Phase 27（2026-12-12）：已有计算材料模型、UPA 分子构象与 GAFF2/AM1-BCC 拓扑、MOF-808 水合基准和可独立验证的 HPC 提交 bundle；但没有本项目的载药、释放、稳定性、细胞或动物湿实验，也没有任何目标 HPC 真实 QM 结果。** 当前阶段停在外部条件门控（`BLOCKED_EXTERNAL_PREREQUISITE`）：无目标 HPC、无 allocation、无远程授权，250/300 Ry 受力、FROZEN build fingerprint、UPA 收敛几何、C16/C17 QM 能量与 E_int/BSSE 均未取得；T1 11 项仍 `PENDING`、无签字。
 
 **Phase 25（2026-12-11）：** 以 `e0f497f` 为唯一基线，对 Phase 24 HPC bundle 与证据门控做 22 项缺陷审计（P0 19 / P1 3），新建自包含的 Phase 25 bundle（bundle 内自带独立验证器、250 Ry `force250_reference` 作业、绝对路径 Slurm/PBS 渲染、project 前缀旧产物检查、PBS `C` 不计 active、输入/输出 WFN SHA 分离、独立 final XYZ 提取）；建立 job-bound preflight 与 `target_build_fingerprint`，不再比较 hostname 或依赖自由文本 `approved_by`；cutoff 比较器强制使用真实 250 Ry rerun，逐原子 CSV 同步使用该 rerun 并与 JSON 交叉校验。测试 **737 项（735 PASS、2 SKIP）**。**没有目标 HPC、没有 allocation、没有远程授权，因此未提交任何作业；仍无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 T1 签字、无 E_int/BSSE、无湿实验。** 状态 `READY_FOR_USER_HPC`，总体 `CONDITIONAL_GO`。
 
-**Phase 26（2026-12-11）：** 以 `d9756c8` 为唯一基线，修复 Phase 25 的 **15 项跨模块缺陷（P0 9 / P1 6）**：runner 资源字段拼接、preflight 失败仍启动 CP2K、launcher RSS 丢失、PROJECT 与输入 basename 混用、合法输入 WFN 被旧产物规则拒绝、screen QC 与 WFN QC 契约不兼容、promotion 只信任 `PASS` 字符串、缺少独立 250 Ry run QC、fingerprint 可省略/路径分裂、无动态作业注册、PBS 状态解析、快速结束作业、指令路径空格、cutoff 比较信任存储结果、原子数来自命令行。新建 `Phase26_HPC_submission_bundle/`：**3 个输入 / 19 个静态文件**，bundle 内自带命名解析、资源解析、preflight、runner、单帧提取、调度器、提交器与独立验证器；验证器输出 `ok=true`。测试 **862 项（860 PASS、2 SKIP）**。**仍未提交任何远程作业；无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 T1 签字、无 E_int/BSSE、无湿实验。** 状态 `READY_FOR_USER_HPC`，总体 `CONDITIONAL_GO`。
+**Phase 26（2026-12-11）：** 以 `d9756c8` 为唯一基线，修复 Phase 25 的 **15 项跨模块缺陷（P0 9 / P1 6）**：runner 资源字段拼接、preflight 失败仍启动 CP2K、launcher RSS 丢失、PROJECT 与输入 basename 混用、合法输入 WFN 被旧产物规则拒绝、screen QC 与 WFN QC 契约不兼容、promotion 只信任 `PASS` 字符串、缺少独立 250 Ry run QC、fingerprint 可省略/路径分裂、无动态作业注册、PBS 状态解析、快速结束作业、指令路径空格、cutoff 比较信任存储结果、原子数来自命令行。新建 `Phase26_HPC_submission_bundle/`：**3 个输入 / 19 个静态文件**，bundle 内自带命名解析、资源解析、preflight、runner、单帧提取、调度器、提交器与独立验证器；验证器输出 `ok=true`。测试 **862 项（860 PASS、2 SKIP）**。**仍未提交任何远程作业；无 250/300 Ry 真实力、无优化器筛选、无收敛 UPA 几何、无 UPA WFN 验证、无 C16/C17 QM 能量、无 T1 签字、无 E_int/BSSE、无湿实验。** 状态 `READY_FOR_USER_HPC`，总体 `CONDITIONAL_GO`。发布提交 `782d4b7`。
 
-## 从这里开始阅读（2026-10-27整理，2026-12-08更新）
+**Phase 27（2026-12-12）：** 以 `782d4b7`（= `origin/main`）为唯一基线，目标是部署到真实目标 HPC 并取得首批独立 QC 的 QM 证据。P0 环境审计结论：本执行环境**没有**任何可用的 Slurm/PBS 客户端、没有 `PHASE26_*` 环境变量、没有 allocation/partition、唯一 SSH 别名不可解析、没有 CP2K 可执行文件、本机可用内存 7.2 GB 低于 46 原子 300 Ry 约 11.9 GB 需求，且无远程计算授权。因此按任务书执行**路径 B**：完成 Phase 26 bundle 独立验证（`ok=true`，19 文件，判据 SHA `cff6a3b0…b64ac`）、无提交 dry-run、门控不可绕过演练（无证据/伪造 PASS/伪造指纹/未列文件/篡改输入全部拒绝）、125 项 Phase 26 回归测试与 Phase 14–26 历史清单只读校验，**未提交任何作业、未冻结 fingerprint、未产生 250/300 Ry 结果**。阶段状态 `BLOCKED_EXTERNAL_PREREQUISITE`；总体门控不变（A=`BLOCKED`、B/C/D=`PARTIAL`、E1=`PASS`、E2=`NOT_VERIFIED`、F=`BLOCKED`、G/H=`NO_GO`，`CONDITIONAL_GO`）。Phase 28 仍未获得 `PHASE28_UPA_OPTIMIZER_SCREEN_READY` 准入。
+
+## 从这里开始阅读（2026-10-27整理，2026-12-12更新）
 
 **第一次查阅请先打开 [研究资料导航](00_项目管理/研究资料导航_2026-10-27.md)**，按“研究决策／实验执行／程序复现”进入各主题。后续执行任务统一遵守 [AGENTS.md](AGENTS.md)。
 
 - [跨电脑复制与环境重建](00_项目管理/跨电脑复制与环境重建说明.md)（2026-12-06）：复制到另一台 Windows 电脑的方法、目标机要求、自检与故障排查；维护代码已改为相对项目根解析，不再依赖当前盘符。
+
+- **[Phase 27 执行报告](99_执行报告/Phase27_执行报告.md)**（2026-12-12）：以 `782d4b7` 为唯一基线，执行目标 HPC 与环境授权审计；完成 bundle 独立验证、无提交 dry-run、门控不可绕过演练与 Phase 14–26 历史清单只读校验。[基线与 Phase 26 交付审计](00_项目管理/Phase27_基线与Phase26交付审计.md)、[目标 HPC 部署与真实 DFT 验证](00_项目管理/Phase27_目标HPC部署与真实DFT验证报告.md)、[HPC 用户输入清单](00_项目管理/Phase27_HPC用户输入清单.md)。**无目标 HPC、未提交作业、无 250/300 Ry 结果；状态 `BLOCKED_EXTERNAL_PREREQUISITE`。**
 
 - **[Phase 26 执行报告](99_执行报告/Phase26_执行报告.md)**（2026-12-11）：Phase 25 → Phase 26 的 15 项缺陷审计、HPC bundle 端到端修复、动态作业注册、screen/WFN/几何统一证据契约；[基线审计](00_项目管理/Phase26_基线与Phase25缺陷审计.md)、[集成报告](00_项目管理/Phase26_HPC端到端集成报告.md)、[门控矩阵](00_项目管理/Phase26_计算推进与门控矩阵.md)、[bundle](00_项目管理/Phase26_HPC_submission_bundle/README.md)。**无 HPC、未提交作业、无 QM 结果；状态 `READY_FOR_USER_HPC`。**
 
