@@ -1,0 +1,191 @@
+{
+  "kind": "phase28_bundle_verification",
+  "phase": 28,
+  "bundle_schema": "phase28-bundle-v1",
+  "bundle": "D:\\BaiduSyncdisk\\MOF_IBD\\00_\u9879\u76ee\u7ba1\u7406\\Phase28_HPC_submission_bundle",
+  "ok": true,
+  "problems": [],
+  "n_files": 20,
+  "static_files": [
+    "README.md",
+    "force_criteria_pointer.json",
+    "groups.csv",
+    "inputs/force_convergence/upa_neutral_c1_force300.inp",
+    "inputs/force_reference/upa_neutral_c1_force250.inp",
+    "inputs/smoke_test/smoke_water_dimer_energy_force.inp",
+    "job_manifest.csv",
+    "scripts/phase26_final_frame.py",
+    "scripts/phase26_job_manifest.py",
+    "scripts/phase26_project_artifacts.py",
+    "scripts/phase26_resources.py",
+    "scripts/phase28_build_preflight.py",
+    "scripts/phase28_evidence.py",
+    "scripts/phase28_scheduler.py",
+    "scripts/phase28_verify_bundle.py",
+    "scripts/preflight_phase28.sh",
+    "scripts/run_phase28_one.sh",
+    "scripts/setup_env.sh",
+    "scripts/submit_one_pbs.pbs",
+    "scripts/submit_phase28.py"
+  ],
+  "runtime_artifacts_tolerated": [],
+  "strict_publication_state": true,
+  "manifest_sha256": "c2a3385cd4ef3b1aff3337e1491394198fe73de96f77d0091a6c923844606ab6",
+  "n_jobs": 3,
+  "jobs": [
+    "smoke_water_dimer",
+    "force250_reference",
+    "force300"
+  ],
+  "groups": [
+    "force_convergence",
+    "force_reference",
+    "smoke_test"
+  ],
+  "declared_groups": [
+    "force_convergence",
+    "force_reference",
+    "improper_C16",
+    "optimizer_continuation",
+    "optimizer_screen",
+    "smoke_test"
+  ],
+  "imports": {
+    "submit_phase28.py": [
+      "__future__",
+      "argparse",
+      "csv",
+      "datetime",
+      "json",
+      "os",
+      "pathlib",
+      "phase28_evidence",
+      "phase28_scheduler",
+      "phase28_verify_bundle",
+      "shlex",
+      "subprocess",
+      "sys",
+      "time"
+    ],
+    "phase28_build_preflight.py": [
+      "__future__",
+      "argparse",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "re",
+      "shutil",
+      "socket",
+      "subprocess",
+      "sys"
+    ],
+    "phase28_verify_bundle.py": [
+      "__future__",
+      "argparse",
+      "ast",
+      "csv",
+      "hashlib",
+      "json",
+      "pathlib",
+      "phase26_job_manifest",
+      "phase26_project_artifacts",
+      "phase26_resources",
+      "phase28_evidence",
+      "phase28_scheduler",
+      "re",
+      "sys"
+    ],
+    "phase28_scheduler.py": [
+      "__future__",
+      "hashlib",
+      "pathlib",
+      "re",
+      "shlex"
+    ],
+    "phase26_project_artifacts.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re",
+      "sys"
+    ],
+    "phase26_resources.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re",
+      "sys"
+    ],
+    "phase26_job_manifest.py": [
+      "__future__",
+      "argparse",
+      "csv",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "sys"
+    ],
+    "phase26_final_frame.py": [
+      "__future__",
+      "argparse",
+      "hashlib",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "sys"
+    ],
+    "phase28_evidence.py": [
+      "__future__",
+      "hashlib",
+      "json",
+      "pathlib"
+    ]
+  },
+  "scripts": {
+    "smoke_water_dimer:slurm": {
+      "sha256": "5dd036932b2c96872740f3c3e0dd3b6314f775668dc232a831252f0edcc8c0c6",
+      "bytes": 1281
+    },
+    "smoke_water_dimer:pbs": {
+      "sha256": "d91ede19a9e07ddd2c00b40a993d081a5e603a93cd56d78a75a8285fc996491f",
+      "bytes": 1297
+    },
+    "force250_reference:slurm": {
+      "sha256": "ecf50418f95e89086e1f6e24c7816039f33a133f37fa8b23d681162f9246ce2c",
+      "bytes": 1291
+    },
+    "force250_reference:pbs": {
+      "sha256": "3031b1a6468a0a2d34f5959236ca042316cd664155bc19889a69bdf9dda69570",
+      "bytes": 1306
+    },
+    "force300:slurm": {
+      "sha256": "df25c85b7c521359561fc3b4de69c23a0b96f8a2c97a0eb5a4ec6f95ccf0af5a",
+      "bytes": 1235
+    },
+    "force300:pbs": {
+      "sha256": "4f5328480133cf2b5fb3f91d1c094c7feb2a919db9ede13c3b86b670016a0786",
+      "bytes": 1260
+    }
+  },
+  "criteria": {
+    "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+    "matches_phase22": true
+  },
+  "generated_script_sha256": {
+    "smoke_water_dimer:slurm": "5dd036932b2c96872740f3c3e0dd3b6314f775668dc232a831252f0edcc8c0c6",
+    "smoke_water_dimer:pbs": "d91ede19a9e07ddd2c00b40a993d081a5e603a93cd56d78a75a8285fc996491f",
+    "force250_reference:slurm": "ecf50418f95e89086e1f6e24c7816039f33a133f37fa8b23d681162f9246ce2c",
+    "force250_reference:pbs": "3031b1a6468a0a2d34f5959236ca042316cd664155bc19889a69bdf9dda69570",
+    "force300:slurm": "df25c85b7c521359561fc3b4de69c23a0b96f8a2c97a0eb5a4ec6f95ccf0af5a",
+    "force300:pbs": "4f5328480133cf2b5fb3f91d1c094c7feb2a919db9ede13c3b86b670016a0786"
+  }
+}

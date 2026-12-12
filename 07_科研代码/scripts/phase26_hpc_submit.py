@@ -31,6 +31,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import phase26_scheduler as sched
+import phase28_evidence as evidence_json
 
 PHASE = 26
 _SELF_SCRIPTS = Path(__file__).resolve().parent
@@ -338,7 +339,10 @@ def check_fingerprint(bundle: Path, selected: list) -> dict:
     path = Path(bundle) / "target_build_fingerprint.json"
     if not path.exists():
         raise SubmitError(f"target build fingerprint missing: {path}")
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="fingerprint")
+    except evidence_json.EvidenceError as exc:
+        raise SubmitError(str(exc))
     if data.get("status") != "FROZEN":
         raise SubmitError(f"fingerprint status {data.get('status')!r} is not FROZEN")
     if not any(r.get("job_group") == "smoke_test" for r in selected):

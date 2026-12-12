@@ -28,6 +28,7 @@ import phase23_force_compare as base
 import phase26_job_manifest as manifest
 import phase26_project_artifacts as artifacts
 import phase26_scheduler as sched
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -203,9 +204,10 @@ def main(argv=None) -> int:
     group.add_argument("--spec-json", help="inline JSON job specification")
     args = ap.parse_args(argv)
     try:
-        text = (Path(args.spec).read_text(encoding="utf-8") if args.spec
-                else args.spec_json)
-        spec = json.loads(text)
+        spec = (evidence_json.load(Path(args.spec), label="job_spec")
+                if args.spec
+                else evidence_json.loads_text(args.spec_json,
+                                              label="job_spec"))
         info = register_input(Path(args.bundle), spec)
     except (RegisterError, ValueError, OSError, json.JSONDecodeError) as exc:
         print(json.dumps({"ok": False, "error": str(exc)}, ensure_ascii=True))

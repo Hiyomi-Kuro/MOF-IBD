@@ -33,6 +33,7 @@ import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_screen_qc as screen_qc
 import phase26_wfn_restart_qc as wfn_qc
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -88,7 +89,10 @@ def _write_allowlist(path: Path, entry: dict) -> None:
     data = {"kind": "phase26_wfn_input_allowlist", "phase": PHASE,
             "generated_utc": utc_now(), "entries": []}
     if path.exists():
-        data = json.loads(path.read_text(encoding="utf-8"))
+        try:
+            data = evidence_json.load(path, label="wfn_input_allowlist")
+        except evidence_json.EvidenceError as exc:
+            raise BuildError(str(exc))
     for existing in data.get("entries") or []:
         if existing.get("project") == entry["project"]:
             if existing.get("wfn_sha256") != entry["wfn_sha256"]:

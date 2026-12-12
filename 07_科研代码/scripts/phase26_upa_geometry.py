@@ -26,6 +26,7 @@ import phase26_final_frame as frame
 import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -235,7 +236,10 @@ def validate(path: Path, *, fingerprint_path: Path,
     path = Path(path)
     if not path.exists():
         return {"ok": False, "converged": False, "reasons": ["EVIDENCE_MISSING"]}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="geometry_evidence")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "converged": False, "reasons": [str(exc)]}
     reasons = []
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")

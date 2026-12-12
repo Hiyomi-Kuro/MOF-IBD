@@ -29,6 +29,7 @@ import phase23_force_compare as base
 import phase26_job_manifest as manifest
 import phase26_project_artifacts as artifacts
 import phase26_verify_bundle as verify
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -387,10 +388,9 @@ def build(dest: Path = DEST) -> dict:
                 raise SystemExit(f"refusing to rebuild: {dest / forbidden} exists")
         fingerprint = dest / "target_build_fingerprint.json"
         if fingerprint.exists():
-            import json as _json
             try:
-                status = _json.loads(fingerprint.read_text(
-                    encoding="utf-8")).get("status")
+                status = evidence_json.load(
+                    fingerprint, label="fingerprint").get("status")
             except (ValueError, OSError):
                 status = None
             if status != "PENDING_TARGET_BUILD":

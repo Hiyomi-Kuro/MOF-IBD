@@ -21,6 +21,7 @@ from pathlib import Path
 import phase23_force_compare as base
 import phase26_fingerprint as fp
 import phase26_force_run_qc as run_qc
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -127,8 +128,12 @@ def compare(reference_qc: Path, candidate_qc: Path, *, fingerprint_path: Path,
         "candidate_cutoff_Ry": None, "comparison": None, "evaluation": None,
         "environment": None, "fingerprint": None,
     }
-    criteria = json.loads(criteria_path.read_text(encoding="utf-8")) \
-        if criteria_path.exists() else {}
+    criteria = {}
+    if criteria_path.exists():
+        try:
+            criteria = evidence_json.load(criteria_path, label="force_criteria")
+        except evidence_json.EvidenceError as exc:
+            return {**result, "status": "INVALID", "reason": str(exc)}
     audit = base.criteria_audit(criteria_path)
     if audit["problems"]:
         return {**result, "status": "INVALID",
@@ -253,7 +258,10 @@ def validate_qc(path: Path, *, fingerprint_path: Path,
     reasons = []
     if not path.exists():
         return {"ok": False, "reasons": ["COMPARISON_FILE_MISSING"]}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="force_comparison")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)]}
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")
     if data.get("schema_version") != SCHEMA:

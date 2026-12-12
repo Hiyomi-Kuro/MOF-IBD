@@ -1,0 +1,8 @@
+{
+  "kind": "phase28_force_criteria_pointer",
+  "phase": 28,
+  "relative_path": "00_\u9879\u76ee\u7ba1\u7406/Phase22_force_criteria.json",
+  "sha256": "cff6a3b0a1de4350fda7e7dbef8ff2d93d83abea19e45b6bbcde2b35971b64ac",
+  "read_only": true,
+  "note": "Frozen in Phase 22; never edited. Thresholds: RMS relative <=5%, max component <=1e-4 Ha/bohr, correlation >=0.999."
+}

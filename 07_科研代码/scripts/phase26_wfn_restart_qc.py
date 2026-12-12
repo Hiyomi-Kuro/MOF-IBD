@@ -37,6 +37,7 @@ import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
 import phase26_screen_qc as screen_qc
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -67,8 +68,7 @@ def _rooted(value) -> Path:
 
 
 def _read_json(path: Path) -> dict:
-    return json.loads(Path(path).read_text(encoding="utf-8"))
-
+    return evidence_json.load(path, label="wfn_evidence")
 
 def reference_elements() -> list:
     _, atoms = p24geo.topo.read_xyz(p24geo.REFERENCE_UPA)
@@ -353,7 +353,10 @@ def validate(path: Path, *, fingerprint_path: Path) -> dict:
     path = Path(path)
     if not path.exists():
         return {"ok": False, "reasons": ["WFN_QC_MISSING"], "payload": {}}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="wfn_restart_qc")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)], "payload": {}}
     reasons = []
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")

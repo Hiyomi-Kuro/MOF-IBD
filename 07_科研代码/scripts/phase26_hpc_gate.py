@@ -23,6 +23,7 @@ import phase24_upa_geometry as p24geo
 import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -51,7 +52,11 @@ def _load_preflight(path: Path) -> dict:
     if not path.exists():
         return {"ok": False, "problems": ["PREFLIGHT_MISSING"], "data": {},
                 "sha256": "", "path": rel(path)}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="preflight")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "problems": [str(exc)], "data": {},
+                "sha256": "", "path": rel(path)}
     problems = []
     if data.get("kind") != "phase26_preflight":
         problems.append(f"PREFLIGHT_KIND={data.get('kind')!r}")
@@ -185,7 +190,10 @@ def validate(path: Path) -> dict:
     path = Path(path)
     if not path.exists():
         return {"ok": False, "reasons": ["SMOKE_QC_MISSING"]}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="smoke_qc")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)]}
     reasons = []
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")

@@ -1,0 +1,172 @@
+{
+  "kind": "phase28_code_defect_audit",
+  "phase": 28,
+  "baseline": "4148272ea2cfb1c6da30024dc271896d9dd94c74",
+  "generated_utc": "2026-12-12",
+  "summary": {
+    "total": 5,
+    "p0": 2,
+    "p1": 3,
+    "open": 0,
+    "scientific_blockers": [
+      "NO_TARGET_HPC",
+      "NO_ALLOCATION",
+      "NO_REMOTE_AUTHORISATION",
+      "NO_CP2K_BINARY",
+      "INSUFFICIENT_LOCAL_MEMORY_FOR_46_ATOM_300_RY"
+    ]
+  },
+  "defects": [
+    {
+      "id": "F28-01",
+      "severity": "P0",
+      "title": "dry-run wrote jobs/, runs/ and .script.sha256 into the published bundle",
+      "origin": "Phase 27 finding F27-01",
+      "original_code": "07_科研代码/scripts/phase26_hpc_submit.py::prepare_plan (also the Phase 26 bundle copy)",
+      "trigger": "any dry-run invocation without --submit",
+      "impact": "a published bundle could carry unregistered scheduler scripts and run directories; a reader could mistake a rehearsal script for an authoritative submission",
+      "fix": {
+        "files": [
+          "07_科研代码/scripts/phase28_hpc_submit.py",
+          "00_项目管理/Phase28_HPC_submission_bundle/scripts/submit_phase28.py"
+        ],
+        "behaviour": [
+          "dry-run renders scripts in memory only",
+          "--emit-plan DIR writes rendered scripts, and DIR must be outside the bundle",
+          "jobs/ and runs/ are created only with --submit",
+          "submit refuses a bundle that already contains runs/, jobs/ or qc/",
+          "on-disk script SHA is re-hashed after writing and must equal the planned SHA"
+        ]
+      },
+      "tests": [
+        "07_科研代码/tests/test_phase28_dry_run.py::test_dry_run_leaves_the_bundle_byte_identical",
+        "07_科研代码/tests/test_phase28_dry_run.py::test_dry_run_never_reaches_the_scheduler",
+        "07_科研代码/tests/test_phase28_dry_run.py::test_dry_run_does_not_touch_manifest_sums_or_fingerprint",
+        "07_科研代码/tests/test_phase28_dry_run.py::test_emit_plan_writes_only_outside_the_bundle"
+      ],
+      "historical_evidence_affected": false,
+      "real_scientific_data": false,
+      "status": "FIXED"
+    },
+    {
+      "id": "F28-02",
+      "severity": "P0",
+      "title": "evidence JSON with a UTF-8 BOM raised an uncaught JSONDecodeError",
+      "origin": "Phase 27 finding F27-02",
+      "original_code": "every phase26_* evidence reader using path.read_text(encoding=\"utf-8\") + json.loads",
+      "trigger": "a JSON file written by a Windows editor with a UTF-8 BOM",
+      "impact": "no gate bypass (the file still failed), but the failure was a traceback instead of an auditable reason",
+      "fix": {
+        "new_module": "07_科研代码/scripts/phase28_evidence.py",
+        "behaviour": [
+          "decode with utf-8-sig (plain UTF-8 and BOM both accepted)",
+          "SHA-256 always over the original bytes; a BOM changes the hash",
+          "empty, truncated, non-object, non-UTF-8 documents raise EvidenceError with a stable reason",
+          "EvidenceError subclasses ValueError so existing handlers fail closed",
+          "EvidenceError is converted to each module's own rejection result; no traceback"
+        ],
+        "patched_modules": [
+          "07_科研代码/scripts/phase26_build_c16_inputs.py",
+          "07_科研代码/scripts/phase26_build_upa_inputs.py",
+          "07_科研代码/scripts/phase26_fingerprint.py",
+          "07_科研代码/scripts/phase26_force_compare.py",
+          "07_科研代码/scripts/phase26_force_run_qc.py",
+          "07_科研代码/scripts/phase26_hpc_bundle.py",
+          "07_科研代码/scripts/phase26_hpc_gate.py",
+          "07_科研代码/scripts/phase26_hpc_submit.py",
+          "07_科研代码/scripts/phase26_promote.py",
+          "07_科研代码/scripts/phase26_register_jobs.py",
+          "07_科研代码/scripts/phase26_screen_qc.py",
+          "07_科研代码/scripts/phase26_upa_geometry.py",
+          "07_科研代码/scripts/phase26_upa_screen_analyze.py",
+          "07_科研代码/scripts/phase26_verify_bundle.py",
+          "07_科研代码/scripts/phase26_wfn_restart_qc.py"
+        ],
+        "ledger": "00_项目管理/Phase28_修改文件SHA256.csv",
+        "note": "the frozen Phase 26 bundle copies were not modified; only active repo code changed"
+      },
+      "tests": [
+        "07_科研代码/tests/test_phase28_bom_json.py (14 tests)"
+      ],
+      "historical_evidence_affected": false,
+      "historical_manifest_rows_changed": 15,
+      "real_scientific_data": false,
+      "status": "FIXED"
+    },
+    {
+      "id": "F28-03",
+      "severity": "P1",
+      "title": "running the shipped verifier created scripts/__pycache__ inside the bundle and then failed the strict publication check",
+      "origin": "introduced while building Phase 28",
+      "trigger": "python3 scripts/phase28_verify_bundle.py --bundle . on a pristine bundle",
+      "impact": "a correct bundle could fail its own verification, or a later publication could carry bytecode caches",
+      "fix": {
+        "files": [
+          "07_科研代码/scripts/phase28_verify_bundle.py",
+          "07_科研代码/scripts/phase28_hpc_submit.py",
+          "07_科研代码/scripts/phase28_build_preflight.py",
+          "07_科研代码/scripts/phase28_setup_env.sh"
+        ],
+        "behaviour": [
+          "sys.dont_write_bytecode = True before importing shipped modules",
+          "setup_env.sh exports PYTHONDONTWRITEBYTECODE=1",
+          "empty runtime directories are also rejected, not only files"
+        ]
+      },
+      "tests": [
+        "test_phase28_bundle.py::test_bundled_verifier_runs_without_the_repo",
+        "test_phase28_bundle.py::test_pycache_is_a_runtime_artifact"
+      ],
+      "historical_evidence_affected": false,
+      "real_scientific_data": false,
+      "status": "FIXED"
+    },
+    {
+      "id": "F28-04",
+      "severity": "P1",
+      "title": "optimizer-screen analyser did not require a verified scheduler accounting record",
+      "origin": "Phase 26 screen analyser",
+      "original_code": "07_科研代码/scripts/phase26_upa_screen_analyze.py::analyze_candidate",
+      "trigger": "a resources file whose scheduler_accounting_path and scheduler_accounting_sha256 were NONE",
+      "impact": "a candidate without scheduler accounting could still be VALID; the force-run QC already required it, so the two evidence paths disagreed",
+      "fix": {
+        "files": ["07_科研代码/scripts/phase26_upa_screen_analyze.py"],
+        "behaviour": "append SCHEDULER_ACCOUNTING_NOT_VERIFIED when accounting.verified is false"
+      },
+      "tests": [
+        "test_phase28_screen_contract.py::test_candidate_without_scheduler_accounting_is_invalid"
+      ],
+      "historical_evidence_affected": false,
+      "note": "strengthening only; no historical result changes",
+      "real_scientific_data": false,
+      "status": "FIXED"
+    },
+    {
+      "id": "F28-05",
+      "severity": "P1",
+      "title": "two verifier/manifest inconsistencies in the new bundle",
+      "origin": "introduced while building Phase 28",
+      "trigger": "verifier run during bundle construction",
+      "impact": "required a job-manifest module that was shipped under its inherited name; required the PENDING fingerprint template to be in SHA256SUMS.csv although freezing must change it",
+      "fix": {
+        "files": [
+          "07_科研代码/scripts/phase28_verify_bundle.py",
+          "07_科研代码/scripts/phase28_hpc_bundle.py",
+          "00_项目管理/Phase28_HPC_submission_bundle/README.md"
+        ],
+        "behaviour": [
+          "the inherited module is shipped and required as scripts/phase26_job_manifest.py",
+          "target_build_fingerprint.json is a declared runtime name, never in SHA256SUMS.csv",
+          "the README states both contracts"
+        ]
+      },
+      "tests": [
+        "test_phase28_bundle.py::test_real_bundle_verifies",
+        "test_phase28_dft_inputs.py::test_no_real_run_evidence_is_registered"
+      ],
+      "historical_evidence_affected": false,
+      "real_scientific_data": false,
+      "status": "FIXED"
+    }
+  ]
+}

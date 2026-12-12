@@ -37,6 +37,7 @@ import phase26_job_manifest as manifest
 import phase26_screen_qc as screen_qc
 import phase26_upa_geometry as geometry
 import phase26_wfn_restart_qc as wfn_qc
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -98,7 +99,8 @@ def _validate_evidence(kind: str, path: Path, *, row: dict,
                        rows: list) -> dict:
     if kind == "smoke_qc":
         verdict = gate.validate(path)
-        payload = verdict.get("payload") or json.loads(path.read_text(encoding="utf-8"))
+        payload = verdict.get("payload") or evidence_json.load(
+            path, label="smoke_qc")
         job = payload.get("job_id", "")
         expected = {r["job_id"] for r in prereq_rows}
         if not expected or job not in expected:
@@ -131,7 +133,7 @@ def _validate_evidence(kind: str, path: Path, *, row: dict,
             path, fingerprint_path=Path(fingerprint_path),
             expected_cutoff=cutoff, manifest_input_sha=prereq["input_sha256"],
             manifest_reference_sha=reference["input_sha256"])
-        data = json.loads(path.read_text(encoding="utf-8"))
+        data = evidence_json.load(path, label="cutoff_force_qc")
         recorded_ref = (data.get("force_reference") or {}).get("input", {}).get("path")
         if recorded_ref and Path(recorded_ref).as_posix() != \
                 Path(reference["input"]).as_posix():
@@ -175,7 +177,7 @@ def _validate_evidence(kind: str, path: Path, *, row: dict,
         cutoff = float(prereq.get("cutoff_Ry") or 0) or None
         verdict = geometry.validate(path, fingerprint_path=Path(fingerprint_path),
                                     expected_cutoff=cutoff)
-        payload = json.loads(path.read_text(encoding="utf-8"))
+        payload = evidence_json.load(path, label="geometry_evidence")
         if payload.get("job_id") != prereq["job_id"]:
             raise PromotionError("geometry evidence belongs to another job")
         return {"ok": verdict["ok"], "reasons": verdict["reasons"],
@@ -203,7 +205,7 @@ def promote(bundle: Path, *, job_id: str | None = None, group: str | None = None
         if target is None:
             raise PromotionError(f"unknown job {job_id!r}")
         targets = [target]
-    data = json.loads(evidence.read_text(encoding="utf-8"))
+    data = evidence_json.load(evidence, label="promotion_evidence")
     kind = _evidence_kind(data)
     if expected_kind and kind != expected_kind:
         raise PromotionError(f"evidence kind {kind!r} != expected {expected_kind!r}")

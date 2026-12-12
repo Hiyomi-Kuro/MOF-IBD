@@ -28,6 +28,7 @@ import phase24_upa_geometry as p24geo
 import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -192,7 +193,10 @@ def validate(path: Path, *, fingerprint_path: Path,
     path = Path(path)
     if not path.exists():
         return {"ok": False, "reasons": ["FORCE_RUN_QC_MISSING"], "payload": {}}
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence_json.load(path, label="force_run_qc")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)], "payload": {}}
     reasons = []
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")

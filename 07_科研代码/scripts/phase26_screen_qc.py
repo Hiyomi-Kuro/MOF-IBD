@@ -30,6 +30,7 @@ from pathlib import Path
 
 import phase26_fingerprint as fp
 import phase26_upa_screen_analyze as analyzer
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -124,10 +125,9 @@ def validate(path: Path, *, fingerprint_path: Path) -> dict:
     if not path.exists():
         return {"ok": False, "reasons": ["SCREEN_QC_MISSING"], "payload": {}}
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        return {"ok": False, "reasons": [f"SCREEN_QC_JSON_INVALID:{exc}"],
-                "payload": {}}
+        data = evidence_json.load(path, label="screen_qc")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)], "payload": {}}
     if data.get("kind") != KIND:
         reasons.append(f"WRONG_EVIDENCE_KIND:{data.get('kind')}")
     if data.get("schema_version") != SCHEMA:

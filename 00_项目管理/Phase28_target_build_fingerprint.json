@@ -1,0 +1,7 @@
+{
+  "kind": "phase28_fingerprint_pointer",
+  "phase": 28,
+  "authoritative_path": "00_\u9879\u76ee\u7ba1\u7406/Phase28_HPC_submission_bundle/target_build_fingerprint.json",
+  "status": "PENDING_TARGET_BUILD",
+  "note": "The authoritative fingerprint lives inside the bundle. This pointer exists so the deliverable list has a stable path; it is never used for validation."
+}

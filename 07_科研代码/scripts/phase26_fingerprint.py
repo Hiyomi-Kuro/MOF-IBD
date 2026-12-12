@@ -29,6 +29,7 @@ from pathlib import Path
 import phase23_force_compare as base
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
+import phase28_evidence as evidence
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -171,7 +172,10 @@ def freeze_from_smoke(smoke_qc_path: Path, preflight_path: Path,
     smoke_qc_path = Path(smoke_qc_path)
     if not smoke_qc_path.exists():
         raise FingerprintError(f"smoke QC missing: {smoke_qc_path}")
-    smoke = json.loads(smoke_qc_path.read_text(encoding="utf-8"))
+    try:
+        smoke = evidence.load(smoke_qc_path, label="smoke_qc")
+    except evidence.EvidenceError as exc:
+        raise FingerprintError(str(exc))
     if smoke.get("kind") != "phase26_smoke_qc":
         raise FingerprintError(f"wrong smoke QC kind: {smoke.get('kind')!r}")
     if smoke.get("status") != "PASS":
@@ -202,7 +206,10 @@ def freeze_from_smoke(smoke_qc_path: Path, preflight_path: Path,
     if int(exit_code.read_text(encoding="utf-8").strip()) != 0:
         raise FingerprintError("smoke exit code is not zero")
 
-    preflight = json.loads(Path(preflight_path).read_text(encoding="utf-8"))
+    try:
+        preflight = evidence.load(preflight_path, label="preflight")
+    except evidence.EvidenceError as exc:
+        raise FingerprintError(str(exc))
     if preflight.get("kind") != "phase26_preflight":
         raise FingerprintError("wrong preflight kind")
     if preflight.get("status") != "PASS" or not preflight.get("job_bound"):
@@ -262,7 +269,10 @@ def load(path: Path, *, require_frozen: bool = True) -> dict:
     path = Path(path)
     if not path.exists():
         raise FingerprintError(f"target build fingerprint missing: {path}")
-    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        data = evidence.load(path, label="fingerprint")
+    except evidence.EvidenceError as exc:
+        raise FingerprintError(str(exc))
     if data.get("kind") != KIND:
         raise FingerprintError(f"wrong fingerprint kind: {data.get('kind')!r}")
     if data.get("schema_version") != SCHEMA:

@@ -38,6 +38,7 @@ import phase26_fingerprint as fp
 import phase26_project_artifacts as artifacts
 import phase26_resources as res
 import phase26_final_frame as frame
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -148,6 +149,8 @@ def analyze_candidate(row: dict, *, target_fingerprint: dict | None = None,
             reasons.append("RESOURCE_INPUT_SHA_MISMATCH")
         if fields.get("output_sha256") and fields["output_sha256"] != base["output_sha256"]:
             reasons.append("RESOURCE_OUTPUT_SHA_MISMATCH")
+        if not (resources.get("accounting") or {}).get("verified"):
+            reasons.append("SCHEDULER_ACCOUNTING_NOT_VERIFIED")
         preflight = fields.get("preflight_path", "")
         if not preflight or preflight == "NONE" or not Path(preflight).exists():
             reasons.append("PREFLIGHT_MISSING")
@@ -394,9 +397,9 @@ def validate_analysis(path: Path, *, fingerprint_path: Path | None = None) -> di
                 "selected": None, "selected_job_id": None,
                 "selected_candidate": None, "candidates": []}
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        return {"ok": False, "reasons": [f"ANALYSIS_JSON_INVALID:{exc}"],
+        data = evidence_json.load(path, label="screen_analysis")
+    except evidence_json.EvidenceError as exc:
+        return {"ok": False, "reasons": [str(exc)],
                 "selected": None, "selected_job_id": None,
                 "selected_candidate": None, "candidates": []}
     if data.get("kind") != KIND_ANALYSIS:

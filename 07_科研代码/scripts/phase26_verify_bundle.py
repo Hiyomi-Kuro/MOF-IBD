@@ -38,6 +38,7 @@ import phase26_job_manifest as manifest
 import phase26_project_artifacts as artifacts
 import phase26_resources as resources
 import phase26_scheduler as sched
+import phase28_evidence as evidence_json
 
 PHASE = 26
 DATA_FILES = ("BASIS_MOLOPT", "BASIS_MOLOPT_UCL", "GTH_POTENTIALS", "dftd3.dat")
@@ -367,10 +368,14 @@ def verify(bundle: Path) -> dict:
     pointer = bundle / "force_criteria_pointer.json"
     criteria = {}
     if pointer.exists():
-        data = json.loads(pointer.read_text(encoding="utf-8"))
+        try:
+            data = evidence_json.load(pointer, label="force_criteria_pointer")
+        except evidence_json.EvidenceError as exc:
+            problems.append(f"FORCE_CRITERIA_POINTER_INVALID:{exc}")
+            data = {}
         criteria = {"sha256": data.get("sha256"),
                     "matches_phase22": data.get("sha256") == CRITERIA_SHA}
-        if not criteria["matches_phase22"]:
+        if data and not criteria["matches_phase22"]:
             problems.append("FORCE_CRITERIA_POINTER_NOT_PHASE22_FROZEN")
     else:
         problems.append("FORCE_CRITERIA_POINTER_MISSING")

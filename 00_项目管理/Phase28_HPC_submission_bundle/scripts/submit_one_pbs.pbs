@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#PBS -j oe
+set -uo pipefail
+cd "$PHASE28_RUN_DIR"
+exec bash "$PHASE28_RUNNER" "$PHASE28_JOB_ID" "$PHASE28_INPUT" \
+  "$PHASE28_INPUT_SHA" "$PHASE28_OMP_THREADS"

@@ -34,6 +34,7 @@ import phase24_upa_geometry as p24geo
 import phase26_final_frame as frame
 import phase26_force_compare as force_compare
 import phase26_upa_geometry as geometry
+import phase28_evidence as evidence_json
 
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = 26
@@ -67,7 +68,7 @@ def verify_gates(*, evidence_path: Path, geometry_path: Path, cutoff: float,
         raise BuildError("geometry evidence rejected: " + "; ".join(verdict["reasons"]))
     if not verdict.get("converged"):
         raise BuildError("geometry is not converged; C16 inputs stay blocked")
-    evidence = json.loads(Path(evidence_path).read_text(encoding="utf-8"))
+    evidence = evidence_json.load(evidence_path, label="geometry_evidence")
     recorded = evidence.get("final_xyz") or {}
     geometry_path = Path(geometry_path)
     if geometry_path.resolve() != (ROOT / recorded.get("path", "")).resolve():
