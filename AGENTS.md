@@ -1,6 +1,6 @@
 ﻿# AGENTS.md｜MOF_IBD 工作区规范
 
-> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-14（Phase 35 项目范围调整）。
+> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-14（Phase 37 机制驱动筛选）。
 
 ## 0. 永久约束
 0. **项目范围（Phase 35 起，长期有效）**：用户明确声明：不会向 MOF-IBD 项目提供湿实验数据。所有后续研究阶段不得将用户提供湿实验数据作为前置条件，不得反复要求用户补充湿实验数据。项目当前以公开文献、公开结构数据、计算建模、理论分析和可复现的软件研究为主要研究路线。湿实验结果缺失不构成当前非湿实验研究的停止条件。任何计算预测不得冒充真实实验结果。项目定位 `NON_WETLAB_COMPUTATIONAL_AND_EVIDENCE_BASED_RESEARCH`；A1–A8 湿实验门控保留历史状态但不再阻断计算研究；Stage 1 继续 `STAGE1_NOT_RELEASED`，且“未放行”不等于项目停止。详见 `00_项目管理/Phase35_项目范围调整与研究路线.md` 与 `Phase35_湿实验门控与计算研究范围映射.md`。
@@ -78,9 +78,25 @@
 - **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **996 项测试（994 通过、2 跳过；Phase 35 未改核心库，仍为 996；Phase 34 新增 3 项回收校正来源失败关闭测试；Phase 33 的 993 项 = 991 通过 + 2 跳过，含 15 项精确非中心 t 功效/认证测试；Phase 32 的 978 项 = 976 通过 + 2 跳过，含 22 项随机区组/样本量模型测试；Phase 31 的 956 项 = 954 通过 + 2 跳过，含 41 项数据契约/统计单位/回收校正/样本量测试；Phase 28 的 915 项 = 913 通过 + 2 跳过；Phase 29/30 未新增测试）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 36，2026-12-14）
+## 7. 当前阶段状态（Phase 37，2026-12-14）
 
-### Phase 36（当前阶段）
+### Phase 37（当前阶段）
+
+- **Phase 37 主报告**：`99_执行报告/Phase37_执行报告.md`；研究问题与路线见 `00_项目管理/Phase37_研究问题与执行路线.md`；三条主线见 `04_MOF_MCOF/Phase37_HUR-H2S化学机制与容量边界.md`、`04_MOF_MCOF/Phase37_CD-MOF相态配方匹配与GI稳定性.md`、`04_MOF_MCOF/Phase37_CUR-Zn框架身份与框架化增益审计.md`；筛选见 `09_候选材料筛选/Phase37_机制驱动MOF候选筛选主报告.md`、`Phase37_机制材料匹配矩阵.csv`、`Phase37_机制因果证据与反证矩阵.csv`、`Phase37_Phase36评分复核.csv`。
+- **唯一基线**：HEAD=`origin/main`=远程 `main`=`0fee90419ea4088a94b56c0f73cc4aa7fc6a2c56`（Phase 36 发布提交）。Phase 36 新增 10/10、修改 4/4 SHA 一致。工作区除受保护 Zeo++ 源码树外无未知改动。
+- **路线**：`IBD_MECHANISM_DRIVEN_MOF_MATCHING_AND_DEEP_CANDIDATE_SCREENING`；未启动湿实验、未提交远程 HPC 作业、未修改 CIF、未做孔道/DFT/MD。
+- **HUR/H₂S（C03）**：Cu 不在 UiO-66 节点上；CR 为独立 Cu 纳米组分；XPS 932.45 eV 更接近 Cu(I)，价态待 XANES；按论文 3 mM Na₂S/160 µg/mL/31.92% 残余反算，1:1 Cu:S 需约 **81 wt% Cu**，故 31.92% 不能直接换算容量；Cu 负载/浸出未测；机制仍 M2（无供体救援/合成酶阻断）；容量与 Cu 风险是决定性问题。
+- **CD-MOF（C01/C02）**：C01 的 DCM 3 d 是已知 α→ε 触发；C01 的 6 个 XRD 峰仅 4 个在 ε/ε·tol ±0.2° 内匹配，5.8°/8.2° 无 CCDC 解释；三份 CCDC 均有部分占位/SQUEEZE，**不能用于定量孔计算**；C02 是碳酸酯交联 + 壳聚糖/HAS，交联后结晶性/孔容未证；两篇口服保护主要来自外层；C02 有 HA 竞争受体阻断（更正 Phase 36 的 "receptor blockade absent"）。
+- **CUR-Zn（C07）**：PXRD 与 CCDC 1039284（medi-MOF-1）同构，但孔容 6.709/8.091 cm³/g 与 BET 1635/1959 m²/g 内部矛盾（几何约束应约 8132/8517 m²/g；孔容为母相约 20–24 倍）；无元素分析/ICP；L1 是否在框架内未证；分类 **`ISOSTRUCTURAL_CRYSTALLINE_FRAMEWORK_POROSITY_UNVERIFIED`**；Zn 剂量估算接近/超过 UL；`CONDITIONAL_GO` + 身份/孔隙 HOLD。
+- **TNF-α 基准（C05/C04/C08）**：M3 是靶点因果，不是材料优越；载体归因、金属释放、放大/批次仍是短板；C08 的包覆层对照最好，但 Mn 未定量；C05/C04 的载体贡献未拆。
+- **ROS/RNS 储备**：C11 Ru、C12 V、C13 Pt/Mn、C10 Ce；无失活对照/•OH 选择性/金属归趋；C13/C10 `NO_GO_FOR_ORAL`（i.p./灌肠）；C11 `HOLD`、C12 `HOLD_UNVERIFIED`。
+- **Phase 36 评分复核**：12 项问题，含 NR 当 0、B3/B4/B5 重复计分、B6 常数、C07 TIER_A 与身份门控冲突、C02 flag 事实错误、途径/证据混淆、分母漂移、50/50 权重任意、纳米酶 T4 cargo 误用。**不输出统一 TOP1**；按赛道给出 `CONDITIONAL_GO`/`HOLD_UNVERIFIED`/`NO_GO_FOR_ORAL`。
+- **定位**：`MOF808=CONDITIONAL_CANDIDATE`（仅保留节点级 Cu 负载假设，不进短名单）；`CD_MOF=LITERATURE_SUPPORTED_CARRIER_CANDIDATE`（配方）/`HOLD_UNVERIFIED`（孔道）；`CUR_ZN_MOF=BIOACTIVE_FRAMEWORK_CANDIDATE`（身份/孔隙 HOLD）；`NANOZYME_MOF=MECHANISTIC_RESERVE`。
+- **测试**：**996 项（994 通过、2 跳过）**，与 Phase 36 基线一致；本阶段新增 1 个独立计算脚本，不改核心库。portability 与导航结果见执行报告。测试通过不等于科研结论通过。
+- **总门控**：A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`、G=`STAGE1_NOT_RELEASED`、H=`NOT_RUN`、I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `NON_WETLAB_RESEARCH_ONLY`；**实验数据 0 条**。
+- **禁止（Phase 37 追加）**：把 Cu 写成 UiO-66 金属节点；把 31.92% 直接换算为 mmol/g 容量；在无 Cu 负载/浸出时声称 HUR 安全或高容量；把 CCDC 1967053/54/55 当作 C01/C02 的真实结构或用于定量孔计算；把 C01 写成纯 α 相；把 C02 交联 CMOF 当作原始 CD-MOF；把 CUR-MOF 写成 `CONFIRMED_3D_POROUS_FRAMEWORK`；在无 NMR/元素分析时声称 L1 进入框架；把 TNF-α 的 M3 写成材料最优；输出统一 TOP1；用 16S/标志物恢复写成菌群/屏障因果。
+
+### Phase 36（历史阶段，保留）
 
 - **Phase 36 主报告**：`99_执行报告/Phase36_执行报告.md`；文献逐篇审计见 `01_科研文献/Phase36_IBD_MOF文献逐篇审计.md`；机制登记表见 `01_科研文献/Phase36_IBD_MOF机制证据登记表.csv`；机制图谱见 `09_候选材料筛选/Phase36_IBD核心病理机制图谱.md`；架构分类见 `09_候选材料筛选/Phase36_MOF材料架构分类.md`；证据矩阵见 `09_候选材料筛选/Phase36_MOF候选材料多维证据矩阵.csv`、`Phase36_候选材料权重敏感性.csv`；决策见 `09_候选材料筛选/Phase36_MOF候选材料GO_NO_GO决策.md`；路线见 `00_项目管理/Phase36_核心研究假设与下一阶段路线.md`；SHA 见 `00_项目管理/Phase36_新增文件SHA256.csv` 与 `Phase36_修改文件SHA256.csv`。
 - **唯一基线**：HEAD=`origin/main`=远程 `main`=`5befacc68fc50bed0e060a4f97206ea90c88a587`（Phase 35 发布提交）。工作区除受保护 Zeo++ 源码树外无未知改动。

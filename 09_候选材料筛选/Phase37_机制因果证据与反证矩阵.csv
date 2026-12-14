@@ -1,0 +1,26 @@
+﻿claim_id,candidate_id,candidate,mechanism_claim,claimed_level,support_evidence,evidence_type,causal_design_present,counterevidence_alternative,falsifiable_prediction,stop_condition,verdict,source
+H2S-01,C03,HUR,HUR 通过 Cu 组分清除 H2S/HS-,M2,Na2S 挑战 + H2S kit；CR/UiO-66/UR/HUR 四组分；荧光/CD 响应,生化定量 + 组分拆分,PARTIAL（组分拆分，无靶点阻断）,31.92% 需 81 wt% Cu（1:1）；无 Cu 负载；顶空/氧化/试剂偏倚,不同 Cu 负载的 HUR 应给出与 Cu 成比例的去除量；Cu 耗尽后停止,Cu 负载 <1 wt% 且日需 >6 g（1 mmol/day）,PARTIAL_CAUSAL,10.1002/adma.202210047
+H2S-02,C03,HUR,H2S 清除导致屏障保护,M2,Caco-2 TJ 蛋白；FD-4 Papp；体内 FD-4；粪便 H2S,体外功能 + 体内表型,NO（无供体救援/合成酶阻断）,Cu 抗菌/氧化还原；HPMCAS 滞留；细胞因子直接作用,外源 H2S 供体应逆转 HUR 的屏障保护,无救援实验则保持 M2,PARTIAL_CAUSAL,10.1002/adma.202210047
+H2S-03,C16,裸 UiO-66,UiO-66 孔道是主要 H2S 吸附位点,M1,BET 1630 m²/g；PXRD；四组分中 UiO-66 有弱作用,材料表征 + 间接,NO,CR > UiO-66；Zr(IV) 硬酸-HS- 软碱不匹配；水竞争,UiO-66 单独应显示可观 H2S 等温线吸附,无等温线则不成立,UNSUPPORTED,10.1002/adma.202210047
+H2S-04,C03,HUR,HPMCAS 是结肠递送的必要条件,M2,pH 1.2 完整/6.8 崩解；SGF 保护,体外 pH 释放,PARTIAL（无体内 HUR vs UR 头对头）,UR 自身负电黏附也可能滞留,无 HPMCAS 的 UR 在体内应显著弱于 HUR,无头对头则保持部分,SUPPORTED_AS_M2,10.1002/adma.202210047
+H2S-05,C03,HUR,Cu 在体内安全/不浸出,NOT_ESTABLISHED,血清生化/H&E 未见异常；ICP-MS 只测 Zr,短期安全表型,NO（无 Cu 定量）,Cu(I) 硫醇盐在 GSH/酸性条件可释放；Fenton 风险,粪便/结肠 Cu 应以材料形式回收，血 Cu 不升高,无 Cu 数据即 HOLD,UNVERIFIABLE,10.1002/adma.202210047
+CD-01,C01,γ-CD-MOF/5-ASA@SA-LA,C01 是明确的 γ-CD-MOF 相,M2,XRD 6 峰；BET 579 m²/g；CD-MOF 合成路线,粉末衍射 + 孔容,NO,DCM 3 d 是 α→ε 触发；5.8/8.2 峰无 CCDC 解释；相可能混合,实际批次 PXRD 应能指标化到单一已知相,不能指标化则停止相推断,CONTRADICTED_BY_INTERNAL_DATA,10.1002/adhm.202501160; 10.3390/cryst10010037
+CD-02,C01,γ-CD-MOF/5-ASA@SA-LA,5-ASA 位于 CD-MOF 孔内,M2,BET 579→107；5-ASA 晶峰消失,孔容下降 + 非晶化,NO（无正交定位）,表面吸附/孔口堵塞同样降低 BET；无固体 NMR/竞争置换,固体 NMR/竞争置换/孔径前后对比应支持孔内,无正交证据则标 PARTIAL,PARTIAL,10.1002/adhm.202501160
+CD-03,C01,γ-CD-MOF/5-ASA@SA-LA,SA-LA 壳是结肠保护的必要条件,M2,SGF <15% vs ASA@CM 28.7%；SL 组有部分抗炎,释放 + 分组,PARTIAL（无仅壳+游离药）,CD-MOF 增溶也可能主导,仅壳+游离药应显著弱于完整体系,无 2×2 则不能判定,PARTIAL,10.1002/adhm.202501160
+CD-04,C01/C02,CD-MOF 平台,CD-MOF 是可复用的口服平台,M2,两项独立研究；载荷不同（5-ASA/Qu-TPP）；均口服 DSS,跨研究比较,NO（材料不同）,C01 物理复合 vs C02 共价交联；外层不同,同一 CD-MOF 相 + 同一壳 + 不同载荷应可复现,材料不同则只支持概念复用,PARTIAL,10.1002/adhm.202501160; 10.1016/j.cej.2025.160373
+CD-05,C02,CMOF/Qu-TPP@HAS,C02 的 CMOF 仍是 CD-MOF,M2,起始物为 CD-MOF；XRD 有图案；粒径稳定,合成 + 粒径,NO,碳酸酯交联消耗羟基；无 BET；CMOF 自身峰保留未陈述,CMOF 应保留 CD-MOF 特征峰并可测 BET,无结晶性/孔容则改称交联复合物,UNVERIFIED,10.1016/j.cej.2025.160373
+CD-06,C02,CMOF/Qu-TPP@HAS,HAS 壳提供 CD44 靶向与 GSH 响应,M2,游离 HA 竞争使摄取 88.64→68.28%；GSH 梯度释放；F4/80 共定位,受体竞争 + 响应释放 + 体内共定位,PARTIAL（体外竞争，无体内阻断）,EPR/滞留也可能贡献,体内 CD44 阻断应降低靶向,无体内阻断则保持部分,SUPPORTED_AS_M2,10.1016/j.cej.2025.160373
+CUR-01,C07,CUR-MOF/L1,CUR-MOF 是三维多孔 MOF,M2,PXRD 与 CCDC 1039284 同构；N2 等温线；TGA；SEM,同构 PXRD + 孔隙,NO,孔容/孔径/BET 内部矛盾；无元素分析；无新 CIF,独立 N2 重复应复现孔容且 BET 与几何一致,孔容不可复现则停止高比表面表述,PARTIAL,10.1016/j.cej.2026.175527
+CUR-02,C07,CUR-MOF/L1,L1 诱导缺失 CUR 缺陷并留在框架内,M2,TGA 5.56% CUR 缺失；BET 增加；孔径增大,间接热分析 + 孔隙,NO（无 L1 定量）,L1 可能是封端调节剂被洗掉；TGA 差异可来自溶剂/相纯度,酸消化 NMR 应检出 L1，且与缺陷密度相关,检测不到则改称调节剂,UNVERIFIED,10.1016/j.cej.2026.175527
+CUR-03,C07,CUR-MOF/L1,框架化提高 CUR 稳定性,M2,UV/热/SGF/SIF 保留率；剂量匹配 free CUR,稳定性对照,YES（free CUR vs 框架）,粒径/包封/局部 pH；L1 自身抗氧化,等粒径/等 L1 对照应保留稳定化效应,对照消失则归因于粒径,SUPPORTED_AS_M2,10.1016/j.cej.2026.175527
+CUR-04,C07,CUR-MOF/L1,框架实现结肠靶向缓释,M2,SGF <20%；SCF 10 h 56–59%,释放,NO,CUR-MOF 在 SIF 后 PXRD 峰几乎消失；小肠释放,GI 后 PXRD 应保留框架；结肠释放应高于小肠,SIF 已解体则停止结肠靶向表述,CONTRADICTED_BY_INTERNAL_DATA,10.1016/j.cej.2026.175527
+CUR-05,C07,CUR-MOF/L1,Zn2+ 释放是独立协同活性,M2,CUR-Zn 物理混合物对照弱于框架；框架解体叙事,分组 + 推测,NO（无 Zn 定量）,CUR-Zn 混合物的溶解度/吸收差异；Zn 未测,ICP 释放曲线与疗效相关；游离 Zn 盐应复现部分效应,无 Zn 数据则标 UNVERIFIED,UNVERIFIED,10.1016/j.cej.2026.175527
+CUR-06,C07,CUR-MOF/L1,菌群/SCFA 介导疗效,M1,16S α 多样性↑；Lactobacillaceae↑；SCFA↑；Spearman,相关,NO（无 FMT/无菌鼠/单菌）,炎症减轻导致菌群恢复（反向因果）,FMT/无菌鼠应复现疗效,无因果设计则保持 M1,CORRELATIONAL,10.1016/j.cej.2026.175527
+TNF-01,C05,EVs@UiO-66-NH2@siRNA,TNF-α siRNA 敲低导致结肠炎改善,M3,siRNA + siNC；TNF-α mRNA/蛋白；DSS,靶点敲低,YES（siRNA 对照）,EV 本身抗炎；UiO-66 载体；siRNA 脱靶,siNC 应无效；TNF 救援应逆转,无救援则 M3 仍为局部因果,TARGET_CAUSAL_M3,10.1186/s12951-025-03376-0
+TNF-02,C08,mAb-MHPE,抗体中和 TNF-α 导致结肠炎改善,M3,竞争 ELISA；结肠 TNF -58%；口服 vs i.v.；DSS/TNBS,靶点中和 + 途径对照,YES（抗体活性/途径）,Mn 抗氧化；包覆层；抗体非特异,无关 IgG 应无效；TNF 回补应逆转,无同型对照则降级,TARGET_CAUSAL_M3,10.1016/j.jconrel.2025.114411
+TNF-03,C05/C04/C08,TNF 三体系,载体本身对疗效有独立贡献,M2,C08 有包覆层对照；C05/C04 无载体对照,分组对照,PARTIAL,载荷是主要活性；载体只负责递送,空白载体应无效；载体+siNC 应弱于载体+siRNA,无空白载体则不能拆分,PARTIAL,三篇原文
+TNF-04,C08,mAb-MHPE,口服与 i.v. 等效或更优,M2,同剂量 10 mg/kg；DSS 急性/慢性；TNBS,途径比较,YES（口服 vs i.v.）,单研究；抗体批次；Mn 贡献,独立重复应复现等效,无重复则保持单研究,SUPPORTED_AS_M2,10.1016/j.jconrel.2025.114411
+ROS-01,C11/C12/C13,ROS 纳米酶,催化活性导致体内疗效,M2,酶动力学；DSS 表型；配体 SAR,催化 + 表型,NO（无通路阻断/失活对照）,金属离子释放；Fenton •OH；免疫调节,失活同构材料应无效；游离金属应复现,无失活对照则不做因果排序,UNSUPPORTED,三篇原文
+ROS-02,C11/C12/C13,ROS 纳米酶,不产生新的 ROS/•OH,NOT_ESTABLISHED,无,缺口,NO,Fe/Cu/Mn/V 的 Fenton 型副反应,应测 •OH 生成与选择性,无数据则标 UNVERIFIABLE,UNVERIFIABLE,三篇原文
+BAR-01,C01/C02/C03/C07,屏障相关体系,材料实现屏障修复（BARRIER_REPAIR）,M1-M2,ZO-1/Occludin/Claudin/MUC2 上调；FD-4（仅 C03）,标志物 + 部分功能,NO（无谱系追踪/功能恢复动力学）,炎症减轻后的继发标志物恢复,功能通透性 + 结构 + 恢复动力学三联应同向,仅标志物则改称 MARKER_RECOVERY,UNSUPPORTED,多篇
+MIC-01,C07/C09/C02/C05,菌群相关体系,菌群变化介导疗效,M1,16S/SCFA,相关,NO,炎症减轻/饮食/药物直接作用,无菌鼠/FMT/单菌应复现,无因果设计则保持 M1,CORRELATIONAL,多篇
