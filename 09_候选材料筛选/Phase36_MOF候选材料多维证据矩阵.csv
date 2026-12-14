@@ -1,0 +1,22 @@
+candidate_id,candidate,architecture,metal,payload_or_active,key_evidence,ranking_eligible,tier,B1_ibd_direct_evidence,B2_direct_oral_evidence,B3_target_clarity,B4_mechanism_causality,B5_multilevel_consistency,B6_independent_replication,T1_material_identity,T2_gi_stability,T3_metal_safety,T4_cargo_compatibility,T5_release_mechanism,T6_oral_targeting,T7_manufacturability,B_sum,T_sum,B_norm100,T_norm100,flags
+C01,gamma-CD-MOF/5-ASA@SA-LA microspheres,A+F,K,5-ASA,EVID-01,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,3,2,1,3,1,2,2,3,3,3,3,2,13,18,54.2,64.3,pore inclusion unproven; single study
+C02,CMOF/Qu-TPP@HAS nanocubes,A+E,K,quercetin-TPP,EVID-02,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,4,3,1,3,1,2,2,3,3,3,3,2,15,18,62.5,64.3,receptor blockade absent; synthetic TPP
+C03,HUR (HPMCAS@Cu-RhB/UiO-66),D+E,Zr/Cu,H2S scavenger,EVID-03,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,3,3,2,3,1,3,2,2,3,3,3,2,15,18,62.5,64.3,Cu in-vivo fate not quantified; H2S physiology
+C04,ZTGC (ZIF-8/siTNF-a/GSH@CaCO3),A+E,Zn/Ca,siTNF-a + GSH,EVID-07,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,3,4,3,2,1,3,2,2,3,3,2,2,16,17,66.7,60.7,Zn/Ca release not quantified; single study
+C05,EVs@UiO-66-NH2@siRNA,A+E,Zr,TNF-a siRNA,EVID-08,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,3,4,3,3,1,3,2,3,3,3,3,2,17,19,70.8,67.9,EV heterogeneity; component split absent
+C06,Azo-MOF/beta-CD/6-MP (CAMM),A+E,NR,6-MP,EVID-09,TRUE,TIER_B_PROMISING_MECHANISTIC,3,3,2,1,3,1,2,2,NR,3,4,3,2,13,16,54.2,57.1,metal not specified in capture; 6-MP narrow window
+C07,CUR-MOF/L1 (bioactive linker),B,Zn,curcumin,EVID-10,TRUE,TIER_A_DIRECT_IBD_EVIDENCE,3,3,2,2,3,1,3,2,2,3,3,3,2,14,18,58.3,64.3,Zn release not quantified; 16S correlational
+C08,mAb-MHPE (Mn-ZIF + anti-TNF-a),A+E,Mn,anti-TNF-a mAb,EVID-11,TRUE,TIER_B_PROMISING_MECHANISTIC,3,4,4,3,3,1,3,2,1,2,3,3,2,18,16,75.0,57.1,Mn safety unquantified; antibody cost
+C09,plantaricin in situ ZIF-8 hydrogel,F+E,Zn,plantaricin RX-8,EVID-12,TRUE,TIER_B_PROMISING_MECHANISTIC,3,3,2,1,3,1,2,2,2,2,3,3,1,13,15,54.2,53.6,ZIF-8 vs hydrogel split absent; bacteriocin standardization
+C10,Ce-MOF@PSS (rectal enema),A+C,Ce,5-ASA/laquinimod,EVID-14,TRUE,TIER_B_PROMISING_MECHANISTIC,3,0,2,1,4,1,2,2,2,3,3,1,2,11,15,45.8,53.6,NON-ORAL (enema)
+C11,Ru-MOF,C,Ru,nanozyme,EVID-06,TRUE,TIER_B_PROMISING_MECHANISTIC,3,3,2,1,2,1,2,3,1,4,2,2,2,12,16,50.0,57.1,Ru non-physiological; excretion unknown
+C12,MIL-47(V)-NH2,C,V,nanozyme (GPx),EVID-05,TRUE,TIER_B_PROMISING_MECHANISTIC,3,NR,3,2,2,1,3,NR,1,4,2,NR,2,11,12,45.8,42.9,colitis route not in capture; V toxicity
+C13,Pt@PCN222-Mn,C,Zr/Pt/Mn,nanozyme,EVID-04,TRUE,TIER_B_PROMISING_MECHANISTIC,3,0,2,2,2,1,3,2,1,4,2,0,1,10,13,41.7,46.4,NON-ORAL (i.p.)
+C14,Cu2(Olsa)/inulin gel,B+F,Cu,olsalazine,EVID-17,TRUE,TIER_C_EXPLORATORY_MATERIAL,3,3,2,2,2,1,2,2,1,3,3,3,2,13,16,54.2,57.1,coordination polymer identity; Cu leaching
+C15,MOF-808 (hypothetical Zr-BTC),A,Zr,none assigned,EVID-S01,TRUE,TIER_C_EXPLORATORY_MATERIAL,0,0,0,0,0,0,3,1,2,2,0,0,2,0,10,0.0,35.7,NO direct IBD evidence; batch identity pending; buffer instability
+C16,"UiO-66-NH2 (bare, no cargo)",A,Zr,none,EVID-S01,TRUE,TIER_C_EXPLORATORY_MATERIAL,1,0,1,0,1,0,3,2,3,3,1,1,3,3,16,12.5,57.1,no standalone IBD study; only as component
+R01,SBA-15 mesoporous silica,G,Si,UPA (external precedent),history,FALSE,TIER_D_REFERENCE_ONLY,0,0,0,0,0,0,2,2,3,2,1,1,2,0,13,0.0,46.4,NON-MOF reference only
+R02,BCOF covalent cyclodextrin framework,G,none,none,EVID-15,FALSE,TIER_D_REFERENCE_ONLY,3,3,0,1,2,1,2,2,4,2,3,3,2,10,18,41.7,64.3,NON-MOF control
+R03,TCD/TCOF thioketal COF,G,none,dexamethasone,EVID-16,FALSE,TIER_D_REFERENCE_ONLY,3,3,1,1,2,1,2,2,4,2,3,3,2,11,18,45.8,64.3,NON-MOF control
+R04,engineered bacteria d-mtrA-PP,G,none,magnolol/4-OI,EVID-19,FALSE,TIER_D_REFERENCE_ONLY,3,3,1,1,2,1,1,1,3,2,2,2,1,11,12,45.8,42.9,NON-MOF live biologic
+R05,RPZCS riboflavin/Pt hydrogel,G,Pt,riboflavin,EVID-20,FALSE,TIER_D_REFERENCE_ONLY,3,3,2,1,2,1,2,2,1,2,2,3,2,12,14,50.0,50.0,NON-MOF control

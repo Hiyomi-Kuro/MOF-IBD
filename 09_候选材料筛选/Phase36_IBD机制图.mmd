@@ -1,0 +1,46 @@
+%% Phase 36 | IBD 核心病理机制图谱（Mermaid 源文件）
+%% 性质：文献机制整合，非本项目实测。证据等级见 Phase36_IBD核心病理机制图谱.md
+%% 箭头表示"文献支持的方向性假设"，不代表已证因果。
+flowchart TB
+  subgraph DRIVERS[上游驱动]
+    D["肠道菌群失衡 / 硫酸盐还原菌↑"]
+    N["中性粒细胞与巨噬细胞浸润"]
+  end
+  subgraph CORE[核心通路]
+    H2S["过量 H2S"]
+    SCFA["SCFA 产生↓"]
+    ROS["ROS / RNS 过量"]
+    MITO["线粒体损伤"]
+    NFkB["NF-κB 活化"]
+    NLRP3["NLRP3 炎症小体"]
+    CYTO["促炎因子 TNF-α / IL-1β / IL-6"]
+    TJ["紧密连接 ZO-1 / Occludin / Claudin 丢失"]
+    BARRIER["上皮屏障破坏 / 通透性↑"]
+    TRANSLOC["细菌与抗原易位"]
+  end
+  subgraph MOF[MOF 可干预节点]
+    M1["抗氧化 / 类酶催化"]
+    M2["H2S 清除或响应"]
+    M3["siRNA / 抗体递送"]
+    M4["屏障保护或修复"]
+    M5["菌群与代谢物调节"]
+  end
+  D --> H2S
+  D --> SCFA
+  N --> ROS
+  H2S --> MITO
+  ROS --> NFkB
+  ROS --> NLRP3
+  MITO --> TJ
+  NFkB --> CYTO
+  CYTO --> NLRP3
+  CYTO --> TJ
+  TJ --> BARRIER
+  BARRIER --> TRANSLOC
+  TRANSLOC --> D
+  SCFA -.-> TJ
+  M1 -.-> ROS
+  M2 -.-> H2S
+  M3 -.-> CYTO
+  M4 -.-> TJ
+  M5 -.-> SCFA

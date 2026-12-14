@@ -12,7 +12,7 @@
 6. **可移植性**：受维护代码、配置、模板与活动文档中的路径必须相对项目根解析（Python 用 `Path(__file__).resolve()`，PowerShell 用 `$PSScriptRoot`，Node 用 `import.meta.url`），不得新增盘符绝对路径、用户目录路径或 Codex 运行时缓存路径；外部工具改由命令行参数或 `MOF_IBD_*` 环境变量传入。历史日志、历史 CSV/JSON 与历史执行报告中的旧盘符路径属于来源记录，不因换机重写；新文件不得复制这种写法。
 
 ## 1. 每次任务的固定流程
-1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 35 基线（Phase 35 执行基线/Phase 34 发布提交 `c9562b6`；Phase 34 执行基线/Phase 33 发布提交 `cde9360`；Phase 31 发布提交 `7a63176`；Phase 32/33 均已在 `cde9360` 发布；Phase 31 执行基线/Phase 30 发布提交 `d42c2ff`；Phase 30 执行基线 `a897056`、Phase 29 发布提交 `0996f35`、Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
+1. **盘点**：读根 README、`00_项目管理/研究资料导航_2026-10-27.md`、最新 `99_执行报告/`、目标目录现有归并版与代码 README；确认输入路径、当前 Phase 36 基线（Phase 36 执行基线/Phase 35 发布提交 `5befacc`；Phase 35 执行基线/Phase 34 发布提交 `c9562b6`；Phase 34 执行基线/Phase 33 发布提交 `cde9360`；Phase 31 发布提交 `7a63176`；Phase 32/33 均已在 `cde9360` 发布；Phase 31 执行基线/Phase 30 发布提交 `d42c2ff`；Phase 30 执行基线 `a897056`、Phase 29 发布提交 `0996f35`、Phase 28 发布提交 `a897056`；Phase 28 执行基线 `4148272`、Phase 27 发布提交同为 `4148272`；Phase 26 发布提交 `782d4b7` 为历史；V10 为历史阶段）、受保护源文件。
 2. **分类**：标识文件为【原始来源】【可复现代码/环境】【正式计算原始证据】【当前主报告/正式交付】【历史阶段报告】【可再生成中间物/安装缓存】。不凭文件名、时间戳或“旧”字判断可以清理。
 3. **制定路径**：最终可阅读的 Markdown 只保留一个该主题主入口；新结果写到对应主题目录已有主文档或明确版本化结果，不能在根目录生成 `final2`/`新版本`/`最终最终` 等散文件。临时调试输出与下载缓存在 `.tmp/runs/YYYY-MM-DD/<任务名>/`；`90_临时文件/` 是历史兼容入口，只保留迁移说明，不再用作活动脚本输出目录。
 4. **合并**：对重复的叙述性 Markdown 可建立主题归并版，注明每个来源路径、版本日期、过时观点、证据等级和当前结论。历史原文可以归并阅读，但原始科研证据不能只因摘要覆盖就移动。禁止把原始 CSV、CIF、SDF、PDF、工作簿、运行 JSON 混合改写成“合并真值”。
@@ -41,7 +41,7 @@
 | `09_候选材料筛选/` | 材料分层证据与 GO/NO-GO；先看 `候选材料证据和GO_NO_GO_阶段归并版.md` |
 | `10_最终科研成果/` | 对外主线成品；先看 `完整研究报告/阶段执行报告_归并版_截至V10.md` |
 | `90_临时文件/` | 仅保留 `README.md` 迁移地图；正式证据、代码与环境均归主题目录或 `07_科研代码/` |
-| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 34**（`Phase34_执行报告.md`）；Phase 33 及更早报告保留 |
+| `99_执行报告/` | 不可重写的历史阶段执行报告与阶段哈希快照；最新单阶段报告为 **Phase 36**（`Phase36_执行报告.md`）；Phase 35 及更早报告保留 |
 | `.tmp/` | 不可逆删除前的人工可恢复归档、重复副本、下载缓存、**任务中间产物**与临时运行输出；每次任务结束必须把中间垃圾移入此处，见 §1.7 |
 
 ## 3. 文件命名与版本管理
@@ -78,9 +78,27 @@
 - **复制后验收**：依次运行 `. .\07_科研代码\scripts\set_workspace_env.ps1`、`python .\07_科研代码\scripts\check_portability.py`、全量 `unittest` 和 `validate_workspace_navigation.py`；基线为 **996 项测试（994 通过、2 跳过；Phase 35 未改核心库，仍为 996；Phase 34 新增 3 项回收校正来源失败关闭测试；Phase 33 的 993 项 = 991 通过 + 2 跳过，含 15 项精确非中心 t 功效/认证测试；Phase 32 的 978 项 = 976 通过 + 2 跳过，含 22 项随机区组/样本量模型测试；Phase 31 的 956 项 = 954 通过 + 2 跳过，含 41 项数据契约/统计单位/回收校正/样本量测试；Phase 28 的 915 项 = 913 通过 + 2 跳过；Phase 29/30 未新增测试）**；Phase 26 的 862 项、Phase 25 的 737 项、Phase 24 的 642 项、Phase 23 的 509 项、Phase 22 的 406 项、Phase 21 的 342 项、Phase 20 的 265 项、Phase 14/15/16/17/18/19 的 92/109/116/131/152/206 项是历史基线，不再作为当前验收数。若 PowerShell 禁止运行脚本，先执行 `Set-ExecutionPolicy -Scope Process Bypass -Force`（仅当前窗口）。若 `python` 解析到 3.8，必须改用 `py -3.12` 并手工设置 `PYTHONPATH`，见 `00_项目管理/Phase19_QM运行时与资源报告.md` §5。注意：本机设置 `PYTHONUTF8=1` 时，Phase 25 的历史子进程测试可能因控制台编码报错；不设置该变量时全量通过，Phase 26/28 验证器已强制 ASCII 输出。
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 
-## 7. 当前阶段状态（Phase 35，2026-12-14）
+## 7. 当前阶段状态（Phase 36，2026-12-14）
 
-### Phase 35（当前阶段）
+### Phase 36（当前阶段）
+
+- **Phase 36 主报告**：`99_执行报告/Phase36_执行报告.md`；文献逐篇审计见 `01_科研文献/Phase36_IBD_MOF文献逐篇审计.md`；机制登记表见 `01_科研文献/Phase36_IBD_MOF机制证据登记表.csv`；机制图谱见 `09_候选材料筛选/Phase36_IBD核心病理机制图谱.md`；架构分类见 `09_候选材料筛选/Phase36_MOF材料架构分类.md`；证据矩阵见 `09_候选材料筛选/Phase36_MOF候选材料多维证据矩阵.csv`、`Phase36_候选材料权重敏感性.csv`；决策见 `09_候选材料筛选/Phase36_MOF候选材料GO_NO_GO决策.md`；路线见 `00_项目管理/Phase36_核心研究假设与下一阶段路线.md`；SHA 见 `00_项目管理/Phase36_新增文件SHA256.csv` 与 `Phase36_修改文件SHA256.csv`。
+- **唯一基线**：HEAD=`origin/main`=远程 `main`=`5befacc68fc50bed0e060a4f97206ea90c88a587`（Phase 35 发布提交）。工作区除受保护 Zeo++ 源码树外无未知改动。
+- **路线**：`IBD_MECHANISM_MAPPING_AND_MOF_CANDIDATE_PRIORITIZATION`；`NON_WETLAB_COMPUTATIONAL_AND_EVIDENCE_BASED_RESEARCH`；未启动湿实验、未提交远程 HPC 作业、未购买试剂、未联系供应商、未改变历史计算路线。
+- **文献身份核验（P1）**：23 个独立文献身份全部经 Crossref/OpenAlex 核验，`is_retracted=false`。修正 3 条实质错误：LIT-16 引用的是**勘误 DOI**（原文应为 `10.1186/s12951-025-03376-0`）、LIT-20 DOI **完全错误**（应为 `10.1186/s12951-022-01603-6`）、LIT-02 仅有 PII（应为 `10.1016/j.mtadv.2026.100790`）。**登记表与本地语料不是同一集合**：登记表覆盖 17/20 篇本地全文，漏登 Du plantaricin、Xiong 硫缩酮 COF、Pan 核黄素水凝胶 3 篇，另含 2 篇综述 + 1 篇结构稳定性研究。消除 3 组重复计数（HUR / Snap-Top / ZTGC）。
+- **材料身份更正 7 处**：Chen 2025 是 **Mn-ZIF** 不是 Zr；Ru-MOF 的 DSS 模型是**口服 5 mg/kg**；Ce-MOF@PSS 是**经直肠灌肠**；BCOF 与 TCOF 是**非 MOF**；Cu₂(Olsa) 是配位聚合物。
+- **机制证据等级（P2–P3）**：统一 M0–M4。**无一篇达到 M4**；最高 M3（TNF-α 轴：siRNA 敲低 EVID-07/08/13 + 抗体中和 EVID-11）。H₂S 有直接定量与组分拆分（M2+）；ROS 催化无 M3；菌群仅 M1（16S 相关性）；屏障仅 M1–M2，**`BARRIER_REPAIR` 未被证实**。
+- **架构分类（P4）**：A 客体载荷、B 生物活性配体、C 催化纳米酶、D 气体清除、E 表面功能化、F MOF-水凝胶、G 非 MOF 对照。非 MOF 体系不计入 MOF 候选数量。
+- **候选筛选（P5–P6）**：16 个 MOF 候选 + 5 个非 MOF 对照；双维度 13 指标序数评分，缺失值标 `NOT_REPORTED`、不赋中间分。`TIER_A` 六个（C01 γ-CD-MOF/5-ASA、C02 CMOF/Qu-TPP、C03 HUR、C04 ZTGC、C05 EVs@UiO-66、C07 CUR-MOF/L1）；`TIER_B` 七个；`TIER_C` 三个；`HOLD_UNVERIFIED` 两个（C06 Azo-MOF 金属节点、C12 MIL-47(V) 结肠途径）。
+- **不输出单一 TOP1**：三情景敏感性显示 C05 稳健、C08 高度依赖权重、**MOF-808 三情景均末位**。不同架构分别成六条机制赛道短名单。
+- **定位**：`MOF808=CONDITIONAL_CANDIDATE`（无直接 IBD 证据，不进短名单）；`CD_MOF=LITERATURE_SUPPORTED_CARRIER_CANDIDATE`；`CUR_ZN_MOF=BIOACTIVE_FRAMEWORK_CANDIDATE`；`NANOZYME_MOF=MECHANISTIC_CANDIDATE`。
+- **下一阶段主线（P7）**：H1 H₂S/屏障（UiO-66 可拆解性）、H4 CD-MOF 相态与稳定性、H3 CUR-Zn 框架真实性；暂缓 H2 纳米酶（注射为主 + 金属安全）与 H5 水凝胶（缺 2×2 拆分）。全部为非湿实验任务，附证伪标准与停止条件。
+- **UPA 定位**：不再是唯一载荷；**无任何 UPA–MOF 直接装载证据**；不自动作为第一载荷，需 Phase 37 配位可行性评估。
+- **测试**：**996 项（994 通过、2 跳过）**，与 Phase 35 基线一致、无回归；本阶段未改核心代码。portability `PASS=11 WARN=0 FAIL=0`；导航 672 链接 0 issue（6 条 `.tmp` 历史 warning）。测试通过不等于科研结论通过。
+- **总门控**：A=`PENDING_USER_INPUT`、B=`PENDING_METHOD_VALIDATION`、C=`DESIGN_ONLY`、D=`PENDING_MATERIAL_BATCH`、E=`PENDING_METHOD_VALIDATION`、F=`PARTIAL`、G=`STAGE1_NOT_RELEASED`、H=`NOT_RUN`、I=`NOT_RUN`、J=`BLOCKED_EXTERNAL_PREREQUISITE`；总体 `NON_WETLAB_RESEARCH_ONLY`；**实验数据 0 条**。
+- **禁止（Phase 36 追加）**：把"机制图谱"写成已证实的 IBD 因果网络；把文献 M2 写成 M3/M4；把 16S 菌属变化写成菌群介导疗效的因果；把 `BARRIER_ASSOCIATED_MARKER_RECOVERY` 写成 `BARRIER_REPAIR`；把非口服（灌肠、i.p.）写成口服有效；把功能化包覆体系的性能全部归因于裸 MOF；把 CUR-MOF 的疗效全部归因于姜黄素或全部归因于 Zn；把 `TIER_A` 写成疗效或安全等级；为得到 TOP1 而人为加权；因期刊影响因子提升证据等级；再次要求用户提供湿实验数据。
+
+### Phase 35（历史阶段，保留）
 
 - **Phase 35 主报告**：`99_执行报告/Phase35_执行报告.md`；项目范围文件见 `00_项目管理/Phase35_项目范围调整与研究路线.md`；A1–A8 重分类见 `00_项目管理/Phase35_湿实验门控与计算研究范围映射.md`；资产与缺口见 `00_项目管理/Phase35_非湿实验研究资产与缺口盘点.md`；结构与几何审计见 `04_MOF_MCOF/Phase35_候选MOF结构身份与化学模型审计报告.md`、`05_载药计算/Phase35_V9-V10几何路径一致性审计.md`；文献登记见 `01_科研文献/Phase35_IBD_MOF文献证据登记表.csv`；SHA 见 `00_项目管理/Phase35_新增文件SHA256.csv` 与 `00_项目管理/Phase35_修改文件SHA256.csv`。
 - **唯一基线**：HEAD=`origin/main`=远程 `main`=`c9562b6ff2abd81c8fa5dbce276f5b0fe3e11786`（Phase 34 发布提交；Phase 34 执行基线为 `cde9360`）。`c9562b6` 变更 12 个文件（Phase 34 交付）。工作区除受保护 Zeo++ 源码树外无未知改动。

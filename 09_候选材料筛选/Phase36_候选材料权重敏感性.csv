@@ -1,0 +1,49 @@
+scenario,candidate_id,candidate,rank,weighted_score_0_100
+equal,C05,EVs@UiO-66-NH2@siRNA,1,69.3
+equal,C08,mAb-MHPE (Mn-ZIF + anti-TNF-a),2,66.1
+equal,C04,ZTGC (ZIF-8/siTNF-a/GSH@CaCO3),3,63.7
+equal,C02,CMOF/Qu-TPP@HAS nanocubes,4,63.4
+equal,C03,HUR (HPMCAS@Cu-RhB/UiO-66),5,63.4
+equal,C07,CUR-MOF/L1 (bioactive linker),6,61.3
+equal,C01,gamma-CD-MOF/5-ASA@SA-LA microspheres,7,59.2
+equal,C06,Azo-MOF/beta-CD/6-MP (CAMM),8,55.7
+equal,C14,Cu2(Olsa)/inulin gel,9,55.7
+equal,C09,plantaricin in situ ZIF-8 hydrogel,10,53.9
+equal,C11,Ru-MOF,11,53.6
+equal,C10,Ce-MOF@PSS (rectal enema),12,49.7
+equal,C12,MIL-47(V)-NH2,13,44.3
+equal,C13,Pt@PCN222-Mn,14,44.0
+equal,C16,"UiO-66-NH2 (bare, no cargo)",15,34.8
+equal,C15,MOF-808 (hypothetical Zr-BTC),16,17.9
+biology_heavy,C08,mAb-MHPE (Mn-ZIF + anti-TNF-a),1,70.5
+biology_heavy,C05,EVs@UiO-66-NH2@siRNA,2,70.1
+biology_heavy,C04,ZTGC (ZIF-8/siTNF-a/GSH@CaCO3),3,65.2
+biology_heavy,C02,CMOF/Qu-TPP@HAS nanocubes,4,62.9
+biology_heavy,C03,HUR (HPMCAS@Cu-RhB/UiO-66),5,62.9
+biology_heavy,C07,CUR-MOF/L1 (bioactive linker),6,59.8
+biology_heavy,C01,gamma-CD-MOF/5-ASA@SA-LA microspheres,7,56.7
+biology_heavy,C06,Azo-MOF/beta-CD/6-MP (CAMM),8,54.9
+biology_heavy,C14,Cu2(Olsa)/inulin gel,9,54.9
+biology_heavy,C09,plantaricin in situ ZIF-8 hydrogel,10,54.0
+biology_heavy,C11,Ru-MOF,11,51.8
+biology_heavy,C10,Ce-MOF@PSS (rectal enema),12,47.8
+biology_heavy,C12,MIL-47(V)-NH2,13,45.1
+biology_heavy,C13,Pt@PCN222-Mn,14,42.9
+biology_heavy,C16,"UiO-66-NH2 (bare, no cargo)",15,23.7
+biology_heavy,C15,MOF-808 (hypothetical Zr-BTC),16,8.9
+materials_heavy,C05,EVs@UiO-66-NH2@siRNA,1,68.6
+materials_heavy,C02,CMOF/Qu-TPP@HAS nanocubes,2,63.8
+materials_heavy,C03,HUR (HPMCAS@Cu-RhB/UiO-66),3,63.8
+materials_heavy,C07,CUR-MOF/L1 (bioactive linker),4,62.8
+materials_heavy,C04,ZTGC (ZIF-8/siTNF-a/GSH@CaCO3),5,62.2
+materials_heavy,C01,gamma-CD-MOF/5-ASA@SA-LA microspheres,6,61.8
+materials_heavy,C08,mAb-MHPE (Mn-ZIF + anti-TNF-a),7,61.6
+materials_heavy,C06,Azo-MOF/beta-CD/6-MP (CAMM),8,56.4
+materials_heavy,C14,Cu2(Olsa)/inulin gel,9,56.4
+materials_heavy,C11,Ru-MOF,10,55.4
+materials_heavy,C09,plantaricin in situ ZIF-8 hydrogel,11,53.7
+materials_heavy,C10,Ce-MOF@PSS (rectal enema),12,51.6
+materials_heavy,C16,"UiO-66-NH2 (bare, no cargo)",13,46.0
+materials_heavy,C13,Pt@PCN222-Mn,14,45.2
+materials_heavy,C12,MIL-47(V)-NH2,15,43.6
+materials_heavy,C15,MOF-808 (hypothetical Zr-BTC),16,26.8
