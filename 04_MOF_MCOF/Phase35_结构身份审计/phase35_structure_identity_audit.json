@@ -1,0 +1,2461 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-14T05:59:24+00:00",
+  "scope": "STRUCTURE_IDENTITY_AUDIT_ONLY; no disorder resolution, no pore calculation, no batch claim",
+  "software": {
+    "gemmi": "0.7.5",
+    "numpy": "2.5.4",
+    "python": "3.12.10"
+  },
+  "screens_A": {
+    "Zr_O": 2.5,
+    "K_O": 3.2,
+    "C_O": 1.75,
+    "C_C": 1.75,
+    "O_H": 1.25
+  },
+  "record_count": 23,
+  "records": [
+    {
+      "structure_id": "YANG2021_MODEL_I",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+      "source_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+      "source_bytes": 27108,
+      "data_block": "mof808",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P 1'",
+      "cell": {
+        "a_A": 25.001,
+        "b_A": 25.0,
+        "c_A": 24.997,
+        "alpha_deg": 59.7,
+        "beta_deg": 59.72,
+        "gamma_deg": 59.77,
+        "volume_A3": 10979.9077
+      },
+      "asymmetric_unit": {
+        "site_rows": 312,
+        "element_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 64.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0511,
+          2.261
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 64.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 64,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "stored_source_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_II",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/II.cif",
+      "source_sha256": "e59a41e1c477b8ff305962788be36a9a2de6877c3debf7787284c4203ddbcc73",
+      "source_bytes": 27113,
+      "data_block": "mof808",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P 1'",
+      "cell": {
+        "a_A": 24.887,
+        "b_A": 24.936,
+        "c_A": 24.867,
+        "alpha_deg": 59.69,
+        "beta_deg": 59.84,
+        "gamma_deg": 59.59,
+        "volume_A3": 10839.2747
+      },
+      "asymmetric_unit": {
+        "site_rows": 312,
+        "element_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 64.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 12,
+          "7": 12
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0131,
+          2.3321
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 64.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 64,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "stored_source_sha256": "e59a41e1c477b8ff305962788be36a9a2de6877c3debf7787284c4203ddbcc73",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 12,
+          "7": 12
+        },
+        "recomputed_zr_cn": {
+          "8": 12,
+          "7": 12
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 12,
+          "κ1-formate": 12
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_III",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/III.cif",
+      "source_sha256": "b63110a1825d866732bf40db8f94bb22f3163e0ae3f307c96be7e25999fe7db4",
+      "source_bytes": 17022,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 24.808,
+        "b_A": 24.798,
+        "c_A": 24.786,
+        "alpha_deg": 59.71,
+        "beta_deg": 59.75,
+        "gamma_deg": 59.76,
+        "volume_A3": 10718.347
+      },
+      "asymmetric_unit": {
+        "site_rows": 312,
+        "element_counts": {
+          "O": 128,
+          "C": 96,
+          "H": 64,
+          "Zr": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 64.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "7": 20,
+          "8": 4
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          1.9836,
+          2.3553
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 64.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 64,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "C": 96,
+          "H": 64,
+          "Zr": 24
+        },
+        "stored_source_sha256": "b63110a1825d866732bf40db8f94bb22f3163e0ae3f307c96be7e25999fe7db4",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "7": 20,
+          "8": 4
+        },
+        "recomputed_zr_cn": {
+          "7": 20,
+          "8": 4
+        },
+        "stored_formate_counts": {
+          "κ1-formate": 20,
+          "μ2-formate": 4
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_IV",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/IV.cif",
+      "source_sha256": "c9b00844725a1e53c965701cc02b694608c5560c7155de14e1cd3a38412e7f3a",
+      "source_bytes": 15345,
+      "raw_parse_status": "PARSE_FAILED_LOOP_ARITY",
+      "raw_parse_error": "string:16:0(513): Wrong number of values in loop _atom_site_*",
+      "derived_format_repair": {
+        "path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/IV.cif",
+        "sha256": "1356692fbc151f423530002b696c87006604d7ff648792ab9dca7a3b5ecad3c7",
+        "repair_scope": "ADD_MISSING_OCCUPANCY_TAG_ONLY; coordinates unchanged as stored",
+        "audited_record": {
+          "structure_id": "YANG2021_MODEL_IV_DERIVED_OCCUPANCY_TAG",
+          "source_class": "DERIVED_FORMAT_REPAIR_ADD_OCCUPANCY_TAG_ONLY",
+          "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/IV.cif",
+          "source_sha256": "1356692fbc151f423530002b696c87006604d7ff648792ab9dca7a3b5ecad3c7",
+          "source_bytes": 15366,
+          "data_block": "MOF-808_cell",
+          "reported_formula_sum": null,
+          "reported_space_group": "'P1'",
+          "cell": {
+            "a_A": 25.069,
+            "b_A": 24.997,
+            "c_A": 25.017,
+            "alpha_deg": 59.52,
+            "beta_deg": 59.56,
+            "gamma_deg": 59.52,
+            "volume_A3": 10967.6105
+          },
+          "asymmetric_unit": {
+            "site_rows": 304,
+            "element_counts": {
+              "O": 124,
+              "Zr": 24,
+              "C": 92,
+              "H": 64
+            },
+            "occupancy_weighted_counts": {
+              "C": 92.0,
+              "H": 64.0,
+              "O": 124.0,
+              "Zr": 24.0
+            },
+            "partial_occupancy_rows": 0,
+            "occupancy_min": 1.0,
+            "disorder_group_labels": []
+          },
+          "chemistry": {
+            "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+            "zr_atom_count": 24,
+            "k_atom_count": 0,
+            "k_o_coordination_histogram_lt_3p20A": {},
+            "k_o_distance_range_lt_3p20A_A": null,
+            "zr_o_coordination_histogram_lt_2p50A": {
+              "7": 4,
+              "8": 20
+            },
+            "zr_o_distance_range_lt_2p50A_A": [
+              1.9813,
+              2.3871
+            ],
+            "carbon_classification": {
+              "formate_carbons_no_C_C": 20,
+              "carboxyl_carbons_with_C_C": 24,
+              "aromatic_carbons": 48,
+              "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+            },
+            "oxygen_classification": {
+              "water_two_H": 0,
+              "hydroxo_one_H_and_Zr": 20,
+              "carboxylate_C_bound": 88,
+              "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+            }
+          },
+          "squeeze_or_disorder_flags": {
+            "has_partial_occupancy": false,
+            "has_disorder_groups": false,
+            "notes": []
+          },
+          "charge_bookkeeping": {
+            "declared_valences": {
+              "Zr": 4,
+              "K": 1,
+              "O": -2,
+              "H": 1
+            },
+            "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+            "zr4plus_term": 96.0,
+            "k_plus_term": 0.0,
+            "oxide_term_assumes_all_O_minus2": -248.0,
+            "proton_term": 64.0,
+            "formate_count": 20,
+            "aromatic_carbon_count": 48,
+            "net_charge_if_all_O_minus2": -88.0,
+            "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+          }
+        }
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "YANG2021_MODEL_V",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/V.cif",
+      "source_sha256": "15503919401a7efca6677ccf683a334cc699703763a10f9094397cd38869a492",
+      "source_bytes": 17172,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 25.093,
+        "b_A": 25.08,
+        "c_A": 25.117,
+        "alpha_deg": 59.59,
+        "beta_deg": 59.61,
+        "gamma_deg": 59.67,
+        "volume_A3": 11081.5082
+      },
+      "asymmetric_unit": {
+        "site_rows": 316,
+        "element_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 92,
+          "H": 72
+        },
+        "occupancy_weighted_counts": {
+          "C": 92.0,
+          "H": 72.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0504,
+          2.3039
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 20,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 4,
+          "hydroxo_one_H_and_Zr": 20,
+          "carboxylate_C_bound": 88,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 72.0,
+        "formate_count": 20,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -88.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 92,
+          "H": 72,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 92,
+          "H": 72
+        },
+        "stored_source_sha256": "15503919401a7efca6677ccf683a334cc699703763a10f9094397cd38869a492",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 20
+        },
+        "recomputed_formate_carbons": 20
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_VI",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/VI.cif",
+      "source_sha256": "20c2d92805c41cc43361d2c658d6759df5e01b4474c77ef7de55c86d02c56400",
+      "source_bytes": 15937,
+      "raw_parse_status": "PARSE_FAILED_LOOP_ARITY",
+      "raw_parse_error": "string:16:0(512): Wrong number of values in loop _atom_site_*",
+      "derived_format_repair": {
+        "path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/VI.cif",
+        "sha256": "51076f7594d96714cf485612ae1cc82186a54815be602d04929e62db0bd1b012",
+        "repair_scope": "ADD_MISSING_OCCUPANCY_TAG_ONLY; coordinates unchanged as stored",
+        "audited_record": {
+          "structure_id": "YANG2021_MODEL_VI_DERIVED_OCCUPANCY_TAG",
+          "source_class": "DERIVED_FORMAT_REPAIR_ADD_OCCUPANCY_TAG_ONLY",
+          "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/VI.cif",
+          "source_sha256": "51076f7594d96714cf485612ae1cc82186a54815be602d04929e62db0bd1b012",
+          "source_bytes": 15958,
+          "data_block": "MOF-808_cell",
+          "reported_formula_sum": null,
+          "reported_space_group": "'P1'",
+          "cell": {
+            "a_A": 25.088,
+            "b_A": 25.095,
+            "c_A": 25.112,
+            "alpha_deg": 59.69,
+            "beta_deg": 59.78,
+            "gamma_deg": 59.6,
+            "volume_A3": 11100.6456
+          },
+          "asymmetric_unit": {
+            "site_rows": 316,
+            "element_counts": {
+              "O": 128,
+              "Zr": 24,
+              "C": 92,
+              "H": 72
+            },
+            "occupancy_weighted_counts": {
+              "C": 92.0,
+              "H": 72.0,
+              "O": 128.0,
+              "Zr": 24.0
+            },
+            "partial_occupancy_rows": 0,
+            "occupancy_min": 1.0,
+            "disorder_group_labels": []
+          },
+          "chemistry": {
+            "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+            "zr_atom_count": 24,
+            "k_atom_count": 0,
+            "k_o_coordination_histogram_lt_3p20A": {},
+            "k_o_distance_range_lt_3p20A_A": null,
+            "zr_o_coordination_histogram_lt_2p50A": {
+              "8": 24
+            },
+            "zr_o_distance_range_lt_2p50A_A": [
+              2.0048,
+              2.4478
+            ],
+            "carbon_classification": {
+              "formate_carbons_no_C_C": 20,
+              "carboxyl_carbons_with_C_C": 24,
+              "aromatic_carbons": 48,
+              "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+            },
+            "oxygen_classification": {
+              "water_two_H": 8,
+              "hydroxo_one_H_and_Zr": 12,
+              "carboxylate_C_bound": 88,
+              "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+            }
+          },
+          "squeeze_or_disorder_flags": {
+            "has_partial_occupancy": false,
+            "has_disorder_groups": false,
+            "notes": []
+          },
+          "charge_bookkeeping": {
+            "declared_valences": {
+              "Zr": 4,
+              "K": 1,
+              "O": -2,
+              "H": 1
+            },
+            "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+            "zr4plus_term": 96.0,
+            "k_plus_term": 0.0,
+            "oxide_term_assumes_all_O_minus2": -256.0,
+            "proton_term": 72.0,
+            "formate_count": 20,
+            "aromatic_carbon_count": 48,
+            "net_charge_if_all_O_minus2": -88.0,
+            "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+          }
+        }
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "YANG2021_MODEL_VII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/VII.cif",
+      "source_sha256": "4ed4037c3dbf43bd91eb68461fe75c323208901bd27bcd10c797114b6414696b",
+      "source_bytes": 17022,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 24.737,
+        "b_A": 24.841,
+        "c_A": 24.767,
+        "alpha_deg": 59.2,
+        "beta_deg": 60.05,
+        "gamma_deg": 59.63,
+        "volume_A3": 10669.0531
+      },
+      "asymmetric_unit": {
+        "site_rows": 312,
+        "element_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 64.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "7": 23,
+          "9": 1
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          1.9623,
+          2.3899
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 64.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "BLOCKED_REASON",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 64,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "stored_source_sha256": "4ed4037c3dbf43bd91eb68461fe75c323208901bd27bcd10c797114b6414696b",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "7": 23,
+          "9": 1
+        },
+        "recomputed_zr_cn": {
+          "7": 23,
+          "9": 1
+        },
+        "stored_formate_counts": {
+          "κ1-formate": 22,
+          "μ2-formate": 1,
+          "κ2-formate": 1
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_VIII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/VIII.cif",
+      "source_sha256": "db9c980ac0adef4d8cb5f66c52018536a5c24b8787c7f93f8d2db1da50b9d65b",
+      "source_bytes": 15758,
+      "data_block": "MOF-808_cell",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P1'",
+      "cell": {
+        "a_A": 25.055,
+        "b_A": 25.072,
+        "c_A": 25.065,
+        "alpha_deg": 59.73,
+        "beta_deg": 59.71,
+        "gamma_deg": 59.62,
+        "volume_A3": 11054.3409
+      },
+      "asymmetric_unit": {
+        "site_rows": 312,
+        "element_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 64.0,
+          "O": 128.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0455,
+          2.3369
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -256.0,
+        "proton_term": 64.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 64,
+          "O": 128,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 128,
+          "Zr": 24,
+          "C": 96,
+          "H": 64
+        },
+        "stored_source_sha256": "db9c980ac0adef4d8cb5f66c52018536a5c24b8787c7f93f8d2db1da50b9d65b",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "κ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_IX",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/IX.cif",
+      "source_sha256": "05fc5d61f60068d6965d46ac68baa447349fe4355593b78462046a6b8582a563",
+      "source_bytes": 17356,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 24.994,
+        "b_A": 25.037,
+        "c_A": 24.968,
+        "alpha_deg": 59.67,
+        "beta_deg": 59.79,
+        "gamma_deg": 59.68,
+        "volume_A3": 10976.1153
+      },
+      "asymmetric_unit": {
+        "site_rows": 318,
+        "element_counts": {
+          "O": 130,
+          "Zr": 24,
+          "C": 96,
+          "H": 68
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 68.0,
+          "O": 130.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0503,
+          2.2605
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 2,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -260.0,
+        "proton_term": 68.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 68,
+          "O": 130,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 130,
+          "Zr": 24,
+          "C": 96,
+          "H": 68
+        },
+        "stored_source_sha256": "05fc5d61f60068d6965d46ac68baa447349fe4355593b78462046a6b8582a563",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_X",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/X.cif",
+      "source_sha256": "e9482d7a837662d32b9e06155886068dfe850b45dbfeef057e8b298cbc7a5f52",
+      "source_bytes": 17674,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 25.042,
+        "b_A": 24.985,
+        "c_A": 24.986,
+        "alpha_deg": 59.67,
+        "beta_deg": 59.69,
+        "gamma_deg": 59.66,
+        "volume_A3": 10972.231
+      },
+      "asymmetric_unit": {
+        "site_rows": 324,
+        "element_counts": {
+          "O": 132,
+          "Zr": 24,
+          "C": 96,
+          "H": 72
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 72.0,
+          "O": 132.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0503,
+          2.2703
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 4,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -264.0,
+        "proton_term": 72.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 72,
+          "O": 132,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 132,
+          "Zr": 24,
+          "C": 96,
+          "H": 72
+        },
+        "stored_source_sha256": "e9482d7a837662d32b9e06155886068dfe850b45dbfeef057e8b298cbc7a5f52",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XI",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XI.cif",
+      "source_sha256": "b19315a617851886a040c3909217adcc4a51cd35f511ba1d51f491dc639ca810",
+      "source_bytes": 17992,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 25.021,
+        "b_A": 24.983,
+        "c_A": 24.975,
+        "alpha_deg": 59.72,
+        "beta_deg": 59.63,
+        "gamma_deg": 59.61,
+        "volume_A3": 10952.2779
+      },
+      "asymmetric_unit": {
+        "site_rows": 330,
+        "element_counts": {
+          "O": 134,
+          "Zr": 24,
+          "C": 96,
+          "H": 76
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 76.0,
+          "O": 134.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0507,
+          2.2633
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 6,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -268.0,
+        "proton_term": 76.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 76,
+          "O": 134,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 134,
+          "Zr": 24,
+          "C": 96,
+          "H": 76
+        },
+        "stored_source_sha256": "b19315a617851886a040c3909217adcc4a51cd35f511ba1d51f491dc639ca810",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XII.cif",
+      "source_sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e",
+      "source_bytes": 29151,
+      "data_block": "mof808",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P 1'",
+      "cell": {
+        "a_A": 24.957,
+        "b_A": 24.988,
+        "c_A": 24.95,
+        "alpha_deg": 59.64,
+        "beta_deg": 59.76,
+        "gamma_deg": 59.66,
+        "volume_A3": 10923.8568
+      },
+      "asymmetric_unit": {
+        "site_rows": 336,
+        "element_counts": {
+          "O": 136,
+          "Zr": 24,
+          "C": 96,
+          "H": 80
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 80.0,
+          "O": 136.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.046,
+          2.2732
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 8,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -272.0,
+        "proton_term": 80.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 80,
+          "O": 136,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 136,
+          "Zr": 24,
+          "C": 96,
+          "H": 80
+        },
+        "stored_source_sha256": "ec93f0100cbeb80f26facf9483d3f711e5ac0abd49752f13bcef156040730d2e",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XIII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XIII.cif",
+      "source_sha256": "3a1aff7bed7ca1e92e3a62b9dd1badeba7e2b551a0fa2a814d63fa678f2dafd2",
+      "source_bytes": 17182,
+      "raw_parse_status": "PARSE_FAILED_LOOP_ARITY",
+      "raw_parse_error": "string:16:0(512): Wrong number of values in loop _atom_site_*",
+      "derived_format_repair": {
+        "path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/XIII.cif",
+        "sha256": "7d6ad11f1bbe17e6351df7f57e691c018af83c9dcde5ba079bae434dce40a601",
+        "repair_scope": "ADD_MISSING_OCCUPANCY_TAG_ONLY; coordinates unchanged as stored",
+        "audited_record": {
+          "structure_id": "YANG2021_MODEL_XIII_DERIVED_OCCUPANCY_TAG",
+          "source_class": "DERIVED_FORMAT_REPAIR_ADD_OCCUPANCY_TAG_ONLY",
+          "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI规范化坐标模型/SI-structures/01 periodic MOF-808 models/XIII.cif",
+          "source_sha256": "7d6ad11f1bbe17e6351df7f57e691c018af83c9dcde5ba079bae434dce40a601",
+          "source_bytes": 17203,
+          "data_block": "MOF-808_cell",
+          "reported_formula_sum": null,
+          "reported_space_group": "'P1'",
+          "cell": {
+            "a_A": 24.99,
+            "b_A": 24.855,
+            "c_A": 24.909,
+            "alpha_deg": 60.04,
+            "beta_deg": 59.49,
+            "gamma_deg": 59.87,
+            "volume_A3": 10889.9024
+          },
+          "asymmetric_unit": {
+            "site_rows": 342,
+            "element_counts": {
+              "O": 138,
+              "Zr": 24,
+              "C": 96,
+              "H": 84
+            },
+            "occupancy_weighted_counts": {
+              "C": 96.0,
+              "H": 84.0,
+              "O": 138.0,
+              "Zr": 24.0
+            },
+            "partial_occupancy_rows": 0,
+            "occupancy_min": 1.0,
+            "disorder_group_labels": []
+          },
+          "chemistry": {
+            "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+            "zr_atom_count": 24,
+            "k_atom_count": 0,
+            "k_o_coordination_histogram_lt_3p20A": {},
+            "k_o_distance_range_lt_3p20A_A": null,
+            "zr_o_coordination_histogram_lt_2p50A": {
+              "8": 24
+            },
+            "zr_o_distance_range_lt_2p50A_A": [
+              2.0403,
+              2.2726
+            ],
+            "carbon_classification": {
+              "formate_carbons_no_C_C": 24,
+              "carboxyl_carbons_with_C_C": 24,
+              "aromatic_carbons": 48,
+              "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+            },
+            "oxygen_classification": {
+              "water_two_H": 10,
+              "hydroxo_one_H_and_Zr": 16,
+              "carboxylate_C_bound": 96,
+              "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+            }
+          },
+          "squeeze_or_disorder_flags": {
+            "has_partial_occupancy": false,
+            "has_disorder_groups": false,
+            "notes": []
+          },
+          "charge_bookkeeping": {
+            "declared_valences": {
+              "Zr": 4,
+              "K": 1,
+              "O": -2,
+              "H": 1
+            },
+            "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+            "zr4plus_term": 96.0,
+            "k_plus_term": 0.0,
+            "oxide_term_assumes_all_O_minus2": -276.0,
+            "proton_term": 84.0,
+            "formate_count": 24,
+            "aromatic_carbon_count": 48,
+            "net_charge_if_all_O_minus2": -96.0,
+            "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+          }
+        }
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XIV",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XIV.cif",
+      "source_sha256": "570ac9bb129f5cafd144bc3325dd127ee1837c227fc2844d529bd1d81db962db",
+      "source_bytes": 18946,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 24.814,
+        "b_A": 24.857,
+        "c_A": 24.917,
+        "alpha_deg": 59.94,
+        "beta_deg": 59.72,
+        "gamma_deg": 60.01,
+        "volume_A3": 10840.1415
+      },
+      "asymmetric_unit": {
+        "site_rows": 348,
+        "element_counts": {
+          "O": 140,
+          "Zr": 24,
+          "C": 96,
+          "H": 88
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 88.0,
+          "O": 140.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0471,
+          2.2914
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 12,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -280.0,
+        "proton_term": 88.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 88,
+          "O": 140,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 140,
+          "Zr": 24,
+          "C": 96,
+          "H": 88
+        },
+        "stored_source_sha256": "570ac9bb129f5cafd144bc3325dd127ee1837c227fc2844d529bd1d81db962db",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "μ2-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XV",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XV.cif",
+      "source_sha256": "31ad24ed9ec5c069131c0075a8f61d8506322886c5fe0b1299db5c56c5dc9707",
+      "source_bytes": 20771,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 25.262,
+        "b_A": 25.138,
+        "c_A": 25.269,
+        "alpha_deg": 59.5,
+        "beta_deg": 59.26,
+        "gamma_deg": 59.66,
+        "volume_A3": 11210.5383
+      },
+      "asymmetric_unit": {
+        "site_rows": 384,
+        "element_counts": {
+          "O": 152,
+          "C": 96,
+          "H": 112,
+          "Zr": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 112.0,
+          "O": 152.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0487,
+          2.354
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 24,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -304.0,
+        "proton_term": 112.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 112,
+          "O": 152,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 152,
+          "C": 96,
+          "H": 112,
+          "Zr": 24
+        },
+        "stored_source_sha256": "31ad24ed9ec5c069131c0075a8f61d8506322886c5fe0b1299db5c56c5dc9707",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "κ1-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XVI",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XVI.cif",
+      "source_sha256": "bddb9ac8a38fbc2913bda0e029dec6baf0bd25ccad5f8c288c4b491bf1a0b179",
+      "source_bytes": 20743,
+      "data_block": "MOF-808_cell",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P1'",
+      "cell": {
+        "a_A": 25.233,
+        "b_A": 24.976,
+        "c_A": 24.923,
+        "alpha_deg": 59.96,
+        "beta_deg": 59.49,
+        "gamma_deg": 59.21,
+        "volume_A3": 10992.7321
+      },
+      "asymmetric_unit": {
+        "site_rows": 414,
+        "element_counts": {
+          "O": 162,
+          "C": 96,
+          "H": 132,
+          "Zr": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 132.0,
+          "O": 162.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.042,
+          2.3546
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 34,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -324.0,
+        "proton_term": 132.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 132,
+          "O": 162,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 162,
+          "C": 96,
+          "H": 132,
+          "Zr": 24
+        },
+        "stored_source_sha256": "bddb9ac8a38fbc2913bda0e029dec6baf0bd25ccad5f8c288c4b491bf1a0b179",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "κ1-formate": 24
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XVII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XVII.cif",
+      "source_sha256": "d7147d77bf742d1e155285264c328f558f963b43295a74039c953a04568916ef",
+      "source_bytes": 18939,
+      "data_block": "I",
+      "reported_formula_sum": null,
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 25.084,
+        "b_A": 25.009,
+        "c_A": 25.063,
+        "alpha_deg": 59.74,
+        "beta_deg": 59.51,
+        "gamma_deg": 59.65,
+        "volume_A3": 11024.878
+      },
+      "asymmetric_unit": {
+        "site_rows": 348,
+        "element_counts": {
+          "O": 140,
+          "Zr": 24,
+          "C": 96,
+          "H": 88
+        },
+        "occupancy_weighted_counts": {
+          "C": 96.0,
+          "H": 88.0,
+          "O": 140.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0465,
+          2.3117
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 24,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 12,
+          "hydroxo_one_H_and_Zr": 16,
+          "carboxylate_C_bound": 96,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -280.0,
+        "proton_term": 88.0,
+        "formate_count": 24,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -96.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "ELIGIBLE_MODEL_POROSITY",
+        "stored_periodic_counts": {
+          "C": 96,
+          "H": 88,
+          "O": 140,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "O": 140,
+          "Zr": 24,
+          "C": 96,
+          "H": 88
+        },
+        "stored_source_sha256": "d7147d77bf742d1e155285264c328f558f963b43295a74039c953a04568916ef",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {
+          "κ1-formate": 12,
+          "μ2-formate": 12
+        },
+        "recomputed_formate_carbons": 24
+      }
+    },
+    {
+      "structure_id": "YANG2021_MODEL_XVIII",
+      "source_class": "LITERATURE_THEORETICAL_PERIODIC_MODEL",
+      "source_path": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/XVIII.cif",
+      "source_sha256": "5d3911be0e2f082f269532bc7c509af8ac2baf02381cc36cdc4fec3070f5a205",
+      "source_bytes": 18383,
+      "data_block": "MOF-808_cell",
+      "reported_formula_sum": null,
+      "reported_space_group": "'P1'",
+      "cell": {
+        "a_A": 25.154,
+        "b_A": 24.941,
+        "c_A": 25.199,
+        "alpha_deg": 59.89,
+        "beta_deg": 59.19,
+        "gamma_deg": 59.98,
+        "volume_A3": 11097.8073
+      },
+      "asymmetric_unit": {
+        "site_rows": 366,
+        "element_counts": {
+          "H": 132,
+          "C": 72,
+          "O": 138,
+          "Zr": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 72.0,
+          "H": 132.0,
+          "O": 138.0,
+          "Zr": 24.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 24,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "8": 24
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0468,
+          2.3186
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 0,
+          "carboxyl_carbons_with_C_C": 24,
+          "aromatic_carbons": 48,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 34,
+          "hydroxo_one_H_and_Zr": 40,
+          "carboxylate_C_bound": 48,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 96.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -276.0,
+        "proton_term": 132.0,
+        "formate_count": 0,
+        "aromatic_carbon_count": 48,
+        "net_charge_if_all_O_minus2": -48.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": {
+        "stored_status": "BLOCKED_REASON",
+        "stored_periodic_counts": {
+          "C": 72,
+          "H": 132,
+          "O": 138,
+          "Zr": 24
+        },
+        "recomputed_asymmetric_counts": {
+          "H": 132,
+          "C": 72,
+          "O": 138,
+          "Zr": 24
+        },
+        "stored_source_sha256": "5d3911be0e2f082f269532bc7c509af8ac2baf02381cc36cdc4fec3070f5a205",
+        "sha_matches": true,
+        "stored_zr_cn": {
+          "8": 24
+        },
+        "recomputed_zr_cn": {
+          "8": 24
+        },
+        "stored_formate_counts": {},
+        "recomputed_formate_carbons": 0
+      }
+    },
+    {
+      "structure_id": "CCDC_1967053",
+      "source_class": "EXPERIMENTAL_SINGLE_CRYSTAL_CIF",
+      "source_path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967053.cif",
+      "source_sha256": "20e75d5b9c2d211bf0414826fc184b516960211ac7e25fa5093953dbef8c7d50",
+      "source_bytes": 331793,
+      "data_block": "mof23ktol",
+      "reported_formula_sum": "'C103 H160 K3 O114'",
+      "reported_space_group": "'I 2 2 2'",
+      "cell": {
+        "a_A": 15.8765,
+        "b_A": 28.1409,
+        "c_A": 20.1735,
+        "alpha_deg": 90.0,
+        "beta_deg": 90.0,
+        "gamma_deg": 90.0,
+        "volume_A3": 9013.0961
+      },
+      "asymmetric_unit": {
+        "site_rows": 108,
+        "element_counts": {
+          "K": 2,
+          "O": 32,
+          "H": 46,
+          "C": 28
+        },
+        "occupancy_weighted_counts": {
+          "C": 26.5,
+          "H": 43.0,
+          "K": 2.0,
+          "O": 28.75
+        },
+        "partial_occupancy_rows": 15,
+        "occupancy_min": 0.25,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 0,
+        "k_atom_count": 2,
+        "k_o_coordination_histogram_lt_3p20A": {
+          "2": 2
+        },
+        "k_o_distance_range_lt_3p20A_A": [
+          2.7012,
+          2.9773
+        ],
+        "zr_o_coordination_histogram_lt_2p50A": {},
+        "zr_o_distance_range_lt_2p50A_A": null,
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 1,
+          "carboxyl_carbons_with_C_C": 3,
+          "aromatic_carbons": 15,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 0,
+          "carboxylate_C_bound": 20,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": true,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 0.0,
+        "k_plus_term": 2.0,
+        "oxide_term_assumes_all_O_minus2": -57.5,
+        "proton_term": 43.0,
+        "formate_count": 1,
+        "aromatic_carbon_count": 15,
+        "net_charge_if_all_O_minus2": -12.5,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "CCDC_1967054",
+      "source_class": "EXPERIMENTAL_SINGLE_CRYSTAL_CIF",
+      "source_path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967054.cif",
+      "source_sha256": "06696c25ef35e2f1e0caa6bdc8c161bb480eead64dfbec7ecd3641e6761a26ba",
+      "source_bytes": 966223,
+      "data_block": "232",
+      "reported_formula_sum": "'C24 H41 K0.75 O25 [+ solvent]'",
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 15.7898,
+        "b_A": 20.2381,
+        "c_A": 28.1282,
+        "alpha_deg": 90.0,
+        "beta_deg": 90.0,
+        "gamma_deg": 90.0,
+        "volume_A3": 8988.5225
+      },
+      "asymmetric_unit": {
+        "site_rows": 92,
+        "element_counts": {
+          "K": 2,
+          "O": 25,
+          "H": 41,
+          "C": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 24.0,
+          "H": 41.0,
+          "K": 2.0,
+          "O": 25.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 0,
+        "k_atom_count": 2,
+        "k_o_coordination_histogram_lt_3p20A": {
+          "2": 2
+        },
+        "k_o_distance_range_lt_3p20A_A": [
+          2.7023,
+          2.9798
+        ],
+        "zr_o_coordination_histogram_lt_2p50A": {},
+        "zr_o_distance_range_lt_2p50A_A": null,
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 0,
+          "carboxyl_carbons_with_C_C": 3,
+          "aromatic_carbons": 16,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 2,
+          "hydroxo_one_H_and_Zr": 0,
+          "carboxylate_C_bound": 20,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 0.0,
+        "k_plus_term": 2.0,
+        "oxide_term_assumes_all_O_minus2": -50.0,
+        "proton_term": 41.0,
+        "formate_count": 0,
+        "aromatic_carbon_count": 16,
+        "net_charge_if_all_O_minus2": -7.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "CCDC_1967055",
+      "source_class": "EXPERIMENTAL_SINGLE_CRYSTAL_CIF",
+      "source_path": "04_MOF_MCOF/结构文件/用户补充原始结构/1967055.cif",
+      "source_sha256": "a84360dad4ee916a9ca931eba104c0e96b91c5fb2d649fced487d8d91f767c02",
+      "source_bytes": 1522814,
+      "data_block": "23ke",
+      "reported_formula_sum": "'C24 H29 K O23 [+ solvent]'",
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 23.80929,
+        "b_A": 23.80929,
+        "c_A": 15.26298,
+        "alpha_deg": 90.0,
+        "beta_deg": 90.0,
+        "gamma_deg": 90.0,
+        "volume_A3": 8652.3131
+      },
+      "asymmetric_unit": {
+        "site_rows": 77,
+        "element_counts": {
+          "K": 1,
+          "H": 29,
+          "O": 23,
+          "C": 24
+        },
+        "occupancy_weighted_counts": {
+          "C": 24.0,
+          "H": 29.0,
+          "K": 1.0,
+          "O": 23.0
+        },
+        "partial_occupancy_rows": 0,
+        "occupancy_min": 1.0,
+        "disorder_group_labels": []
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 0,
+        "k_atom_count": 1,
+        "k_o_coordination_histogram_lt_3p20A": {
+          "4": 1
+        },
+        "k_o_distance_range_lt_3p20A_A": [
+          2.7476,
+          2.887
+        ],
+        "zr_o_coordination_histogram_lt_2p50A": {},
+        "zr_o_distance_range_lt_2p50A_A": null,
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 0,
+          "carboxyl_carbons_with_C_C": 4,
+          "aromatic_carbons": 16,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 0,
+          "carboxylate_C_bound": 18,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": false,
+        "has_disorder_groups": false,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 0.0,
+        "k_plus_term": 1.0,
+        "oxide_term_assumes_all_O_minus2": -46.0,
+        "proton_term": 29.0,
+        "formate_count": 0,
+        "aromatic_carbon_count": 16,
+        "net_charge_if_all_O_minus2": -16.0,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "MOF808_COD_4121463",
+      "source_class": "EXPERIMENTAL_SINGLE_CRYSTAL_CIF",
+      "source_path": "04_MOF_MCOF/结构文件/CIF/MOF-808_COD-4121463.cif",
+      "source_sha256": "d114abff4615254ed37cb0fafd82af7dc0d8884878f1de5445c3502d3b955da7",
+      "source_bytes": 18881,
+      "data_block": "4121463",
+      "reported_formula_sum": "'C24 H6 O44.35 Zr6'",
+      "reported_space_group": "'F d -3 m :2'",
+      "cell": {
+        "a_A": 35.0764,
+        "b_A": 35.0764,
+        "c_A": 35.0764,
+        "alpha_deg": 90.0,
+        "beta_deg": 90.0,
+        "gamma_deg": 90.0,
+        "volume_A3": 43156.3833
+      },
+      "asymmetric_unit": {
+        "site_rows": 25,
+        "element_counts": {
+          "Zr": 1,
+          "O": 18,
+          "C": 5,
+          "H": 1
+        },
+        "occupancy_weighted_counts": {
+          "C": 3.75,
+          "H": 1.0,
+          "O": 6.3,
+          "Zr": 1.0
+        },
+        "partial_occupancy_rows": 19,
+        "occupancy_min": 0.1,
+        "disorder_group_labels": [
+          "1",
+          "2"
+        ]
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 1,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "7": 1
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.0361,
+          2.2508
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 0,
+          "carboxyl_carbons_with_C_C": 0,
+          "aromatic_carbons": 1,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 0,
+          "carboxylate_C_bound": 5,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": true,
+        "has_disorder_groups": true,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 4.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -12.6,
+        "proton_term": 1.0,
+        "formate_count": 0,
+        "aromatic_carbon_count": 1,
+        "net_charge_if_all_O_minus2": -7.6,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": null
+    },
+    {
+      "structure_id": "MOF808_CCDC_1871192",
+      "source_class": "EXPERIMENTAL_SINGLE_CRYSTAL_CIF",
+      "source_path": "04_MOF_MCOF/结构文件/CIF/external_raw/MOF-808_CCDC-1871192_Nature-2019_original.cif",
+      "source_sha256": "f8cfca8c596e10d3023c927ddfd4721263449fba5d2c748b235fccb8d85342dd",
+      "source_bytes": 1391588,
+      "data_block": "mof-808",
+      "reported_formula_sum": "'C23 H15 O37.12 Zr6'",
+      "reported_space_group": null,
+      "cell": {
+        "a_A": 35.1364,
+        "b_A": 35.1364,
+        "c_A": 35.1364,
+        "alpha_deg": 90.0,
+        "beta_deg": 90.0,
+        "gamma_deg": 90.0,
+        "volume_A3": 43378.2261
+      },
+      "asymmetric_unit": {
+        "site_rows": 22,
+        "element_counts": {
+          "Zr": 1,
+          "O": 13,
+          "C": 4,
+          "H": 4
+        },
+        "occupancy_weighted_counts": {
+          "C": 3.8333,
+          "H": 2.8333,
+          "O": 5.1417,
+          "Zr": 1.0
+        },
+        "partial_occupancy_rows": 16,
+        "occupancy_min": 0.125,
+        "disorder_group_labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      "chemistry": {
+        "coordination_basis": "ASYMMETRIC_UNIT_ONLY; not symmetry-expanded; historical expanded-cell values are cited separately where needed",
+        "zr_atom_count": 1,
+        "k_atom_count": 0,
+        "k_o_coordination_histogram_lt_3p20A": {},
+        "k_o_distance_range_lt_3p20A_A": null,
+        "zr_o_coordination_histogram_lt_2p50A": {
+          "7": 1
+        },
+        "zr_o_distance_range_lt_2p50A_A": [
+          2.016,
+          2.2591
+        ],
+        "carbon_classification": {
+          "formate_carbons_no_C_C": 0,
+          "carboxyl_carbons_with_C_C": 0,
+          "aromatic_carbons": 1,
+          "rule": "C-O<=1.75 A; C-C<=1.75 A; formate = 2 O neighbours and 0 C neighbours"
+        },
+        "oxygen_classification": {
+          "water_two_H": 0,
+          "hydroxo_one_H_and_Zr": 2,
+          "carboxylate_C_bound": 2,
+          "rule": "O-H<=1.25 A; O-C<=1.75 A; Zr-O<=2.50 A; categories are exclusive in this order"
+        }
+      },
+      "squeeze_or_disorder_flags": {
+        "has_partial_occupancy": true,
+        "has_disorder_groups": true,
+        "notes": []
+      },
+      "charge_bookkeeping": {
+        "declared_valences": {
+          "Zr": 4,
+          "K": 1,
+          "O": -2,
+          "H": 1
+        },
+        "organic_fragment_reference": "BTC3- per 3 carboxylate C with aromatic ring; formate1-; neutral gamma-CD",
+        "zr4plus_term": 4.0,
+        "k_plus_term": 0.0,
+        "oxide_term_assumes_all_O_minus2": -10.2834,
+        "proton_term": 2.8333,
+        "formate_count": 0,
+        "aromatic_carbon_count": 1,
+        "net_charge_if_all_O_minus2": -3.4501,
+        "interpretation": "diagnostic only; O/H speciation and disorder make a single net charge non-unique"
+      },
+      "v10_comparison": null
+    }
+  ],
+  "limitations": [
+    "Minimum-image distance uses fractional wrapping; adequate for the near-cubic primitive cells here but not a general triclinic proof.",
+    "Carbon and oxygen classifications are distance screens, not a chemical bond-order assignment.",
+    "Net charge from all-O(-2) is diagnostic only and does not resolve water/hydroxo/oxo speciation or disorder.",
+    "No occupancy is changed, no atom is deleted and no activated model is produced."
+  ]
+}

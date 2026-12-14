@@ -257,3 +257,23 @@ python .\07_科研代码\scripts\phase12b_build_pbpk_audit.py
 
 Tests: `tests/test_phase12b_contracts.py` validates the generated artifacts, not the
 scientific interpretation. DFT/MD/MC production runs remain blocked (no software).
+
+## Phase 35 non-wet-lab audit tooling (2026-12-14)
+
+Phase 35 adds two standalone audit scripts. They do not modify the maintained
+`mof_ibd` library and therefore do not change the 996-test baseline.
+
+| Script | Purpose | Output |
+|---|---|---|
+| `scripts/phase35_structure_identity_audit.py` | Re-read 18 Yang 2021 model CIFs, 3 gamma-CD-K CCDC CIFs and 2 experimental MOF-808 CIFs; recompute composition, occupancy, Zr-O/K-O coordination, formate/BTC carbon classes and water/hydroxo oxygen classes; compare with the V10 ledger | `04_MOF_MCOF/Phase35_结构身份审计/` |
+| `scripts/phase35_geometry_path_criterion.py` | Reproduce the V9 `span>2 A` and V10 half-cell path criteria on identical inputs; add Model V/VIII positive controls and a 0.25 A / 5 deg interpolation-convergence test with path clearance | `05_载药计算/Phase35_V9V10几何路径审计/` |
+
+```powershell
+. .\07_科研代码\scripts\set_workspace_env.ps1
+python .\07_科研代码\scripts\phase35_structure_identity_audit.py
+python .\07_科研代码\scripts\phase35_geometry_path_criterion.py
+```
+
+Boundary: structure audit output is a diagnostic layer (no disorder resolution,
+no activated model); geometry output is `MODEL_ONLY` (no diffusion, loading,
+release or external-surface entry).

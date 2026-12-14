@@ -1,0 +1,1401 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-14T05:57:08+00:00",
+  "scope": "MODEL_ONLY_RIGID_BODY_GEOMETRY; no diffusion, no adsorption, no loading, no entry from a crystal surface",
+  "inputs": {
+    "model": "Yang 2021 MOF-808 Model I periodic theoretical model",
+    "model_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/I.cif",
+    "model_cif_sha256": "8b3974a03d975d1b5d6a4f6cd5ac0781e293f3b4e570084e67063bf724c8d933",
+    "upa_sdf": "03_UPA分子研究/高级构象分析/UPA_3_modeled_protomers_low_energy_MMFF94s.sdf",
+    "upa_sdf_sha256": "875653de774dd4197a71ce0bec7a83b3daade53775285814ead097b60637eb6d",
+    "host_site_count": 312,
+    "host_radii_A": {
+      "H": 1.09,
+      "C": 1.7,
+      "O": 1.52,
+      "Zr": 2.0
+    },
+    "guest_radii_A": {
+      "H": 1.09,
+      "C": 1.7,
+      "N": 1.55,
+      "O": 1.52,
+      "F": 1.47
+    },
+    "static_trials_per_state": 200,
+    "base_seed": 2026102501
+  },
+  "criterion_definitions": {
+    "C1_V9_COMPONENT_SPAN": "One fixed best-pose orientation; success if the largest translation-only accessible component spans >2.0 A under minimum image. This measures extent, not crossing.",
+    "C2_V10_TARGET_HALF_CELL": "12 tetrahedral orientations with adjacency; success if a collision-free interpolated graph route (0.50 A / 15 deg) reaches the voxel near start + 0.5a.",
+    "C3_CONTINUOUS_RIGID_BODY_PATH": "Same as C2 but re-searched at 0.25 A / 5 deg and required to keep a nonnegative hard-sphere clearance at every returned node.",
+    "C4_DIFFUSION": "NOT COMPUTED. Requires dynamics, temperature, framework flexibility, solvent and free energy."
+  },
+  "static_poses": {
+    "V9_seed": {
+      "neutral_free_base": {
+        "static_no_clash_counts": {
+          "0.90": 12,
+          "1.00": 6,
+          "1.10": 4
+        },
+        "best_1p00": {
+          "clearance_A": 1.2462149144281076,
+          "center_fractional": [
+            0.24099101513194254,
+            0.4441340826013974,
+            0.978179478497165
+          ],
+          "quaternion_xyzw": [
+            0.8953550158763957,
+            0.09899830223304669,
+            0.3789668739860242,
+            0.21195008875019272
+          ],
+          "sdf_record_id": 0,
+          "trial": 37
+        }
+      },
+      "protonated_N9": {
+        "static_no_clash_counts": {
+          "0.90": 11,
+          "1.00": 9,
+          "1.10": 7
+        },
+        "best_1p00": {
+          "clearance_A": 2.3060832176823998,
+          "center_fractional": [
+            0.47515019512190027,
+            0.4409857308988675,
+            0.34065603524543875
+          ],
+          "quaternion_xyzw": [
+            -0.7841673489302526,
+            -0.03872427937235881,
+            0.6182846636382048,
+            -0.036139642618360154
+          ],
+          "sdf_record_id": 9,
+          "trial": 68
+        }
+      },
+      "protonated_N17": {
+        "static_no_clash_counts": {
+          "0.90": 11,
+          "1.00": 10,
+          "1.10": 5
+        },
+        "best_1p00": {
+          "clearance_A": 1.8836714235844232,
+          "center_fractional": [
+            0.024200875801717703,
+            0.2530805398709205,
+            0.0641749052664341
+          ],
+          "quaternion_xyzw": [
+            0.028232626639247707,
+            0.014698559798810167,
+            0.982207189162031,
+            0.1850835181514336
+          ],
+          "sdf_record_id": 11,
+          "trial": 182
+        }
+      }
+    },
+    "V10_seed": {
+      "neutral_free_base": {
+        "static_no_clash_counts": {
+          "0.90": 12,
+          "1.00": 6,
+          "1.10": 4
+        },
+        "best_1p00": {
+          "clearance_A": 1.2462149144281076,
+          "center_fractional": [
+            0.24099101513194254,
+            0.4441340826013974,
+            0.978179478497165
+          ],
+          "quaternion_xyzw": [
+            0.8953550158763957,
+            0.09899830223304669,
+            0.3789668739860242,
+            0.21195008875019272
+          ],
+          "sdf_record_id": 0,
+          "trial": 37
+        }
+      },
+      "protonated_N9": {
+        "static_no_clash_counts": {
+          "0.90": 11,
+          "1.00": 9,
+          "1.10": 7
+        },
+        "best_1p00": {
+          "clearance_A": 2.3060832176823998,
+          "center_fractional": [
+            0.47515019512190027,
+            0.4409857308988675,
+            0.34065603524543875
+          ],
+          "quaternion_xyzw": [
+            -0.7841673489302526,
+            -0.03872427937235881,
+            0.6182846636382048,
+            -0.036139642618360154
+          ],
+          "sdf_record_id": 9,
+          "trial": 68
+        }
+      },
+      "protonated_N17": {
+        "static_no_clash_counts": {
+          "0.90": 11,
+          "1.00": 10,
+          "1.10": 5
+        },
+        "best_1p00": {
+          "clearance_A": 1.8836714235844232,
+          "center_fractional": [
+            0.024200875801717703,
+            0.2530805398709205,
+            0.0641749052664341
+          ],
+          "quaternion_xyzw": [
+            0.028232626639247707,
+            0.014698559798810167,
+            0.982207189162031,
+            0.1850835181514336
+          ],
+          "sdf_record_id": 11,
+          "trial": 182
+        }
+      }
+    }
+  },
+  "secondary_positive_control_models": [
+    {
+      "model": "V",
+      "model_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/V.cif",
+      "model_cif_sha256": "15503919401a7efca6677ccf683a334cc699703763a10f9094397cd38869a492",
+      "host_site_count": 316,
+      "seed": 2026122501
+    },
+    {
+      "model": "VIII",
+      "model_cif": "04_MOF_MCOF/结构文件/V9_来源派生结构/Yang2021_SI原始CIF/SI-structures/01 periodic MOF-808 models/VIII.cif",
+      "model_cif_sha256": "db9c980ac0adef4d8cb5f66c52018536a5c24b8787c7f93f8d2db1da50b9d65b",
+      "host_site_count": 312,
+      "seed": 2026132501
+    }
+  ],
+  "criterion_discriminating_power": {
+    "span_pass_grid8": 6,
+    "span_total_grid8": 6,
+    "span_pass_fraction": 1.0,
+    "interpretation": "A criterion that passes almost every state/pose cannot distinguish a pore crossing from a local pocket."
+  },
+  "span_rows": [
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V9_seed",
+      "grid": 6,
+      "accessible_centers": 14,
+      "largest_component": 14,
+      "component_count": 1,
+      "span_A": 17.7056,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "accessible_centers": 33,
+      "largest_component": 30,
+      "component_count": 4,
+      "span_A": 16.2594,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V9_seed",
+      "grid": 10,
+      "accessible_centers": 71,
+      "largest_component": 71,
+      "component_count": 1,
+      "span_A": 19.0699,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "accessible_centers": 14,
+      "largest_component": 14,
+      "component_count": 1,
+      "span_A": 17.7056,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "accessible_centers": 33,
+      "largest_component": 30,
+      "component_count": 4,
+      "span_A": 16.2594,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "accessible_centers": 71,
+      "largest_component": 71,
+      "component_count": 1,
+      "span_A": 19.0699,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V9_seed",
+      "grid": 6,
+      "accessible_centers": 17,
+      "largest_component": 11,
+      "component_count": 2,
+      "span_A": 8.3337,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "accessible_centers": 37,
+      "largest_component": 20,
+      "component_count": 5,
+      "span_A": 9.3572,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V9_seed",
+      "grid": 10,
+      "accessible_centers": 65,
+      "largest_component": 61,
+      "component_count": 5,
+      "span_A": 21.1004,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "accessible_centers": 17,
+      "largest_component": 11,
+      "component_count": 2,
+      "span_A": 8.3337,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "accessible_centers": 37,
+      "largest_component": 20,
+      "component_count": 5,
+      "span_A": 9.3572,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "accessible_centers": 65,
+      "largest_component": 61,
+      "component_count": 5,
+      "span_A": 21.1004,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V9_seed",
+      "grid": 6,
+      "accessible_centers": 12,
+      "largest_component": 6,
+      "component_count": 2,
+      "span_A": 4.1668,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "accessible_centers": 28,
+      "largest_component": 25,
+      "component_count": 4,
+      "span_A": 20.7663,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V9_seed",
+      "grid": 10,
+      "accessible_centers": 59,
+      "largest_component": 55,
+      "component_count": 4,
+      "span_A": 20.5036,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "accessible_centers": 12,
+      "largest_component": 6,
+      "component_count": 2,
+      "span_A": 4.1668,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "accessible_centers": 28,
+      "largest_component": 25,
+      "component_count": 4,
+      "span_A": 20.7663,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    },
+    {
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "accessible_centers": 59,
+      "largest_component": 55,
+      "component_count": 4,
+      "span_A": 20.5036,
+      "label": "ACCESSIBLE_COMPONENT_SPAN_GT_2A",
+      "note": "span is intra-component extent, not a pore crossing"
+    }
+  ],
+  "path_rows": [
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1671,
+      "edge_checks": 362,
+      "start_fractional": [
+        0.240991,
+        0.444134,
+        0.978179
+      ],
+      "target_fractional": [
+        0.740991,
+        0.444134,
+        0.978179
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1671,
+      "edge_checks": 362,
+      "start_fractional": [
+        0.240991,
+        0.444134,
+        0.978179
+      ],
+      "target_fractional": [
+        0.740991,
+        0.444134,
+        0.978179
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid6_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 755,
+      "edge_checks": 85,
+      "start_fractional": [
+        0.240991,
+        0.444134,
+        0.978179
+      ],
+      "target_fractional": [
+        0.740991,
+        0.444134,
+        0.978179
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid10_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 2870,
+      "edge_checks": 788,
+      "start_fractional": [
+        0.240991,
+        0.444134,
+        0.978179
+      ],
+      "target_fractional": [
+        0.740991,
+        0.444134,
+        0.978179
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12_x_C2_24",
+      "orientation_count": 24,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid8_T24",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 3342,
+      "edge_checks": 842,
+      "start_fractional": [
+        0.240991,
+        0.444134,
+        0.978179
+      ],
+      "target_fractional": [
+        0.740991,
+        0.444134,
+        0.978179
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1616,
+      "edge_checks": 413,
+      "start_fractional": [
+        0.47515,
+        0.440986,
+        0.340656
+      ],
+      "target_fractional": [
+        0.97515,
+        0.440986,
+        0.340656
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1616,
+      "edge_checks": 413,
+      "start_fractional": [
+        0.47515,
+        0.440986,
+        0.340656
+      ],
+      "target_fractional": [
+        0.97515,
+        0.440986,
+        0.340656
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid6_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 849,
+      "edge_checks": 153,
+      "start_fractional": [
+        0.47515,
+        0.440986,
+        0.340656
+      ],
+      "target_fractional": [
+        0.97515,
+        0.440986,
+        0.340656
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid10_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 2776,
+      "edge_checks": 877,
+      "start_fractional": [
+        0.47515,
+        0.440986,
+        0.340656
+      ],
+      "target_fractional": [
+        0.97515,
+        0.440986,
+        0.340656
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12_x_C2_24",
+      "orientation_count": 24,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid8_T24",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 3238,
+      "edge_checks": 981,
+      "start_fractional": [
+        0.47515,
+        0.440986,
+        0.340656
+      ],
+      "target_fractional": [
+        0.97515,
+        0.440986,
+        0.340656
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "pose_source": "V9_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1624,
+      "edge_checks": 379,
+      "start_fractional": [
+        0.024201,
+        0.253081,
+        0.064175
+      ],
+      "target_fractional": [
+        0.524201,
+        0.253081,
+        0.064175
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "baseline_grid8_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1624,
+      "edge_checks": 379,
+      "start_fractional": [
+        0.024201,
+        0.253081,
+        0.064175
+      ],
+      "target_fractional": [
+        0.524201,
+        0.253081,
+        0.064175
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 6,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid6_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 854,
+      "edge_checks": 165,
+      "start_fractional": [
+        0.024201,
+        0.253081,
+        0.064175
+      ],
+      "target_fractional": [
+        0.524201,
+        0.253081,
+        0.064175
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid10_T12",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 2809,
+      "edge_checks": 805,
+      "start_fractional": [
+        0.024201,
+        0.253081,
+        0.064175
+      ],
+      "target_fractional": [
+        0.524201,
+        0.253081,
+        0.064175
+      ]
+    },
+    {
+      "model": "I",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12_x_C2_24",
+      "orientation_count": 24,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "grid8_T24",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 3248,
+      "edge_checks": 918,
+      "start_fractional": [
+        0.024201,
+        0.253081,
+        0.064175
+      ],
+      "target_fractional": [
+        0.524201,
+        0.253081,
+        0.064175
+      ]
+    },
+    {
+      "model": "V",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "PATH_FOUND_GRID_APPROXIMATION",
+      "path_nodes": 4,
+      "pose_checks": 1040,
+      "edge_checks": 288,
+      "start_fractional": [
+        0.788453,
+        0.60198,
+        0.743517
+      ],
+      "target_fractional": [
+        0.288453,
+        0.60198,
+        0.743517
+      ],
+      "clearance": {
+        "min_clearance_A": 0.59663,
+        "all_nodes_clear": true
+      },
+      "orientation_changes": 0,
+      "path": [
+        {
+          "translation_fractional": [
+            0.6875,
+            0.5625,
+            0.6875
+          ],
+          "orientation_euler_deg": [
+            -18.39399485704111,
+            -20.016967062809613,
+            -2.331249709353817
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.5625,
+            0.5625,
+            0.6875
+          ],
+          "orientation_euler_deg": [
+            -18.39399485704111,
+            -20.016967062809613,
+            -2.331249709353817
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.4375,
+            0.5625,
+            0.6875
+          ],
+          "orientation_euler_deg": [
+            -18.39399485704111,
+            -20.016967062809613,
+            -2.331249709353817
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.3125,
+            0.5625,
+            0.6875
+          ],
+          "orientation_euler_deg": [
+            -18.39399485704111,
+            -20.016967062809613,
+            -2.331249709353817
+          ]
+        }
+      ],
+      "criterion_level": "GRID_WITNESS_COARSE_INTERPOLATION"
+    },
+    {
+      "model": "V",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1715,
+      "edge_checks": 453,
+      "start_fractional": [
+        0.261888,
+        0.429681,
+        0.64388
+      ],
+      "target_fractional": [
+        0.761888,
+        0.429681,
+        0.64388
+      ]
+    },
+    {
+      "model": "V",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1517,
+      "edge_checks": 298,
+      "start_fractional": [
+        0.68872,
+        0.685449,
+        0.847961
+      ],
+      "target_fractional": [
+        0.18872,
+        0.685449,
+        0.847961
+      ]
+    },
+    {
+      "model": "V",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 3138,
+      "edge_checks": 809,
+      "start_fractional": [
+        0.788453,
+        0.60198,
+        0.743517
+      ],
+      "target_fractional": [
+        0.288453,
+        0.60198,
+        0.743517
+      ]
+    },
+    {
+      "model": "V",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "PATH_FOUND_GRID_APPROXIMATION",
+      "path_nodes": 5,
+      "pose_checks": 1821,
+      "edge_checks": 517,
+      "start_fractional": [
+        0.261888,
+        0.429681,
+        0.64388
+      ],
+      "target_fractional": [
+        0.761888,
+        0.429681,
+        0.64388
+      ],
+      "clearance": {
+        "min_clearance_A": 0.080096,
+        "all_nodes_clear": true
+      },
+      "orientation_changes": 0,
+      "path": [
+        {
+          "translation_fractional": [
+            0.35,
+            0.45,
+            0.65
+          ],
+          "orientation_euler_deg": [
+            -157.2606056083901,
+            -25.240893745346007,
+            57.37936283612129
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.45,
+            0.45,
+            0.65
+          ],
+          "orientation_euler_deg": [
+            -157.2606056083901,
+            -25.240893745346007,
+            57.37936283612129
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.55,
+            0.45,
+            0.65
+          ],
+          "orientation_euler_deg": [
+            -157.2606056083901,
+            -25.240893745346007,
+            57.37936283612129
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.65,
+            0.45,
+            0.65
+          ],
+          "orientation_euler_deg": [
+            -157.2606056083901,
+            -25.240893745346007,
+            57.37936283612129
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.75,
+            0.45,
+            0.65
+          ],
+          "orientation_euler_deg": [
+            -157.2606056083901,
+            -25.240893745346007,
+            57.37936283612129
+          ]
+        }
+      ],
+      "criterion_level": "GRID_WITNESS_COARSE_INTERPOLATION"
+    },
+    {
+      "model": "V",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 2791,
+      "edge_checks": 801,
+      "start_fractional": [
+        0.68872,
+        0.685449,
+        0.847961
+      ],
+      "target_fractional": [
+        0.18872,
+        0.685449,
+        0.847961
+      ]
+    },
+    {
+      "model": "VIII",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1755,
+      "edge_checks": 344,
+      "start_fractional": [
+        0.484592,
+        0.80832,
+        0.405265
+      ],
+      "target_fractional": [
+        0.984592,
+        0.80832,
+        0.405265
+      ]
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "PATH_FOUND_GRID_APPROXIMATION",
+      "path_nodes": 4,
+      "pose_checks": 884,
+      "edge_checks": 245,
+      "start_fractional": [
+        0.046105,
+        0.616756,
+        0.086031
+      ],
+      "target_fractional": [
+        0.546105,
+        0.616756,
+        0.086031
+      ],
+      "clearance": {
+        "min_clearance_A": 0.644808,
+        "all_nodes_clear": true
+      },
+      "orientation_changes": 0,
+      "path": [
+        {
+          "translation_fractional": [
+            0.1875,
+            0.5625,
+            0.0625
+          ],
+          "orientation_euler_deg": [
+            -156.19608123740883,
+            -26.41647805308154,
+            59.958765396884075
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.3125,
+            0.5625,
+            0.0625
+          ],
+          "orientation_euler_deg": [
+            -156.19608123740883,
+            -26.41647805308154,
+            59.958765396884075
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.4375,
+            0.5625,
+            0.0625
+          ],
+          "orientation_euler_deg": [
+            -156.19608123740883,
+            -26.41647805308154,
+            59.958765396884075
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.5625,
+            0.5625,
+            0.0625
+          ],
+          "orientation_euler_deg": [
+            -156.19608123740883,
+            -26.41647805308154,
+            59.958765396884075
+          ]
+        }
+      ],
+      "criterion_level": "GRID_WITNESS_COARSE_INTERPOLATION"
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid8",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 1669,
+      "edge_checks": 352,
+      "start_fractional": [
+        0.372699,
+        0.491803,
+        0.996473
+      ],
+      "target_fractional": [
+        0.872699,
+        0.491803,
+        0.996473
+      ]
+    },
+    {
+      "model": "VIII",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 3198,
+      "edge_checks": 832,
+      "start_fractional": [
+        0.484592,
+        0.80832,
+        0.405265
+      ],
+      "target_fractional": [
+        0.984592,
+        0.80832,
+        0.405265
+      ]
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "PATH_FOUND_GRID_APPROXIMATION",
+      "path_nodes": 6,
+      "pose_checks": 1734,
+      "edge_checks": 673,
+      "start_fractional": [
+        0.046105,
+        0.616756,
+        0.086031
+      ],
+      "target_fractional": [
+        0.546105,
+        0.616756,
+        0.086031
+      ],
+      "clearance": {
+        "min_clearance_A": 0.05288,
+        "all_nodes_clear": true
+      },
+      "orientation_changes": 0,
+      "path": [
+        {
+          "translation_fractional": [
+            0.15,
+            0.55,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.25,
+            0.55,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.35,
+            0.55,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.45,
+            0.55,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.55,
+            0.55,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        },
+        {
+          "translation_fractional": [
+            0.55,
+            0.65,
+            0.05
+          ],
+          "orientation_euler_deg": [
+            -23.803918762591167,
+            26.416478053081526,
+            -120.04123460311592
+          ]
+        }
+      ],
+      "criterion_level": "GRID_WITNESS_COARSE_INTERPOLATION"
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N17",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "orientation_count": 12,
+      "spatial_edge_step_A": 0.5,
+      "angular_edge_step_deg": 15.0,
+      "tag": "positive_control_grid10",
+      "status": "NOT_FOUND_UNDER_MODEL_AND_SAMPLING",
+      "path_nodes": 0,
+      "pose_checks": 2997,
+      "edge_checks": 731,
+      "start_fractional": [
+        0.372699,
+        0.491803,
+        0.996473
+      ],
+      "target_fractional": [
+        0.872699,
+        0.491803,
+        0.996473
+      ]
+    }
+  ],
+  "interpolation_convergence": [
+    {
+      "model": "V",
+      "microstate": "neutral_free_base",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "coarse_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "coarse_nodes": 4,
+      "strict_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "strict_nodes": 4,
+      "coarse_min_clearance_A": 0.59663,
+      "strict_min_clearance_A": 0.59663,
+      "classification": "CONTINUOUS_WITNESS_CONFIRMED"
+    },
+    {
+      "model": "V",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "coarse_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "coarse_nodes": 5,
+      "strict_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "strict_nodes": 5,
+      "coarse_min_clearance_A": 0.080096,
+      "strict_min_clearance_A": 0.080096,
+      "classification": "CONTINUOUS_WITNESS_CONFIRMED"
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 8,
+      "orientation_set": "T12",
+      "coarse_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "coarse_nodes": 4,
+      "strict_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "strict_nodes": 4,
+      "coarse_min_clearance_A": 0.644808,
+      "strict_min_clearance_A": 0.644808,
+      "classification": "CONTINUOUS_WITNESS_CONFIRMED"
+    },
+    {
+      "model": "VIII",
+      "microstate": "protonated_N9",
+      "pose_source": "V10_seed",
+      "grid": 10,
+      "orientation_set": "T12",
+      "coarse_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "coarse_nodes": 6,
+      "strict_status": "PATH_FOUND_GRID_APPROXIMATION",
+      "strict_nodes": 6,
+      "coarse_min_clearance_A": 0.05288,
+      "strict_min_clearance_A": 0.05288,
+      "classification": "CONTINUOUS_WITNESS_CONFIRMED"
+    }
+  ],
+  "limitations": [
+    "Hard-sphere radii and a rigid host; no thermal fluctuation, framework flexibility, solvent, counter-ion or host-guest energy.",
+    "NOT_FOUND_UNDER_MODEL_AND_SAMPLING is sampling-limited, not proof that no route exists.",
+    "A found route is internal to the periodic cell and is not entry from a crystal surface.",
+    "A geometric path witness is not a diffusion coefficient, loading, release rate or adsorption free energy."
+  ]
+}
