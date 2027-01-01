@@ -2,6 +2,10 @@
 
 > 本页保留 V4—V7 的历史说明与参数；V10 的实际研究状态、完整命令和哈希，请优先核对 [V10 研究执行报告](../99_执行报告/第十阶段MOF808多配位模型孔道与UPA几何计算报告.md) 与 [V10 执行命令与结果 SHA-256 清单](logs/V10_执行命令与结果SHA256清单.md)。V10 测试历史记录为 92 项（91 通过、1 跳过）；本页后文出现“Current V7”相关表述为当时版本历史，不是当前研究结论。
 
+## Ubuntu/Linux environment (2027-01-01)
+
+Windows 11 copies continue to use the preserved `python-3.12.10-site-packages` snapshot and `zeopp-lsmo-cygwin/runtime/network.exe`. On Ubuntu/Linux, run `bash 07_科研代码/scripts/setup_linux_env.sh` from the project root to create `.venv` from `python-science-requirements.txt` and build native Zeo++ from the pinned upstream commit (the build product stays under the ignored `02_GitHub工具/third_party/zeopp-lsmo/source/` tree, not in the Windows runtime). Then use `. 07_科研代码/scripts/set_workspace_env.sh`, `python 07_科研代码/scripts/check_portability.py`, and the full unittest command above. `07_科研代码/src/mof_ibd/zeopp_runtime.py` resolves the platform binary; `MOF_IBD_ZEOOP_BINARY` can override it. Details are in [跨电脑复制与环境重建说明](../00_项目管理/跨电脑复制与环境重建说明.md) §11.
+
 The supported runtime is preserved under `07_科研代码/environments/`: Zeo++-LSMO and its Cygwin DLLs live in `zeopp-lsmo-cygwin/runtime/`; Gemmi, NumPy, SciPy, RDKit, openpyxl, matplotlib and PyMuPDF live in `python-3.12.10-site-packages/`. The separate pinned compiler installation is in `environments/legacy-cygwin-runtime/`, and the upstream source checkout is in `02_GitHub工具/third_party/zeopp-lsmo/source/`. On 2026-10-27 these formal dependencies and the historical run records were moved out of `90_临时文件`; old paths in this page's dated reproduction notes remain historical pointers and resolve through the migration index.
 
 From the workspace root in PowerShell:

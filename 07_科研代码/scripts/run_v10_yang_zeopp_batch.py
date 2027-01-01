@@ -18,6 +18,7 @@ sys.path.insert(0, str(LOCAL))
 sys.path.insert(0, str(ROOT / "07_科研代码" / "src"))
 
 from mof_ibd.yang_v10 import MODELS, sha256_file
+from mof_ibd.zeopp_runtime import default_binary
 
 AUDIT_DIR = ROOT / "04_MOF_MCOF" / "结构文件" / "V10_Yang_18模型化学审计"
 RAW_DIR = ROOT / "04_MOF_MCOF" / "结构文件" / "V9_来源派生结构" / "Yang2021_SI原始CIF" / "SI-structures" / "01 periodic MOF-808 models"
@@ -35,7 +36,7 @@ VOLUME_SAMPLES = 20_000
 PSD_SAMPLES = 2_000
 
 COMMIT = "e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9"
-BINARY = ROOT / "07_科研代码" / "environments" / "zeopp-lsmo-cygwin" / "runtime" / "network.exe"
+BINARY = default_binary(ROOT)
 OUTPUT_DIR_NAME = ""
 
 
@@ -103,6 +104,9 @@ def parsed_run(result: dict, label: str) -> dict:
 
 
 def main() -> int:
+    if not BINARY.is_file():
+        raise SystemExit(f"Zeo++ binary missing: {BINARY}; set MOF_IBD_ZEOOP_BINARY "
+                         "or run 07_科研代码/scripts/setup_linux_env.sh on Ubuntu")
     MODEL_RECORD_DIR.mkdir(parents=True, exist_ok=True)
     RUN_ROOT.mkdir(parents=True, exist_ok=True)
     all_model_records: list[dict] = []

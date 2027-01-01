@@ -16,13 +16,13 @@ sys.path.insert(0, str(PACKAGES))
 sys.path.insert(0, str(SRC))
 
 from mof_ibd.structure_import import StructureImportError, import_structures, write_hash_index  # noqa: E402
+from mof_ibd.zeopp_runtime import default_binary, default_cygwin_bin  # noqa: E402
 
 
 def parser() -> argparse.ArgumentParser:
     incoming = ROOT / "04_MOF_MCOF" / "结构文件" / "用户补充原始结构"
     run_root = ROOT / "04_MOF_MCOF" / "结构文件" / "V8_导入运行"
     scripts = ROOT / "07_科研代码" / "scripts"
-    environment = ROOT / "07_科研代码" / "environments" / "zeopp-lsmo-cygwin" / "runtime"
     result = argparse.ArgumentParser(description="安全核验CIF/SI、记录来源身份，并在全部科学门控通过时调用已保留的Zeo++。")
     result.add_argument("--input-dir", type=Path, default=incoming, help="固定用户补件入口，默认04_MOF_MCOF/结构文件/用户补充原始结构")
     result.add_argument("--outdir", type=Path, help="新建运行目录；不得覆盖已存在目录")
@@ -30,8 +30,10 @@ def parser() -> argparse.ArgumentParser:
     result.add_argument("--event-ledger", type=Path, help="显式选择独立来源事件账本；省略时继续使用V8账本")
     result.add_argument("--run-zeopp", action="store_true", help="仅对通过CIF、身份和人工化学复核门控的模型运行")
     result.add_argument("--zeopp-runner", type=Path, default=scripts / "run_zeopp_open_framework.py")
-    result.add_argument("--zeopp-binary", type=Path, default=environment / "network.exe")
-    result.add_argument("--cygwin-bin", type=Path, default=environment)
+    result.add_argument("--zeopp-binary", type=Path, default=default_binary(ROOT),
+                        help="Zeo++ executable (default: platform runtime or MOF_IBD_ZEOOP_BINARY)")
+    result.add_argument("--cygwin-bin", type=Path, default=default_cygwin_bin(ROOT),
+                        help="Windows Cygwin runtime directory; omitted on Linux")
     result.add_argument("--version", action="version", version="import_user_structures 1.1 (event gate; Gemmi 0.7.5 runtime)")
     return result
 

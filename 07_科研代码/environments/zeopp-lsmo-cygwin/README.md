@@ -32,6 +32,10 @@ python .\07_科研代码\scripts\verify_zeopp_reference.py `
   --workdir (Join-Path ((Resolve-Path .).Path) (".tmp\runs\" + (Get-Date -Format yyyy-MM-dd) + "\zeopp_edi_manual_" + (Get-Date -Format HHmmssfff)) )
 ```
 
+## Ubuntu/Linux build
+
+Ubuntu/Linux does not write into this Windows/Cygwin runtime directory. Run `bash 07_科研代码/scripts/setup_linux_env.sh` from the project root to clone/checkout the same pinned source commit, download and verify Eigen 3.2.7, and build native `voro++`/`zeo++` under `02_GitHub工具/third_party/zeopp-lsmo/source/`. The resulting `source/zeo++/network` binary is in an ignored directory and is selected automatically by `07_科研代码/src/mof_ibd/zeopp_runtime.py`; `MOF_IBD_ZEOOP_BINARY` can override it. The Windows `runtime_sha256.csv` and runtime files remain untouched.
+
 ## Rebuild
 
 Use a fresh checkout of the recorded commit, not the built files in the temporary checkout. Install the Cygwin packages and Eigen version listed in `../zeopp-cygwin-dependencies.txt`, place Eigen's extracted `Eigen` directory at `zeo++/eigen3/Eigen`, then build with the recorded toolchain:

@@ -23,12 +23,13 @@ sys.path.insert(0, str(LOCAL))
 sys.path.insert(0, str(ROOT / "07_科研代码" / "src"))
 
 from mof_ibd.yang_v10 import MODELS, sha256_file
+from mof_ibd.zeopp_runtime import default_binary
 
 AUDIT_DIR = ROOT / "04_MOF_MCOF" / "结构文件" / "V10_Yang_18模型化学审计"
 RUN_ROOT = ROOT / "04_MOF_MCOF" / "孔道分析" / "V10_ZeoPP高采样原始运行"
 MODEL_RECORD_DIR = ROOT / "07_科研代码" / "logs" / "V10_model_records"
 RUNNER = ROOT / "07_科研代码" / "scripts" / "run_zeopp_open_framework.py"
-BINARY = ROOT / "07_科研代码" / "environments" / "zeopp-lsmo-cygwin" / "runtime" / "network.exe"
+BINARY = default_binary(ROOT)
 RESULT_CSV = ROOT / "04_MOF_MCOF" / "孔道分析" / "V10_MOF808_18模型ZeoPP高采样主比较.csv"
 PSD_CSV = ROOT / "04_MOF_MCOF" / "孔道分析" / "V10_MOF808_PSD_1p2高采样原始分布.csv"
 LOG_JSON = ROOT / "07_科研代码" / "logs" / "V10_ZeoPP_high_batch_execution.json"
@@ -50,6 +51,9 @@ def parsed_run(result: dict, label: str) -> dict:
 
 
 def main() -> int:
+    if not BINARY.is_file():
+        raise SystemExit(f"Zeo++ binary missing: {BINARY}; set MOF_IBD_ZEOOP_BINARY "
+                         "or run 07_科研代码/scripts/setup_linux_env.sh on Ubuntu")
     RUN_ROOT.mkdir(parents=True, exist_ok=True)
     MODEL_RECORD_DIR.mkdir(parents=True, exist_ok=True)
     all_runs: list[dict] = []

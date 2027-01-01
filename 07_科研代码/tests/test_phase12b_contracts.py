@@ -10,7 +10,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "07_科研代码" / "scripts"
+SRC = ROOT / "07_科研代码" / "src"
+sys.path.insert(0, str(SRC))
 sys.path.insert(0, str(SCRIPTS))
+
+from mof_ibd.zeopp_runtime import default_binary  # noqa: E402
 
 
 def load_json(relative: str) -> dict:
@@ -19,6 +23,12 @@ def load_json(relative: str) -> dict:
 
 class Phase12BContractTests(unittest.TestCase):
     def test_resource_ledger_reverifies_migration_and_p0(self) -> None:
+        binary = default_binary(ROOT)
+        if not binary.is_file():
+            self.skipTest(
+                f"Zeo++ runtime not available on this checkout: {binary}; "
+                "run 07_科研代码/scripts/setup_linux_env.sh on Ubuntu or restore the Windows runtime on Win11"
+            )
         script = SCRIPTS / "phase12b_verify_inputs_and_software.py"
         with tempfile.TemporaryDirectory(prefix="phase12b_ledger_") as temp:
             out = Path(temp) / "status.csv"
@@ -36,7 +46,7 @@ class Phase12BContractTests(unittest.TestCase):
         self.assertTrue(p0)
         self.assertFalse([r for r in p0 if r["status"] != "PRESENT"])
         software = {r["item"]: r["status"] for r in rows if r["category"] == "software"}
-        self.assertEqual(software["software:network.exe"], "AVAILABLE")
+        self.assertEqual(software[f"software:{binary.name}"], "AVAILABLE")
 
     def test_molecular_identity_regression(self) -> None:
         data = load_json("03_UPA分子研究/Phase12B_分子身份与微观态核验/phase12b_molecular_identity.json")

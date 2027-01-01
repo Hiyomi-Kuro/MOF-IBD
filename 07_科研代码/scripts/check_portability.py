@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify that this project is a self-contained, relocatable Windows workspace.
+"""Verify that this project is relocatable on Windows 11 and Linux/Ubuntu.
 
 Run on the original machine or on a fresh copy:
 
@@ -7,14 +7,16 @@ Run on the original machine or on a fresh copy:
     python 07_科研代码/scripts/check_portability.py --root <项目根>
 
 The check is read-only apart from a tiny probe directory created and removed under ``.tmp``.
-It verifies the directory layout, the pinned Python/Zeo++ runtime, vendor hash manifests,
-maintained code and active docs (no drive-letter absolute paths), copy hazards (junctions)
-and the writability of ``.tmp``. Exit code 0 means the copy is ready to use; 1 means a
-blocking problem was found; warnings do not fail the check.
+On Windows it verifies the preserved Cygwin Zeo++ runtime, the Windows Python site-packages
+snapshot and their SHA-256 manifests. On Linux/Ubuntu it verifies the project ``.venv``
+package versions against the pinned requirements and the native Zeo++ binary built from the
+pinned upstream source checkout; Windows-only binaries are intentionally absent from Git.
+Both platforms also verify directory layout, maintained code/active docs (no drive-letter
+absolute paths), copy hazards (junctions) and writability of ``.tmp``. Exit code 0 means the
+checkout is ready to use on this platform; 1 means a blocking problem was found; warnings do
+not fail the check.
 
-Only the Python standard library is needed to start the check; scientific imports are
-resolved from ``07_科研代码/environments/python-3.12.10-site-packages`` exactly like the
-project's unit tests do.
+Only the Python standard library is needed to start the check.
 """
 from __future__ import annotations
 
@@ -35,6 +37,15 @@ sys.dont_write_bytecode = True
 
 DEFAULT_ROOT = Path(__file__).resolve().parents[2]
 WORKSPACE = "07_科研代码"
+SRC_REL = WORKSPACE + "/src"
+if str(DEFAULT_ROOT / Path(*SRC_REL.split("/"))) not in sys.path:
+    sys.path.insert(0, str(DEFAULT_ROOT / Path(*SRC_REL.split("/"))))
+from mof_ibd.zeopp_runtime import (  # noqa: E402
+    find_binary,
+    is_windows,
+    relative_display,
+    runtime_environment,
+)
 VENDOR_REL = WORKSPACE + "/environments/python-3.12.10-site-packages"
 ZEO_REL = WORKSPACE + "/environments/zeopp-lsmo-cygwin"
 TMP_REL = ".tmp"
@@ -47,15 +58,24 @@ REQUIRED_PATHS = [
     "90_临时文件/README.md",
     "07_科研代码/README.md",
     "07_科研代码/src/mof_ibd/__init__.py",
+    "07_科研代码/src/mof_ibd/zeopp_runtime.py",
     "07_科研代码/scripts/set_workspace_env.ps1",
+    "07_科研代码/scripts/set_workspace_env.sh",
+    "07_科研代码/scripts/setup_linux_env.sh",
     "07_科研代码/scripts/validate_workspace_navigation.py",
     "07_科研代码/tests/test_phase4_core.py",
     "07_科研代码/tests/fixtures/zeopp_edi",
+    "07_科研代码/environments/python-science-requirements.txt",
     "07_科研代码/environments/python-3.12.10-site-packages/runtime_sha256.csv",
-    "07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe",
     "07_科研代码/environments/zeopp-lsmo-cygwin/runtime_sha256.csv",
     "04_MOF_MCOF/结构文件",
     "08_实验研究设计/UPA质量平衡空白工作簿.xlsx",
+]
+WINDOWS_REQUIRED_PATHS = [
+    "07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe",
+]
+LINUX_REQUIRED_PATHS = [
+    ".venv/bin/python",
 ]
 
 # Code and configuration that must stay portable. Vendored runtimes, historical logs,
@@ -67,7 +87,7 @@ CODE_SCAN_DIRS = [
     WORKSPACE + "/templates",
     WORKSPACE + "/configs",
 ]
-CODE_SCAN_SUFFIXES = {".py", ".ps1", ".mjs", ".js", ".json", ".yaml", ".yml", ".toml", ".cfg", ".ini", ".cmd", ".bat"}
+CODE_SCAN_SUFFIXES = {".py", ".ps1", ".sh", ".mjs", ".js", ".json", ".yaml", ".yml", ".toml", ".cfg", ".ini", ".cmd", ".bat"}
 
 ACTIVE_DOCS = [
     "README.md",
@@ -163,19 +183,22 @@ def sha256(path: Path) -> str:
 
 
 def check_layout(root: Path, report: Report) -> None:
-    missing = [rel for rel in REQUIRED_PATHS if not (root / Path(*rel.split("/"))).exists()]
+    required = list(REQUIRED_PATHS)
+    required += WINDOWS_REQUIRED_PATHS if is_windows() else LINUX_REQUIRED_PATHS
+    missing = [rel for rel in required if not (root / Path(*rel.split("/"))).exists()]
     if missing:
         for rel in missing:
             report.fail("layout", f"缺少必需路径: {rel}")
         return
-    report.ok("layout", f"{len(REQUIRED_PATHS)} 个必需文件/目录均存在")
+    platform_label = "Windows" if is_windows() else "Linux"
+    report.ok("layout", f"{len(required)} 个必需文件/目录均存在（{platform_label}）")
 
 
 def check_python(root: Path, report: Report) -> None:
     if sys.version_info[:2] != (3, 12):
         report.fail("python", f"需要 64 位 Python 3.12.x，当前为 {sys.version.split()[0]}（{sys.executable}）")
     elif sys.maxsize <= 2 ** 32:
-        report.fail("python", "当前 Python 为 32 位，Windows 科学包快照为 64 位，无法加载")
+        report.fail("python", "当前 Python 为 32 位，无法加载锁定依赖")
     else:
         report.ok("python", f"Python {sys.version.split()[0]} x64（{sys.executable}）")
 
@@ -183,7 +206,8 @@ def check_python(root: Path, report: Report) -> None:
 def check_vendor_imports(root: Path, report: Report) -> None:
     vendor = root / Path(*VENDOR_REL.split("/"))
     src = root / WORKSPACE / "src"
-    for path in (vendor, src):
+    paths = [src, vendor] if vendor.is_dir() else [src]
+    for path in paths:
         if str(path) not in sys.path:
             sys.path.insert(0, str(path))
     versions: list[str] = []
@@ -202,7 +226,42 @@ def check_vendor_imports(root: Path, report: Report) -> None:
         report.ok("vendor-import", "; ".join(versions))
 
 
+def _check_requirement_versions(root: Path, report: Report) -> None:
+    """Verify the active Linux/Ubuntu environment matches pinned requirements."""
+    import importlib.metadata
+
+    requirements = (root / WORKSPACE / "environments" / "python-science-requirements.txt").resolve()
+    if not requirements.is_file():
+        report.fail("vendor-hashes", f"缺少依赖锁定文件: {requirements}")
+        return
+    checked = 0
+    mismatches: list[str] = []
+    for raw in requirements.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "==" not in line:
+            continue
+        name, expected = [part.strip() for part in line.split("==", 1)]
+        checked += 1
+        try:
+            actual = importlib.metadata.version(name)
+        except importlib.metadata.PackageNotFoundError:
+            mismatches.append(f"{name}: 未安装（需要 {expected}）")
+            continue
+        if actual != expected:
+            mismatches.append(f"{name}: {actual} != {expected}")
+    if mismatches:
+        report.fail("vendor-hashes", "requirements 版本不匹配: " + "; ".join(mismatches[:5]))
+    else:
+        report.ok("vendor-hashes", f"Linux .venv 依赖版本按 requirements 核验 {checked} 项全部匹配")
+
+
 def check_hashes(root: Path, report: Report, quick: bool) -> None:
+    if not is_windows():
+        # The Windows-only snapshots are intentionally absent from Git on Linux.
+        report.ok("vendor-hashes", "Windows Python site-packages 快照按设计不在 Linux 检出中（由 .venv + requirements 重建）")
+        _check_requirement_versions(root, report)
+        report.ok("vendor-hashes", "Windows Zeo++ Cygwin runtime 哈希清单按设计不在 Linux 检出中（使用原生 Linux Zeo++）")
+        return
     if quick:
         report.warn("vendor-hashes", "已按 --quick 跳过内置运行时哈希校验")
         return
@@ -237,12 +296,18 @@ def check_hashes(root: Path, report: Report, quick: bool) -> None:
 
 
 def check_zeopp(root: Path, report: Report) -> None:
-    binary = root / Path(*ZEO_REL.split("/")) / "runtime" / "network.exe"
-    if not binary.is_file():
-        report.fail("zeopp-runtime", f"缺少 Zeo++ 可执行文件: {binary}")
+    binary = find_binary(root)
+    if binary is None or not binary.is_file():
+        if is_windows():
+            report.fail("zeopp-runtime", "缺少 Windows Zeo++ 可执行文件: 07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe")
+        else:
+            report.fail(
+                "zeopp-runtime",
+                "缺少原生 Linux Zeo++ 可执行文件；请运行 bash 07_科研代码/scripts/setup_linux_env.sh"
+                "（或设置 MOF_IBD_ZEOOP_BINARY）",
+            )
         return
-    env = os.environ.copy()
-    env["PATH"] = str(binary.parent) + os.pathsep + env.get("PATH", "")
+    env = runtime_environment(binary, root)
     try:
         completed = subprocess.run(
             [str(binary), "-v"],
@@ -256,16 +321,21 @@ def check_zeopp(root: Path, report: Report) -> None:
             check=False,
         )
     except OSError as exc:
-        report.fail("zeopp-runtime", f"Zeo++ 无法加载（常见原因：缺少 Cygwin DLL 或杀软拦截）: {exc}")
+        if is_windows():
+            detail = f"常见原因：缺少 Cygwin DLL 或杀软拦截；{exc}"
+        else:
+            detail = str(exc)
+        report.fail("zeopp-runtime", f"Zeo++ 无法加载（{binary}）: {detail}")
         return
     except subprocess.TimeoutExpired:
         report.fail("zeopp-runtime", "Zeo++ 启动超时")
         return
     output = (completed.stdout or "") + (completed.stderr or "")
+    display = relative_display(binary, root)
     if "network" in output.lower() or "zeo" in output.lower() or completed.returncode == 0:
-        report.ok("zeopp-runtime", f"network.exe 可执行（探测参数 -v，退出码 {completed.returncode}）")
+        report.ok("zeopp-runtime", f"{display} 可执行（探测参数 -v，退出码 {completed.returncode}）")
     else:
-        report.fail("zeopp-runtime", f"network.exe 未按预期输出: {output.strip()[:200]!r}")
+        report.fail("zeopp-runtime", f"{display} 未按预期输出: {output.strip()[:200]!r}")
 
 
 def check_absolute_paths(root: Path, report: Report) -> None:
@@ -308,11 +378,13 @@ def check_junctions(root: Path, report: Report) -> None:
     found: list[str] = []
     for dirpath, dirnames, _filenames in os.walk(root, followlinks=False):
         current = Path(dirpath)
-        if current.name in {".git", ".svn"}:
+        if current.name in {".git", ".svn", ".venv"}:
             dirnames[:] = []
             continue
         kept = []
         for name in dirnames:
+            if name == ".venv":
+                continue
             child = current / name
             if is_junction(child):
                 try:
@@ -384,7 +456,7 @@ def check_node(root: Path, report: Report) -> None:
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    parser = argparse.ArgumentParser(description="Check that MOF_IBD works after being copied to another Windows PC.")
+    parser = argparse.ArgumentParser(description="Check that MOF_IBD works on Windows 11 and Linux/Ubuntu.")
     parser.add_argument("--root", type=Path, default=DEFAULT_ROOT, help="project root (default: two levels above this script)")
     parser.add_argument("--quick", action="store_true", help="skip the vendor SHA-256 manifest verification")
     parser.add_argument("--json", type=Path, help="also write the report as JSON to this path")

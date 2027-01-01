@@ -44,10 +44,11 @@ from mof_ibd.zeopp_normalization import (
     composition_normalized_metrics,
 )
 from parsers import AVolumeParser, SurfaceAreaParser
+from mof_ibd.zeopp_runtime import default_binary, relative_display
 
 AUDIT_DIR = ROOT / "04_MOF_MCOF" / "结构文件" / "V10_Yang_18模型化学审计"
 RECORD_DIR = ROOT / "07_科研代码" / "logs" / "V10_model_records"
-BINARY = ROOT / "07_科研代码" / "environments" / "zeopp-lsmo-cygwin" / "runtime" / "network.exe"
+BINARY = default_binary(ROOT)
 V10_CSV = ROOT / "04_MOF_MCOF" / "孔道分析" / "V10_MOF808_18模型ZeoPP高采样主比较.csv"
 RADII = {"H": 1.09, "C": 1.70, "O": 1.52, "Zr": 2.00}
 PROBE_A = 1.2
@@ -237,7 +238,7 @@ def main() -> int:
             "schema_version": "1.0",
             "created_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "software": {
-                "binary": "07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe",
+                "binary": relative_display(BINARY, ROOT),
                 "binary_sha256": sha256(BINARY),
                 "source_commit": "e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9",
                 "flags": "-ha -r framework_CCDC_radii.rad",

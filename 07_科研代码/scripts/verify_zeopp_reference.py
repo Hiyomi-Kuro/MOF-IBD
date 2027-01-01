@@ -43,6 +43,11 @@ def main() -> int:
     parser.add_argument("--tests-dir", required=True, type=Path)
     parser.add_argument("--workdir", required=True, type=Path)
     args = parser.parse_args()
+    args.binary = args.binary.resolve()
+    args.tests_dir = args.tests_dir.resolve()
+    args.workdir = args.workdir.resolve()
+    if args.cygwin_bin is not None:
+        args.cygwin_bin = args.cygwin_bin.resolve()
     if not args.binary.is_file():
         raise SystemExit(f"Zeo++ binary does not exist: {args.binary}")
     if not args.tests_dir.is_dir():

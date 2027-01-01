@@ -34,6 +34,7 @@ from mof_ibd.zeopp_normalization import (
     composition_normalized_metrics,
 )
 from parsers import AVolumeParser, ChannelParser, PoresSizeDistParser, SurfaceAreaParser
+from mof_ibd.zeopp_runtime import default_binary
 
 
 RADIUS_FILE = "framework_CCDC_radii.rad"
@@ -61,7 +62,10 @@ def parse_atom_sites(cif_path: Path, data_block_name: str | None = None) -> tupl
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--binary", type=Path, default=ROOT / "07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe")
+    ap.add_argument("--binary", type=Path, default=None,
+                    help="Zeo++ executable (default: platform runtime or MOF_IBD_ZEOOP_BINARY)")
+    ap.add_argument("--cygwin-bin", type=Path, default=None,
+                    help="optional Windows Cygwin runtime directory to prepend to PATH")
     ap.add_argument("--cif", type=Path, required=True)
     ap.add_argument("--model-record", type=Path, required=True, help="JSON provenance and guest-treatment record")
     ap.add_argument("--outdir", type=Path, required=True)
@@ -80,11 +84,11 @@ def main() -> int:
     args = ap.parse_args()
 
     source_cif = args.cif.resolve()
-    binary = args.binary.resolve()
+    binary = (args.binary if args.binary is not None else default_binary(ROOT)).resolve()
     outdir = args.outdir.resolve()
     model_record = json.loads(args.model_record.read_text(encoding="utf-8"))
     if not source_cif.is_file() or not binary.is_file():
-        raise SystemExit("CIF or Zeo++ executable is missing")
+        raise SystemExit(f"CIF or Zeo++ executable is missing: {binary}")
     if outdir.exists() and any(outdir.iterdir()):
         raise SystemExit(f"refusing to overwrite a non-empty run directory: {outdir}")
     if min(args.area_samples, args.volume_samples, args.psd_samples,
@@ -146,7 +150,10 @@ def main() -> int:
     (outdir / "cif_audit.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     env = os.environ.copy()
-    env["PATH"] = str(binary.parent) + os.pathsep + env.get("PATH", "")
+    runtime_dirs = [str(binary.parent)]
+    if args.cygwin_bin is not None:
+        runtime_dirs.insert(0, str(args.cygwin_bin.resolve()))
+    env["PATH"] = os.pathsep.join(runtime_dirs + [env.get("PATH", "")])
     commands = [
         ("res", ["-res", f"{prefix}.res"], f"{prefix}.res", "res"),
         ("chan_probe_1p0", ["-chan", "1.0", f"{prefix}_chan_1p0.chan"], f"{prefix}_chan_1p0.chan", "chan"),

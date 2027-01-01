@@ -28,6 +28,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+SRC = ROOT / "07_科研代码" / "src"
+if str(SRC) not in sys.path:
+    sys.path.insert(0, str(SRC))
+
+from mof_ibd.zeopp_runtime import default_binary, is_windows  # noqa: E402
 
 SCHEMA_VERSION = "1.0"
 
@@ -92,17 +97,24 @@ SOFTWARE = [
     ("raspa2", None, "Monte-Carlo", "RASPA2 licence (academic); not installed"),
     ("raspa3", None, "Monte-Carlo", "RASPA3 licence; not installed"),
     ("simulate", None, "Monte-Carlo", "RASPA executable name; not installed"),
-    ("zeo++", None, "pore-geometry", "Zeo++-LSMO 3-clause BSD; bundled binary below"),
-    (
-        "network.exe",
-        Path("07_科研代码/environments/zeopp-lsmo-cygwin/runtime/network.exe"),
-        "pore-geometry",
-        "Bundled Zeo++-LSMO runtime, commit e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9",
-    ),
+    ("zeo++", None, "pore-geometry", "Zeo++-LSMO 3-clause BSD; platform binary below"),
 ]
 
+
+def zeopp_software_entry():
+    binary = default_binary(ROOT)
+    if is_windows():
+        note = "Bundled Zeo++-LSMO Cygwin runtime, commit e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9"
+    else:
+        note = ("Linux native Zeo++-LSMO build from pinned source checkout, "
+                "commit e4bb4db054bd3a8b11f1075e4bc48ae73bc22ba9 (build product not in Git)")
+    return (binary.name, binary, "pore-geometry", note)
+
+
+SOFTWARE.append(zeopp_software_entry())
+
 PYTHON_MODULES = [
-    ("rdkit", "RDKit 2026.09.1 in the project site-packages snapshot", "BSD-3-Clause"),
+    ("rdkit", "RDKit 2026.09.1 pinned for Python 3.12", "BSD-3-Clause"),
     ("numpy", "numeric core", "BSD-3-Clause"),
     ("scipy", "scientific core", "BSD-3-Clause"),
     ("gemmi", "CIF/periodic geometry", "MPL-2.0"),
@@ -237,10 +249,13 @@ def probe_python_modules() -> tuple[list[dict], dict]:
             module = __import__(name)
             version = getattr(module, "__version__", "UNKNOWN")
             status = "AVAILABLE"
+            module_path = str(Path(module.__file__).resolve().parent) if getattr(module, "__file__", None) else ""
         except Exception as exc:  # noqa: BLE001
             version = ""
             status = f"MISSING ({type(exc).__name__})"
-        results.append({"item": f"python:{name}", "status": status, "version": version, "note": note, "license": license_note})
+            module_path = ""
+        results.append({"item": f"python:{name}", "status": status, "version": version,
+                        "path": module_path or sys.prefix, "note": note, "license": license_note})
     summary = {
         "available": sum(r["status"] == "AVAILABLE" for r in results),
         "missing": sum(r["status"] != "AVAILABLE" for r in results),
@@ -311,7 +326,7 @@ def main() -> int:
     for item in modules:
         rows.append({
             "category": "python_module", "item": item["item"], "status": item["status"],
-            "detail": f"version={item['version']}", "path": "07_科研代码/environments/python-3.12.10-site-packages",
+            "detail": f"version={item['version']}", "path": item.get("path", ""),
             "expected_sha256": "", "actual_sha256": "",
             "note": f"{item['note']}; license={item['license']}",
         })
