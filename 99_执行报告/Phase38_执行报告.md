@@ -19,7 +19,7 @@
 | 最新已完成 Phase | Phase 37（2026-12-14，基线 `0fee904`）；Phase 38 尚未完成，使用 Phase 38 |
 | 未编号补充 | 2026-12-22 鞣花酸初筛及几何脚本已由提交 `3b8897f` 纳入版本库；本阶段保留引用，未覆盖 |
 | 受保护对象 | 原始 PDF/SI/CIF/CCDC、V6–V10 与 Phase 11–37 SHA 台账、Phase 35–37 结论/证据、Zeo++ 源码均未修改 |
-| Git 操作 | 未执行 `git reset --hard`、`git clean -fd`、覆盖 checkout、rebase、commit、push |
+| Git 操作 | 未执行 `git reset --hard`、`git clean -fd`、覆盖 checkout、rebase；本阶段原任务完成时未 commit/push，随后按用户明确指令提交并 push（见 §9） |
 
 **最终工作区（本阶段结束时）：** 5 个已修改跟踪文件 + 14 个新增正式文件 + 2 个 SHA 台账；未修改任何 PDF/CIF/SI/SDF/历史 SHA 台账；详见 §6。
 
@@ -206,7 +206,7 @@
 - `00_项目管理/Phase38_修改文件SHA256.csv`：5 个修改跟踪文件（HEAD 旧 SHA → 新 SHA + bytes_after）：
   `README.md`、`00_项目管理/研究资料导航_2026-10-27.md`、`09_候选材料筛选/候选材料证据和GO_NO_GO_阶段归并版.md`、`AGENTS.md`、`99_执行报告/README.md`；
 - 逐项重算验证；未修改任何 PDF/CIF/SI/SDF/历史 SHA 台账；
-- 未 commit、未 push。
+- Phase 38 内容提交 `3b0a39e`（`Phase 38: 六类候选方向系统证据审计`）已按用户指令 push 到 `origin/main`；本记录校正提交随后推送（见 §9）。
 
 ---
 
@@ -242,9 +242,17 @@ NAVIGATION = 777 links, 0 issues, 6 historical .tmp warnings
 WETLAB_DATA_COUNT = 0
 REMOTE_HPC_JOBS = 0
 CIF_MODIFICATIONS = 0
-COMMIT_PUSH = NOT_PERFORMED
+COMMIT_PUSH = YES_BY_USER_REQUEST (content commit 3b0a39e pushed; record-correction commit follows)
 STAGE1 = STAGE1_NOT_RELEASED
 OVERALL = NON_WETLAB_RESEARCH_ONLY
 ```
+
+---
+
+## 9. 用户授权的 Git 提交与推送
+
+- 用户在本阶段完成后明确指令 `git push`。
+- 已提交 Phase 38 全部交付：内容提交 `3b0a39e`（21 files changed，2779 insertions(+)，5 deletions(-)）；已推送 `18d0545..3b0a39e  main -> main`，`HEAD` 与 `origin/main` 一致。
+- 本执行报告关于 commit/push 状态的记录随后通过独立记录校正提交更新并推送；未使用 force push、未改写已推送历史、未带入其他任务文件。
 
 **一句话：** Phase 38 把六类候选方向从“听起来可行”拆成“结构是否真实、机制是否成立、IBD 是否匹配、剂量/安全边界在哪里、下一步能否用非湿实验推进”，并明确建议：**A（Zr-鞣花酸 SU-102）与 E（收窄为口服大分子载荷归因/质量平衡）作为主要方向；D/F 作为有条件的储备；B/C 暂缓；不强行选跨架构 TOP1。**
