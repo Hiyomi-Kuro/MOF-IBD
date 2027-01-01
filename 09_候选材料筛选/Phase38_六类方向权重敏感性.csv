@@ -1,0 +1,19 @@
+scenario,track,direction_id,direction_name,weighted_score_1to5,track_rank,note
+equal,T1_bioactive_framework,A,Zr-ellagate MOF (SU-102),3.556,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+equal,T1_bioactive_framework,B,Ce-ellagate MOF,2.0,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+equal,T2_responsive_linkage,D,Azo low-oxygen responsive structure,3.0,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+equal,T2_responsive_linkage,C,Se-Se responsive structures,2.667,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+equal,T3_delivery_composite,E,MOF drug loading,3.222,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+equal,T3_delivery_composite,F,MOF-hydrogel composite,2.778,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T1_bioactive_framework,A,Zr-ellagate MOF (SU-102),3.41,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T1_bioactive_framework,B,Ce-ellagate MOF,1.63,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T2_responsive_linkage,D,Azo low-oxygen responsive structure,3.0,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T2_responsive_linkage,C,Se-Se responsive structures,2.57,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T3_delivery_composite,E,MOF drug loading,3.14,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+evidence_heavy,T3_delivery_composite,F,MOF-hydrogel composite,2.53,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T1_bioactive_framework,A,Zr-ellagate MOF (SU-102),3.74,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T1_bioactive_framework,B,Ce-ellagate MOF,2.29,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T2_responsive_linkage,C,Se-Se responsive structures,2.93,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T2_responsive_linkage,D,Azo low-oxygen responsive structure,2.93,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T3_delivery_composite,E,MOF drug loading,3.18,1,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking
+novelty_heavy,T3_delivery_composite,F,MOF-hydrogel composite,2.43,2,Within-track sensitivity only; NOT a cross-architecture TOP1 ranking

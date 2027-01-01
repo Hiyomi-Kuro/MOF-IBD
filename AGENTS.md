@@ -1,6 +1,6 @@
 ﻿# AGENTS.md｜MOF_IBD 工作区规范
 
-> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2026-12-14（Phase 37 机制驱动筛选）。
+> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2027-01-01（Phase 38 六类候选方向审计）。
 
 ## 0. 永久约束
 0. **项目范围（Phase 35 起，长期有效）**：用户明确声明：不会向 MOF-IBD 项目提供湿实验数据。所有后续研究阶段不得将用户提供湿实验数据作为前置条件，不得反复要求用户补充湿实验数据。项目当前以公开文献、公开结构数据、计算建模、理论分析和可复现的软件研究为主要研究路线。湿实验结果缺失不构成当前非湿实验研究的停止条件。任何计算预测不得冒充真实实验结果。项目定位 `NON_WETLAB_COMPUTATIONAL_AND_EVIDENCE_BASED_RESEARCH`；A1–A8 湿实验门控保留历史状态但不再阻断计算研究；Stage 1 继续 `STAGE1_NOT_RELEASED`，且“未放行”不等于项目停止。详见 `00_项目管理/Phase35_项目范围调整与研究路线.md` 与 `Phase35_湿实验门控与计算研究范围映射.md`。
@@ -79,9 +79,18 @@
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 - **双平台（2027-01-01 起）**：Windows 11 继续使用项目内 Python 3.12 快照与 `zeopp-lsmo-cygwin/runtime/network.exe`；Ubuntu/Linux 使用 `bash 07_科研代码/scripts/setup_linux_env.sh` 建立 `.venv` 并按锁定 requirements 安装依赖，同时从固定 commit 构建原生 Zeo++（产物在忽略的上游源码目录，不写入 Windows runtime）。`07_科研代码/src/mof_ibd/zeopp_runtime.py` 按平台解析 Zeo++，可用 `MOF_IBD_ZEOOP_BINARY` 覆盖；`check_portability.py` 按平台核验。Windows 快照、Cygwin runtime 与 `.tmp` 历史归档按设计不入 Git，不得伪造或把未恢复的 runtime 说成已恢复。
 
-## 7. 当前阶段状态（Phase 37，2026-12-14）
+## 7. 当前阶段状态（Phase 38，2027-01-01）
 
-### Phase 37（当前阶段）
+### Phase 38（当前阶段）
+
+- **Phase 38 主报告**：`99_执行报告/Phase38_执行报告.md`；研究问题与路线见 `00_项目管理/Phase38_六类候选方向研究问题与执行路线.md`；六份方向审计在 `04_MOF_MCOF/Phase38_Zr-鞣花酸MOF证据审计.md`、`04_MOF_MCOF/Phase38_Ce-鞣花酸MOF证据审计.md`、`04_MOF_MCOF/Phase38_Se-Se响应结构证据审计.md`、`04_MOF_MCOF/Phase38_偶氮低氧响应结构证据审计.md`、`05_载药计算/Phase38_MOF载药体系证据审计.md`、`06_水凝胶/Phase38_MOF-水凝胶复合体系证据审计.md`；筛选见 `09_候选材料筛选/Phase38_六类方向比较矩阵.csv`、`Phase38_六类方向权重敏感性.csv`、`Phase38_六类方向优先级与GO_NO_GO决策.md`；文献见 `01_科研文献/Phase38_候选方向文献证据登记表.csv`。
+- **唯一基线**：HEAD=`origin/main`=远程 `main`=`18d054514064e2c28d23d9e0af5e2bcf25ae0494`。Phase 37 已完成；2026-12-22 鞣花酸初筛已提交（`3b8897f`）；本阶段未 commit/push。
+- **六类结论**：A SU-102 是真实 Zr-ellagate MOF（`R-3c`/`pts`/`ZrO8`/12 Å；EA 是框架配体；pH 3–12/PBS 稳定；pH 1.2/Zr 浸出/DMA/EA 释放/活性保留为缺口）→ `CONDITIONAL_GO` 主要方向 1；B 无 Ce-ellagate MOF 结构（Ce-MOF@PSS 是 PTA+灌肠；Ce-TA/Ce-rutin 是 CP；CeO₂-EA 是纳米粒）→ `HOLD_UNVERIFIED`；C 无 Se–Se 框架 MOF（非 MOF Se–Se 有 IBD 前临床；PCN(Fe)+PEG-Se-Se-PEG 是涂层；Se 安全窗/GSH 背景未解）→ `HOLD_UNVERIFIED`；D Azo-MOF 真实（Zn₃(L)₃(O)₂；19.3 Å/BET 594/6-MP 14.7%/EE 83%/GI 漏 <5%/91.3% 释放）但“低氧”未用 O₂ 控制、pH 7.4 坍塌、Zn 约 38.9 mg/day 近 UL、6-MP 窄窗 → `CONDITIONAL_GO` 储备（重新分类为细菌偶氮还原酶/pH；**真正 O₂ 传感器子命题 NO_GO**）；E MOF 载药有多项口服 IBD 证据，siRNA/抗体 M3，但质量平衡/归因/浸出缺失，5-ASA 2.4 g/day 需 8–20 g 载体，UPA/MOF-808 仅几何且 Zr 25–90 mg/day 情景 → `CONDITIONAL_GO` 主要方向 2（收窄为口服大分子载荷归因/质量平衡）；F MOF–水凝胶无 2×2、滞留≠局部暴露、水凝胶稀释/金属负担/可能阻碍释放 → `CONDITIONAL_GO` 储备。
+- **不输出跨架构 TOP1**；按赛道：T1 A>B；T2 D≥C（创新优先 C/D 持平）；T3 E>F。**实验数据 0 条；Stage 1 `STAGE1_NOT_RELEASED`；总体 `NON_WETLAB_RESEARCH_ONLY`。**
+- **新增计算**：`07_科研代码/scripts/phase38_candidate_direction_audit.py`（标准库，C1–C8；输出 `.tmp/runs/2027-01-01/phase38_candidate_directions/outputs_final/`）；新增测试 `07_科研代码/tests/test_phase38_candidate_audit.py`。
+- **禁止（Phase 38 追加）**：把文献数值写成项目实测；把 SU-102 写成已有口服 IBD 证据；把 Ce-MOF@PSS/Ce 纳米酶当作 Ce-ellagate MOF；把 Se–Se 涂层/掺杂/非 MOF 写成 Se–Se 框架 MOF；把 Azo-MOF 的还原剂/微粒体释放写成真正低氧/O₂ 响应；把 pH 7.4 框架坍塌忽略；把“高载药量/释放”写成疗效或框架完整；把 UPA@MOF-808 默认化；把水凝胶滞留等同于局部暴露/机制创新；把 `MODEL_ASSUMPTION` 当实验结论；未经授权 commit/push。
+
+### Phase 37（历史阶段，保留）
 
 - **Phase 37 主报告**：`99_执行报告/Phase37_执行报告.md`；研究问题与路线见 `00_项目管理/Phase37_研究问题与执行路线.md`；三条主线见 `04_MOF_MCOF/Phase37_HUR-H2S化学机制与容量边界.md`、`04_MOF_MCOF/Phase37_CD-MOF相态配方匹配与GI稳定性.md`、`04_MOF_MCOF/Phase37_CUR-Zn框架身份与框架化增益审计.md`；筛选见 `09_候选材料筛选/Phase37_机制驱动MOF候选筛选主报告.md`、`Phase37_机制材料匹配矩阵.csv`、`Phase37_机制因果证据与反证矩阵.csv`、`Phase37_Phase36评分复核.csv`。
 - **唯一基线**：HEAD=`origin/main`=远程 `main`=`0fee90419ea4088a94b56c0f73cc4aa7fc6a2c56`（Phase 36 发布提交）。Phase 36 新增 10/10、修改 4/4 SHA 一致。工作区除受保护 Zeo++ 源码树外无未知改动。
