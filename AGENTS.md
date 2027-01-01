@@ -1,6 +1,6 @@
 ﻿# AGENTS.md｜MOF_IBD 工作区规范
 
-> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2027-01-01（Phase 38 六类候选方向审计）。
+> 生效范围：本文件所在目录（项目根）及全部子目录，与盘符、用户名和项目文件夹名无关。任何代理在本目录执行科研、代码、资料整理或文档生成前，应先阅读本文件与根目录 README.md。更新日期：2027-01-01（Phase 39 SU-102 深度验证与口服大分子归因审计）。
 
 ## 0. 永久约束
 0. **项目范围（Phase 35 起，长期有效）**：用户明确声明：不会向 MOF-IBD 项目提供湿实验数据。所有后续研究阶段不得将用户提供湿实验数据作为前置条件，不得反复要求用户补充湿实验数据。项目当前以公开文献、公开结构数据、计算建模、理论分析和可复现的软件研究为主要研究路线。湿实验结果缺失不构成当前非湿实验研究的停止条件。任何计算预测不得冒充真实实验结果。项目定位 `NON_WETLAB_COMPUTATIONAL_AND_EVIDENCE_BASED_RESEARCH`；A1–A8 湿实验门控保留历史状态但不再阻断计算研究；Stage 1 继续 `STAGE1_NOT_RELEASED`，且“未放行”不等于项目停止。详见 `00_项目管理/Phase35_项目范围调整与研究路线.md` 与 `Phase35_湿实验门控与计算研究范围映射.md`。
@@ -79,9 +79,17 @@
 - **历史路径**：历史 `logs/`、`04_MOF_MCOF/` 与 `99_执行报告/` 中的旧盘符路径是当时来源记录，不重写；新生成内容必须使用相对路径。依赖 `@oai/artifact-tool` 的历史 `.mjs` 工作簿 builder 在非 Codex 环境通常不可用，工作簿成品已保留，重建不是复现科学结论的必要步骤。
 - **双平台（2027-01-01 起）**：Windows 11 继续使用项目内 Python 3.12 快照与 `zeopp-lsmo-cygwin/runtime/network.exe`；Ubuntu/Linux 使用 `bash 07_科研代码/scripts/setup_linux_env.sh` 建立 `.venv` 并按锁定 requirements 安装依赖，同时从固定 commit 构建原生 Zeo++（产物在忽略的上游源码目录，不写入 Windows runtime）。`07_科研代码/src/mof_ibd/zeopp_runtime.py` 按平台解析 Zeo++，可用 `MOF_IBD_ZEOOP_BINARY` 覆盖；`check_portability.py` 按平台核验。Windows 快照、Cygwin runtime 与 `.tmp` 历史归档按设计不入 Git，不得伪造或把未恢复的 runtime 说成已恢复。
 
-## 7. 当前阶段状态（Phase 38，2027-01-01）
+## 7. 当前阶段状态（Phase 39，2027-01-01）
 
-### Phase 38（当前阶段）
+### Phase 39（当前阶段）
+
+- **Phase 39 主报告**：`99_执行报告/Phase39_执行报告.md`；研究问题与路线见 `00_项目管理/Phase39_研究问题与执行路线.md`；两条主线审计见 `04_MOF_MCOF/Phase39_SU-102口服可行性与机制归因审计.md`、`05_载药计算/Phase39_MOF口服大分子递送架构与归因审计.md`；决策见 `09_候选材料筛选/Phase39_两条主线比较与GO_NO_GO决策.md`；结构化数据见 `01_科研文献/Phase39_核心文献增量证据登记表.csv`、`09_候选材料筛选/Phase39_SU-102关键门控矩阵.csv`、`09_候选材料筛选/Phase39_大分子递送归因矩阵.csv`、`09_候选材料筛选/Phase39_剂量与金属暴露边界.csv`、`09_候选材料筛选/Phase39_大分子质量平衡审计.csv`。
+- **唯一基线**：HEAD=`origin/main`=远程 `main`=`55489a4daa53bbf6e1b745f2659b666d82f9b812`（Phase 38 记录提交）。Phase 38 已提交并推送；本阶段按用户明确授权 commit/push。
+- **核心结论**：A SU-102 已发表结构真实（`R-3c`/`pts`/孤立 `ZrO8`/12 Å；CCDC 2167934 元数据），但官方 CIF 未取得（交互验证）、无本地 CIF；2025 两次 1 天 1 M 盐交换近完全去 DMA（Na 98.25%/K 98.95%/Mg 95.7%，残余 0.005–0.086 DMA/Zr，仍非绝对 DMA-free）；pH 1.2–1.5 NR、pH 0 解体、pH 2 PXRD 部分保留；水热后 PXRD 保留而 BET 472→361 m²/g（PXRD≠孔隙完整）；Zr 浸出 NR、无口服 Zr 限值；残余 DMA/NDMA 风险需规格化；EA 释放/活性未证；M3 仅阳离子交换材料功能。→ A = **`HOLD_UNVERIFIED`**，退出并行口服材料主线，仅保留窄结构/阳离子交换储备。E 四篇口服大分子研究（Cui 2025/Wu 2023/Chen 2026/Gao 2022）均未证明 MOF 必要性：大分子不能入孔（表面吸附/原位包埋/外壳包覆）；仅 Cui 有 XRD/BET；四篇缺 LC/完整质量平衡/物理混合与多数壳-only；Zr/Zn/Ca 浸出 NR；Chen Mn 投料上界对应成人 62.2 mg Mn/day（IOM UL 11 mg/day 的 566%、EFSA 安全摄入 8 mg/day 的 778%），当前形式 `NO_GO`；Cui 无 siNC（Phase38 错标已更正，降为 M2）；Gao 文章号 20:404；UiO-66-NH₂@siRNA/EV 研究价值最高但须先修 200 nmol 剂量/LC/siNC/Zr。→ E 仅作 **`CONDITIONAL_GO`** 的“载体必要性/质量平衡/金属安全”归因程序；两条主线收敛为 E；不输出统一 TOP1；Mn-ZIF/mAb 当前形式 `NO_GO`；实验数据 0 条；Stage 1 `STAGE1_NOT_RELEASED`；总体 `NON_WETLAB_RESEARCH_ONLY`。
+- **新增计算**：`07_科研代码/scripts/phase39_deep_audit.py`（标准库，C1–C10；输出 `.tmp/runs/2027-01-01/phase39/outputs_final/`）；新增测试 `07_科研代码/tests/test_phase39_deep_audit.py`。
+- **禁止（Phase 39 追加）**：把已发表结构参数写成项目 CIF 独立精算；伪造/重建 CIF；把 pH 2 或 pH 0/3 插值成 pH 1.2 结论；把 PXRD 保留写成全部结构位点完整；把近完全交换写成绝对 DMA-free/无亚硝化风险；编造 Zr 口服限值；把文献 SU-101/游离 EA 数据写成 SU-102 数据；把 SU-102 写成已有口服 IBD 证据；把表面吸附/原位包埋/EV/壳包覆写成 MOF 孔内载药；把 siRNA/抗体 TNF 靶点 M3 写成 MOF 载体必要性；把 EE 当质量回收率；把 `FEED_STOICHIOMETRY`/`MODEL_ASSUMPTION` 当实测；把 Mn-ZIF 当前形式写成安全；把 E 的 `CONDITIONAL_GO` 写成材料推荐；改写 Phase 38 历史文件或历史 SHA 台账；未经授权 commit/push。
+
+### Phase 38（历史阶段，保留）
 
 - **Phase 38 主报告**：`99_执行报告/Phase38_执行报告.md`；研究问题与路线见 `00_项目管理/Phase38_六类候选方向研究问题与执行路线.md`；六份方向审计在 `04_MOF_MCOF/Phase38_Zr-鞣花酸MOF证据审计.md`、`04_MOF_MCOF/Phase38_Ce-鞣花酸MOF证据审计.md`、`04_MOF_MCOF/Phase38_Se-Se响应结构证据审计.md`、`04_MOF_MCOF/Phase38_偶氮低氧响应结构证据审计.md`、`05_载药计算/Phase38_MOF载药体系证据审计.md`、`06_水凝胶/Phase38_MOF-水凝胶复合体系证据审计.md`；筛选见 `09_候选材料筛选/Phase38_六类方向比较矩阵.csv`、`Phase38_六类方向权重敏感性.csv`、`Phase38_六类方向优先级与GO_NO_GO决策.md`；文献见 `01_科研文献/Phase38_候选方向文献证据登记表.csv`。
 - **唯一基线**：HEAD=`origin/main`=远程 `main`=`18d054514064e2c28d23d9e0af5e2bcf25ae0494`。Phase 37 已完成；2026-12-22 鞣花酸初筛已提交（`3b8897f`）；本阶段未 commit/push。
